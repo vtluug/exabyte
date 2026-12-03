@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 6489,
+    "answerCount": 6490,
     "promptCount": 62,
     "tiers": {
       "1": {
@@ -57413,6 +57413,21 @@
           "id": "org-84"
         },
         {
+          "name": "Dragynfruit",
+          "aliases": [],
+          "tier": 6,
+          "trap": false,
+          "desc": "Dragynfruit is a small open-source organization building Rust tools, privacy frontends, and a web browser.",
+          "wiki": null,
+          "url": "https://github.com/dragynfruit",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 100,
+          "manual_tier": true,
+          "id": "org-85"
+        },
+        {
           "name": "Free Software Foundation India",
           "aliases": [
             "FSF India",
@@ -57427,7 +57442,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "org-85"
+          "id": "org-86"
         },
         {
           "name": "Free Software Foundation Latin America",
@@ -57443,7 +57458,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "org-86"
+          "id": "org-87"
         },
         {
           "name": "Open Source Applications Foundation",
@@ -57459,7 +57474,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "org-87"
+          "id": "org-88"
         },
         {
           "name": "Open Source Business Alliance",
@@ -57475,7 +57490,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "org-88"
+          "id": "org-89"
         },
         {
           "name": "Open Source Technology Group",
@@ -57491,7 +57506,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "org-89"
+          "id": "org-90"
         }
       ],
       "invalid": [
