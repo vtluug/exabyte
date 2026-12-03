@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 6442,
+    "answerCount": 6443,
     "promptCount": 62,
     "tiers": {
       "1": {
@@ -2143,7 +2143,24 @@
           "points": 85
         },
         {
-          "id": "browser-143",
+          "name": "ServoShell",
+          "aliases": [
+            "Servo shell"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "ServoShell is the experimental reference browser built on the Servo rendering engine.",
+          "wiki": "Servo (software)",
+          "url": "https://github.com/servo/servo/tree/main/servoshell",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 85,
+          "manual_tier": true,
+          "id": "browser-143"
+        },
+        {
+          "id": "browser-144",
           "name": "Shiira",
           "wiki": "Shiira",
           "aliases": [],
@@ -2168,10 +2185,10 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "browser-144"
+          "id": "browser-145"
         },
         {
-          "id": "browser-145",
+          "id": "browser-146",
           "name": "Skyfire",
           "wiki": null,
           "aliases": [
@@ -2187,7 +2204,7 @@
           "points": 85
         },
         {
-          "id": "browser-146",
+          "id": "browser-147",
           "name": "SpaceTime",
           "wiki": null,
           "aliases": [
@@ -2203,7 +2220,7 @@
           "points": 85
         },
         {
-          "id": "browser-147",
+          "id": "browser-148",
           "name": "Steel",
           "wiki": "Steel (web browser)",
           "aliases": [],
@@ -2228,10 +2245,10 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "browser-148"
+          "id": "browser-149"
         },
         {
-          "id": "browser-149",
+          "id": "browser-150",
           "name": "Swiftfox",
           "wiki": "Swiftfox",
           "aliases": [],
@@ -2258,10 +2275,10 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "browser-150"
+          "id": "browser-151"
         },
         {
-          "id": "browser-151",
+          "id": "browser-152",
           "name": "Timberwolf",
           "wiki": "Timberwolf (web browser)",
           "aliases": [],
@@ -2274,7 +2291,7 @@
           "points": 85
         },
         {
-          "id": "browser-152",
+          "id": "browser-153",
           "name": "tkWWW",
           "aliases": [
             "tk www"
@@ -2290,7 +2307,7 @@
           "points": 85
         },
         {
-          "id": "browser-153",
+          "id": "browser-154",
           "name": "Uzbl",
           "wiki": "Uzbl",
           "aliases": [],
@@ -2317,7 +2334,7 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "browser-154"
+          "id": "browser-155"
         },
         {
           "name": "Wolvic",
@@ -2332,10 +2349,10 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "browser-155"
+          "id": "browser-156"
         },
         {
-          "id": "browser-156",
+          "id": "browser-157",
           "name": "xB Browser",
           "wiki": "xB Browser",
           "aliases": [
@@ -2350,7 +2367,7 @@
           "points": 85
         },
         {
-          "id": "browser-157",
+          "id": "browser-158",
           "name": "xombrero",
           "wiki": "xombrero",
           "aliases": [],
@@ -2363,7 +2380,7 @@
           "points": 85
         },
         {
-          "id": "browser-158",
+          "id": "browser-159",
           "name": "ZAC Browser",
           "wiki": "ZAC Browser",
           "aliases": [
@@ -2378,7 +2395,7 @@
           "points": 85
         },
         {
-          "id": "browser-159",
+          "id": "browser-160",
           "name": "Abaco",
           "wiki": "Abaco (web browser)",
           "aliases": [],
@@ -2391,7 +2408,7 @@
           "points": 100
         },
         {
-          "id": "browser-160",
+          "id": "browser-161",
           "name": "AMosaic",
           "wiki": "AMosaic",
           "aliases": [],
@@ -2404,7 +2421,7 @@
           "points": 100
         },
         {
-          "id": "browser-161",
+          "id": "browser-162",
           "name": "Ariadna",
           "wiki": "AMSD Ariadna",
           "aliases": [
@@ -2420,7 +2437,7 @@
           "points": 100
         },
         {
-          "id": "browser-162",
+          "id": "browser-163",
           "name": "AT&T Pogo",
           "wiki": "AT&T Pogo",
           "aliases": [
@@ -2435,7 +2452,7 @@
           "points": 100
         },
         {
-          "id": "browser-163",
+          "id": "browser-164",
           "name": "AWeb",
           "wiki": "AWeb",
           "aliases": [],
@@ -2448,7 +2465,7 @@
           "points": 100
         },
         {
-          "id": "browser-164",
+          "id": "browser-165",
           "name": "Beonex Communicator",
           "wiki": "Beonex Communicator",
           "aliases": [
@@ -2463,7 +2480,7 @@
           "points": 100
         },
         {
-          "id": "browser-165",
+          "id": "browser-166",
           "name": "DR-WebSpyder",
           "wiki": "DR-WebSpyder",
           "aliases": [
@@ -2478,7 +2495,7 @@
           "points": 100
         },
         {
-          "id": "browser-166",
+          "id": "browser-167",
           "name": "Gazelle",
           "wiki": "Gazelle (web browser)",
           "aliases": [
@@ -2493,7 +2510,7 @@
           "points": 100
         },
         {
-          "id": "browser-167",
+          "id": "browser-168",
           "name": "Ghostzilla",
           "wiki": "Ghostzilla",
           "aliases": [],
@@ -2506,7 +2523,7 @@
           "points": 100
         },
         {
-          "id": "browser-168",
+          "id": "browser-169",
           "name": "Gollum browser",
           "wiki": "Gollum browser",
           "aliases": [
@@ -2521,7 +2538,7 @@
           "points": 100
         },
         {
-          "id": "browser-169",
+          "id": "browser-170",
           "name": "IBrowse",
           "wiki": "IBrowse",
           "aliases": [],
@@ -2534,7 +2551,7 @@
           "points": 100
         },
         {
-          "id": "browser-170",
+          "id": "browser-171",
           "name": "MicroB",
           "wiki": "MicroB",
           "aliases": [],
@@ -2547,7 +2564,7 @@
           "points": 100
         },
         {
-          "id": "browser-171",
+          "id": "browser-172",
           "name": "Minimo",
           "wiki": "Minimo",
           "aliases": [],
@@ -2560,7 +2577,7 @@
           "points": 100
         },
         {
-          "id": "browser-172",
+          "id": "browser-173",
           "name": "ThunderHawk",
           "wiki": "ThunderHawk (web browser)",
           "aliases": [],
@@ -2573,7 +2590,7 @@
           "points": 100
         },
         {
-          "id": "browser-173",
+          "id": "browser-174",
           "name": "Voyager",
           "wiki": "Voyager (web browser)",
           "aliases": [
