@@ -1,0 +1,13 @@
+{
+  "name": "LFM2-VL",
+  "aliases": [],
+  "trap": false,
+  "desc": "LFM2-VL is Liquid AI's vision-language variant of LFM2.",
+  "wiki": null,
+  "url": "https://www.liquid.ai/models",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-92"
+}

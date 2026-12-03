@@ -1,0 +1,15 @@
+{
+  "name": "OpenLLaMA",
+  "aliases": [
+    "Open LLaMA"
+  ],
+  "trap": false,
+  "desc": "OpenLLaMA is an open reproduction of the Llama model family.",
+  "wiki": null,
+  "url": "https://github.com/openlm-research/open_llama",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-72"
+}

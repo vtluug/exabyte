@@ -1,0 +1,15 @@
+{
+  "name": "TinyLlama",
+  "aliases": [
+    "Tiny Llama"
+  ],
+  "trap": false,
+  "desc": "TinyLlama is a compact 1.1-billion-parameter open language model.",
+  "wiki": "TinyLlama",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-56"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SenseNova",
+  "aliases": [
+    "SenseTime SenseNova"
+  ],
+  "trap": false,
+  "desc": "SenseNova is SenseTime's family of large language models.",
+  "wiki": null,
+  "url": "https://www.sensetime.com/en",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-79"
+}

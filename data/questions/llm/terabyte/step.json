@@ -1,0 +1,16 @@
+{
+  "name": "Step",
+  "aliases": [
+    "StepFun",
+    "Step LLM"
+  ],
+  "trap": false,
+  "desc": "Step is a family of language models from StepFun.",
+  "wiki": null,
+  "url": "https://stepfun.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-85"
+}

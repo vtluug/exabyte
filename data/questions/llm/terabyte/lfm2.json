@@ -1,0 +1,15 @@
+{
+  "name": "LFM2",
+  "aliases": [
+    "Liquid LFM2"
+  ],
+  "trap": false,
+  "desc": "LFM2 is the second generation of Liquid AI's efficient foundation models.",
+  "wiki": null,
+  "url": "https://www.liquid.ai/models",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-68"
+}

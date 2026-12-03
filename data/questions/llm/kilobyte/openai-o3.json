@@ -1,0 +1,15 @@
+{
+  "name": "OpenAI o3",
+  "aliases": [
+    "o3"
+  ],
+  "trap": false,
+  "desc": "OpenAI o3 is a reasoning model developed by OpenAI as a successor to o1.",
+  "wiki": null,
+  "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-23"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "WizardLM",
+  "aliases": [
+    "Wizard LM"
+  ],
+  "trap": false,
+  "desc": "WizardLM is a family of instruction-tuned open language models from Microsoft.",
+  "wiki": "WizardLM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-58"
+}

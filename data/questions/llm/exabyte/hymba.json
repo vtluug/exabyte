@@ -1,0 +1,15 @@
+{
+  "name": "Hymba",
+  "aliases": [
+    "Nvidia Hymba"
+  ],
+  "trap": false,
+  "desc": "Hymba is a Nvidia hybrid-head language model architecture.",
+  "wiki": null,
+  "url": "https://github.com/NVlabs/hymba",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-91"
+}

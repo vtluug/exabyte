@@ -1,0 +1,15 @@
+{
+  "name": "Chinchilla",
+  "aliases": [
+    "DeepMind Chinchilla"
+  ],
+  "trap": false,
+  "desc": "Chinchilla is a DeepMind language model that showed the value of training on more data relative to parameter count.",
+  "wiki": "Chinchilla (language model)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-25"
+}

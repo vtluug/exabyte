@@ -1,0 +1,15 @@
+{
+  "name": "Apertus",
+  "aliases": [
+    "Apertus LLM"
+  ],
+  "trap": false,
+  "desc": "Apertus is a European open multilingual language model project.",
+  "wiki": null,
+  "url": "https://apertus.ai/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-87"
+}

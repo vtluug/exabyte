@@ -1,0 +1,15 @@
+{
+  "name": "Platypus",
+  "aliases": [
+    "Platypus LLM"
+  ],
+  "trap": false,
+  "desc": "Platypus is a family of fine-tuned open language models focused on efficient training.",
+  "wiki": null,
+  "url": "https://github.com/arielnlee/Platypus",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-73"
+}

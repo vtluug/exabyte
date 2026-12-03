@@ -1,0 +1,15 @@
+{
+  "name": "OPT",
+  "aliases": [
+    "Meta OPT"
+  ],
+  "trap": false,
+  "desc": "OPT is Meta's family of open pre-trained transformer language models.",
+  "wiki": "OPT (language model)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-54"
+}

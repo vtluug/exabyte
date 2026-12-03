@@ -1,0 +1,15 @@
+{
+  "name": "StarCoder",
+  "aliases": [
+    "BigCode StarCoder"
+  ],
+  "trap": false,
+  "desc": "StarCoder is an open code-generation language model from BigCode.",
+  "wiki": "StarCoder",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-55"
+}

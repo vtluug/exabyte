@@ -1,0 +1,15 @@
+{
+  "name": "Zamba",
+  "aliases": [
+    "Zyphra Zamba"
+  ],
+  "trap": false,
+  "desc": "Zamba is a hybrid Mamba and transformer language model from Zyphra.",
+  "wiki": null,
+  "url": "https://zyphra.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-86"
+}

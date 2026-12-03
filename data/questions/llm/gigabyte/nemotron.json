@@ -1,0 +1,15 @@
+{
+  "name": "Nemotron",
+  "aliases": [
+    "Nvidia Nemotron"
+  ],
+  "trap": false,
+  "desc": "Nemotron is Nvidia's family of open language models.",
+  "wiki": "Nvidia Nemotron",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-52"
+}

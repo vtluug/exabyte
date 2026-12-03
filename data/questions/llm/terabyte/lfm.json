@@ -1,0 +1,16 @@
+{
+  "name": "LFM",
+  "aliases": [
+    "Liquid Foundation Models",
+    "Liquid AI LFM"
+  ],
+  "trap": false,
+  "desc": "LFM is Liquid AI's family of efficient foundation models built for edge and on-device use.",
+  "wiki": null,
+  "url": "https://www.liquid.ai/models",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-67"
+}

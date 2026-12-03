@@ -1,0 +1,15 @@
+{
+  "name": "Salamandra",
+  "aliases": [
+    "BSC Salamandra"
+  ],
+  "trap": false,
+  "desc": "Salamandra is a family of open multilingual language models from BSC.",
+  "wiki": null,
+  "url": "https://huggingface.co/BSC-LT/salamandra-7b",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-94"
+}

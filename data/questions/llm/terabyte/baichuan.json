@@ -1,0 +1,15 @@
+{
+  "name": "Baichuan",
+  "aliases": [
+    "Baichuan AI"
+  ],
+  "trap": false,
+  "desc": "Baichuan is a Chinese family of open language models.",
+  "wiki": null,
+  "url": "https://www.baichuan-ai.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-60"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "OpenChat",
+  "aliases": [
+    "Open Chat"
+  ],
+  "trap": false,
+  "desc": "OpenChat is an open-source family of instruction-tuned language models.",
+  "wiki": null,
+  "url": "https://github.com/imoneoi/openchat",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-71"
+}

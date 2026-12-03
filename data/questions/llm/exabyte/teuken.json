@@ -1,0 +1,15 @@
+{
+  "name": "Teuken",
+  "aliases": [
+    "Teuken-7B"
+  ],
+  "trap": false,
+  "desc": "Teuken is a European multilingual language model from the OpenGPT-X project.",
+  "wiki": null,
+  "url": "https://huggingface.co/occiglot/occiglot-7b-eu5",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-95"
+}

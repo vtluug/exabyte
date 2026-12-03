@@ -1,0 +1,15 @@
+{
+  "name": "Vicuna",
+  "aliases": [
+    "Vicuna-13B"
+  ],
+  "trap": false,
+  "desc": "Vicuna is an open chatbot model fine-tuned from Llama.",
+  "wiki": "Vicuna (language model)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-57"
+}

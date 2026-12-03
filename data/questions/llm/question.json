@@ -1,7 +1,7 @@
 {
   "id": "llm",
-  "prompt": "Name an LLM model or family",
-  "short": "LLM model",
+  "prompt": "Name an LLM base model or family",
+  "short": "LLM base model or family",
   "invalid": [
     {
       "match": [
@@ -14,10 +14,12 @@
         "meta",
         "microsoft",
         "chatbot",
+        "chatgpt",
+        "chat gpt",
         "transformer",
         "neural network"
       ],
-      "message": "That is not an LLM model or family."
+      "message": "That is not a specific LLM base model or family."
     }
   ]
 }

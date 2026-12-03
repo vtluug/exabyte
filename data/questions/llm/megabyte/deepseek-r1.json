@@ -1,0 +1,13 @@
+{
+  "name": "DeepSeek-R1",
+  "aliases": [],
+  "trap": false,
+  "desc": "DeepSeek-R1 is a reasoning-focused large language model released by DeepSeek in 2025.",
+  "wiki": null,
+  "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-26"
+}

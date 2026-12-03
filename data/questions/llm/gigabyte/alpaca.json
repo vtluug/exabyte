@@ -1,0 +1,15 @@
+{
+  "name": "Alpaca",
+  "aliases": [
+    "Stanford Alpaca"
+  ],
+  "trap": false,
+  "desc": "Alpaca is a Stanford instruction-tuned Llama model.",
+  "wiki": "Alpaca (language model)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-42"
+}

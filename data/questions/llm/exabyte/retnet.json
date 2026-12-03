@@ -1,0 +1,15 @@
+{
+  "name": "RetNet",
+  "aliases": [
+    "Retentive Network"
+  ],
+  "trap": false,
+  "desc": "RetNet is Microsoft's retentive network architecture for language modeling.",
+  "wiki": null,
+  "url": "https://github.com/microsoft/unilm/tree/master/retnet",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-93"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "RedPajama",
+  "aliases": [
+    "Red Pajama"
+  ],
+  "trap": false,
+  "desc": "RedPajama is an open model family and dataset effort from Together AI.",
+  "wiki": null,
+  "url": "https://www.together.ai/models/redpajama",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-76"
+}

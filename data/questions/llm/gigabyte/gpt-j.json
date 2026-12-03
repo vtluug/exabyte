@@ -1,0 +1,16 @@
+{
+  "name": "GPT-J",
+  "aliases": [
+    "GPT-J-6B",
+    "EleutherAI GPT-J"
+  ],
+  "trap": false,
+  "desc": "GPT-J is a 6-billion-parameter open language model from EleutherAI.",
+  "wiki": "GPT-J",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-47"
+}

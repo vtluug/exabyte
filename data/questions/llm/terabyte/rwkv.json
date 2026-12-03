@@ -1,0 +1,15 @@
+{
+  "name": "RWKV",
+  "aliases": [
+    "Receptance Weighted Key Value"
+  ],
+  "trap": false,
+  "desc": "RWKV is a recurrent language-model architecture that combines transformer-like training with RNN-style inference.",
+  "wiki": null,
+  "url": "https://www.rwkv.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-77"
+}

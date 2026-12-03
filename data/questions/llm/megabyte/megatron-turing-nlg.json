@@ -1,0 +1,15 @@
+{
+  "name": "Megatron-Turing NLG",
+  "aliases": [
+    "MT-NLG"
+  ],
+  "trap": false,
+  "desc": "Megatron-Turing NLG is a large Microsoft and Nvidia language model from 2021.",
+  "wiki": "Megatron-Turing NLG",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-36"
+}

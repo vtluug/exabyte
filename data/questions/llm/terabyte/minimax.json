@@ -1,0 +1,15 @@
+{
+  "name": "MiniMax",
+  "aliases": [
+    "MiniMax LLM"
+  ],
+  "trap": false,
+  "desc": "MiniMax is a Chinese AI company with its own large language models.",
+  "wiki": null,
+  "url": "https://www.minimax.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-70"
+}

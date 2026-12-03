@@ -1,0 +1,15 @@
+{
+  "name": "Skywork",
+  "aliases": [
+    "Skywork AI"
+  ],
+  "trap": false,
+  "desc": "Skywork is a family of Chinese open language models.",
+  "wiki": null,
+  "url": "https://skywork.ai/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-80"
+}

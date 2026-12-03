@@ -1,0 +1,13 @@
+{
+  "name": "GPT-5",
+  "aliases": [],
+  "trap": false,
+  "desc": "GPT-5 is OpenAI's flagship multimodal large language model released in August 2025.",
+  "wiki": null,
+  "url": "https://openai.com/index/introducing-gpt-5/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-19"
+}

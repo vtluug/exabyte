@@ -1,0 +1,15 @@
+{
+  "name": "xLSTM",
+  "aliases": [
+    "Extended LSTM"
+  ],
+  "trap": false,
+  "desc": "xLSTM is a modern extended LSTM architecture for sequence modeling.",
+  "wiki": null,
+  "url": "https://github.com/NX-AI/xlstm",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-96"
+}

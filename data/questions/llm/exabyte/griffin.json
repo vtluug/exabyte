@@ -1,0 +1,15 @@
+{
+  "name": "Griffin",
+  "aliases": [
+    "Google Griffin"
+  ],
+  "trap": false,
+  "desc": "Griffin is a Google hybrid recurrent and attention model architecture.",
+  "wiki": null,
+  "url": "https://github.com/google-deepmind/griffin",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-89"
+}

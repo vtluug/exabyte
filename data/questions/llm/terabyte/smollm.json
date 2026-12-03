@@ -1,0 +1,15 @@
+{
+  "name": "SmolLM",
+  "aliases": [
+    "Smol LM"
+  ],
+  "trap": false,
+  "desc": "SmolLM is Hugging Face's family of small, efficient language models.",
+  "wiki": null,
+  "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-81"
+}

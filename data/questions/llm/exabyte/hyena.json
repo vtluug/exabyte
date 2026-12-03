@@ -1,0 +1,15 @@
+{
+  "name": "Hyena",
+  "aliases": [
+    "Hyena Hierarchy"
+  ],
+  "trap": false,
+  "desc": "Hyena is a long-convolution architecture proposed as a transformer alternative.",
+  "wiki": null,
+  "url": "https://github.com/HazyResearch/hyena-dna",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-90"
+}

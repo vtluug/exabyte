@@ -1,0 +1,15 @@
+{
+  "name": "Doubao",
+  "aliases": [
+    "ByteDance Doubao"
+  ],
+  "trap": false,
+  "desc": "Doubao is ByteDance's family of large language models.",
+  "wiki": null,
+  "url": "https://www.volcengine.com/product/doubao",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-63"
+}

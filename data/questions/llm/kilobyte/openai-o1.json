@@ -1,0 +1,16 @@
+{
+  "name": "OpenAI o1",
+  "aliases": [
+    "o1",
+    "OpenAI o1-preview"
+  ],
+  "trap": false,
+  "desc": "OpenAI o1 is a reasoning model family that spends more time thinking before answering complex prompts.",
+  "wiki": null,
+  "url": "https://openai.com/index/introducing-openai-o1-preview/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-22"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GPT-2",
+  "aliases": [],
+  "trap": false,
+  "desc": "GPT-2 is OpenAI's 2019 language model, notable for its staged release and text generation quality.",
+  "wiki": "GPT-2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-32"
+}

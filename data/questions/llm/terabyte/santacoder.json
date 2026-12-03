@@ -1,0 +1,15 @@
+{
+  "name": "SantaCoder",
+  "aliases": [
+    "Santa Coder"
+  ],
+  "trap": false,
+  "desc": "SantaCoder is a compact open code-generation model from BigCode.",
+  "wiki": null,
+  "url": "https://huggingface.co/bigcode/santacoder",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-78"
+}

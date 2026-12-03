@@ -1,0 +1,15 @@
+{
+  "name": "GPT-Neo",
+  "aliases": [
+    "EleutherAI GPT-Neo"
+  ],
+  "trap": false,
+  "desc": "GPT-Neo is an open-source GPT-style model from EleutherAI.",
+  "wiki": "GPT-Neo",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-48"
+}

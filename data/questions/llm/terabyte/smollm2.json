@@ -1,0 +1,15 @@
+{
+  "name": "SmolLM2",
+  "aliases": [
+    "Smol LM2"
+  ],
+  "trap": false,
+  "desc": "SmolLM2 is the second generation of Hugging Face's small language models.",
+  "wiki": null,
+  "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-82"
+}

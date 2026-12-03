@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 6443,
+    "answerCount": 6488,
     "promptCount": 62,
     "tiers": {
       "1": {
@@ -71335,17 +71335,17 @@
     },
     {
       "id": "llm",
-      "prompt": "Name an LLM model or family",
-      "short": "LLM model",
+      "prompt": "Name an LLM base model or family",
+      "short": "LLM base model or family",
       "answers": [
         {
-          "name": "ChatGPT",
+          "name": "Claude",
           "aliases": [
-            "Chat GPT"
+            "Anthropic Claude"
           ],
           "tier": 1,
           "trap": false,
-          "desc": "ChatGPT is OpenAI's conversational assistant built on GPT models.",
+          "desc": "Claude is a family of large language models from Anthropic.",
           "wiki": null,
           "url": null,
           "views": 0,
@@ -71356,13 +71356,13 @@
           "id": "llm-1"
         },
         {
-          "name": "Claude",
+          "name": "DeepSeek",
           "aliases": [
-            "Anthropic Claude"
+            "Deep Seek"
           ],
           "tier": 1,
           "trap": false,
-          "desc": "Claude is a family of large language models from Anthropic.",
+          "desc": "DeepSeek is a family of language and reasoning models from DeepSeek.",
           "wiki": null,
           "url": null,
           "views": 0,
@@ -71441,6 +71441,40 @@
           "id": "llm-6"
         },
         {
+          "name": "Mistral",
+          "aliases": [
+            "Mistral AI"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "Mistral is a family of open-weight language models from Mistral AI.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "questions.txt pack",
+          "points": 10,
+          "manual_tier": true,
+          "id": "llm-7"
+        },
+        {
+          "name": "Qwen",
+          "aliases": [
+            "Tongyi Qianwen"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "Qwen is Alibaba's family of large language models.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "questions.txt pack",
+          "points": 10,
+          "manual_tier": true,
+          "id": "llm-8"
+        },
+        {
           "name": "Claude Haiku",
           "aliases": [],
           "tier": 2,
@@ -71453,7 +71487,7 @@
           "source": "questions.txt pack",
           "points": 15,
           "manual_tier": true,
-          "id": "llm-7"
+          "id": "llm-9"
         },
         {
           "name": "Claude Opus",
@@ -71468,7 +71502,7 @@
           "source": "questions.txt pack",
           "points": 15,
           "manual_tier": true,
-          "id": "llm-8"
+          "id": "llm-10"
         },
         {
           "name": "Claude Sonnet",
@@ -71483,16 +71517,16 @@
           "source": "questions.txt pack",
           "points": 15,
           "manual_tier": true,
-          "id": "llm-9"
+          "id": "llm-11"
         },
         {
-          "name": "DeepSeek",
+          "name": "Command R",
           "aliases": [
-            "Deep Seek"
+            "Cohere Command R"
           ],
           "tier": 2,
           "trap": false,
-          "desc": "DeepSeek is a family of language and reasoning models from DeepSeek.",
+          "desc": "Command R is a family of enterprise language models from Cohere.",
           "wiki": null,
           "url": null,
           "views": 0,
@@ -71500,7 +71534,7 @@
           "source": "questions.txt pack",
           "points": 15,
           "manual_tier": true,
-          "id": "llm-10"
+          "id": "llm-12"
         },
         {
           "name": "Gemini Flash",
@@ -71515,7 +71549,22 @@
           "source": "questions.txt pack",
           "points": 15,
           "manual_tier": true,
-          "id": "llm-11"
+          "id": "llm-13"
+        },
+        {
+          "name": "Gemini Nano",
+          "aliases": [],
+          "tier": 2,
+          "trap": false,
+          "desc": "Gemini Nano is Google's on-device Gemini tier.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "questions.txt pack",
+          "points": 15,
+          "manual_tier": true,
+          "id": "llm-14"
         },
         {
           "name": "Gemini Pro",
@@ -71530,7 +71579,71 @@
           "source": "questions.txt pack",
           "points": 15,
           "manual_tier": true,
-          "id": "llm-12"
+          "id": "llm-15"
+        },
+        {
+          "name": "Gemini Ultra",
+          "aliases": [],
+          "tier": 2,
+          "trap": false,
+          "desc": "Gemini Ultra is Google's highest-capability Gemini tier.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "questions.txt pack",
+          "points": 15,
+          "manual_tier": true,
+          "id": "llm-16"
+        },
+        {
+          "name": "Gemma",
+          "aliases": [
+            "Google Gemma"
+          ],
+          "tier": 2,
+          "trap": false,
+          "desc": "Gemma is Google's family of open-weight language models.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "questions.txt pack",
+          "points": 15,
+          "manual_tier": true,
+          "id": "llm-17"
+        },
+        {
+          "name": "GPT-4o",
+          "aliases": [
+            "GPT-4 omni"
+          ],
+          "tier": 2,
+          "trap": false,
+          "desc": "GPT-4o is a multimodal OpenAI model released in May 2024 that can process text, images, and audio.",
+          "wiki": null,
+          "url": "https://openai.com/index/hello-gpt-4o/",
+          "views": 0,
+          "page_title": null,
+          "source": "subagent expansion",
+          "points": 15,
+          "manual_tier": true,
+          "id": "llm-18"
+        },
+        {
+          "name": "GPT-5",
+          "aliases": [],
+          "tier": 2,
+          "trap": false,
+          "desc": "GPT-5 is OpenAI's flagship multimodal large language model released in August 2025.",
+          "wiki": null,
+          "url": "https://openai.com/index/introducing-gpt-5/",
+          "views": 0,
+          "page_title": null,
+          "source": "subagent expansion",
+          "points": 15,
+          "manual_tier": true,
+          "id": "llm-19"
         },
         {
           "name": "Grok",
@@ -71547,24 +71660,7 @@
           "source": "questions.txt pack",
           "points": 15,
           "manual_tier": true,
-          "id": "llm-13"
-        },
-        {
-          "name": "Mistral",
-          "aliases": [
-            "Mistral AI"
-          ],
-          "tier": 2,
-          "trap": false,
-          "desc": "Mistral is a family of open-weight language models from Mistral AI.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 15,
-          "manual_tier": true,
-          "id": "llm-14"
+          "id": "llm-20"
         },
         {
           "name": "Mixtral",
@@ -71579,16 +71675,51 @@
           "source": "questions.txt pack",
           "points": 15,
           "manual_tier": true,
-          "id": "llm-15"
+          "id": "llm-21"
         },
         {
-          "name": "Qwen",
+          "name": "OpenAI o1",
           "aliases": [
-            "Tongyi Qianwen"
+            "o1",
+            "OpenAI o1-preview"
           ],
           "tier": 2,
           "trap": false,
-          "desc": "Qwen is Alibaba's family of large language models.",
+          "desc": "OpenAI o1 is a reasoning model family that spends more time thinking before answering complex prompts.",
+          "wiki": null,
+          "url": "https://openai.com/index/introducing-openai-o1-preview/",
+          "views": 0,
+          "page_title": null,
+          "source": "subagent expansion",
+          "points": 15,
+          "manual_tier": true,
+          "id": "llm-22"
+        },
+        {
+          "name": "OpenAI o3",
+          "aliases": [
+            "o3"
+          ],
+          "tier": 2,
+          "trap": false,
+          "desc": "OpenAI o3 is a reasoning model developed by OpenAI as a successor to o1.",
+          "wiki": null,
+          "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+          "views": 0,
+          "page_title": null,
+          "source": "subagent expansion",
+          "points": 15,
+          "manual_tier": true,
+          "id": "llm-23"
+        },
+        {
+          "name": "Phi",
+          "aliases": [
+            "Microsoft Phi"
+          ],
+          "tier": 2,
+          "trap": false,
+          "desc": "Phi is Microsoft's family of small language models.",
           "wiki": null,
           "url": null,
           "views": 0,
@@ -71596,16 +71727,48 @@
           "source": "questions.txt pack",
           "points": 15,
           "manual_tier": true,
-          "id": "llm-16"
+          "id": "llm-24"
         },
         {
-          "name": "Command R",
+          "name": "Chinchilla",
           "aliases": [
-            "Cohere Command R"
+            "DeepMind Chinchilla"
           ],
           "tier": 3,
           "trap": false,
-          "desc": "Command R is a family of enterprise language models from Cohere.",
+          "desc": "Chinchilla is a DeepMind language model that showed the value of training on more data relative to parameter count.",
+          "wiki": "Chinchilla (language model)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 30,
+          "manual_tier": true,
+          "id": "llm-25"
+        },
+        {
+          "name": "DeepSeek-R1",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "DeepSeek-R1 is a reasoning-focused large language model released by DeepSeek in 2025.",
+          "wiki": null,
+          "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+          "views": 0,
+          "page_title": null,
+          "source": "subagent expansion",
+          "points": 30,
+          "manual_tier": true,
+          "id": "llm-26"
+        },
+        {
+          "name": "Ernie",
+          "aliases": [
+            "Baidu Ernie"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Ernie is Baidu's family of language models.",
           "wiki": null,
           "url": null,
           "views": 0,
@@ -71613,7 +71776,7 @@
           "source": "questions.txt pack",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-17"
+          "id": "llm-27"
         },
         {
           "name": "Falcon",
@@ -71630,46 +71793,33 @@
           "source": "questions.txt pack",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-18"
+          "id": "llm-28"
         },
         {
-          "name": "Gemini Nano",
-          "aliases": [],
-          "tier": 3,
-          "trap": false,
-          "desc": "Gemini Nano is Google's on-device Gemini tier.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 30,
-          "manual_tier": true,
-          "id": "llm-19"
-        },
-        {
-          "name": "Gemini Ultra",
-          "aliases": [],
-          "tier": 3,
-          "trap": false,
-          "desc": "Gemini Ultra is Google's highest-capability Gemini tier.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 30,
-          "manual_tier": true,
-          "id": "llm-20"
-        },
-        {
-          "name": "Gemma",
+          "name": "Galactica",
           "aliases": [
-            "Google Gemma"
+            "Meta Galactica"
           ],
           "tier": 3,
           "trap": false,
-          "desc": "Gemma is Google's family of open-weight language models.",
+          "desc": "Galactica is a Meta language model trained on scientific literature.",
+          "wiki": "Galactica (language model)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 30,
+          "manual_tier": true,
+          "id": "llm-29"
+        },
+        {
+          "name": "GLM",
+          "aliases": [
+            "Zhipu GLM"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "GLM is a family of language models from Zhipu AI.",
           "wiki": null,
           "url": null,
           "views": 0,
@@ -71677,39 +71827,39 @@
           "source": "questions.txt pack",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-21"
+          "id": "llm-30"
         },
         {
-          "name": "GPT-4o",
+          "name": "Gopher",
           "aliases": [
-            "GPT-4 omni"
+            "DeepMind Gopher"
           ],
           "tier": 3,
           "trap": false,
-          "desc": "GPT-4o is a multimodal OpenAI model released in May 2024 that can process text, images, and audio.",
-          "wiki": null,
-          "url": "https://openai.com/index/hello-gpt-4o/",
+          "desc": "Gopher is a 280-billion-parameter language model from DeepMind.",
+          "wiki": "Gopher (language model)",
+          "url": null,
           "views": 0,
           "page_title": null,
-          "source": "subagent expansion",
+          "source": "manual regrade",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-22"
+          "id": "llm-31"
         },
         {
-          "name": "GPT-5",
+          "name": "GPT-2",
           "aliases": [],
           "tier": 3,
           "trap": false,
-          "desc": "GPT-5 is OpenAI's flagship multimodal large language model released in August 2025.",
-          "wiki": null,
-          "url": "https://openai.com/index/introducing-gpt-5/",
+          "desc": "GPT-2 is OpenAI's 2019 language model, notable for its staged release and text generation quality.",
+          "wiki": "GPT-2",
+          "url": null,
           "views": 0,
           "page_title": null,
-          "source": "subagent expansion",
+          "source": "manual regrade",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-23"
+          "id": "llm-32"
         },
         {
           "name": "Jurassic",
@@ -71726,7 +71876,24 @@
           "source": "questions.txt pack",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-24"
+          "id": "llm-33"
+        },
+        {
+          "name": "Kimi",
+          "aliases": [
+            "Moonshot Kimi"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Kimi is a language model family from Moonshot AI.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "questions.txt pack",
+          "points": 30,
+          "manual_tier": true,
+          "id": "llm-34"
         },
         {
           "name": "LaMDA",
@@ -71743,25 +71910,58 @@
           "source": "subagent expansion",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-25"
+          "id": "llm-35"
         },
         {
-          "name": "OpenAI o1",
+          "name": "Megatron-Turing NLG",
           "aliases": [
-            "o1",
-            "OpenAI o1-preview"
+            "MT-NLG"
           ],
           "tier": 3,
           "trap": false,
-          "desc": "OpenAI o1 is a reasoning model family that spends more time thinking before answering complex prompts.",
-          "wiki": null,
-          "url": "https://openai.com/index/introducing-openai-o1-preview/",
+          "desc": "Megatron-Turing NLG is a large Microsoft and Nvidia language model from 2021.",
+          "wiki": "Megatron-Turing NLG",
+          "url": null,
           "views": 0,
           "page_title": null,
-          "source": "subagent expansion",
+          "source": "manual regrade",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-26"
+          "id": "llm-36"
+        },
+        {
+          "name": "Minerva",
+          "aliases": [
+            "Google Minerva"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Minerva is a Google language model specialized for mathematical reasoning.",
+          "wiki": "Minerva (language model)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 30,
+          "manual_tier": true,
+          "id": "llm-37"
+        },
+        {
+          "name": "Nova",
+          "aliases": [
+            "Amazon Nova"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Nova is Amazon's family of foundation models.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "questions.txt pack",
+          "points": 30,
+          "manual_tier": true,
+          "id": "llm-38"
         },
         {
           "name": "PaLM",
@@ -71778,24 +71978,7 @@
           "source": "subagent expansion",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-27"
-        },
-        {
-          "name": "Phi",
-          "aliases": [
-            "Microsoft Phi"
-          ],
-          "tier": 3,
-          "trap": false,
-          "desc": "Phi is Microsoft's family of small language models.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 30,
-          "manual_tier": true,
-          "id": "llm-28"
+          "id": "llm-39"
         },
         {
           "name": "Titan",
@@ -71812,7 +71995,7 @@
           "source": "questions.txt pack",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-29"
+          "id": "llm-40"
         },
         {
           "name": "Yi",
@@ -71829,7 +72012,41 @@
           "source": "questions.txt pack",
           "points": 30,
           "manual_tier": true,
-          "id": "llm-30"
+          "id": "llm-41"
+        },
+        {
+          "name": "Alpaca",
+          "aliases": [
+            "Stanford Alpaca"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Alpaca is a Stanford instruction-tuned Llama model.",
+          "wiki": "Alpaca (language model)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-42"
+        },
+        {
+          "name": "Aya",
+          "aliases": [
+            "Cohere Aya"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Aya is a multilingual large language model family developed by Cohere Labs for research.",
+          "wiki": null,
+          "url": "https://cohere.com/research/aya",
+          "views": 0,
+          "page_title": null,
+          "source": "subagent expansion",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-43"
         },
         {
           "name": "BLOOM",
@@ -71846,221 +72063,31 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "llm-31"
-        },
-        {
-          "name": "ChatGPT Astra",
-          "aliases": [],
-          "tier": 4,
-          "trap": false,
-          "desc": "ChatGPT Astra is a model name listed in the prompt examples.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-32"
-        },
-        {
-          "name": "Claude Fable",
-          "aliases": [],
-          "tier": 4,
-          "trap": false,
-          "desc": "Claude Fable is one of the model names listed in the prompt examples.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-33"
-        },
-        {
-          "name": "DeepSeek Flash",
-          "aliases": [],
-          "tier": 4,
-          "trap": false,
-          "desc": "DeepSeek Flash is a fast model variant listed in the prompt examples.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-34"
-        },
-        {
-          "name": "DeepSeek Pro",
-          "aliases": [],
-          "tier": 4,
-          "trap": false,
-          "desc": "DeepSeek Pro is a higher-end model variant listed in the prompt examples.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-35"
-        },
-        {
-          "name": "DeepSeek-R1",
-          "aliases": [],
-          "tier": 4,
-          "trap": false,
-          "desc": "DeepSeek-R1 is a reasoning-focused large language model released by DeepSeek in 2025.",
-          "wiki": null,
-          "url": "https://github.com/deepseek-ai/DeepSeek-R1",
-          "views": 0,
-          "page_title": null,
-          "source": "subagent expansion",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-36"
-        },
-        {
-          "name": "Ernie",
-          "aliases": [
-            "Baidu Ernie"
-          ],
-          "tier": 4,
-          "trap": false,
-          "desc": "Ernie is Baidu's family of language models.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-37"
-        },
-        {
-          "name": "GLM",
-          "aliases": [
-            "Zhipu GLM"
-          ],
-          "tier": 4,
-          "trap": false,
-          "desc": "GLM is a family of language models from Zhipu AI.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-38"
-        },
-        {
-          "name": "Kimi",
-          "aliases": [
-            "Moonshot Kimi"
-          ],
-          "tier": 4,
-          "trap": false,
-          "desc": "Kimi is a language model family from Moonshot AI.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-39"
-        },
-        {
-          "name": "Nova",
-          "aliases": [
-            "Amazon Nova"
-          ],
-          "tier": 4,
-          "trap": false,
-          "desc": "Nova is Amazon's family of foundation models.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-40"
-        },
-        {
-          "name": "OpenAI o3",
-          "aliases": [
-            "o3"
-          ],
-          "tier": 4,
-          "trap": false,
-          "desc": "OpenAI o3 is a reasoning model developed by OpenAI as a successor to o1.",
-          "wiki": null,
-          "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
-          "views": 0,
-          "page_title": null,
-          "source": "subagent expansion",
-          "points": 60,
-          "manual_tier": true,
-          "id": "llm-41"
-        },
-        {
-          "name": "Aya",
-          "aliases": [
-            "Cohere Aya"
-          ],
-          "tier": 5,
-          "trap": false,
-          "desc": "Aya is a multilingual large language model family developed by Cohere Labs for research.",
-          "wiki": null,
-          "url": "https://cohere.com/research/aya",
-          "views": 0,
-          "page_title": null,
-          "source": "subagent expansion",
-          "points": 85,
-          "manual_tier": true,
-          "id": "llm-42"
-        },
-        {
-          "name": "ChatGPT Luna",
-          "aliases": [],
-          "tier": 5,
-          "trap": false,
-          "desc": "ChatGPT Luna is a model name listed in the prompt examples.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 85,
-          "manual_tier": true,
-          "id": "llm-43"
-        },
-        {
-          "name": "Claude Mythos",
-          "aliases": [],
-          "tier": 5,
-          "trap": false,
-          "desc": "Claude Mythos is one of the model names listed in the prompt examples.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 85,
-          "manual_tier": true,
           "id": "llm-44"
+        },
+        {
+          "name": "CodeLlama",
+          "aliases": [
+            "Code Llama"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "CodeLlama is Meta's code-focused family of Llama models.",
+          "wiki": "CodeLlama",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-45"
         },
         {
           "name": "DBRX",
           "aliases": [
             "Databricks DBRX"
           ],
-          "tier": 5,
+          "tier": 4,
           "trap": false,
           "desc": "DBRX is an open mixture-of-experts large language model released by Databricks in 2024.",
           "wiki": null,
@@ -72068,46 +72095,85 @@
           "views": 0,
           "page_title": null,
           "source": "subagent expansion",
-          "points": 85,
-          "manual_tier": true,
-          "id": "llm-45"
-        },
-        {
-          "name": "Gemini Carbon",
-          "aliases": [],
-          "tier": 5,
-          "trap": false,
-          "desc": "Gemini Carbon is a model name listed in the prompt examples.",
-          "wiki": null,
-          "url": null,
-          "views": 0,
-          "page_title": null,
-          "source": "questions.txt pack",
-          "points": 85,
+          "points": 60,
           "manual_tier": true,
           "id": "llm-46"
         },
         {
-          "name": "Gemini Neon",
-          "aliases": [],
-          "tier": 5,
+          "name": "GPT-J",
+          "aliases": [
+            "GPT-J-6B",
+            "EleutherAI GPT-J"
+          ],
+          "tier": 4,
           "trap": false,
-          "desc": "Gemini Neon is a model name listed in the prompt examples.",
-          "wiki": null,
+          "desc": "GPT-J is a 6-billion-parameter open language model from EleutherAI.",
+          "wiki": "GPT-J",
           "url": null,
           "views": 0,
           "page_title": null,
-          "source": "questions.txt pack",
-          "points": 85,
+          "source": "manual regrade",
+          "points": 60,
           "manual_tier": true,
           "id": "llm-47"
+        },
+        {
+          "name": "GPT-Neo",
+          "aliases": [
+            "EleutherAI GPT-Neo"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "GPT-Neo is an open-source GPT-style model from EleutherAI.",
+          "wiki": "GPT-Neo",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-48"
+        },
+        {
+          "name": "GPT-NeoX",
+          "aliases": [
+            "GPT-NeoX-20B"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "GPT-NeoX is EleutherAI's 20-billion-parameter open language model.",
+          "wiki": "GPT-NeoX",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-49"
+        },
+        {
+          "name": "Granite",
+          "aliases": [
+            "IBM Granite"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Granite is IBM's family of enterprise-focused language models.",
+          "wiki": "IBM Granite",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-50"
         },
         {
           "name": "Jamba",
           "aliases": [
             "AI21 Jamba"
           ],
-          "tier": 5,
+          "tier": 4,
           "trap": false,
           "desc": "Jamba is a hybrid large language model family from AI21 Labs that combines Transformer and Mamba layers.",
           "wiki": null,
@@ -72115,9 +72181,26 @@
           "views": 0,
           "page_title": null,
           "source": "subagent expansion",
-          "points": 85,
+          "points": 60,
           "manual_tier": true,
-          "id": "llm-48"
+          "id": "llm-51"
+        },
+        {
+          "name": "Nemotron",
+          "aliases": [
+            "Nvidia Nemotron"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Nemotron is Nvidia's family of open language models.",
+          "wiki": "Nvidia Nemotron",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-52"
         },
         {
           "name": "OLMo",
@@ -72125,7 +72208,7 @@
             "Open Language Model",
             "AllenAI OLMo"
           ],
-          "tier": 5,
+          "tier": 4,
           "trap": false,
           "desc": "OLMo is an open language model family from the Allen Institute for AI with open weights, data, and code.",
           "wiki": null,
@@ -72133,39 +72216,739 @@
           "views": 0,
           "page_title": null,
           "source": "subagent expansion",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-53"
+        },
+        {
+          "name": "OPT",
+          "aliases": [
+            "Meta OPT"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "OPT is Meta's family of open pre-trained transformer language models.",
+          "wiki": "OPT (language model)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-54"
+        },
+        {
+          "name": "StarCoder",
+          "aliases": [
+            "BigCode StarCoder"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "StarCoder is an open code-generation language model from BigCode.",
+          "wiki": "StarCoder",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-55"
+        },
+        {
+          "name": "TinyLlama",
+          "aliases": [
+            "Tiny Llama"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "TinyLlama is a compact 1.1-billion-parameter open language model.",
+          "wiki": "TinyLlama",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-56"
+        },
+        {
+          "name": "Vicuna",
+          "aliases": [
+            "Vicuna-13B"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Vicuna is an open chatbot model fine-tuned from Llama.",
+          "wiki": "Vicuna (language model)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-57"
+        },
+        {
+          "name": "WizardLM",
+          "aliases": [
+            "Wizard LM"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "WizardLM is a family of instruction-tuned open language models from Microsoft.",
+          "wiki": "WizardLM",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-58"
+        },
+        {
+          "name": "Zephyr",
+          "aliases": [
+            "HuggingFace Zephyr"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Zephyr is an open instruction-tuned language model from Hugging Face.",
+          "wiki": "Zephyr (language model)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 60,
+          "manual_tier": true,
+          "id": "llm-59"
+        },
+        {
+          "name": "Baichuan",
+          "aliases": [
+            "Baichuan AI"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Baichuan is a Chinese family of open language models.",
+          "wiki": null,
+          "url": "https://www.baichuan-ai.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
           "points": 85,
           "manual_tier": true,
-          "id": "llm-49"
+          "id": "llm-60"
         },
         {
-          "name": "Gemini Argon",
+          "name": "Cerebras-GPT",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "Cerebras-GPT is a family of open language models trained by Cerebras.",
+          "wiki": null,
+          "url": "https://huggingface.co/cerebras/Cerebras-GPT-13B",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-61"
+        },
+        {
+          "name": "CodeGen",
+          "aliases": [
+            "Salesforce CodeGen"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "CodeGen is Salesforce's family of open code-generation language models.",
+          "wiki": null,
+          "url": "https://github.com/salesforce/CodeGen",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-62"
+        },
+        {
+          "name": "Doubao",
+          "aliases": [
+            "ByteDance Doubao"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Doubao is ByteDance's family of large language models.",
+          "wiki": null,
+          "url": "https://www.volcengine.com/product/doubao",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-63"
+        },
+        {
+          "name": "Hunyuan",
+          "aliases": [
+            "Tencent Hunyuan"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Hunyuan is Tencent's family of large language models.",
+          "wiki": null,
+          "url": "https://hunyuan.tencent.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-64"
+        },
+        {
+          "name": "InternLM",
+          "aliases": [
+            "Intern LM"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "InternLM is a Chinese family of open language models from Shanghai AI Laboratory.",
+          "wiki": null,
+          "url": "https://internlm.intern-ai.org.cn/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-65"
+        },
+        {
+          "name": "Jais",
+          "aliases": [
+            "Jais Arabic LLM"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Jais is an Arabic-English language model from G42 and MBZUAI.",
+          "wiki": null,
+          "url": "https://www.jais.ai/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-66"
+        },
+        {
+          "name": "LFM",
+          "aliases": [
+            "Liquid Foundation Models",
+            "Liquid AI LFM"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "LFM is Liquid AI's family of efficient foundation models built for edge and on-device use.",
+          "wiki": null,
+          "url": "https://www.liquid.ai/models",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-67"
+        },
+        {
+          "name": "LFM2",
+          "aliases": [
+            "Liquid LFM2"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "LFM2 is the second generation of Liquid AI's efficient foundation models.",
+          "wiki": null,
+          "url": "https://www.liquid.ai/models",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-68"
+        },
+        {
+          "name": "Mamba",
+          "aliases": [
+            "Mamba SSM"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Mamba is a selective state-space model architecture positioned as an alternative to transformers.",
+          "wiki": null,
+          "url": "https://github.com/state-spaces/mamba",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-69"
+        },
+        {
+          "name": "MiniMax",
+          "aliases": [
+            "MiniMax LLM"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "MiniMax is a Chinese AI company with its own large language models.",
+          "wiki": null,
+          "url": "https://www.minimax.io/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-70"
+        },
+        {
+          "name": "OpenChat",
+          "aliases": [
+            "Open Chat"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "OpenChat is an open-source family of instruction-tuned language models.",
+          "wiki": null,
+          "url": "https://github.com/imoneoi/openchat",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-71"
+        },
+        {
+          "name": "OpenLLaMA",
+          "aliases": [
+            "Open LLaMA"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "OpenLLaMA is an open reproduction of the Llama model family.",
+          "wiki": null,
+          "url": "https://github.com/openlm-research/open_llama",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-72"
+        },
+        {
+          "name": "Platypus",
+          "aliases": [
+            "Platypus LLM"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Platypus is a family of fine-tuned open language models focused on efficient training.",
+          "wiki": null,
+          "url": "https://github.com/arielnlee/Platypus",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-73"
+        },
+        {
+          "name": "Pythia",
+          "aliases": [
+            "EleutherAI Pythia"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Pythia is EleutherAI's suite of small open language models for interpretability research.",
+          "wiki": null,
+          "url": "https://huggingface.co/EleutherAI/pythia-12b",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-74"
+        },
+        {
+          "name": "RecurrentGemma",
+          "aliases": [
+            "Recurrent Gemma"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "RecurrentGemma is a Google model combining recurrent layers with Gemma-style training.",
+          "wiki": null,
+          "url": "https://deepmind.google/models/gemma/recurrentgemma/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-75"
+        },
+        {
+          "name": "RedPajama",
+          "aliases": [
+            "Red Pajama"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "RedPajama is an open model family and dataset effort from Together AI.",
+          "wiki": null,
+          "url": "https://www.together.ai/models/redpajama",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-76"
+        },
+        {
+          "name": "RWKV",
+          "aliases": [
+            "Receptance Weighted Key Value"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "RWKV is a recurrent language-model architecture that combines transformer-like training with RNN-style inference.",
+          "wiki": null,
+          "url": "https://www.rwkv.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-77"
+        },
+        {
+          "name": "SantaCoder",
+          "aliases": [
+            "Santa Coder"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "SantaCoder is a compact open code-generation model from BigCode.",
+          "wiki": null,
+          "url": "https://huggingface.co/bigcode/santacoder",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-78"
+        },
+        {
+          "name": "SenseNova",
+          "aliases": [
+            "SenseTime SenseNova"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "SenseNova is SenseTime's family of large language models.",
+          "wiki": null,
+          "url": "https://www.sensetime.com/en",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-79"
+        },
+        {
+          "name": "Skywork",
+          "aliases": [
+            "Skywork AI"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Skywork is a family of Chinese open language models.",
+          "wiki": null,
+          "url": "https://skywork.ai/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-80"
+        },
+        {
+          "name": "SmolLM",
+          "aliases": [
+            "Smol LM"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "SmolLM is Hugging Face's family of small, efficient language models.",
+          "wiki": null,
+          "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-81"
+        },
+        {
+          "name": "SmolLM2",
+          "aliases": [
+            "Smol LM2"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "SmolLM2 is the second generation of Hugging Face's small language models.",
+          "wiki": null,
+          "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-82"
+        },
+        {
+          "name": "Spark",
+          "aliases": [
+            "iFlytek Spark",
+            "Xinghuo"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Spark is iFlytek's family of Chinese large language models.",
+          "wiki": null,
+          "url": "https://xinghuo.xfyun.cn/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-83"
+        },
+        {
+          "name": "Starling",
+          "aliases": [
+            "Starling LM"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Starling is a family of open language models from Berkeley AI Research.",
+          "wiki": null,
+          "url": "https://starling.cs.berkeley.edu/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-84"
+        },
+        {
+          "name": "Step",
+          "aliases": [
+            "StepFun",
+            "Step LLM"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Step is a family of language models from StepFun.",
+          "wiki": null,
+          "url": "https://stepfun.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-85"
+        },
+        {
+          "name": "Zamba",
+          "aliases": [
+            "Zyphra Zamba"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Zamba is a hybrid Mamba and transformer language model from Zyphra.",
+          "wiki": null,
+          "url": "https://zyphra.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 85,
+          "manual_tier": true,
+          "id": "llm-86"
+        },
+        {
+          "name": "Apertus",
+          "aliases": [
+            "Apertus LLM"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Apertus is a European open multilingual language model project.",
+          "wiki": null,
+          "url": "https://apertus.ai/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 100,
+          "manual_tier": true,
+          "id": "llm-87"
+        },
+        {
+          "name": "EuroLLM",
+          "aliases": [
+            "Euro LLM"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "EuroLLM is a European project building open multilingual language models.",
+          "wiki": null,
+          "url": "https://eurollm.eu/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 100,
+          "manual_tier": true,
+          "id": "llm-88"
+        },
+        {
+          "name": "Griffin",
+          "aliases": [
+            "Google Griffin"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Griffin is a Google hybrid recurrent and attention model architecture.",
+          "wiki": null,
+          "url": "https://github.com/google-deepmind/griffin",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 100,
+          "manual_tier": true,
+          "id": "llm-89"
+        },
+        {
+          "name": "Hyena",
+          "aliases": [
+            "Hyena Hierarchy"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Hyena is a long-convolution architecture proposed as a transformer alternative.",
+          "wiki": null,
+          "url": "https://github.com/HazyResearch/hyena-dna",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 100,
+          "manual_tier": true,
+          "id": "llm-90"
+        },
+        {
+          "name": "Hymba",
+          "aliases": [
+            "Nvidia Hymba"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Hymba is a Nvidia hybrid-head language model architecture.",
+          "wiki": null,
+          "url": "https://github.com/NVlabs/hymba",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 100,
+          "manual_tier": true,
+          "id": "llm-91"
+        },
+        {
+          "name": "LFM2-VL",
           "aliases": [],
           "tier": 6,
           "trap": false,
-          "desc": "Gemini Argon is a model name listed in the prompt examples.",
+          "desc": "LFM2-VL is Liquid AI's vision-language variant of LFM2.",
           "wiki": null,
-          "url": null,
+          "url": "https://www.liquid.ai/models",
           "views": 0,
           "page_title": null,
-          "source": "questions.txt pack",
+          "source": "manual regrade",
           "points": 100,
           "manual_tier": true,
-          "id": "llm-50"
+          "id": "llm-92"
         },
         {
-          "name": "Gemini Hydrogen",
-          "aliases": [],
+          "name": "RetNet",
+          "aliases": [
+            "Retentive Network"
+          ],
           "tier": 6,
           "trap": false,
-          "desc": "Gemini Hydrogen is a model name listed in the prompt examples.",
+          "desc": "RetNet is Microsoft's retentive network architecture for language modeling.",
           "wiki": null,
-          "url": null,
+          "url": "https://github.com/microsoft/unilm/tree/master/retnet",
           "views": 0,
           "page_title": null,
-          "source": "questions.txt pack",
+          "source": "manual regrade",
           "points": 100,
           "manual_tier": true,
-          "id": "llm-51"
+          "id": "llm-93"
+        },
+        {
+          "name": "Salamandra",
+          "aliases": [
+            "BSC Salamandra"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Salamandra is a family of open multilingual language models from BSC.",
+          "wiki": null,
+          "url": "https://huggingface.co/BSC-LT/salamandra-7b",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 100,
+          "manual_tier": true,
+          "id": "llm-94"
+        },
+        {
+          "name": "Teuken",
+          "aliases": [
+            "Teuken-7B"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Teuken is a European multilingual language model from the OpenGPT-X project.",
+          "wiki": null,
+          "url": "https://huggingface.co/occiglot/occiglot-7b-eu5",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 100,
+          "manual_tier": true,
+          "id": "llm-95"
+        },
+        {
+          "name": "xLSTM",
+          "aliases": [
+            "Extended LSTM"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "xLSTM is a modern extended LSTM architecture for sequence modeling.",
+          "wiki": null,
+          "url": "https://github.com/NX-AI/xlstm",
+          "views": 0,
+          "page_title": null,
+          "source": "manual regrade",
+          "points": 100,
+          "manual_tier": true,
+          "id": "llm-96"
         }
       ],
       "invalid": [
@@ -72180,10 +72963,12 @@
             "meta",
             "microsoft",
             "chatbot",
+            "chatgpt",
+            "chat gpt",
             "transformer",
             "neural network"
           ],
-          "message": "That is not an LLM model or family."
+          "message": "That is not a specific LLM base model or family."
         }
       ]
     },
@@ -88761,7 +89546,7 @@
           "trap": false,
           "desc": "Quad9 is a security-focused public DNS resolver.",
           "wiki": null,
-          "url": null,
+          "url": "https://quad9.net/",
           "views": 0,
           "page_title": null,
           "source": "questions.txt pack",

@@ -1,0 +1,15 @@
+{
+  "name": "Pythia",
+  "aliases": [
+    "EleutherAI Pythia"
+  ],
+  "trap": false,
+  "desc": "Pythia is EleutherAI's suite of small open language models for interpretability research.",
+  "wiki": null,
+  "url": "https://huggingface.co/EleutherAI/pythia-12b",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-74"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "RecurrentGemma",
+  "aliases": [
+    "Recurrent Gemma"
+  ],
+  "trap": false,
+  "desc": "RecurrentGemma is a Google model combining recurrent layers with Gemma-style training.",
+  "wiki": null,
+  "url": "https://deepmind.google/models/gemma/recurrentgemma/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-75"
+}

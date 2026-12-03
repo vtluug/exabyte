@@ -1,0 +1,15 @@
+{
+  "name": "Gopher",
+  "aliases": [
+    "DeepMind Gopher"
+  ],
+  "trap": false,
+  "desc": "Gopher is a 280-billion-parameter language model from DeepMind.",
+  "wiki": "Gopher (language model)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-31"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "EuroLLM",
+  "aliases": [
+    "Euro LLM"
+  ],
+  "trap": false,
+  "desc": "EuroLLM is a European project building open multilingual language models.",
+  "wiki": null,
+  "url": "https://eurollm.eu/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-88"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Hunyuan",
+  "aliases": [
+    "Tencent Hunyuan"
+  ],
+  "trap": false,
+  "desc": "Hunyuan is Tencent's family of large language models.",
+  "wiki": null,
+  "url": "https://hunyuan.tencent.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-64"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "CodeGen",
+  "aliases": [
+    "Salesforce CodeGen"
+  ],
+  "trap": false,
+  "desc": "CodeGen is Salesforce's family of open code-generation language models.",
+  "wiki": null,
+  "url": "https://github.com/salesforce/CodeGen",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-62"
+}

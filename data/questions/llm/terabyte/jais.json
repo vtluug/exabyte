@@ -1,0 +1,15 @@
+{
+  "name": "Jais",
+  "aliases": [
+    "Jais Arabic LLM"
+  ],
+  "trap": false,
+  "desc": "Jais is an Arabic-English language model from G42 and MBZUAI.",
+  "wiki": null,
+  "url": "https://www.jais.ai/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-66"
+}

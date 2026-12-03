@@ -1,0 +1,16 @@
+{
+  "name": "Spark",
+  "aliases": [
+    "iFlytek Spark",
+    "Xinghuo"
+  ],
+  "trap": false,
+  "desc": "Spark is iFlytek's family of Chinese large language models.",
+  "wiki": null,
+  "url": "https://xinghuo.xfyun.cn/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-83"
+}

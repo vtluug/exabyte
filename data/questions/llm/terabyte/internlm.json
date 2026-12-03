@@ -1,0 +1,15 @@
+{
+  "name": "InternLM",
+  "aliases": [
+    "Intern LM"
+  ],
+  "trap": false,
+  "desc": "InternLM is a Chinese family of open language models from Shanghai AI Laboratory.",
+  "wiki": null,
+  "url": "https://internlm.intern-ai.org.cn/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-65"
+}

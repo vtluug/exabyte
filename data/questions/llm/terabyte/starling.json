@@ -1,0 +1,15 @@
+{
+  "name": "Starling",
+  "aliases": [
+    "Starling LM"
+  ],
+  "trap": false,
+  "desc": "Starling is a family of open language models from Berkeley AI Research.",
+  "wiki": null,
+  "url": "https://starling.cs.berkeley.edu/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-84"
+}

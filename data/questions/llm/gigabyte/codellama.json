@@ -1,0 +1,15 @@
+{
+  "name": "CodeLlama",
+  "aliases": [
+    "Code Llama"
+  ],
+  "trap": false,
+  "desc": "CodeLlama is Meta's code-focused family of Llama models.",
+  "wiki": "CodeLlama",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual regrade",
+  "manual_tier": true,
+  "id": "llm-45"
+}
