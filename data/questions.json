@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 6490,
+    "answerCount": 6491,
     "promptCount": 62,
     "tiers": {
       "1": {
@@ -66310,6 +66310,23 @@
           "id": "terminal-87"
         },
         {
+          "name": "Kwi",
+          "aliases": [
+            "Kwi terminal"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Kwi is a modern terminal emulator for KDE.",
+          "wiki": null,
+          "url": "https://github.com/OpenMandrivaAssociation/kwi",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 100,
+          "manual_tier": true,
+          "id": "terminal-88"
+        },
+        {
           "name": "LilyTerm",
           "aliases": [
             "Lily Term"
@@ -66324,7 +66341,7 @@
           "source": "options expansion",
           "points": 100,
           "manual_tier": true,
-          "id": "terminal-88"
+          "id": "terminal-89"
         },
         {
           "name": "MacWise",
@@ -66338,7 +66355,7 @@
           "page_title": null,
           "source": "new pack",
           "points": 100,
-          "id": "terminal-89"
+          "id": "terminal-90"
         },
         {
           "name": "NComm",
@@ -66352,7 +66369,7 @@
           "page_title": null,
           "source": "new pack",
           "points": 100,
-          "id": "terminal-90"
+          "id": "terminal-91"
         },
         {
           "name": "PowerTerm",
@@ -66367,7 +66384,7 @@
           "source": "subagent expansion",
           "points": 100,
           "manual_tier": true,
-          "id": "terminal-91"
+          "id": "terminal-92"
         },
         {
           "name": "ROXTerm",
@@ -66384,7 +66401,7 @@
           "source": "options expansion",
           "points": 100,
           "manual_tier": true,
-          "id": "terminal-92"
+          "id": "terminal-93"
         },
         {
           "name": "Shellinabox",
@@ -66400,7 +66417,7 @@
           "page_title": null,
           "source": "new pack",
           "points": 100,
-          "id": "terminal-93"
+          "id": "terminal-94"
         },
         {
           "name": "Terminate",
@@ -66414,7 +66431,7 @@
           "page_title": null,
           "source": "new pack",
           "points": 100,
-          "id": "terminal-94"
+          "id": "terminal-95"
         },
         {
           "name": "Termit",
@@ -66431,7 +66448,7 @@
           "source": "options expansion",
           "points": 100,
           "manual_tier": true,
-          "id": "terminal-95"
+          "id": "terminal-96"
         },
         {
           "name": "TinyTERM",
@@ -66446,7 +66463,7 @@
           "source": "subagent expansion",
           "points": 100,
           "manual_tier": true,
-          "id": "terminal-96"
+          "id": "terminal-97"
         },
         {
           "name": "tty.js",
@@ -66461,7 +66478,7 @@
           "source": "subagent expansion",
           "points": 100,
           "manual_tier": true,
-          "id": "terminal-97"
+          "id": "terminal-98"
         }
       ],
       "invalid": [
