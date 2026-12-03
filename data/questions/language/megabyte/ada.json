@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 23128,
-  "desc": "Ada is a structured, statically typed, imperative, and object-oriented high-level programming language, inspired by Pascal and other languages. It has built-in language support for design by contract (DbC), extremely strong typing, explicit concurrency, tasks, synchronous message passing, protected objects,",
+  "desc": "Ada is a structured, statically typed, imperative, and object-oriented high-level programming language, inspired by Pascal and other languages.",
   "page_title": "Ada (programming language)",
   "trap": false
 }

@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 186,
-  "desc": "KRC (Kent Recursive Calculator) is a lazy functional language developed by David Turner from November 1979 to October 1981 based on SASL, with pattern matching, guards and ZF expressions (now more usually called list comprehensions).",
+  "desc": "KRC (Kent Recursive Calculator) is a lazy functional language developed by David Turner from November 1979 to October 1981 based on SASL, with pattern matching, guards and ZF expressions (now more usually called list.",
   "page_title": "Kent Recursive Calculator",
   "trap": false
 }

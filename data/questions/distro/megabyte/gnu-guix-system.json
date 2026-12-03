@@ -8,7 +8,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 6977,
-  "desc": "GNU Guix (; portmanteau of Guile and Nix) is a functional programming cross-platform package manager and a tool to instantiate and manage Unix-like operating systems, inspired by the Nix package manager. Configuration and package recipes are written in Guile Scheme.",
+  "desc": "GNU Guix (; portmanteau of Guile and Nix) is a functional programming cross-platform package manager and a tool to instantiate and manage Unix-like operating systems, inspired by the Nix package manager.",
   "page_title": "GNU Guix",
   "trap": false
 }

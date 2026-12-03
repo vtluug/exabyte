@@ -4,7 +4,7 @@
     "paru aur"
   ],
   "trap": false,
-  "desc": "paru is an AUR helper written in Rust for Arch Linux, providing a pacman-like interface for building AUR packages.",
+  "desc": "Paru is an AUR helper written in Rust for Arch Linux, providing a pacman-like interface for building AUR packages.",
   "wiki": "Paru (software)",
   "url": "https://github.com/Morganamilo/paru",
   "views": 0,

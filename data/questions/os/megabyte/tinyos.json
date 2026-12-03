@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 1541,
-  "desc": "TinyOS is an embedded, component-based operating system and platform for low-power wireless devices, such as those used in wireless sensor networks (WSNs), smartdust, ubiquitous computing, personal area networks, building automation, and smart meters. It is written in the programming language nesC,",
+  "desc": "TinyOS is an embedded, component-based operating system and platform for low-power wireless devices, such as those used in wireless sensor networks (WSNs), smartdust, ubiquitous computing, personal area networks.",
   "page_title": "TinyOS",
   "trap": false
 }

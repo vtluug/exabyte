@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 581,
-  "desc": "General Purpose Simulation System (GPSS) is a simulation language used for discrete-event simulations. It is especially useful in the modelling of queuing systems, with many statistics being collected automatically.",
+  "desc": "General Purpose Simulation System (GPSS) is a simulation language used for discrete-event simulations.",
   "page_title": "GPSS",
   "trap": false
 }

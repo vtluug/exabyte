@@ -4,7 +4,7 @@
     "Elvish shell"
   ],
   "trap": false,
-  "desc": "Elvish is a modern shell and scripting language with structured values, closures and a cross-platform interactive interface.",
+  "desc": "elvish is a modern shell and scripting language with structured values, closures and a cross-platform interactive interface.",
   "wiki": null,
   "url": "https://elv.sh/",
   "views": 0,

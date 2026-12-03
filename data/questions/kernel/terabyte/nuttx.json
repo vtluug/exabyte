@@ -8,7 +8,7 @@
   ],
   "source": "curated kernel list",
   "views": 1378,
-  "desc": "Apache NuttX is a free and open-source real-time operating system (RTOS) with an emphasis on technical standards compliance and on having a small footprint. It is scalable from 8-bit to 64-bit microcontroller environments.",
+  "desc": "Apache NuttX is a free and open-source real-time operating system (RTOS) with an emphasis on technical standards compliance and on having a small footprint.",
   "page_title": "NuttX",
   "trap": false
 }

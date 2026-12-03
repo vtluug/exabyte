@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 465,
-  "desc": "T-Kernel is an open source real-time operating system (RTOS) designed for 32-bit microcontrollers. It is standardized by T-Engine Forum, which distributed it under T-License agreement.",
+  "desc": "T-Kernel is an open source real-time operating system (RTOS) designed for 32-bit microcontrollers.",
   "page_title": "T-Kernel",
   "trap": false
 }

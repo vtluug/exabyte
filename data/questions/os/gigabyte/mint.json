@@ -8,7 +8,7 @@
   ],
   "source": "List of operating systems",
   "views": 1044,
-  "desc": "MiNT (MiNT is Now TOS) is a free software alternative operating system kernel for the Atari ST series. It offers a partially preemptive, multi-tasking alternative to TOS and MagiC, with some memory protection. Together with the free system components fVDI device drivers, XaAES graphical user interface widgets,",
+  "desc": "MiNT (MiNT is Now TOS) is a free software alternative operating system kernel for the Atari ST series.",
   "page_title": "MiNT",
   "trap": false
 }

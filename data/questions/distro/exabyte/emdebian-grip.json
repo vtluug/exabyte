@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 81,
-  "desc": "Emdebian Grip is a discontinued small-footprint Linux distribution based on and compatible with Debian. Compared to Debian, it provides more fine-grained control over the package selection, size, dependencies and content,",
+  "desc": "Emdebian Grip is a discontinued small-footprint Linux distribution based on and compatible with Debian.",
   "page_title": "Emdebian Grip",
   "trap": false
 }

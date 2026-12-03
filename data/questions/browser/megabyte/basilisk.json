@@ -7,7 +7,7 @@
   ],
   "source": "List of web browsers",
   "views": 3264,
-  "desc": "Basilisk is a free and open-source web browser available for Windows, Linux, and with experimental support for FreeBSD and macOS. Basilisk is an updated fork of Firefox designed to look and feel similar to versions before the underlying backend was changed in version 57.",
+  "desc": "Basilisk is a free and open-source web browser available for Windows, Linux, and with experimental support for FreeBSD and macOS.",
   "page_title": "Basilisk (web browser)",
   "trap": false
 }

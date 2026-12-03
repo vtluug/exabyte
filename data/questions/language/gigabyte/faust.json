@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 619,
-  "desc": "FAUST (Functional AUdio STream) is a domain-specific purely functional, text-based visual programming language for implementing signal processing algorithms in the form of libraries, audio plug-ins, or standalone applications.",
+  "desc": "FAUST (Functional AUdio STream) is a domain-specific purely functional, text-based visual programming language for implementing signal processing algorithms in the form of libraries, audio plug-ins, or standalone.",
   "page_title": "FAUST (programming language)",
   "trap": false
 }

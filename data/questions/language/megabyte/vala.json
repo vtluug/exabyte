@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 3328,
-  "desc": "Vala is an object-oriented programming language with a self-hosting compiler that generates an intermediate representation in C source code and uses the GObject system. It is free and open-source software released with a GNU Lesser General Public License (LGPL) version 2.1+.",
+  "desc": "Vala is an object-oriented programming language with a self-hosting compiler that generates an intermediate representation in C source code and uses the GObject system.",
   "page_title": "Vala (programming language)",
   "trap": false
 }

@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 1199,
-  "desc": "Icon is a very high-level programming language based on the concept of \"goal-directed execution\" in which an expression in code returns \"success\" along with a result, or a \"failure\", indicating that there is no valid result. The success and failure of a given expression is used to direct further processing,",
+  "desc": "Icon is a very high-level programming language based on the concept of \"goal-directed execution\" in which an expression in code returns \"success\" along with a result, or a \"failure\", indicating that there is no valid.",
   "page_title": "Icon (programming language)",
   "trap": false
 }

@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 0,
-  "desc": "",
+  "desc": "LISA (Language for Instruction Set Architectures) is a language to describe the instruction set architecture of a processor.",
   "page_title": "Language for Instruction Set Architecture",
   "trap": false
 }

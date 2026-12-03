@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 50,
-  "desc": "EusLisp is a Lisp-based programming system. Built on the basis of object orientation, it is designed specifically for developing robotics software. The first version of it ran in 1986 on Unix-System5/Ustation-E20.",
+  "desc": "EusLisp is a Lisp-based programming system.",
   "page_title": "EusLisp Robot Programming Language",
   "trap": false
 }

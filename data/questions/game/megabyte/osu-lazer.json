@@ -9,7 +9,7 @@
   "source": "manual",
   "views": 0,
   "page_title": null,
-  "desc": "osu!lazer is the open-source (MIT) client for the osu! rhythm game; the older osu!stable client is proprietary.",
+  "desc": "osu!lazer is the open-source (MIT) client for the osu.",
   "wiki": "Osu!",
   "url": "https://github.com/ppy/osu",
   "trap": false

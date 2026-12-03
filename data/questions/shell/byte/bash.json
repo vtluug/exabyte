@@ -5,7 +5,7 @@
     "GNU Bash"
   ],
   "trap": false,
-  "desc": "Bash (Bourne Again SHell) is the default interactive shell on most Linux distributions and the long-standing standard for shell scripting.",
+  "desc": "bash (Bourne Again SHell) is the default interactive shell on most Linux distributions and the long-standing standard for shell scripting.",
   "wiki": "Bash (Unix shell)",
   "url": "https://www.gnu.org/software/bash/",
   "views": 0,

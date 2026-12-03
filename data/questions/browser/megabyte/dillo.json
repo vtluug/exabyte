@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of web browsers",
   "views": 3345,
-  "desc": "Dillo is a minimalistic web browser particularly intended for old or slow computers and embedded systems. It supports only plain HTML/XHTML (with CSS rendering) and images over HTTP and HTTPS; scripting is ignored entirely. Current versions of Dillo can run on Linux, BSD, macOS, IRIX and Cygwin. Due to its small size,",
+  "desc": "Dillo is a minimalistic web browser particularly intended for old or slow computers and embedded systems.",
   "page_title": "Dillo",
   "trap": false
 }

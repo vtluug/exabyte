@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 192,
-  "desc": "KateOS was a Linux distribution originally based on Slackware. It was designed for intermediate users. Its package management system used so called TGZex (.tgz) packages, which unlike Slackware packages support dependency tracking (optional), internationalized descriptions, and were designed for ease of update.",
+  "desc": "KateOS was a Linux distribution originally based on Slackware.",
   "page_title": "KateOS",
   "trap": false
 }

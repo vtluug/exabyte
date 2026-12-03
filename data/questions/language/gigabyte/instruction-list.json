@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 832,
-  "desc": "Instruction list (IL) is one of the 5 languages supported by the initial versions of IEC 61131-3 standard, and subsequently deprecated in the third edition. It is designed for programmable logic controllers (PLCs). It is a low level language and resembles assembly. All of the languages share IEC61131 Common Elements.",
+  "desc": "Instruction List (IL) is one of the 5 languages supported by the initial versions of IEC 61131-3 standard, and subsequently deprecated in the third edition.",
   "page_title": "Instruction list",
   "trap": false
 }

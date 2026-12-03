@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 23013,
-  "desc": "Zig is a general-purpose system programming language that emphasizes performance, simplicity and metaprogramming. The compiler is free and open-source software, released under the MIT License on Codeberg. Zig was designed to replace the C programming language while maintaining C ABI compatibility. Unlike C,",
+  "desc": "Zig is a general-purpose system programming language that emphasizes performance, simplicity and metaprogramming.",
   "page_title": "Zig (programming language)",
   "trap": true
 }

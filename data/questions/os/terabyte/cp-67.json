@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 269,
-  "desc": "CP-67 is a hypervisor, or Virtual Machine Monitor, from IBM for its System/360 Model 67 computer. CP-67 is the control program portion of CP/CMS, a virtual machine operating system developed by IBM's Cambridge Scientific Center in Cambridge, Massachusetts.",
+  "desc": "CP-67 is a hypervisor, or Virtual Machine Monitor, from IBM for its System/360 Model 67 computer.",
   "page_title": "CP-67",
   "trap": false
 }

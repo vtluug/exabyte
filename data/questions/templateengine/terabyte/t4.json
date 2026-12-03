@@ -5,7 +5,7 @@
     "Text Template Transformation Toolkit"
   ],
   "trap": false,
-  "desc": "T4 is Microsoft's text template transformation toolkit for generating code and other text in .NET.",
+  "desc": "T4 is Microsoft's text template transformation toolkit for generating code and other text in.NET.",
   "wiki": "Text Template Transformation Toolkit",
   "url": "https://learn.microsoft.com/en-us/visualstudio/modeling/code-generation-and-t4-text-templates",
   "views": 0,

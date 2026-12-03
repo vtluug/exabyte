@@ -9,7 +9,7 @@
   ],
   "source": "Comparison of operating system kernels",
   "views": 6004,
-  "desc": "The architecture of Windows NT, a line of operating systems produced and sold by Microsoft, is a layered design that consists of two main components, user mode and kernel mode. It is a preemptive, reentrant multitasking operating system,",
+  "desc": "The architecture of Windows NT, a line of operating systems produced and sold by Microsoft, is a layered design that consists of two main components, user mode and kernel mode.",
   "page_title": "Architecture of Windows NT",
   "trap": false
 }

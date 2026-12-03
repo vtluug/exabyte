@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 45584,
-  "desc": "Structured Query Language (SQL) (pronounced S-Q-L; or alternatively as \"sequel\") is a domain-specific language used to manage data, especially in a relational database management system (RDBMS). It is particularly useful in handling structured data, i.e., data incorporating relations among entities and variables.",
+  "desc": "Structured Query Language (SQL) (pronounced S-Q-L; or alternatively as \"sequel\") is a domain-specific language used to manage data, especially in a relational database management system (RDBMS).",
   "page_title": "SQL",
   "trap": false
 }

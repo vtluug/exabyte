@@ -7,7 +7,7 @@
     "YSH"
   ],
   "trap": false,
-  "desc": "Oils (formerly Oil shell) pairs OSH, a Bash-compatible shell, with YSH, its newer structured shell language.",
+  "desc": "oils (formerly Oil shell) pairs OSH, a Bash-compatible shell, with YSH, its newer structured shell language.",
   "wiki": null,
   "url": "https://oils.pub/",
   "views": 0,

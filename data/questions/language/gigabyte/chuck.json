@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 901,
-  "desc": "ChucK is a concurrent, strongly timed audio programming language for real-time synthesis, composition, and performance, which runs on Linux, Mac OS X, Microsoft Windows, and iOS. It is designed to favor readability and flexibility for the programmer over other considerations such as raw performance.",
+  "desc": "ChucK is a concurrent, strongly timed audio programming language for real-time synthesis, composition, and performance, which runs on Linux, Mac OS X, Microsoft Windows, and iOS.",
   "page_title": "ChucK",
   "trap": false
 }

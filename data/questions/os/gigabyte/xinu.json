@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 1243,
-  "desc": "XINU Is Not Unix (XINU, a recursive acronym), is an operating system for embedded systems, originally developed by Douglas Comer for educational use at Purdue University in the 1980s. The name is both recursive, and is Unix spelled backwards. It has been ported to many hardware platforms,",
+  "desc": "Xinu Is Not Unix (XINU, a recursive acronym), is an operating system for embedded systems, originally developed by Douglas Comer for educational use at Purdue University in the 1980s.",
   "page_title": "Xinu",
   "trap": false
 }

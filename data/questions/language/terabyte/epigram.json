@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 575,
-  "desc": "Epigram is a functional programming language with dependent types, and the integrated development environment (IDE) usually packaged with the language. Epigram's type system is strong enough to express program specifications.",
+  "desc": "Epigram is a functional programming language with dependent types, and the integrated development environment (IDE) usually packaged with the language.",
   "page_title": "Epigram (programming language)",
   "trap": false
 }

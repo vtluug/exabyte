@@ -4,7 +4,7 @@
     "pash shell"
   ],
   "trap": false,
-  "desc": "Pash is an open-source PowerShell implementation for Mono and .NET.",
+  "desc": "pash is an open-source PowerShell implementation for Mono and.NET.",
   "wiki": null,
   "url": "https://github.com/Pash-Project/Pash",
   "views": 0,

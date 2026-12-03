@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 961,
-  "desc": "Real-Time Executive for Multiprocessor Systems (RTEMS), formerly Real-Time Executive for Missile Systems, and then Real-Time Executive for Military Systems, is a real-time operating system (RTOS) designed for embedded systems. It is free and open-source software.",
+  "desc": "Real-Time Executive for Multiprocessor Systems (RTEMS), formerly Real-Time Executive for Missile Systems, and then Real-Time Executive for Military Systems, is a real-time operating system (RTOS) designed for embedded.",
   "page_title": "RTEMS",
   "trap": false
 }

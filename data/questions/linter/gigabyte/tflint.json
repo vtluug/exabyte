@@ -2,7 +2,7 @@
   "name": "tflint",
   "aliases": [],
   "trap": false,
-  "desc": "TFLint is a pluggable linter for Terraform configuration.",
+  "desc": "tflint is a pluggable linter for Terraform configuration.",
   "wiki": null,
   "url": "https://github.com/terraform-linters/tflint",
   "views": 0,

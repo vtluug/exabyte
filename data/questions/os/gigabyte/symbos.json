@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 1462,
-  "desc": "SYmbiosis Multitasking Based Operating System (SymbOS) is a multitasking operating system for Zilog Z80-based 8-bit computer systems. Unlike early 8-bit operating systems, SymbOS is based on a microkernel,",
+  "desc": "SYmbiosis Multitasking Based Operating System (SymbOS) is a multitasking operating system for Zilog Z80-based 8-bit computer systems.",
   "page_title": "SymbOS",
   "trap": false
 }

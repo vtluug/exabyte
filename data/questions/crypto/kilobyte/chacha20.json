@@ -4,7 +4,7 @@
     "ChaCha"
   ],
   "trap": false,
-  "desc": "ChaCha20 is a fast symmetric stream cipher designed by Daniel J. Bernstein.",
+  "desc": "ChaCha20 is a fast symmetric stream cipher designed by Daniel J.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=ChaCha20%20Cryptography%20algorithm",
   "views": 0,

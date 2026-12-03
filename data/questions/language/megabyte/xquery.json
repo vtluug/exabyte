@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 1215,
-  "desc": "XQuery (XML Query) is a query language and functional programming language designed to query and transform collections of structured and unstructured data, primarily in the form of XML. It also supports text data and, through implementation-specific extensions, other formats like binary and relational data.",
+  "desc": "XQuery (XML Query) is a query language and functional programming language designed to query and transform collections of structured and unstructured data, primarily in the form of XML.",
   "page_title": "XQuery",
   "trap": false
 }

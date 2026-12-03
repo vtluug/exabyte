@@ -7,7 +7,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 2281,
-  "desc": "BlackArch is a penetration testing distribution based on Arch Linux that provides a large number of security tools. It is an open-source distro created especially for penetration testers and security researchers. The repository contains more than 2800 tools that can be installed individually or in groups.",
+  "desc": "BlackArch is a penetration testing distribution based on Arch Linux that provides a large number of security tools.",
   "page_title": "BlackArch",
   "trap": false
 }

@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 1358,
-  "desc": "Hy is a dialect of the Lisp programming language designed to interact with Python by translating s-expressions into Python's abstract syntax tree (AST). Hy was introduced at Python Conference (PyCon) 2013 by Paul Tagliamonte. Lisp allows operating on code as data (metaprogramming),",
+  "desc": "Hy is a dialect of the Lisp programming language designed to interact with Python by translating s-expressions into Python's abstract syntax tree (AST).",
   "page_title": "Hy (programming language)",
   "trap": false
 }

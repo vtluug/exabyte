@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 4773,
-  "desc": "Cython () is a superset of the programming language Python, which allows developers to write Python code (with optional, C-inspired syntax extensions) that yields performance comparable to that of C. Cython is a compiled language that is typically used to generate CPython extension modules.",
+  "desc": "Cython is a superset of the programming language Python, which allows developers to write Python code (with optional, C-inspired syntax extensions) that yields performance comparable to that of C.",
   "page_title": "Cython",
   "trap": false
 }

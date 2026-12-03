@@ -7,7 +7,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 332,
-  "desc": "Frugalware Linux was a general-purpose Linux distribution designed for intermediate users who were familiar with command-line operations. Early versions were based on Slackware, but it later became an independently developed distribution. Frugalware makes use of the Pacman package management system from Arch Linux.",
+  "desc": "Frugalware Linux was a general-purpose Linux distribution designed for intermediate users who were familiar with command-line operations.",
   "page_title": "Frugalware Linux",
   "trap": false
 }

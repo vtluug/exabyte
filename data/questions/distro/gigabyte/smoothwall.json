@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 991,
-  "desc": "Smoothwall (formerly styled as SmoothWall) is a Linux distribution designed to be used as an open source firewall. Smoothwall is configured via a web-based GUI and requires little or no knowledge of Linux to install or use.",
+  "desc": "SmoothWall (formerly styled as SmoothWall) is a Linux distribution designed to be used as an open source firewall.",
   "page_title": "Smoothwall",
   "trap": false
 }

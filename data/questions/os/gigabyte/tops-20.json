@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 872,
-  "desc": "The TOPS-20 operating system by Digital Equipment Corporation (DEC) is a proprietary OS used on some of DEC's 36-bit mainframe computers. The Hardware Reference Manual was described as for \"DECsystem-10/DECSYSTEM-20 Processor\" (meaning the DEC PDP-10 and the DECSYSTEM-20).",
+  "desc": "The TOPS-20 operating system by Digital Equipment Corporation (DEC) is a proprietary OS used on some of DEC's 36-bit mainframe computers.",
   "page_title": "TOPS-20",
   "trap": false
 }

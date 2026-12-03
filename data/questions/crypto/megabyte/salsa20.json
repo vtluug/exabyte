@@ -2,7 +2,7 @@
   "name": "Salsa20",
   "aliases": [],
   "trap": false,
-  "desc": "Salsa20 is a stream cipher designed by Daniel J. Bernstein.",
+  "desc": "Salsa20 is a stream cipher designed by Daniel J.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=Salsa20%20Cryptography%20algorithm",
   "views": 0,

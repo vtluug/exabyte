@@ -2,7 +2,7 @@
   "name": "Deno lint",
   "aliases": [],
   "trap": false,
-  "desc": "deno lint is the built-in linter for the Deno JavaScript and TypeScript runtime.",
+  "desc": "Deno lint is the built-in linter for the Deno JavaScript and TypeScript runtime.",
   "wiki": null,
   "url": "https://docs.deno.com/runtime/reference/cli/lint/",
   "views": 0,

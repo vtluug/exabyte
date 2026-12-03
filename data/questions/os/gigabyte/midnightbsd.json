@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 1832,
-  "desc": "MidnightBSD is a formerly free Unix-like, desktop-oriented operating system originally forked from FreeBSD 6.1, and periodically updated with code and drivers from later FreeBSD releases. Its default desktop environment, Xfce, is a lightweight user friendly desktop experience.",
+  "desc": "MidnightBSD is a formerly free Unix-like, desktop-oriented operating system originally forked from FreeBSD 6.1, and periodically updated with code and drivers from later FreeBSD releases.",
   "page_title": "MidnightBSD",
   "trap": false
 }

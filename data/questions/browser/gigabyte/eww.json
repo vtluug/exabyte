@@ -7,7 +7,7 @@
   ],
   "source": "List of web browsers",
   "views": 2176,
-  "desc": "Emacs Web Wowser (a backronym of \"eww\") is a lightweight web browser within the GNU Emacs text editor. Eww can only do basic rendering of HTML; there is no capability for executing JavaScript or handling the intricacies of CSS. It was developed by Lars Magne Ingebrigtsen,",
+  "desc": "Emacs Web Wowser (a backronym of \"eww\") is a lightweight web browser within the GNU Emacs text editor.",
   "page_title": "Eww (web browser)",
   "trap": false
 }

@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 44,
-  "desc": "Real-Time Multiprogramming Operating System (RTMOS) was a 24-bit process control operating system developed in the 1960s by General Electric that supported both real-time computing and multiprogramming. Programming was done in assembly language or Process FORTRAN. The two languages could be used in the same program,",
+  "desc": "Real-Time Multiprogramming Operating System (RTMOS) was a 24-bit process control operating system developed in the 1960s by General Electric that supported both real-time computing and multiprogramming.",
   "page_title": "Real-Time Multiprogramming Operating System",
   "trap": false
 }

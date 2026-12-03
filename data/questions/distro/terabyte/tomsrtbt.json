@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 236,
-  "desc": "tomsrtbt (pronounced: Tom's Root Boot) is a very small Linux distribution. It is short for \"Tom's floppy which has a root filesystem and is also bootable.\" Its author, Tom Oehser, touts it as \"The most GNU/Linux on one floppy disk\",",
+  "desc": "tomsrtbt (pronounced: Tom's Root Boot) is a very small Linux distribution.",
   "page_title": "Tomsrtbt",
   "trap": false
 }

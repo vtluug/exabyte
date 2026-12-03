@@ -4,7 +4,7 @@
     "VIA Nano processor"
   ],
   "trap": false,
-  "desc": "x86-64 processor family from VIA Technologies.",
+  "desc": "X86-64 processor family from VIA Technologies.",
   "wiki": "VIA Nano",
   "url": "https://en.wikipedia.org/wiki/VIA_Nano",
   "views": 0,

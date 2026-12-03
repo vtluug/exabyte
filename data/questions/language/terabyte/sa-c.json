@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 113,
-  "desc": "Single Assignment C (SA-C) (pronounced \"sassy\") is a member of the C programming language family designed to be directly and intuitively translatable into circuits, including FPGAs. To ease translation, SA-C does not include pointers and arithmetics thereon. To retain most of the expressiveness of C,",
+  "desc": "Single Assignment C (SA-C) (pronounced \"sassy\") is a member of the C programming language family designed to be directly and intuitively translatable into circuits, including FPGAs.",
   "page_title": "SA-C (programming language)",
   "trap": false
 }

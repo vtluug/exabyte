@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 2015,
-  "desc": "Singularity is an experimental operating system developed by Microsoft Research between July 9, 2003, and February 7, 2015. It was designed as a high dependability OS in which the kernel, device drivers, and application software were all written in managed code.",
+  "desc": "Singularity is an experimental operating system developed by Microsoft Research between July 9, 2003, and February 7, 2015.",
   "page_title": "Singularity (operating system)",
   "trap": false
 }

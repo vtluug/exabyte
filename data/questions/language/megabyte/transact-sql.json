@@ -8,7 +8,7 @@
   ],
   "source": "List of programming languages",
   "views": 2148,
-  "desc": "Transact-SQL (T-SQL) is an extension of SQL used by Microsoft SQL products and services, including Microsoft SQL Server, and by SAP Adaptive Server Enterprise (SAP ASE). Microsoft states that tools and applications communicating with a SQL Server database do so by sending T-SQL commands.",
+  "desc": "Transact-SQL (T-SQL) is an extension of SQL used by Microsoft SQL products and services, including Microsoft SQL Server, and by SAP Adaptive Server Enterprise (SAP ASE).",
   "page_title": "Transact-SQL",
   "trap": false
 }

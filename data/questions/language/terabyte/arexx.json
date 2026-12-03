@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 478,
-  "desc": "ARexx is a Rexx interpreter for Amiga, written in 1987 by William S. Hawes, with a number of Amiga-specific features beyond standard Rexx. An ARexx script can communicate with software that implements an ARexx port. An Amiga application can define a set of commands and functions for ARexx to address,",
+  "desc": "ARexx is a Rexx interpreter for Amiga, written in 1987 by William S.",
   "page_title": "ARexx",
   "trap": false
 }

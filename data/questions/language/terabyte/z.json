@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 558,
-  "desc": "Z++ (pronounced zed, or zee in American pronunciation, plus plus) is an object-oriented extension to the Z specification language. Z++ allows for the definition of classes, and the relation of classes through inheritance, association, or aggregation. The primary construct of Z++ is a class.",
+  "desc": "Z++ (pronounced zed, or zee in American pronunciation, plus plus) is an object-oriented extension to the Z specification language.",
   "page_title": "Z++",
   "trap": false
 }

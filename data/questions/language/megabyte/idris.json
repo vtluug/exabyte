@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 3448,
-  "desc": "Idris is a purely-functional programming language with dependent types, quantity annotations, optional lazy evaluation, and features such as a totality checker. Idris is designed to be a general-purpose programming language similar to Haskell, but may also be used as a proof assistant.",
+  "desc": "Idris is a purely-functional programming language with dependent types, quantity annotations, optional lazy evaluation, and features such as a totality checker.",
   "page_title": "Idris (programming language)",
   "trap": false
 }

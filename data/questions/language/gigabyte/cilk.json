@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 838,
-  "desc": "Cilk, Cilk++, Cilk Plus and OpenCilk are general-purpose programming languages designed for multithreaded parallel computing. They are based on the C and C++ programming languages, which they extend with constructs to express parallel loops and the fork\u2013join idiom.",
+  "desc": "Cilk, Cilk++, Cilk Plus and OpenCilk are general-purpose programming languages designed for multithreaded parallel computing.",
   "page_title": "Cilk",
   "trap": false
 }

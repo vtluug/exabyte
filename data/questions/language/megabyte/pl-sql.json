@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 2790,
-  "desc": "PL/SQL (Procedural Language for SQL) is Oracle Corporation's procedural extension for SQL and the Oracle relational database. PL/SQL is available in Oracle Database (since version 6 - stored PL/SQL procedures/functions/packages/triggers since version 7), TimesTen in-memory database (since version 11.2.1),",
+  "desc": "PL/SQL (Procedural Language for SQL) is Oracle Corporation's procedural extension for SQL and the Oracle relational database.",
   "page_title": "PL/SQL",
   "trap": false
 }

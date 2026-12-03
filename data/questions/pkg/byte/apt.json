@@ -5,7 +5,7 @@
     "apt get"
   ],
   "trap": false,
-  "desc": "APT (Advanced Package Tool) is the package manager used by Debian, Ubuntu and their derivatives, handling .deb packages and repositories.",
+  "desc": "apt (Advanced Package Tool) is the package manager used by Debian, Ubuntu and their derivatives, handling.deb packages and repositories.",
   "wiki": "APT (software)",
   "url": "https://wiki.debian.org/Apt",
   "views": 0,

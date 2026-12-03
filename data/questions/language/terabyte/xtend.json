@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 194,
-  "desc": "Xtend is a general-purpose high-level programming language for the Java Virtual Machine. Syntactically and semantically, Xtend has its roots in the Java programming language but focuses on a more concise syntax and some additional functionality such as type inference, extension methods, and operator overloading.",
+  "desc": "Xtend is a general-purpose high-level programming language for the Java Virtual Machine.",
   "page_title": "Xtend",
   "trap": false
 }

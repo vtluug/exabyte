@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 237,
-  "desc": "UTS, short for Universal Timesharing System, is a discontinued implementation of the UNIX operating system for IBM mainframe (and compatible) computers. Amdahl created the first versions of UTS and released it in May 1981. It was the first native version of Unix for the System/360 mainframe family.",
+  "desc": "UTS, short for Universal Timesharing System, is a discontinued implementation of the UNIX operating system for IBM mainframe (and compatible) computers.",
   "page_title": "Amdahl UTS",
   "trap": false
 }

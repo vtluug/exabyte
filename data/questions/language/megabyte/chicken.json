@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 1247,
-  "desc": "Chicken (stylized as CHICKEN) is a programming language, specifically a compiler and interpreter which implement a dialect of the programming language Scheme, and which compiles Scheme source code to standard C. It is R7RS compliant and offers many extensions to the standard.",
+  "desc": "CHICKEN (stylized as CHICKEN) is a programming language, specifically a compiler and interpreter which implement a dialect of the programming language Scheme, and which compiles Scheme source code to standard C.",
   "page_title": "Chicken (Scheme implementation)",
   "trap": false
 }

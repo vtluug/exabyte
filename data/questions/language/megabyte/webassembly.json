@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 32431,
-  "desc": "WebAssembly (Wasm) defines a portable binary code format and a corresponding text format for executable programs and software interfaces for facilitating communication between such programs and their host environment. The main goal of WebAssembly is to facilitate high-performance applications on web pages,",
+  "desc": "WebAssembly (Wasm) defines a portable binary code format and a corresponding text format for executable programs and software interfaces for facilitating communication between such programs and their host environment.",
   "page_title": "WebAssembly",
   "trap": false
 }

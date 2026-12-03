@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 1366,
-  "desc": "AssemblyScript is a TypeScript-based programming language that is optimized for, and statically compiled to, WebAssembly (currently using asc, the reference AssemblyScript compiler). Resembling ECMAScript and JavaScript, but with static data types,",
+  "desc": "AssemblyScript is a TypeScript-based programming language that is optimized for, and statically compiled to, WebAssembly (currently using asc, the reference AssemblyScript compiler).",
   "page_title": "AssemblyScript",
   "trap": false
 }

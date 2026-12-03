@@ -4,7 +4,7 @@
     "monit supervisor"
   ],
   "trap": false,
-  "desc": "Monit is a small utility that monitors and automatically restarts Unix services and processes.",
+  "desc": "monit is a small utility that monitors and automatically restarts Unix services and processes.",
   "wiki": "Monit",
   "url": "https://mmonit.com/monit/",
   "views": 0,

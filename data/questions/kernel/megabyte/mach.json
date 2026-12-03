@@ -7,7 +7,7 @@
   ],
   "source": "Comparison of operating system kernels",
   "views": 7253,
-  "desc": "Mach () is an operating system kernel developed at Carnegie Mellon University by Richard Rashid and Avie Tevanian to support operating system research, primarily distributed and parallel computing. Mach is often considered one of the earliest examples of a microkernel. Nonetheless,",
+  "desc": "Mach is an operating system kernel developed at Carnegie Mellon University by Richard Rashid and Avie Tevanian to support operating system research, primarily distributed and parallel computing.",
   "page_title": "Mach (kernel)",
   "trap": false
 }

@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 1248,
-  "desc": "The Cyclone programming language was intended to be a safe dialect of the C language. It avoids buffer overflows and other vulnerabilities that are possible in C programs by design, without losing the power and convenience of C as a tool for system programming. It is no longer supported by its original developers,",
+  "desc": "The Cyclone programming language was intended to be a safe dialect of the C language.",
   "page_title": "Cyclone (programming language)",
   "trap": false
 }

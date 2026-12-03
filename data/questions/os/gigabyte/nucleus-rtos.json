@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 1260,
-  "desc": "Nucleus RTOS is a real-time operating system (RTOS) produced by the Embedded Software Division of Mentor Graphics, a Siemens Business, supporting 32- and 64-bit embedded system platforms. The operating system (OS) is designed for real-time embedded systems for medical, industrial, consumer, aerospace,",
+  "desc": "Nucleus RTOS is a real-time operating system (RTOS) produced by the Embedded Software Division of Mentor Graphics, a Siemens Business, supporting 32- and 64-bit embedded system platforms.",
   "page_title": "Nucleus RTOS",
   "trap": false
 }

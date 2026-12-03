@@ -4,7 +4,7 @@
     "lint tool"
   ],
   "trap": false,
-  "desc": "lint is a C static analyzer written by Stephen C. Johnson at Bell Labs in 1978.",
+  "desc": "lint is a C static analyzer written by Stephen C.",
   "wiki": "Lint (software)",
   "url": null,
   "views": 0,

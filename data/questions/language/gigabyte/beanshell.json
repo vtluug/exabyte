@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 559,
-  "desc": "BeanShell is a small, free, embeddable Java source interpreter with object-oriented scripting language features, written in Java. It runs on the Java virtual machine (JVM), also called the Java Runtime Environment (JRE),",
+  "desc": "BeanShell is a small, free, embeddable Java source interpreter with object-oriented scripting language features, written in Java.",
   "page_title": "BeanShell",
   "trap": false
 }

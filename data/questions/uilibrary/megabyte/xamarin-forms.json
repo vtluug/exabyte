@@ -2,7 +2,7 @@
   "name": "Xamarin.Forms",
   "aliases": [],
   "trap": false,
-  "desc": "Xamarin.Forms was a cross-platform UI framework for .NET, using XAML to target Android, iOS and Windows; it was succeeded by .NET MAUI.",
+  "desc": "Xamarin.Forms was a cross-platform UI framework for.NET, using XAML to target Android, iOS and Windows; it was succeeded by.NET MAUI.",
   "wiki": "Xamarin.Forms",
   "url": null,
   "views": 0,

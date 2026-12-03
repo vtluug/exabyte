@@ -7,7 +7,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 19488,
-  "desc": "OpenWrt (from open wireless router) is an open-source project for embedded operating systems based on Linux, primarily used on embedded devices to route network traffic. The main components are Linux, util-linux, musl, and BusyBox.",
+  "desc": "OpenWrt (from open wireless router) is an open-source project for embedded operating systems based on Linux, primarily used on embedded devices to route network traffic.",
   "page_title": "OpenWrt",
   "trap": false
 }

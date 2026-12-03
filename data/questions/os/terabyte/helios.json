@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 360,
-  "desc": "Helios is a discontinued Unix-like operating system for parallel computers. It was developed and published by Perihelion Software. Its primary architecture is the Inmos Transputer. Helios' microkernel implements a distributed namespace and messaging protocol, through which services are accessed.",
+  "desc": "HeliOS is a discontinued Unix-like operating system for parallel computers.",
   "page_title": "Helios (operating system)",
   "trap": false
 }

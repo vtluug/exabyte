@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 457,
-  "desc": "Script.NET or S# is a metaprogramming language that provides scripting functionality in Microsoft .NET applications, allowing runtime execution of custom functionality, similar to VBA in Microsoft Office applications. The syntax of Script.NET is similar to JavaScript.",
+  "desc": "Script.NET or S# is a metaprogramming language that provides scripting functionality in Microsoft.NET applications, allowing runtime execution of custom functionality, similar to VBA in Microsoft Office applications.",
   "page_title": "Script.NET",
   "trap": false
 }

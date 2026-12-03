@@ -4,7 +4,7 @@
     "debian package manager"
   ],
   "trap": false,
-  "desc": "dpkg is Debian's low-level package manager, installing, removing and querying .deb packages; APT builds on it.",
+  "desc": "dpkg is Debian's low-level package manager, installing, removing and querying.deb packages; APT builds on it.",
   "wiki": "Dpkg",
   "url": "https://wiki.debian.org/dpkg",
   "views": 0,

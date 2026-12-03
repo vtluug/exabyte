@@ -4,7 +4,7 @@
     "Cake Build"
   ],
   "trap": false,
-  "desc": "Cake is a cross-platform build automation system for .NET.",
+  "desc": "Cake is a cross-platform build automation system for.NET.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=Cake%20Build%20system",
   "views": 0,

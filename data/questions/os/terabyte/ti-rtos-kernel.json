@@ -8,7 +8,7 @@
   ],
   "source": "List of operating systems",
   "views": 302,
-  "desc": "TI-RTOS is an embedded tools ecosystem created and offered by Texas Instruments (TI) for use across a range of their embedded system processors. It includes a real-time operating system (RTOS) component-named TI-RTOS Kernel (formerly named SYS/BIOS, which evolved from DSP/BIOS), networking connectivity stacks,",
+  "desc": "TI-RTOS is an embedded tools ecosystem created and offered by Texas Instruments (TI) for use across a range of their embedded system processors.",
   "page_title": "TI-RTOS",
   "trap": false
 }

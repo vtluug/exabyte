@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 1061,
-  "desc": "Futhark is a multi-paradigm, high-level, functional, data parallel, array programming language. It is a dialect of the language ML, originally developed at UCPH Department of Computer Science (DIKU) as part of the HIPERFIT project.",
+  "desc": "Futhark is a multi-paradigm, high-level, functional, data parallel, array programming language.",
   "page_title": "Futhark (programming language)",
   "trap": false
 }

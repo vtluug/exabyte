@@ -4,7 +4,7 @@
     "Ion shell"
   ],
   "trap": false,
-  "desc": "Ion is the shell of Redox OS, written in Rust, with a concise syntax and structured pipelines.",
+  "desc": "ion is the shell of Redox OS, written in Rust, with a concise syntax and structured pipelines.",
   "wiki": null,
   "url": "https://github.com/redox-os/ion",
   "views": 0,

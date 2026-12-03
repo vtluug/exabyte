@@ -9,7 +9,7 @@
   ],
   "source": "List of operating systems",
   "views": 5714,
-  "desc": "FreeRTOS is a real-time operating system kernel for embedded devices that has been ported to 40 microcontroller platforms. It is distributed under the MIT License.",
+  "desc": "FreeRTOS is a real-time operating system kernel for embedded devices that has been ported to 40 microcontroller platforms.",
   "page_title": "FreeRTOS",
   "trap": false
 }

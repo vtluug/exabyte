@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 99,
-  "desc": "RTXC Quadros is a real time operating system (RTOS) written mainly in the C programming language. It is mainly intended for use in embedded systems. The RTXC RTOS was originally developed by AT Barrett and Associates in the 1970s. It is currently maintained by Quadros Systems, Inc., of Houston, Texas.",
+  "desc": "RTXC Quadros is a real time operating system (RTOS) written mainly in the C programming language.",
   "page_title": "RTXC Quadros",
   "trap": false
 }

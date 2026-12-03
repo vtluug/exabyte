@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 129,
-  "desc": "PL-11 is a high-level machine-oriented programming language for the PDP-11, developed by R.D. Russell of CERN in 1971. Written in Fortran IV, it is similar to PL360 and is cross-compiled on other machines. PL-11 was originally developed as part of the Omega project,",
+  "desc": "PL-11 is a high-level machine-oriented programming language for the PDP-11, developed by R.D.",
   "page_title": "PL-11",
   "trap": false
 }

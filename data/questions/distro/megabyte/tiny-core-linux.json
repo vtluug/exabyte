@@ -8,7 +8,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 5961,
-  "desc": "Tiny Core Linux (TCL) is a minimal Linux based operating system focusing on providing a base system using BusyBox and FLTK. It was developed by Robert Shingledecker, who was previously the lead developer of Damn Small Linux. The distribution is notable for its small size (11 to 16 MB) and minimalism;",
+  "desc": "Tiny Core Linux (TCL) is a minimal Linux based operating system focusing on providing a base system using BusyBox and FLTK.",
   "page_title": "Tiny Core Linux",
   "trap": false
 }

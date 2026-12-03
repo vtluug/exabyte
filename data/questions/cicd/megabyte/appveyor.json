@@ -2,7 +2,7 @@
   "name": "AppVeyor",
   "aliases": [],
   "trap": false,
-  "desc": "AppVeyor is a CI/CD service for Windows and .NET projects.",
+  "desc": "AppVeyor is a CI/CD service for Windows and.NET projects.",
   "wiki": "AppVeyor",
   "url": null,
   "views": 0,

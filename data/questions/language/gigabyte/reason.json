@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 978,
-  "desc": "Reason, also known as ReasonML, is a programming language and toolchain that is part of the OCaml programming language ecosystem. Reason uses many syntax elements from JavaScript, compiles to native code using OCaml's compiler toolchain, and can compile to JavaScript using the Melange compiler.",
+  "desc": "Reason, also known as ReasonML, is a programming language and toolchain that is part of the OCaml programming language ecosystem.",
   "page_title": "Reason (programming language)",
   "trap": false
 }

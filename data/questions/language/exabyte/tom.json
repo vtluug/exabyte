@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 70,
-  "desc": "Tom is a programming language particularly well-suited for programming various transformations on tree structures and XML-based documents. Tom is a language extension which adds new matching primitives to C and Java as well as support for rewrite rules systems. The rules can be controlled using a strategy language.",
+  "desc": "Tom is a programming language particularly well-suited for programming various transformations on tree structures and XML-based documents.",
   "page_title": "Tom (programming language)",
   "trap": false
 }

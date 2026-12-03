@@ -4,7 +4,7 @@
     "yay aur"
   ],
   "trap": false,
-  "desc": "yay is a popular AUR helper for Arch Linux, wrapping pacman and building packages from the Arch User Repository.",
+  "desc": "Yay is a popular AUR helper for Arch Linux, wrapping pacman and building packages from the Arch User Repository.",
   "wiki": "Yay (software)",
   "url": "https://github.com/Jguer/yay",
   "views": 0,

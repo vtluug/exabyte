@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 324,
-  "desc": "Stateflow (developed by MathWorks) is a control logic tool used to model reactive systems via state machines and flow charts within a Simulink model. Stateflow uses a variant of the finite-state machine notation established by David Harel, enabling the representation of hierarchy,",
+  "desc": "Stateflow (developed by MathWorks) is a control logic tool used to model reactive systems via state machines and flow charts within a Simulink model.",
   "page_title": "Stateflow",
   "trap": false
 }

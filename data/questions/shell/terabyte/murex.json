@@ -4,7 +4,7 @@
     "Murex shell"
   ],
   "trap": false,
-  "desc": "Murex is a modern, typed shell with smart pipelines, structured data and built-in support for many file formats.",
+  "desc": "murex is a modern, typed shell with smart pipelines, structured data and built-in support for many file formats.",
   "wiki": null,
   "url": "https://murex.rocks/",
   "views": 0,

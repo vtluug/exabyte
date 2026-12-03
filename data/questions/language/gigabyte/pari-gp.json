@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 770,
-  "desc": "PARI/GP is a computer algebra system with the main aim of facilitating number theory computations. Versions 2.1.0 and higher are distributed under the GNU General Public License. It runs on most common operating systems.",
+  "desc": "PARI/GP is a computer algebra system with the main aim of facilitating number theory computations.",
   "page_title": "PARI/GP",
   "trap": false
 }

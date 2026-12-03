@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 2094,
-  "desc": "Slax is a LiveCD Linux distribution developed by Tom\u00e1\u0161 Mat\u011bj\u00ed\u010dek and based on upstream customizable Linux distributions. Packages can be added by the apt package manager or can be prepared as modules. The tagline for Slax refers to itself as \"your pocket operating system\".",
+  "desc": "Slax is a LiveCD Linux distribution developed by Tom\u00e1\u0161 Mat\u011bj\u00ed\u010dek and based on upstream customizable Linux distributions.",
   "page_title": "Slax",
   "trap": false
 }

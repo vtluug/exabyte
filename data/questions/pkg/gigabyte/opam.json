@@ -4,7 +4,7 @@
     "ocaml opam"
   ],
   "trap": false,
-  "desc": "opam is the package manager for OCaml, managing compiler switches, libraries and project dependencies.",
+  "desc": "OPAM is the package manager for OCaml, managing compiler switches, libraries and project dependencies.",
   "wiki": "Opam",
   "url": "https://opam.ocaml.org/",
   "views": 0,

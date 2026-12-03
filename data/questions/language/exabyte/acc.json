@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 147,
-  "desc": "ACC is a near-C compiler for the MS-DOS operating system on the IBM PC line of computers for programs. The compiler and compiled programs will run on any Intel 80386 or above PC running MS-DOS. Included with the compiler are a 386 assembler and a linker for combining multiple object files.",
+  "desc": "ACC is a near-C compiler for the MS-DOS operating system on the IBM PC line of computers for programs.",
   "page_title": "ACC (programming language)",
   "trap": false
 }

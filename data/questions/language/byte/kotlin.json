@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 20522,
-  "desc": "Kotlin () is a cross-platform, statically typed, general-purpose high-level programming language with type inference. Kotlin is designed to interoperate fully with Java, and the Java virtual machine (JVM) version of Kotlin's standard library depends on the Java Class Library.",
+  "desc": "Kotlin is a cross-platform, statically typed, general-purpose high-level programming language with type inference.",
   "page_title": "Kotlin",
   "trap": false
 }

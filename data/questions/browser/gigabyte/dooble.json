@@ -7,7 +7,7 @@
   ],
   "source": "List of web browsers",
   "views": 1040,
-  "desc": "Dooble is a free and open-source web browser that was created to offer improved privacy for users. Currently, Dooble is available for FreeBSD, Haiku, Linux, macOS, OS/2, and Windows. Dooble uses Qt for its user interface and abstraction from the operating system and processor architecture. As a result,",
+  "desc": "Dooble is a free and open-source web browser that was created to offer improved privacy for users.",
   "page_title": "Dooble",
   "trap": false
 }

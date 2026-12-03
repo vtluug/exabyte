@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 82,
-  "desc": "OptimJ is an extension for Java with language support for writing optimization models and abstractions for bulk data processing. The extensions and the proprietary product implementing the extensions were developed by Ateji which went out of business in September 2011.",
+  "desc": "OptimJ is an extension for Java with language support for writing optimization models and abstractions for bulk data processing.",
   "page_title": "OptimJ",
   "trap": false
 }

@@ -4,7 +4,7 @@
     "Z shell"
   ],
   "trap": true,
-  "desc": "Zsh is an extended Bourne-style shell with powerful completion, globbing and theming; it is the default login shell on macOS.",
+  "desc": "zsh is an extended Bourne-style shell with powerful completion, globbing and theming; it is the default login shell on macOS.",
   "wiki": "Z shell",
   "url": "https://www.zsh.org/",
   "views": 0,

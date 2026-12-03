@@ -7,7 +7,7 @@
   ],
   "source": "List of web browsers",
   "views": 3022,
-  "desc": "Falkon (formerly QupZilla) is a free and open-source web browser developed by KDE. It is built on the QtWebEngine, which is a wrapper for the Chromium browser core. Both KaOS and openMandriva Lx use Falkon as their default browser.",
+  "desc": "Falkon (formerly QupZilla) is a free and open-source web browser developed by KDE.",
   "page_title": "Falkon",
   "trap": false
 }

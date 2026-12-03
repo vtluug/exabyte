@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 615,
-  "desc": "LiveCode (formerly Revolution and MetaCard) is a cross-platform rapid application development runtime system inspired by HyperCard. It features the LiveCode Script (formerly MetaTalk) programming language which belongs to the family of xTalk scripting languages like HyperCard's HyperTalk.",
+  "desc": "LiveCode (formerly Revolution and MetaCard) is a cross-platform rapid application development runtime system inspired by HyperCard.",
   "page_title": "LiveCode",
   "trap": false
 }

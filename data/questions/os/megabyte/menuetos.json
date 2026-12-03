@@ -8,7 +8,7 @@
   ],
   "source": "List of operating systems",
   "views": 2761,
-  "desc": "MenuetOS is an operating system with a monolithic preemptive, real-time kernel written in FASM assembly language. The system also includes video drivers. It runs on 64-bit and 32-bit x86 architecture computers. Its author is Ville M. Turjanmaa. It has a graphical desktop, games,",
+  "desc": "MenuetOS is an operating system with a monolithic preemptive, real-time kernel written in FASM assembly language.",
   "page_title": "MenuetOS",
   "trap": false
 }

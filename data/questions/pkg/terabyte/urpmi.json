@@ -4,7 +4,7 @@
     "urpmi mageia"
   ],
   "trap": false,
-  "desc": "urpmi is the package manager of Mageia and formerly Mandriva, installing RPM packages with automatic dependency resolution.",
+  "desc": "Urpmi is the package manager of Mageia and formerly Mandriva, installing RPM packages with automatic dependency resolution.",
   "wiki": "Urpmi",
   "url": null,
   "views": 0,

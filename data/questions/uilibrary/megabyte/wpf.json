@@ -4,7 +4,7 @@
     "windows presentation foundation"
   ],
   "trap": false,
-  "desc": "Windows Presentation Foundation (WPF) is Microsoft's .NET UI framework for Windows, using XAML and vector-based rendering.",
+  "desc": "Windows Presentation Foundation (WPF) is Microsoft's.NET UI framework for Windows, using XAML and vector-based rendering.",
   "wiki": "Windows Presentation Foundation",
   "url": null,
   "views": 0,

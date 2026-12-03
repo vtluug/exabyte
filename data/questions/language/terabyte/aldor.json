@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 349,
-  "desc": "Aldor is a programming language. It is the successor of A# as the extension language of the Axiom computer algebra system. Aldor combines imperative, functional, and object-oriented features. It has an elaborate type system, allowing types to be used as first-class values.",
+  "desc": "Aldor is a programming language.",
   "page_title": "Aldor",
   "trap": false
 }

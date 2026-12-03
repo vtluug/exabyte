@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 126,
-  "desc": "Hop is a Lisp-like programming language by Manuel Serrano for web 2.0 and also the name of the server (server and proxy) that implements this language. It is written in Bigloo Scheme. It is a project funded by INRIA.",
+  "desc": "Hop is a Lisp-like programming language by Manuel Serrano for web 2.0 and also the name of the server (server and proxy) that implements this language.",
   "page_title": "Hop (software)",
   "trap": false
 }

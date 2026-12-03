@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 241,
-  "desc": "Kronos is an operating system with time-sharing capabilities, written by Control Data Corporation in 1971. Kronos ran on the 60-bit CDC 6000 series mainframe computers and their successors. CDC replaced Kronos with the NOS operating system in the late 1970s,",
+  "desc": "Kronos is an operating system with time-sharing capabilities, written by Control Data Corporation in 1971.",
   "page_title": "CDC Kronos",
   "trap": false
 }

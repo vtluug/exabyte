@@ -7,7 +7,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 2804,
-  "desc": "Solus (formerly named Evolve OS) is an independently developed operating system for the x86-64 architecture based on the Linux kernel and a choice of Budgie, GNOME, KDE Plasma or Xfce as the desktop environment. Its package manager, eopkg, is based on the PiSi package management system from Pardus Linux,",
+  "desc": "Solus (formerly named Evolve OS) is an independently developed operating system for the x86-64 architecture based on the Linux kernel and a choice of Budgie, GNOME, KDE Plasma or Xfce as the desktop environment.",
   "page_title": "Solus (operating system)",
   "trap": false
 }

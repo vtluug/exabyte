@@ -4,7 +4,7 @@
     "Microsoft Build Engine"
   ],
   "trap": false,
-  "desc": "MSBuild is Microsoft's build platform for .NET and Visual Studio.",
+  "desc": "MSBuild is Microsoft's build platform for.NET and Visual Studio.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=MSBuild%20Build%20system",
   "views": 0,

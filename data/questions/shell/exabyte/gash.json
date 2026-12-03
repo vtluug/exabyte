@@ -4,7 +4,7 @@
     "guile ash"
   ],
   "trap": false,
-  "desc": "Gash is a POSIX-compatible shell written in Guile Scheme.",
+  "desc": "gash is a POSIX-compatible shell written in Guile Scheme.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=gash%20Linux%20shell",
   "views": 0,

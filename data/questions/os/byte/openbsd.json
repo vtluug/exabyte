@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 20923,
-  "desc": "OpenBSD is a security-focused, free software, Unix-like operating system based on the Berkeley Software Distribution (BSD). Theo de Raadt created OpenBSD in 1995 by forking NetBSD 1.0. The OpenBSD project emphasizes portability, standardization, correctness, proactive security, and integrated cryptography.",
+  "desc": "OpenBSD is a security-focused, free software, Unix-like operating system based on the Berkeley Software Distribution (BSD).",
   "page_title": "OpenBSD",
   "trap": false
 }

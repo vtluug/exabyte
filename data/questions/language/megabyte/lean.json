@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 247356,
-  "desc": "Lean is a proof assistant and a functional programming language. It is based on the calculus of constructions with inductive types, the foundational type theory developed with the Rocq theorem prover. It is a free and open-source software project hosted on GitHub.",
+  "desc": "Lean is a proof assistant and a functional programming language.",
   "page_title": "Lean (proof assistant)",
   "trap": false
 }

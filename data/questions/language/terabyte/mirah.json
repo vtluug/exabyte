@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 154,
-  "desc": "Mirah (formerly Duby) has been a programming language based on Ruby language syntax, local type inference, hybrid static\u2013dynamic type system, and a pluggable compiler toolchain. Mirah was created by Charles Oliver Nutter to be \"a 'Ruby-like' language, probably a subset of Ruby syntax, that [could] compile to solid,",
+  "desc": "Mirah (formerly Duby) has been a programming language based on Ruby language syntax, local type inference, hybrid static - dynamic type system, and a pluggable compiler toolchain.",
   "page_title": "Mirah (programming language)",
   "trap": false
 }

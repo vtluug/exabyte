@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 23493,
-  "desc": "PowerShell is a shell program developed by Microsoft for task automation and configuration management. As is typical for a shell, it provides a command-line interpreter for interactive use and a script interpreter for automation via a language defined for it. Originally only for Windows, known as Windows PowerShell,",
+  "desc": "PowerShell is a shell program developed by Microsoft for task automation and configuration management.",
   "page_title": "PowerShell",
   "trap": false
 }

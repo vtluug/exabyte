@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 822,
-  "desc": "FP (for functional programming) is a programming language created by John Backus to support the function-level programming paradigm. It allows building programs from a set of generally useful language primitives and avoiding named variables (a style also called tacit programming or \"point free\").",
+  "desc": "FP (for functional programming) is a programming language created by John Backus to support the function-level programming paradigm.",
   "page_title": "FP (programming language)",
   "trap": false
 }

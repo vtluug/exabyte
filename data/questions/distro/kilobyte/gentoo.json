@@ -7,7 +7,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 15542,
-  "desc": "Gentoo Linux (pronounced JEN-too) is a Linux distribution built using the Portage package management system. Unlike a binary Linux distribution, the source code is compiled locally according to the user's preferences and is often optimized for the specific type of computer. However,",
+  "desc": "Gentoo Linux (pronounced JEN-too) is a Linux distribution built using the Portage package management system.",
   "page_title": "Gentoo Linux",
   "trap": true
 }

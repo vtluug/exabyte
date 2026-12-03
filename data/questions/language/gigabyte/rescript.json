@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 568,
-  "desc": "ReScript is a high-level programming language that transpiles to JavaScript. Its syntax is descended from the Reason programming language, which is an alternate syntax for OCaml.",
+  "desc": "ReScript is a high-level programming language that transpiles to JavaScript.",
   "page_title": "ReScript",
   "trap": false
 }

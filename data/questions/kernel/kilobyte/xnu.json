@@ -8,7 +8,7 @@
   ],
   "source": "Comparison of operating system kernels",
   "views": 11831,
-  "desc": "XNU (\"X is Not Unix\") is the computer operating system (OS) kernel developed at Apple Inc. since December 1996 for use in the Mac OS X (now macOS) operating system and released as free and open-source software as part of the Darwin OS, which, in addition to being the basis for macOS, is also the basis for iOS, iPadOS,",
+  "desc": "XNU (\"X is Not Unix\") is the computer operating system (OS) kernel developed at Apple Inc. since December 1996 for use in the Mac OS X (now macOS) operating system and released as free and open-source software as part.",
   "page_title": "XNU",
   "trap": true
 }

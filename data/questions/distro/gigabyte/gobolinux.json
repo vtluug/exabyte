@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 1447,
-  "desc": "GoboLinux is a Linux distribution whose most prominent feature is a reorganization of the traditional Linux file system. Rather than following the Filesystem Hierarchy Standard like most Unix-like systems, each program in a GoboLinux system has its own subdirectory tree,",
+  "desc": "GoboLinux is a Linux distribution whose most prominent feature is a reorganization of the traditional Linux file system.",
   "page_title": "GoboLinux",
   "trap": false
 }

@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 898,
-  "desc": "BlooP and FlooP (Bounded loop and Free loop) are simple programming languages designed by Douglas Hofstadter to illustrate a point in his book G\u00f6del, Escher, Bach. BlooP is a Turing-incomplete programming language whose main control flow structure is a bounded loop; recursion is not permitted.",
+  "desc": "BlooP and FlooP (Bounded loop and Free loop) are simple programming languages designed by Douglas Hofstadter to illustrate a point in his book G\u00f6del, Escher, Bach.",
   "page_title": "BlooP and FlooP",
   "trap": false
 }

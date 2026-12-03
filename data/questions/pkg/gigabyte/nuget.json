@@ -4,7 +4,7 @@
     "nuget gallery"
   ],
   "trap": false,
-  "desc": "NuGet is the package manager for .NET and Visual Studio, distributing libraries and tools through nuget.org.",
+  "desc": "NuGet is the package manager for.NET and Visual Studio, distributing libraries and tools through nuget.org.",
   "wiki": "NuGet",
   "url": "https://www.nuget.org/",
   "views": 0,

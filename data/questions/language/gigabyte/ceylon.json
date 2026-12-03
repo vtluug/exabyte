@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 655,
-  "desc": "Ceylon was an object-oriented, strongly statically typed programming language with an emphasis on immutability, created by Red Hat. Ceylon programs run on the Java virtual machine (JVM), and could be compiled to JavaScript. The language design focuses on source code readability, predictability, toolability,",
+  "desc": "Ceylon was an object-oriented, strongly statically typed programming language with an emphasis on immutability, created by Red Hat.",
   "page_title": "Ceylon (programming language)",
   "trap": false
 }

@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 932,
-  "desc": "Chapel (originally the Cascade High Productivity Language or CHPL) is a parallel programming language created by Cray as part of the Cray Cascade project, a participant in DARPA's High Productivity Computing Systems (HPCS) program. It was developed as an open source project, under version 2 of the Apache license.",
+  "desc": "Chapel (originally the Cascade High Productivity Language or CHPL) is a parallel programming language created by Cray as part of the Cray Cascade project, a participant in DARPA's High Productivity Computing Systems.",
   "page_title": "Chapel (programming language)",
   "trap": false
 }

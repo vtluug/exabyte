@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 87,
-  "desc": "Averest is a synchronous programming language and set of tools to specify, verify, and implement reactive systems. It includes a compiler for synchronous programs, a symbolic model checker, and a tool for hardware/software synthesis. It can be used to model and verify finite and infinite state systems,",
+  "desc": "Averest is a synchronous programming language and set of tools to specify, verify, and implement reactive systems.",
   "page_title": "Averest",
   "trap": false
 }

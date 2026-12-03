@@ -2,7 +2,7 @@
   "name": "Libremdb",
   "aliases": [],
   "trap": false,
-  "desc": "libremdb is a free, ad-free frontend for IMDb that provides movie and TV information without tracking.",
+  "desc": "Libremdb is a free, ad-free frontend for IMDb that provides movie and TV information without tracking.",
   "wiki": null,
   "url": "https://github.com/zyachel/libremdb",
   "views": 0,

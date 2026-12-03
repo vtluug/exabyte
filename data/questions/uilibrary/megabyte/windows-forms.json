@@ -4,7 +4,7 @@
     "winforms"
   ],
   "trap": false,
-  "desc": "Windows Forms (WinForms) is a GUI class library in .NET for building Windows desktop applications with drag-and-drop designers.",
+  "desc": "Windows Forms (WinForms) is a GUI class library in.NET for building Windows desktop applications with drag-and-drop designers.",
   "wiki": "Windows Forms",
   "url": null,
   "views": 0,

@@ -4,7 +4,7 @@
     "NAnt build"
   ],
   "trap": false,
-  "desc": "NAnt is a .NET build tool inspired by Ant.",
+  "desc": "NAnt is a.NET build tool inspired by Ant.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=NAnt%20Build%20system",
   "views": 0,

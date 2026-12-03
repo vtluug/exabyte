@@ -4,7 +4,7 @@
     "rxvt-unicode"
   ],
   "trap": false,
-  "desc": "rxvt-unicode, usually called urxvt, is a lightweight and extensible fork of rxvt with Unicode and Perl support.",
+  "desc": "Rxvt-unicode, usually called urxvt, is a lightweight and extensible fork of rxvt with Unicode and Perl support.",
   "wiki": "Rxvt",
   "url": null,
   "views": 0,

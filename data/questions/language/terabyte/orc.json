@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 162,
-  "desc": "Orc is a concurrent, nondeterministic computer programming language created by Jayadev Misra at the University of Texas at Austin. Orc provides uniform access to computational services, including distributed communication and data manipulation, through sites. Using four simple concurrency primitives,",
+  "desc": "Orc is a concurrent, nondeterministic computer programming language created by Jayadev Misra at the University of Texas at Austin.",
   "page_title": "Orc (programming language)",
   "trap": false
 }

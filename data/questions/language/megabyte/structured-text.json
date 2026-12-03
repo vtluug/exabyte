@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 3162,
-  "desc": "Structured text, abbreviated as ST or STX, is one of the five languages supported by the IEC 61131-3 standard, designed for programmable logic controllers (PLCs). It is a high-level language that is block structured and syntactically resembles Pascal, on which it is based.",
+  "desc": "Structured Text, abbreviated as ST or STX, is one of the five languages supported by the IEC 61131-3 standard, designed for programmable logic controllers (PLCs).",
   "page_title": "Structured text",
   "trap": false
 }

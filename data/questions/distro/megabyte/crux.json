@@ -7,7 +7,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 3861,
-  "desc": "CRUX is a lightweight x86-64 Linux distribution targeted at experienced Linux users and delivered by a tar.gz-based package system with BSD-style initscripts. It is not based on any other Linux distribution. It also utilizes a ports system to install and upgrade applications.",
+  "desc": "CRUX is a lightweight x86-64 Linux distribution targeted at experienced Linux users and delivered by a tar.gz-based package system with BSD-style initscripts.",
   "page_title": "CRUX",
   "trap": false
 }

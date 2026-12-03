@@ -2,7 +2,7 @@
   "name": "Mini_httpd",
   "aliases": [],
   "trap": false,
-  "desc": "mini_httpd is a small Unix web server from ACME Labs supporting static files, CGI and basic TLS.",
+  "desc": "Mini_httpd is a small Unix web server from ACME Labs supporting static files, CGI and basic TLS.",
   "wiki": "Mini httpd",
   "url": null,
   "views": 0,

@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 416,
-  "desc": "Sprite is an experimental Unix-like distributed operating system developed at the University of California, Berkeley by John Ousterhout's research group between 1984 and 1992. Its notable features include support for single system image on computer clusters and the introduction of the log-structured file system.",
+  "desc": "Sprite is an experimental Unix-like distributed operating system developed at the University of California, Berkeley by John Ousterhout's research group between 1984 and 1992.",
   "page_title": "Sprite (operating system)",
   "trap": false
 }

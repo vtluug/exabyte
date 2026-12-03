@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 493,
-  "desc": "ChorusOS is a microkernel real-time operating system designed as a message passing computing model. ChorusOS began as the Chorus distributed real-time operating system research project at the French Institute for Research in Computer Science and Automation (INRIA) in 1979. During the 1980s,",
+  "desc": "ChorusOS is a microkernel real-time operating system designed as a message passing computing model.",
   "page_title": "ChorusOS",
   "trap": false
 }

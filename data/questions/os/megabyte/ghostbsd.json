@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 3610,
-  "desc": "GhostBSD is a Unix-like operating system based on FreeBSD for x86-64, with MATE (previously GNOME) as its default desktop environment and an Xfce-desktop community based edition. It aims to be easy to install, ready-to-use and easy to use. The project goal is to combine security, privacy, stability, usability,",
+  "desc": "GhostBSD is a Unix-like operating system based on FreeBSD for x86-64, with MATE (previously GNOME) as its default desktop environment and an Xfce-desktop community based edition.",
   "page_title": "GhostBSD",
   "trap": false
 }

@@ -5,7 +5,7 @@
     "void xbps"
   ],
   "trap": false,
-  "desc": "XBPS is the package manager of Void Linux, with the xbps-install and xbps-query tools and source packages via xbps-src.",
+  "desc": "xbps is the package manager of Void Linux, with the xbps-install and xbps-query tools and source packages via xbps-src.",
   "wiki": "Xbps",
   "url": "https://github.com/void-linux/xbps",
   "views": 0,

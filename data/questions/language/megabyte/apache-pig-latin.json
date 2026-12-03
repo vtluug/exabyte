@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 1099,
-  "desc": "Apache Pig is a high-level platform for creating programs that run on Apache Hadoop. The language for this platform is called Pig Latin. Pig can execute its Hadoop jobs in MapReduce, Apache Tez, or Apache Spark.",
+  "desc": "Apache Pig is a high-level platform for creating programs that run on Apache Hadoop.",
   "page_title": "Apache Pig",
   "trap": false
 }

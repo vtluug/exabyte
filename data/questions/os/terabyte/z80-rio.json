@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 242,
-  "desc": "The Z80 Operating System with Relocatable Modules and I/O Management (Z80-RIO) is a general-purpose operating system developed by Zilog in the late 1970s for various computer systems including the Z80 Micro Computer System (MCZ-1) series and the Z80 Development System (ZDS).",
+  "desc": "The Z80 Operating System with Relocatable Modules and I/O Management (Z80-RIO) is a general-purpose operating system developed by Zilog in the late 1970s for various computer systems including the Z80 Micro Computer.",
   "page_title": "Z80-RIO",
   "trap": false
 }

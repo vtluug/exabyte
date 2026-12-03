@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 622,
-  "desc": "ChibiOS/RT is a compact and fast real-time operating system for microcontrollers supporting multiple architectures and released under a mix of the GNU General Public License version 3 (GPL3) and the Apache License 2.0 (depending on module). It is developed by Giovanni Di Sirio.",
+  "desc": "ChibiOS/RT is a compact and fast real-time operating system for microcontrollers supporting multiple architectures and released under a mix of the GNU General Public License version 3 (GPL3) and the Apache License 2.0.",
   "page_title": "ChibiOS/RT",
   "trap": false
 }

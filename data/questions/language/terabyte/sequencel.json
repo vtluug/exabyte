@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 242,
-  "desc": "SequenceL is a general purpose functional programming language and auto-parallelizing (parallel computing) compiler and tool set, which main design objectives are performance on multi-core processor hardware, ease of programming, platform portability/optimization, and code clarity and readability.",
+  "desc": "SequenceL is a general purpose functional programming language and auto-parallelizing (parallel computing) compiler and tool set, which main design objectives are performance on multi-core processor hardware, ease of.",
   "page_title": "SequenceL",
   "trap": false
 }

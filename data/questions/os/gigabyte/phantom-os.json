@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 1339,
-  "desc": "Phantom OS is an orthogonally persistent managed code general-purpose operating system. It is based on a concept of persistent virtual memory, and executes bytecode in a virtual machine. It is one of a few OSes not based on the classic concepts of Unix-like systems.",
+  "desc": "Phantom OS is an orthogonally persistent managed code general-purpose operating system.",
   "page_title": "Phantom OS",
   "trap": false
 }

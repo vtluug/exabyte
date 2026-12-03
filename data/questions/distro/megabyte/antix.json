@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 9135,
-  "desc": "antiX () is a Linux distribution, originally based on MEPIS, which itself is based on the Debian Stable distribution. antiX initially replaced the MEPIS KDE desktop environment with the Fluxbox and IceWM window managers, making it suitable for older, less powerful x86-based systems. Unlike Debian,",
+  "desc": "antiX is a Linux distribution, originally based on MEPIS, which itself is based on the Debian Stable distribution.",
   "page_title": "AntiX",
   "trap": false
 }

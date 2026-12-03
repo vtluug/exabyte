@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 801,
-  "desc": "The S-Lang programming library is a software library for Unix, Windows, VMS, OS/2, and macOS. It provides routines for embedding an interpreter for the S-Lang scripting language, and components to facilitate the creation of text-based applications.",
+  "desc": "The S-Lang programming library is a software library for Unix, Windows, VMS, OS/2, and macOS.",
   "page_title": "S-Lang",
   "trap": false
 }

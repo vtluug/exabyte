@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 1606,
-  "desc": "WebGPU Shading Language (WGSL, internet media type: text/wgsl) is a high-level shading language and the normative shader language for the WebGPU API on the web. WGSL's syntax is influenced by Rust and is designed with strong static validation, explicit resource binding,",
+  "desc": "WebGPU Shading Language (WGSL, internet media type: text/wgsl) is a high-level shading language and the normative shader language for the WebGPU API on the web.",
   "page_title": "WebGPU Shading Language",
   "trap": false
 }

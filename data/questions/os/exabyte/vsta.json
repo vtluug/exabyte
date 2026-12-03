@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 172,
-  "desc": "Valencia's Simple Tasker (VSTa) is an operating system with a microkernel architecture, with all device drivers and file systems residing in userspace mode. It mostly complies with the Portable Operating System Interface (POSIX), except where such compliance interferes with extensibility and modularity.",
+  "desc": "Valencia's Simple Tasker (VSTa) is an operating system with a microkernel architecture, with all device drivers and file systems residing in userspace mode.",
   "page_title": "VSTa",
   "trap": false
 }

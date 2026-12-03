@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of web browsers",
   "views": 3740,
-  "desc": "NetSurf is an open-source web browser which uses its own layout engine. Its design goal is to be lightweight and portable. NetSurf provides features including tabbed browsing, bookmarks, and page thumbnailing.",
+  "desc": "NetSurf is an open-source web browser which uses its own layout engine.",
   "page_title": "NetSurf",
   "trap": false
 }

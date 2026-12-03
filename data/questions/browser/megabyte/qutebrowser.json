@@ -7,7 +7,7 @@
   ],
   "source": "List of web browsers",
   "views": 2379,
-  "desc": "qutebrowser (pronounced \"cute browser\") is a web browser for the operating systems Linux, Windows, and macOS, with vim-style key bindings and a minimal graphical user interface (GUI). It is keyboard-driven and is inspired by similar software such as Vimperator and dwb. It is developed by Freya Bruhin.",
+  "desc": "qutebrowser (pronounced \"cute browser\") is a web browser for the operating systems Linux, Windows, and macOS, with vim-style key bindings and a minimal graphical user interface (GUI).",
   "page_title": "Qutebrowser",
   "trap": false
 }

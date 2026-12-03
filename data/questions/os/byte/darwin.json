@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 22782,
-  "desc": "Darwin is the core Unix-like operating system of macOS, iOS, watchOS, tvOS, iPadOS, audioOS, visionOS, and bridgeOS. It previously existed as an independent open-source operating system, first released by Apple in 2000. It is composed of code derived from NeXTSTEP, FreeBSD and other BSD operating systems, Mach,",
+  "desc": "Darwin is the core Unix-like operating system of macOS, iOS, watchOS, tvOS, iPadOS, audioOS, visionOS, and bridgeOS.",
   "page_title": "Darwin (operating system)",
   "trap": false
 }

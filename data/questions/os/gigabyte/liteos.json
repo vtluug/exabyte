@@ -8,7 +8,7 @@
   ],
   "source": "List of operating systems",
   "views": 1992,
-  "desc": "Huawei LiteOS is a discontinued lightweight real-time operating system (RTOS) developed by Huawei. It is a POSIX compliant operating system for Internet of things (IoT) devices, and free and open-source software, released under a BSD 3-clause license. Microcontrollers of different architectures such as ARM (M0/3/4/7,",
+  "desc": "Huawei LiteOS is a discontinued lightweight real-time operating system (RTOS) developed by Huawei.",
   "page_title": "LiteOS",
   "trap": false
 }

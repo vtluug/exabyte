@@ -2,7 +2,7 @@
   "name": "RavenDB",
   "aliases": [],
   "trap": false,
-  "desc": "RavenDB is a document database for .NET applications.",
+  "desc": "RavenDB is a document database for.NET applications.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=RavenDB%20Database%20engine",
   "views": 0,

@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 2970,
-  "desc": "Linux From Scratch (LFS) is a type of Linux installation, and the name of a book written by Gerard Beekmans, and as of May 2021, mainly maintained by Bruce Dubbs. The book gives readers instructions on how to build a Linux system from source. The book is available freely from the Linux From Scratch site.",
+  "desc": "Linux from Scratch (LFS) is a type of Linux installation, and the name of a book written by Gerard Beekmans, and as of May 2021, mainly maintained by Bruce Dubbs.",
   "page_title": "Linux from Scratch",
   "trap": false
 }

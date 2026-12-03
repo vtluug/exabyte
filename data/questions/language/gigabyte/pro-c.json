@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 385,
-  "desc": "Pro*C (also known as Pro*C/C++) is an embedded SQL programming language used by Oracle Database DBMSes. Pro*C uses either C or C++ as its host language. During compilation, the embedded SQL statements are interpreted by a precompiler and replaced by C or C++ function calls to their respective SQL library.",
+  "desc": "Pro*C (also known as Pro*C/C++) is an embedded SQL programming language used by Oracle Database DBMSes.",
   "page_title": "Pro*C",
   "trap": false
 }

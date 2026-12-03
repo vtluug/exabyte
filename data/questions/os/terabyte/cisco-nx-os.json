@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 609,
-  "desc": "NX-OS is a network operating system for the Nexus-series Ethernet switches and MDS-series Fibre Channel storage area network switches made by Cisco Systems. It evolved from the Cisco operating system SAN-OS, originally developed for its MDS switches. Cisco is responsible for its development and maintenance.",
+  "desc": "NX-OS is a network operating system for the Nexus-series Ethernet switches and MDS-series Fibre Channel storage area network switches made by Cisco Systems.",
   "page_title": "Cisco NX-OS",
   "trap": false
 }

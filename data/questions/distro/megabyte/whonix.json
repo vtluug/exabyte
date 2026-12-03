@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 4841,
-  "desc": "Whonix (, HOO-niks) is an anonymity focused Linux distribution based on Kicksecure. The operating system consists of two virtual machines, a workstation and a Tor gateway running Debian.",
+  "desc": "Whonix (, HOO-niks) is an anonymity focused Linux distribution based on Kicksecure.",
   "page_title": "Whonix",
   "trap": false
 }

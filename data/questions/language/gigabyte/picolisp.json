@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 525,
-  "desc": "PicoLisp is a programming language, a dialect of the language Lisp. It runs on operating systems including Linux and others that are Portable Operating System Interface (POSIX) compliant. Its most prominent features are simplicity and minimalism. It is built on one internal data type: a cell. On the language level,",
+  "desc": "Picolisp is a programming language, a dialect of the language Lisp.",
   "page_title": "PicoLisp",
   "trap": false
 }

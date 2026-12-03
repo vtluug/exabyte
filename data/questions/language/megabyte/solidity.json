@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 2475,
-  "desc": "Solidity is a programming language for implementing smart contracts on various blockchain platforms, most notably Ethereum. Solidity is licensed under GNU General Public License v3.0. Solidity was designed by Gavin Wood and developed by Christian Reitwiessner, Alex Beregszaszi,",
+  "desc": "Solidity is a programming language for implementing smart contracts on various blockchain platforms, most notably Ethereum.",
   "page_title": "Solidity",
   "trap": false
 }

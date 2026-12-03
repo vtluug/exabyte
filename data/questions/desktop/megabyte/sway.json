@@ -4,7 +4,7 @@
     "swaywm"
   ],
   "trap": false,
-  "desc": "Sway is a tiling Wayland compositor and a drop-in replacement for i3, using the same keyboard shortcuts and largely the same configuration.",
+  "desc": "sway is a tiling Wayland compositor and a drop-in replacement for i3, using the same keyboard shortcuts and largely the same configuration.",
   "wiki": "Sway (window manager)",
   "url": "https://swaywm.org",
   "views": 0,

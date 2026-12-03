@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 74,
-  "desc": "The DEC Text Processing Utility (or DECTPU) is a dedicated programming language developed by Digital Equipment Corporation (DEC) to easily create multi-functional text editors. TPU is part of OpenVMS. It can be used on a terminal, a console, or on a graphical system like DECwindows.",
+  "desc": "The DEC Text Processing Utility (or DECTPU) is a dedicated programming language developed by Digital Equipment Corporation (DEC) to easily create multi-functional text editors.",
   "page_title": "DEC Text Processing Utility",
   "trap": false
 }

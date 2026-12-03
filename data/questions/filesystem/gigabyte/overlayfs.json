@@ -4,7 +4,7 @@
     "Overlay File System"
   ],
   "trap": false,
-  "desc": "OverlayFS is a union filesystem that layers a writable directory over read-only lower layers, widely used by containers.",
+  "desc": "overlayfs is a union filesystem that layers a writable directory over read-only lower layers, widely used by containers.",
   "wiki": "OverlayFS",
   "url": null,
   "views": 0,

@@ -2,7 +2,7 @@
   "name": "dnf",
   "aliases": [],
   "trap": false,
-  "desc": "DNF is the RPM-based package manager used by Fedora, RHEL and related distributions, replacing yum.",
+  "desc": "dnf is the RPM-based package manager used by Fedora, RHEL and related distributions, replacing yum.",
   "wiki": "DNF (software)",
   "url": "https://dnf.readthedocs.io/",
   "views": 0,

@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 286,
-  "desc": "QtScript is a scripting engine that has been part of the Qt cross-platform application framework since version 4.3.0. It was first deprecated as of Qt 5.5, then dropped as of Qt 6.5, and replaced by Qt Meta-object Language (QML). The scripting language is based on the ECMAScript standard with a few extensions,",
+  "desc": "QtScript is a scripting engine that has been part of the Qt cross-platform application framework since version 4.3.0.",
   "page_title": "QtScript",
   "trap": false
 }

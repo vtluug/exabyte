@@ -2,7 +2,7 @@
   "name": "Slurp",
   "aliases": [],
   "trap": false,
-  "desc": "slurp selects a region on Wayland for grim.",
+  "desc": "Slurp selects a region on Wayland for grim.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=Slurp%20Screenshot%20or%20screen%20recording%20tool",
   "views": 0,

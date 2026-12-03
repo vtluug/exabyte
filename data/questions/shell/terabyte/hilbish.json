@@ -4,7 +4,7 @@
     "Hilbish shell"
   ],
   "trap": false,
-  "desc": "Hilbish is a modern Linux shell written in Go, configured and extended with Lua.",
+  "desc": "hilbish is a modern Linux shell written in Go, configured and extended with Lua.",
   "wiki": null,
   "url": "https://github.com/sammy-ette/Hilbish",
   "views": 0,

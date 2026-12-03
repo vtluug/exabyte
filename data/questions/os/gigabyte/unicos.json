@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 818,
-  "desc": "UNICOS is a range of Unix and later Linux operating system (OS) variants developed by Cray for its supercomputers. UNICOS is the successor of the Cray Operating System (COS). It provides network clustering and source code compatibility layers for some other Unixes.",
+  "desc": "Unicos is a range of Unix and later Linux operating system (OS) variants developed by Cray for its supercomputers.",
   "page_title": "UNICOS",
   "trap": false
 }

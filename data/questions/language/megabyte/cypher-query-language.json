@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 1707,
-  "desc": "Cypher is a declarative graph query language that allows for expressive and efficient data querying in a property graph. Cypher was largely an invention of Andr\u00e9s Taylor while working for Neo4j, Inc. (formerly Neo Technology) in 2011. Cypher was originally intended to be used with the graph database Neo4j,",
+  "desc": "Cypher is a declarative graph query language that allows for expressive and efficient data querying in a property graph.",
   "page_title": "Cypher (query language)",
   "trap": false
 }

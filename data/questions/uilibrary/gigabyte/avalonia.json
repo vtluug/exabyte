@@ -2,7 +2,7 @@
   "name": "Avalonia",
   "aliases": [],
   "trap": false,
-  "desc": "Avalonia is an open-source cross-platform .NET UI framework, using XAML and supporting Windows, macOS, Linux and mobile.",
+  "desc": "Avalonia is an open-source cross-platform.NET UI framework, using XAML and supporting Windows, macOS, Linux and mobile.",
   "wiki": "Avalonia (software framework)",
   "url": "https://avaloniaui.net",
   "views": 0,

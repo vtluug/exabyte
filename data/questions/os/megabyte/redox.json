@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 6627,
-  "desc": "Redox is a Unix-like operating system based on a microkernel design. It is community-developed, released as free and open-source software and distributed under an MIT License. Written in the programming language Rust, Redox aims to be a general-purpose operating system that is safe and reliable.",
+  "desc": "Redox is a Unix-like operating system based on a microkernel design.",
   "page_title": "Redox (operating system)",
   "trap": false
 }

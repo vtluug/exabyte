@@ -4,7 +4,7 @@
     "Blazor WebAssembly"
   ],
   "trap": false,
-  "desc": "Blazor is Microsoft's framework for building interactive web UIs with C# and .NET.",
+  "desc": "Blazor is Microsoft's framework for building interactive web UIs with C# and.NET.",
   "wiki": null,
   "url": "https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor",
   "views": 0,

@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 200,
-  "desc": "GEORGE (General Order Generator) is a programming language invented by Charles Leonard Hamblin in 1957. It was designed around a push-down pop-up stack for arithmetic operations, and employed reverse Polish notation. The language included loops, subroutines, conditionals, vectors, and matrices.",
+  "desc": "GEORGE (General Order Generator) is a programming language invented by Charles Leonard Hamblin in 1957.",
   "page_title": "GEORGE (programming language)",
   "trap": false
 }

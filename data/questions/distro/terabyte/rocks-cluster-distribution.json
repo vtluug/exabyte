@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 635,
-  "desc": "Rocks Cluster Distribution (originally NPACI Rocks) is a Linux distribution intended for high-performance computing (HPC) clusters. It was started by the National Partnership for Advanced Computational Infrastructure and the San Diego Supercomputer Center (SDSC) in 2000.",
+  "desc": "Rocks Cluster Distribution (originally NPACI Rocks) is a Linux distribution intended for high-performance computing (HPC) clusters.",
   "page_title": "Rocks Cluster Distribution",
   "trap": false
 }

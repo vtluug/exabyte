@@ -4,7 +4,7 @@
     "immortal supervisor"
   ],
   "trap": false,
-  "desc": "Immortal is a cross-platform process supervisor that starts, watches and restarts services.",
+  "desc": "immortal is a cross-platform process supervisor that starts, watches and restarts services.",
   "wiki": null,
   "url": "https://github.com/immortal/immortal",
   "views": 0,

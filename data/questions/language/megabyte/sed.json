@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 7619,
-  "desc": "sed (short for \"stream editor\") is a utility that transforms text via a script written in a relatively simple and compact programming language. It was developed from 1973 to 1974 by Lee E. McMahon of Bell Labs, and is available today for most operating systems.",
+  "desc": "Sed (short for \"stream editor\") is a utility that transforms text via a script written in a relatively simple and compact programming language.",
   "page_title": "Sed",
   "trap": false
 }

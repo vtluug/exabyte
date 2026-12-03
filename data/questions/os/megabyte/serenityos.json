@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 10545,
-  "desc": "SerenityOS is a free and open source desktop operating system. It features a preemptive kernel, currently supports x86-64, ARM, and RISC-V based computers, and hosts multiple complex applications including its own web browser and integrated development environment (IDE).",
+  "desc": "SerenityOS is a free and open source desktop operating system.",
   "page_title": "SerenityOS",
   "trap": false
 }

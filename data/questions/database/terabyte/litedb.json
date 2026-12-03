@@ -2,7 +2,7 @@
   "name": "LiteDB",
   "aliases": [],
   "trap": false,
-  "desc": "LiteDB is an embedded NoSQL document database for .NET.",
+  "desc": "LiteDB is an embedded NoSQL document database for.NET.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=LiteDB%20Database%20engine",
   "views": 0,

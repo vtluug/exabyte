@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 780,
-  "desc": "ALGOL W is a programming language. It is based on a proposal for ALGOL X by Niklaus Wirth and Tony Hoare as a successor to ALGOL 60. ALGOL W is a relatively simple upgrade of the original ALGOL 60, adding string, bitstring, complex number and reference to record data types and call-by-result passing of parameters,",
+  "desc": "ALGOL W is a programming language.",
   "page_title": "ALGOL W",
   "trap": false
 }

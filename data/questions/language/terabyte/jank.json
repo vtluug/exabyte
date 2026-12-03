@@ -9,7 +9,7 @@
   ],
   "source": "curated",
   "views": 0,
-  "desc": "jank is a native Clojure dialect that compiles to C++ and provides deep C++ interop, built on LLVM with a Clang-based JIT.",
+  "desc": "Jank is a native Clojure dialect that compiles to C++ and provides deep C++ interop, built on LLVM with a Clang-based JIT.",
   "page_title": null,
   "url": "https://jank-lang.org/",
   "trap": false

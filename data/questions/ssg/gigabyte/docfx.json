@@ -4,7 +4,7 @@
     "DocFX CLI"
   ],
   "trap": false,
-  "desc": "DocFX is a .NET documentation generator that produces static documentation sites.",
+  "desc": "DocFX is a.NET documentation generator that produces static documentation sites.",
   "wiki": null,
   "url": "https://dotnet.github.io/docfx/",
   "views": 0,

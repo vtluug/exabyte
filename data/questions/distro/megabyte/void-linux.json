@@ -7,7 +7,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 10173,
-  "desc": "Void Linux is an independent Linux distribution that uses the X Binary Package System (XBPS) package manager, which was designed and implemented from scratch, and the runit init system. Excluding binary kernel blobs,",
+  "desc": "Void Linux is an independent Linux distribution that uses the X Binary Package System (XBPS) package manager, which was designed and implemented from scratch, and the runit init system.",
   "page_title": "Void Linux",
   "trap": false
 }

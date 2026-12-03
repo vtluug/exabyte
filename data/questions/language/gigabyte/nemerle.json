@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 546,
-  "desc": "Nemerle is a general-purpose, high-level, statically typed programming language designed for platforms using the Common Language Infrastructure (.NET/Mono). It supports multiple paradigms, including functional, object-oriented, aspect-oriented, reflective, and imperative programming.",
+  "desc": "Nemerle is a general-purpose, high-level, statically typed programming language designed for platforms using the Common Language Infrastructure (.NET/Mono).",
   "page_title": "Nemerle",
   "trap": false
 }

@@ -4,7 +4,7 @@
     "Hikari compositor"
   ],
   "trap": false,
-  "desc": "Hikari is a stacking Wayland compositor with workspaces and optional tiling, built on wlroots.",
+  "desc": "hikari is a stacking Wayland compositor with workspaces and optional tiling, built on wlroots.",
   "wiki": null,
   "url": "https://en.wikipedia.org/w/index.php?search=hikari%20Wayland%20compositor",
   "views": 0,

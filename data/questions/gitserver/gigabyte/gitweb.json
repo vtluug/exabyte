@@ -2,7 +2,7 @@
   "name": "Gitweb",
   "aliases": [],
   "trap": false,
-  "desc": "gitweb is the Perl-based web interface bundled with Git for browsing repositories, commits, diffs and trees.",
+  "desc": "Gitweb is the Perl-based web interface bundled with Git for browsing repositories, commits, diffs and trees.",
   "wiki": "Gitweb",
   "url": null,
   "views": 0,

@@ -7,7 +7,7 @@
   ],
   "source": "List of programming languages",
   "views": 434,
-  "desc": "The Maya Embedded Language (MEL) is a scripting language used to simplify tasks in the 3D graphics software Autodesk Maya. Most tasks that can be achieved through Maya's GUI can be achieved with MEL, as well as certain tasks that are not available from the GUI.",
+  "desc": "The Maya Embedded Language (MEL) is a scripting language used to simplify tasks in the 3D graphics software Autodesk Maya.",
   "page_title": "Maya Embedded Language",
   "trap": false
 }

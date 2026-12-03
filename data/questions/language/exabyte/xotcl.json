@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 70,
-  "desc": "XOTcl is an object-oriented extension for the Tool Command Language created by Gustaf Neumann and Uwe Zdun. It is a derivative of MIT OTcl and is based on a dynamic object system with metaclasses influenced by CLOS. Class and method definitions in XOTcl are completely dynamic.",
+  "desc": "XOTcl is an object-oriented extension for the Tool Command Language created by Gustaf Neumann and Uwe Zdun.",
   "page_title": "XOTcl",
   "trap": false
 }

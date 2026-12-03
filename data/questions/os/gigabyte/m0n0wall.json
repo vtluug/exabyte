@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 1109,
-  "desc": "m0n0wall is a discontinued embedded firewall distribution of FreeBSD, one of the BSD operating system descendants. It provided a small image which could be put on Compact Flash cards as well as on CD-ROMs and hard disks. It ran on a number of embedded platforms and generic PCs.",
+  "desc": "m0n0wall is a discontinued embedded firewall distribution of FreeBSD, one of the BSD operating system descendants.",
   "page_title": "M0n0wall",
   "trap": false
 }

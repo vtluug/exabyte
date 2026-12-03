@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of Linux distributions",
   "views": 395,
-  "desc": "Grml is a Linux distribution based on Debian. It is designed to run mainly from a live CD, but can be made to run from a USB flash drive. Grml aims to be well-suited to system administrators (sysadmins) and other users of text tools.",
+  "desc": "grml is a Linux distribution based on Debian.",
   "page_title": "Grml",
   "trap": false
 }

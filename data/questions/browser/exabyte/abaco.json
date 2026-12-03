@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of web browsers",
   "views": 304,
-  "desc": "Abaco is a discontinued web browser for the Plan 9 operating system. It is a graphical web browser with support for inline images, tables and frames. It has a true multiple document interface inspired by acme's interface. It is a multi-threaded and modest-sized program.",
+  "desc": "Abaco is a discontinued web browser for the Plan 9 operating system.",
   "page_title": "Abaco (web browser)",
   "trap": false
 }

@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 9021,
-  "desc": "Mojo is a programming language for Linux and macOS. It is a system programming language with semantics inspired by Rust such as static typing and a borrow checker, but with syntax based on Python (like Nim, Julia). It was originally intended to be a superset of Python,",
+  "desc": "Mojo is a programming language for Linux and macOS.",
   "page_title": "Mojo (programming language)",
   "trap": false
 }

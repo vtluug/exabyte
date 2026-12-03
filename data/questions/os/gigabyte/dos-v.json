@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 793,
-  "desc": "DOS/V is a Japanese computing initiative starting in 1990 to allow DOS on IBM PC compatibles with VGA cards to handle double-byte (DBCS) Japanese text via software alone. It was initially developed from PC DOS by IBM for its PS/55 machines (a localized version of the PS/2),",
+  "desc": "DOS/V is a Japanese computing initiative starting in 1990 to allow DOS on IBM PC compatibles with VGA cards to handle double-byte (DBCS) Japanese text via software alone.",
   "page_title": "DOS/V",
   "trap": false
 }

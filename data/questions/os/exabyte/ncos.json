@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of operating systems",
   "views": 190,
-  "desc": "NCOS is the graphical user interface-based operating system developed for use in Oracle Corporation's Network Computers, which are discontinued. It was adapted by Acorn Computers from its own RISC OS, which was originally developed for their range of Archimedes desktop computers.",
+  "desc": "NCOS is the graphical user interface-based operating system developed for use in Oracle Corporation's Network Computers, which are discontinued.",
   "page_title": "NCOS",
   "trap": false
 }

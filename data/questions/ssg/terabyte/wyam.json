@@ -4,7 +4,7 @@
     "Wyam static site generator"
   ],
   "trap": false,
-  "desc": "Wyam is a .NET static site generator and the predecessor to Statiq.",
+  "desc": "Wyam is a.NET static site generator and the predecessor to Statiq.",
   "wiki": "Wyam",
   "url": "https://en.wikipedia.org/wiki/Wyam",
   "views": 0,

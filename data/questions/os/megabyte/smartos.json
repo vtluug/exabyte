@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 1795,
-  "desc": "SmartOS is a free and open-source SVR4 hypervisor based on the UNIX operating system that combines OpenSolaris technology with bhyve and KVM virtualization. Its core kernel contributes to the illumos project. It features several technologies: Crossbow, DTrace, bhyve, KVM, ZFS, and Zones.",
+  "desc": "SmartOS is a free and open-source SVR4 hypervisor based on the UNIX operating system that combines OpenSolaris technology with bhyve and KVM virtualization.",
   "page_title": "SmartOS",
   "trap": false
 }

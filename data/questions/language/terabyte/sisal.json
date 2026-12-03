@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 314,
-  "desc": "SISAL (Streams and Iteration in a Single Assignment Language) is a general-purpose single assignment functional programming language with strict semantics, implicit parallelism, and efficient array handling. SISAL outputs a dataflow graph in Intermediary Form 1 (IF1).",
+  "desc": "SISAL (Streams and Iteration in a Single Assignment Language) is a general-purpose single assignment functional programming language with strict semantics, implicit parallelism, and efficient array handling.",
   "page_title": "SISAL",
   "trap": false
 }

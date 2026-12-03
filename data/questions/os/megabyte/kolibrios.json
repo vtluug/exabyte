@@ -8,7 +8,7 @@
   ],
   "source": "List of operating systems",
   "views": 5742,
-  "desc": "KolibriOS is an open-source operating system for x86 computers, written completely in FASM assembly language. It has been developed since 2004, forked from MenuetOS, and supports i586 CPUs or newer. KolibriOS is small sized and fits on a single 3.5\" floppy disk; despite this,",
+  "desc": "KolibriOS is an open-source operating system for x86 computers, written completely in FASM assembly language.",
   "page_title": "KolibriOS",
   "trap": false
 }

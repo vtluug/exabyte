@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 1057,
-  "desc": "PikeOS is a commercial hard real-time operating system (RTOS) which has a separation kernel-based hypervisor that supports multiple logical partition types for various operating systems (OS) and applications, each referred to as a GuestOS.",
+  "desc": "PikeOS is a commercial hard real-time operating system (RTOS) which has a separation kernel-based hypervisor that supports multiple logical partition types for various operating systems (OS) and applications, each.",
   "page_title": "PikeOS",
   "trap": false
 }

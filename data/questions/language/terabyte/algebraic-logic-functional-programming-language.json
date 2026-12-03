@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 186,
-  "desc": "Algebraic Logic Functional (ALF) programming language combines functional and logic programming techniques. Its foundation is Horn clause logic with equality, which consists of predicates and Horn clauses for logic programming, and functions and equations for functional programming.",
+  "desc": "Algebraic Logic Functional (ALF) programming language combines functional and logic programming techniques.",
   "page_title": "Algebraic Logic Functional programming language",
   "trap": false
 }

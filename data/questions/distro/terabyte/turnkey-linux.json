@@ -7,7 +7,7 @@
   ],
   "source": "List of Linux distributions",
   "views": 549,
-  "desc": "The TurnKey Linux Virtual Appliance Library is a free open-source software project which develops a range of Debian-based pre-packaged server software appliances (also called virtual appliances). Turnkey appliances can be deployed as a virtual machine (a range of hypervisors are supported),",
+  "desc": "The TurnKey Linux Virtual Appliance Library is a free open-source software project which develops a range of Debian-based pre-packaged server software appliances (also called virtual appliances).",
   "page_title": "TurnKey Linux Virtual Appliance Library",
   "trap": false
 }

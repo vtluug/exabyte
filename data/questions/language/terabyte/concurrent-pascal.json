@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 202,
-  "desc": "Concurrent Pascal is a programming language designed by Per Brinch Hansen for writing concurrent computing programs such as operating systems and real-time computing monitoring systems on shared memory computers. A separate language, Sequential Pascal,",
+  "desc": "Concurrent Pascal is a programming language designed by Per Brinch Hansen for writing concurrent computing programs such as operating systems and real-time computing monitoring systems on shared memory computers.",
   "page_title": "Concurrent Pascal",
   "trap": false
 }

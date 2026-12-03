@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 271,
-  "desc": "Umple is a language for both object-oriented programming and modelling with class diagrams and state diagrams. The name Umple is a portmanteau of \"UML\", \"ample\" and \"Simple\", indicating that it is designed to provide ample features to extend programming languages with UML capabilities.",
+  "desc": "Umple is a language for both object-oriented programming and modelling with class diagrams and state diagrams.",
   "page_title": "Umple",
   "trap": false
 }

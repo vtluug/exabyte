@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 3129,
-  "desc": "MorphOS is an AmigaOS-like operating system designed for Power and PowerPC based computers. The core, based on the Quark microkernel, is proprietary; however, several libraries and other parts are open source, such as the Ambient desktop. The project began in 1999. It was produced for the Pegasos computer,",
+  "desc": "MorphOS is an AmigaOS-like operating system designed for Power and PowerPC based computers.",
   "page_title": "MorphOS",
   "trap": false
 }

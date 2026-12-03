@@ -7,7 +7,7 @@
   ],
   "source": "List of operating systems",
   "views": 6184,
-  "desc": "Zephyr () is a small real-time operating system (RTOS) for connected, resource-constrained and embedded devices (with an emphasis on microcontrollers) supporting multiple architectures and released under the Apache License 2.0. Zephyr includes a kernel, and all components and libraries, device drivers,",
+  "desc": "Zephyr is a small real-time operating system (RTOS) for connected, resource-constrained and embedded devices (with an emphasis on microcontrollers) supporting multiple architectures and released under the Apache.",
   "page_title": "Zephyr (operating system)",
   "trap": false
 }

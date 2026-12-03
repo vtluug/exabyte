@@ -4,7 +4,7 @@
     "foreman procfile"
   ],
   "trap": false,
-  "desc": "Foreman is a Procfile-based process manager that runs and supervises application processes during development.",
+  "desc": "foreman is a Procfile-based process manager that runs and supervises application processes during development.",
   "wiki": null,
   "url": "https://github.com/ddollar/foreman",
   "views": 0,

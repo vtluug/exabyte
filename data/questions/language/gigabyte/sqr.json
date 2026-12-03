@@ -5,7 +5,7 @@
   "aliases": [],
   "source": "List of programming languages",
   "views": 582,
-  "desc": "SQR (Hyperion SQR Production Reporting, Part of OBIEE) is a programming language designed for generating reports from database management systems. The name is an abbreviation of Structured Query Reporter, which suggests its relationship to SQL (Structured Query Language).",
+  "desc": "SQR (Hyperion SQR Production Reporting, Part of OBIEE) is a programming language designed for generating reports from database management systems.",
   "page_title": "SQR",
   "trap": false
 }
