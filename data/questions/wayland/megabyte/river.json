@@ -6,7 +6,7 @@
   ],
   "trap": false,
   "desc": "river is a dynamic tiling Wayland compositor written in Zig and built on wlroots.",
-  "wiki": null,
+  "wiki": "River",
   "url": null,
   "views": 0,
   "page_title": null,

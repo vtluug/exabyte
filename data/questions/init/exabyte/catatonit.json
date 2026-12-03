@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "catatonit is a minimal container init used by Podman, focused on signal forwarding and reaping orphaned processes.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=catatonit%20Init%20service",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

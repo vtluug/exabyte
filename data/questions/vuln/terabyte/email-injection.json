@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "Email injection abuses mail headers or SMTP commands through unsanitized form input.",
-  "wiki": null,
+  "wiki": "Email injection",
   "url": null,
   "views": 0,
   "page_title": null,

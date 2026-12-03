@@ -7,7 +7,7 @@
   "trap": false,
   "desc": "pkg is the binary package manager for FreeBSD, installing prebuilt packages and resolving dependencies from repositories.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=pkg%20Package%20manager",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

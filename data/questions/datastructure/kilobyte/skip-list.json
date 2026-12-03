@@ -3,7 +3,7 @@
   "aliases": [],
   "trap": false,
   "desc": "A skip list is a probabilistic alternative to balanced trees.",
-  "wiki": null,
+  "wiki": "Skip list",
   "url": null,
   "views": 0,
   "page_title": null,

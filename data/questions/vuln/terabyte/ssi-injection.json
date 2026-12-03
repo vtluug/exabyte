@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "SSI injection inserts server-side include directives into pages that the server later evaluates.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=SSI%20injection%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

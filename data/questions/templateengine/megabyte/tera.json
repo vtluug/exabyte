@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "Tera is a Rust template engine inspired by Jinja2 and Django templates.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Tera%20Templating%20engine",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

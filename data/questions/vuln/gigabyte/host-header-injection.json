@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Host header injection manipulates the HTTP Host header to poison caches, reset links, or bypass access controls.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Host%20header%20injection%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

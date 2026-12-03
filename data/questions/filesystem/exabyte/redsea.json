@@ -1,0 +1,15 @@
+{
+  "name": "RedSea",
+  "aliases": [
+    "RedSea File System"
+  ],
+  "trap": false,
+  "desc": "RedSea is TempleOS's simple 64-bit filesystem, similar to FAT32 but using absolute block addresses, fixed 64-byte directory entries, and an allocation bitmap instead of a FAT.",
+  "wiki": null,
+  "url": "https://tinkeros.github.io/WbGit/Doc/RedSea.html",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "filesystem-85"
+}

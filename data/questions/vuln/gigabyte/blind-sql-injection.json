@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Blind SQL injection infers database contents from true/false responses or timing delays rather than direct output.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Blind%20SQL%20injection%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

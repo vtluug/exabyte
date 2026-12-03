@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "git-daemon is Git's built-in server for the unauthenticated git:// protocol, mainly for read-only public repositories.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=git-daemon%20Git%20server",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

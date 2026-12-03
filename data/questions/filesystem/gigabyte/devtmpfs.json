@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "devtmpfs is a Linux filesystem that automatically populates /dev with device nodes.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=devtmpfs%20Filesystem",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

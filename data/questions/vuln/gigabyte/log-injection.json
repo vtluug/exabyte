@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Log injection inserts forged entries into application logs, which can mislead analysis or exploit log viewers.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Log%20injection%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

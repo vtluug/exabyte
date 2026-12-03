@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "The Vigenere cipher uses a repeating keyword to shift letters.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Vigenere%20cipher%20Cryptography%20algorithm",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

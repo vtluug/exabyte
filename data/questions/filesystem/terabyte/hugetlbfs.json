@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "hugetlbfs is a Linux pseudo-filesystem for mapping huge pages.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=hugetlbfs%20Filesystem",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "HyperLogLog estimates the number of distinct elements in a stream.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=HyperLogLog%20Data%20structure",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

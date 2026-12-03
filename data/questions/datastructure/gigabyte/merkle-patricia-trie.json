@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "A Merkle Patricia trie combines a Merkle tree with a radix trie.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Merkle%20Patricia%20trie%20Data%20structure",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

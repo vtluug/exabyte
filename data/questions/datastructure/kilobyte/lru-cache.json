@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "An LRU cache evicts the least recently used entry.",
-  "wiki": null,
+  "wiki": "LRU cache",
   "url": null,
   "views": 0,
   "page_title": null,

@@ -3,7 +3,7 @@
   "aliases": [],
   "trap": false,
   "desc": "An XOR linked list stores neighbor pointers as a single XOR value.",
-  "wiki": null,
+  "wiki": "XOR linked list",
   "url": null,
   "views": 0,
   "page_title": null,

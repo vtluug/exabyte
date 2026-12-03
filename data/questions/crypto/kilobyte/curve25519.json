@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Curve25519 is an elliptic curve used for fast, secure key exchange.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Curve25519%20Cryptography%20algorithm",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

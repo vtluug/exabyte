@@ -7,7 +7,7 @@
   "trap": false,
   "desc": "Authentication bypass reaches protected functionality without valid credentials by exploiting flawed checks or logic.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Authentication%20bypass%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

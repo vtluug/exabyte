@@ -7,7 +7,7 @@
   "trap": false,
   "desc": "DOM clobbering uses HTML elements with id or name attributes to overwrite JavaScript variables and DOM properties.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=DOM%20clobbering%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

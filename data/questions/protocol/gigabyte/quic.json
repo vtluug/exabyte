@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "QUIC is a UDP-based transport protocol with built-in encryption, used by HTTP/3.",
-  "wiki": null,
+  "wiki": "QUIC",
   "url": null,
   "views": 0,
   "page_title": null,

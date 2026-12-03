@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Pi-hole is a self-hosted DNS sinkhole for blocking ads and trackers.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Pi-hole%20DNS%20resolver%2C%20provider%20or%20authority",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

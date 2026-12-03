@@ -3,7 +3,7 @@
   "aliases": [],
   "trap": false,
   "desc": "InfluxDB is a time-series database for metrics and events.",
-  "wiki": null,
+  "wiki": "InfluxDB",
   "url": null,
   "views": 0,
   "page_title": null,

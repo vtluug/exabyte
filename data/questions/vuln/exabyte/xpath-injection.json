@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "XPath injection inserts malicious expressions into XPath queries, potentially bypassing checks or extracting XML data.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=XPath%20injection%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

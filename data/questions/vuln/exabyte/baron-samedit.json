@@ -7,7 +7,7 @@
   "trap": false,
   "desc": "Baron Samedit was a heap-based buffer overflow in sudo that could let local users escalate to root on many Unix systems.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Baron%20Samedit%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

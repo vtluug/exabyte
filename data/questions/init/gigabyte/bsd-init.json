@@ -9,7 +9,7 @@
   "trap": false,
   "desc": "BSD init is the traditional rc-based boot system of the BSDs, using /etc/rc and rc.d scripts instead of SysV runlevels.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=BSD%20init%20Init%20service",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

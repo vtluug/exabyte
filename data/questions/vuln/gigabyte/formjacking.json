@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Formjacking injects malicious scripts into checkout pages to steal payment card data.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Formjacking%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

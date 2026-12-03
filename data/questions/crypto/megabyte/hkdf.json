@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "HKDF is a key derivation function based on HMAC.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=HKDF%20Cryptography%20algorithm",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

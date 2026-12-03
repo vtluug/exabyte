@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "securityfs is a Linux pseudo-filesystem used by security modules such as SELinux and AppArmor.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=securityfs%20Filesystem",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

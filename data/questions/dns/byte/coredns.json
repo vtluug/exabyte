@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "CoreDNS is a plugin-based DNS server commonly used with Kubernetes.",
-  "wiki": null,
+  "wiki": "CoreDNS",
   "url": null,
   "views": 0,
   "page_title": null,

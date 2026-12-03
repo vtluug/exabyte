@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "BBCP is a point-to-point file copy utility from Stanford that uses multiple TCP streams for speed.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=BBCP%20File%20transfer%20protocol",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

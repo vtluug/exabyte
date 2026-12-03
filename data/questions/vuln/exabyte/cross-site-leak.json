@@ -7,7 +7,7 @@
   "trap": false,
   "desc": "Cross-site leaks infer sensitive information across origins using browser side channels such as cache, timing, or frame counting.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Cross-site%20leak%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

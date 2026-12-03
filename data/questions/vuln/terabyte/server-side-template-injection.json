@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Server-side template injection feeds untrusted input into a template engine, often leading to code execution or data exposure.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Server-side%20template%20injection%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

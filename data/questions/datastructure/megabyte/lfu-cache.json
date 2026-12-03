@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "An LFU cache evicts the least frequently used entry.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=LFU%20cache%20Data%20structure",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

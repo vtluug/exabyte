@@ -7,7 +7,7 @@
   "trap": false,
   "desc": "CRLF injection inserts carriage-return and line-feed characters into headers or logs, enabling response splitting or log forging.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=CRLF%20injection%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

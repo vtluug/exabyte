@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "ElGamal is a public-key encryption and signature scheme based on discrete logarithms.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=ElGamal%20Cryptography%20algorithm",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

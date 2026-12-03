@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "configfs is a Linux pseudo-filesystem for configuring kernel objects from userspace.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=configfs%20Filesystem",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

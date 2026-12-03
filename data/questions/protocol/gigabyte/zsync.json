@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "zsync is a file-transfer protocol and tool that downloads only changed blocks using rsync-like checksums over HTTP.",
-  "wiki": null,
+  "wiki": "Zsync",
   "url": null,
   "views": 0,
   "page_title": null,

@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "A cuckoo filter is a probabilistic set with deletion support.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Cuckoo%20filter%20Data%20structure",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

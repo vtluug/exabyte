@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "ramfs is a simple Linux filesystem that stores files in RAM and grows dynamically.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=ramfs%20Filesystem",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

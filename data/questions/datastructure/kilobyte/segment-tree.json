@@ -3,7 +3,7 @@
   "aliases": [],
   "trap": false,
   "desc": "A segment tree supports range queries and updates.",
-  "wiki": null,
+  "wiki": "Segment tree",
   "url": null,
   "views": 0,
   "page_title": null,

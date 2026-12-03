@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "secp256k1 is the elliptic curve used by Bitcoin and Ethereum.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=secp256k1%20Cryptography%20algorithm",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

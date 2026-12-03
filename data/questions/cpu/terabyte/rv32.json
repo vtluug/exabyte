@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "RV32 is the 32-bit variant of the RISC-V instruction set architecture.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=RV32%20CPU%20architecture",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

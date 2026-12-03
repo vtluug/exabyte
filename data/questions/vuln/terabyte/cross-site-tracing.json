@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "Cross-site tracing abused the TRACE method and XST to read headers through cross-site requests.",
-  "wiki": null,
+  "wiki": "Cross-site tracing",
   "url": null,
   "views": 0,
   "page_title": null,

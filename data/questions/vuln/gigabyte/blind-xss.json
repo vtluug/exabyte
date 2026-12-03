@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Blind XSS stores a payload that executes later in an admin or back-office interface.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Blind%20XSS%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "options expansion",

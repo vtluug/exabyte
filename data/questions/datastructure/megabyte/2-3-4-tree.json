@@ -3,7 +3,7 @@
   "aliases": [],
   "trap": false,
   "desc": "A 2-3-4 tree is a balanced search tree and a special case of a B-tree.",
-  "wiki": null,
+  "wiki": "2-3-4 tree",
   "url": null,
   "views": 0,
   "page_title": null,

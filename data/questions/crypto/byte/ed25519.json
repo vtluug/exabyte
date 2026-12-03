@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Ed25519 is a fast, secure elliptic-curve signature scheme.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Ed25519%20Cryptography%20algorithm",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

@@ -7,7 +7,7 @@
   "trap": false,
   "desc": "PwnKit was a local privilege-escalation flaw in polkit's pkexec that let any user gain root on many Linux distributions.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=PwnKit%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

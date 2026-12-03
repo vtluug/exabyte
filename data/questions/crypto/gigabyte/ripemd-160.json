@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "RIPEMD-160 is a cryptographic hash function used in Bitcoin addresses.",
-  "wiki": null,
+  "wiki": "RIPEMD-160",
   "url": null,
   "views": 0,
   "page_title": null,

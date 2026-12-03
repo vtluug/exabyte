@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "Kestrel is the cross-platform open-source web server used by ASP.NET Core applications to handle HTTP requests.",
-  "wiki": null,
+  "wiki": "Kestrel",
   "url": null,
   "views": 0,
   "page_title": null,

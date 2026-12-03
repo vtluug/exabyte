@@ -7,7 +7,7 @@
   "trap": false,
   "desc": "Dirty Pipe was a Linux kernel pipe-buffer flaw that let local users overwrite read-only files and gain privileges on affected kernels.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Dirty%20Pipe%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

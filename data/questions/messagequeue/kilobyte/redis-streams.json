@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "Redis Streams is a log-like data structure for event streaming in Redis.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Redis%20Streams%20Message%20queue%20or%20event%20streaming%20platform",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

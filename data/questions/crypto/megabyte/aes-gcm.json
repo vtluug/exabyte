@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "AES-GCM is an authenticated encryption mode combining AES with Galois field authentication.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=AES-GCM%20Cryptography%20algorithm",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

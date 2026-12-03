@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "The Hill cipher uses linear algebra over a matrix to encrypt blocks of text.",
-  "wiki": null,
+  "wiki": "Hill cipher",
   "url": null,
   "views": 0,
   "page_title": null,

@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "Stack clash exploits missing stack probing so a large stack allocation skips guard pages and collides with adjacent memory.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Stack%20clash%20Cybersecurity%20vulnerability",
   "views": 0,
   "page_title": null,
   "source": "extra pack",

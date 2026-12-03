@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "PBKDF2 is a key derivation function that applies a hash function repeatedly.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=PBKDF2%20Cryptography%20algorithm",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

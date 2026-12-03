@@ -5,7 +5,7 @@
   ],
   "trap": false,
   "desc": "ICMP tunneling hides network traffic inside ICMP packets.",
-  "wiki": null,
+  "wiki": "ICMP tunnel",
   "url": null,
   "views": 0,
   "page_title": null,

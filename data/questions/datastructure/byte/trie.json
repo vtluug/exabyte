@@ -6,7 +6,7 @@
   "trap": false,
   "desc": "A trie stores strings by their prefixes for fast lookup.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=Trie%20Data%20structure",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",

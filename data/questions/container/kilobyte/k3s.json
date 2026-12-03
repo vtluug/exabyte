@@ -4,7 +4,7 @@
   "trap": false,
   "desc": "K3s is a lightweight certified Kubernetes distribution from Rancher.",
   "wiki": null,
-  "url": null,
+  "url": "https://en.wikipedia.org/w/index.php?search=K3s%20Container%20runtime%20or%20orchestrator",
   "views": 0,
   "page_title": null,
   "source": "questions.txt pack",
