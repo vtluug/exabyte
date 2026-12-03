@@ -1,0 +1,15 @@
+{
+  "name": "Publish",
+  "aliases": [
+    "Publish static site generator"
+  ],
+  "trap": false,
+  "desc": "Publish is a Swift static site generator that uses a Swift DSL for site definitions.",
+  "wiki": null,
+  "url": "https://github.com/JohnSundell/Publish",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-54"
+}

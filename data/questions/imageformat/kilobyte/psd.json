@@ -1,0 +1,15 @@
+{
+  "name": "PSD",
+  "aliases": [
+    "Photoshop Document"
+  ],
+  "trap": false,
+  "desc": "PSD is Adobe Photoshop's layered image document format.",
+  "wiki": "Adobe Photoshop file format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-14"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "os-416",
+  "name": "UniFLEX",
+  "wiki": "UniFLEX",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 159,
+  "desc": "UniFLEX is a Unix-like operating system developed by Technical Systems Consultants (TSC) for the Motorola 6809 family which allowed multitasking and multiprocessing. It was released for DMA-capable 8\" floppy, extended memory addressing hardware (software controlled 4KiB paging of up to 768 KiB RAM),",
+  "page_title": "UniFLEX",
+  "trap": false
+}

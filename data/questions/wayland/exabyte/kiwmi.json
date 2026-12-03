@@ -1,0 +1,15 @@
+{
+  "name": "kiwmi",
+  "aliases": [
+    "kiwmi compositor"
+  ],
+  "trap": false,
+  "desc": "kiwmi is a programmable Wayland compositor with a Lua configuration API.",
+  "wiki": null,
+  "url": "https://github.com/buffet/kiwmi",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "wayland-33"
+}

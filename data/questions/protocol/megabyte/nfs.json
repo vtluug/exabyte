@@ -1,0 +1,14 @@
+{
+  "name": "NFS",
+  "aliases": [
+    "Network File System"
+  ],
+  "trap": false,
+  "desc": "NFS (Network File System) is a Unix network file-sharing protocol that lets clients mount remote directories.",
+  "wiki": "Network File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-11"
+}

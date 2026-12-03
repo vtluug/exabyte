@@ -1,0 +1,12 @@
+{
+  "name": "BBEdit",
+  "aliases": [],
+  "trap": false,
+  "desc": "BBEdit is a commercial text and code editor for macOS by Bare Bones Software, first released in 1992.",
+  "wiki": "BBEdit",
+  "url": "https://www.barebones.com/products/bbedit/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-51"
+}

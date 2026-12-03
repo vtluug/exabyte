@@ -1,0 +1,14 @@
+{
+  "id": "os-393",
+  "name": "SHARE Operating System",
+  "wiki": "SHARE Operating System",
+  "aliases": [
+    "share os",
+    "SHARE"
+  ],
+  "source": "List of operating systems",
+  "views": 360,
+  "desc": "The SHARE Operating System (SOS) is an operating system introduced in 1959 by the SHARE user group. It is an improvement on the General Motors GM-NAA I/O operating system, the first operating system for the IBM 704. The main objective was to improve the sharing of programs.",
+  "page_title": "SHARE Operating System",
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Proxigram",
+  "aliases": [],
+  "trap": false,
+  "desc": "Proxigram is an open-source privacy frontend for Instagram.",
+  "wiki": null,
+  "url": "https://codeberg.org/Proxigram/Proxigram",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-45"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "pkgsrc",
+  "aliases": [
+    "netbsd pkgsrc"
+  ],
+  "trap": false,
+  "desc": "pkgsrc is a cross-platform, source-based package management framework originating in NetBSD.",
+  "wiki": "Pkgsrc",
+  "url": "https://www.pkgsrc.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-68"
+}

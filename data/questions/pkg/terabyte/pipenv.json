@@ -1,0 +1,14 @@
+{
+  "name": "Pipenv",
+  "aliases": [
+    "python pipenv"
+  ],
+  "trap": false,
+  "desc": "Pipenv is a Python dependency manager that combines pip and virtualenv with a Pipfile and lockfile workflow.",
+  "wiki": "Pipenv",
+  "url": "https://pipenv.pypa.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-65"
+}

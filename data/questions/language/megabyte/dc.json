@@ -1,0 +1,11 @@
+{
+  "id": "language-76",
+  "name": "dc",
+  "wiki": "dc (computer program)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1249,
+  "desc": "dc (desk calculator) is a cross-platform reverse-Polish calculator which supports arbitrary-precision arithmetic. It was written by Lorinda Cherry and Robert Morris at Bell Labs. dc is one of the oldest Unix utilities, preceding even the development of the C programming language. Like other utilities of that vintage,",
+  "page_title": "Dc (computer program)",
+  "trap": false
+}

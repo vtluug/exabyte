@@ -1,0 +1,15 @@
+{
+  "name": "sinit",
+  "aliases": [
+    "suckless init"
+  ],
+  "trap": false,
+  "desc": "sinit is the minimal init program from suckless, providing a small PID 1 for Linux systems.",
+  "wiki": null,
+  "url": "https://core.suckless.org/sinit/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-34"
+}

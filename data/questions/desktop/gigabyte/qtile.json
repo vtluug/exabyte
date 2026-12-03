@@ -1,0 +1,12 @@
+{
+  "name": "Qtile",
+  "aliases": [],
+  "trap": false,
+  "desc": "Qtile is a tiling window manager for X11 and Wayland written and configured in Python, with a built-in status bar and widgets.",
+  "wiki": "Qtile",
+  "url": "https://qtile.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-34"
+}

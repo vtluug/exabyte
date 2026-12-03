@@ -1,0 +1,14 @@
+{
+  "name": "Jetpack Compose",
+  "aliases": [
+    "android compose"
+  ],
+  "trap": false,
+  "desc": "Jetpack Compose is Google's modern declarative UI toolkit for Android, written in Kotlin and based on composable functions.",
+  "wiki": "Jetpack Compose",
+  "url": "https://developer.android.com/jetpack/compose",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-15"
+}

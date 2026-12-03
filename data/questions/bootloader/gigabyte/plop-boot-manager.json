@@ -1,0 +1,15 @@
+{
+  "name": "Plop Boot Manager",
+  "aliases": [
+    "plop",
+    "plop bootloader"
+  ],
+  "trap": false,
+  "desc": "Plop Boot Manager is a compact boot manager that lets older PCs boot from USB, CD or network devices when the BIOS cannot.",
+  "wiki": "Plop Boot Manager",
+  "url": "https://www.plop.at/en/bootmanager/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-23"
+}

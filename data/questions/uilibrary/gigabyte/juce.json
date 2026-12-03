@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-58",
+  "name": "JUCE",
+  "aliases": [
+    "juce framework"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "JUCE is a C++ framework for audio applications and cross-platform GUI development.",
+  "wiki": "JUCE",
+  "url": "https://juce.com",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Quad9",
+  "aliases": [
+    "9.9.9.9"
+  ],
+  "trap": false,
+  "desc": "Quad9 is a security-focused public DNS resolver.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-22"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Apple Public Source License",
+  "aliases": [
+    "APSL"
+  ],
+  "trap": false,
+  "desc": "The Apple Public Source License is Apple's open-source license used for some of its software.",
+  "wiki": null,
+  "url": "https://opensource.apple.com/apsl/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-69"
+}

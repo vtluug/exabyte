@@ -1,0 +1,13 @@
+{
+  "id": "browser-162",
+  "name": "AT&T Pogo",
+  "wiki": "AT&T Pogo",
+  "aliases": [
+    "pogo"
+  ],
+  "source": "List of web browsers",
+  "views": 249,
+  "desc": "AT&T Pogo was a Mozilla Firefox based web browser developed by AT&T and Vizible. A private beta was released to a limited number of users, but the project was terminated when Vizible sold its intellectual property to Open Text.",
+  "page_title": "AT&T Pogo",
+  "trap": false
+}

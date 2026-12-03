@@ -1,0 +1,15 @@
+{
+  "name": "Liquid Web",
+  "aliases": [
+    "LiquidWeb"
+  ],
+  "trap": false,
+  "desc": "Liquid Web is a managed hosting provider for businesses.",
+  "wiki": null,
+  "url": "https://www.liquidweb.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hosting-55"
+}

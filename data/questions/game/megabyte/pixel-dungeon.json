@@ -1,0 +1,13 @@
+{
+  "name": "Pixel Dungeon",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source roguelike dungeon crawler originally developed for Android.",
+  "wiki": "Pixel Dungeon",
+  "url": "https://pixeldungeon.watabou.ru/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-19"
+}

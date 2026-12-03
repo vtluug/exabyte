@@ -1,0 +1,12 @@
+{
+  "name": "cgit",
+  "aliases": [],
+  "trap": false,
+  "desc": "cgit is a fast C-based web interface for Git repositories, commonly used to browse kernel.org and self-hosted repos.",
+  "wiki": null,
+  "url": "https://git.zx2c4.com/cgit/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-18"
+}

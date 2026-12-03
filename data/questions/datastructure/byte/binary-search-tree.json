@@ -1,0 +1,15 @@
+{
+  "name": "Binary search tree",
+  "aliases": [
+    "BST"
+  ],
+  "trap": false,
+  "desc": "A binary search tree orders keys to support fast search.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-3"
+}

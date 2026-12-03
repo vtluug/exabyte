@@ -1,0 +1,15 @@
+{
+  "name": "BianLian",
+  "aliases": [
+    "BianLian ransomware"
+  ],
+  "trap": false,
+  "desc": "A ransomware and extortion group active since 2022 that shifted from encryption to pure data-theft extortion.",
+  "wiki": "BianLian",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-136a",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-27"
+}

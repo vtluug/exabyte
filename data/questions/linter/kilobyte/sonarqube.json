@@ -1,0 +1,15 @@
+{
+  "name": "SonarQube",
+  "aliases": [
+    "Sonar Qube"
+  ],
+  "trap": false,
+  "desc": "SonarQube is a platform for continuous code quality and security analysis.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-29"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "webserver-52",
+  "name": "H2O",
+  "aliases": [
+    "h2o web server"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "H2O is an HTTP/2-capable web server focused on performance.",
+  "wiki": "H2O (web server)",
+  "url": null,
+  "trap": false
+}

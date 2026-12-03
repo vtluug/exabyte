@@ -1,0 +1,14 @@
+{
+  "name": "Open Technology Fund",
+  "aliases": [
+    "OTF"
+  ],
+  "trap": false,
+  "desc": "The Open Technology Fund is a US nonprofit that funds open-source privacy, security, and internet-freedom technology.",
+  "wiki": "Open Technology Fund",
+  "url": "https://www.opentech.fund",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-75"
+}

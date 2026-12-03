@@ -1,0 +1,15 @@
+{
+  "name": "Outdoor fiber",
+  "aliases": [
+    "outdoor fiber cable"
+  ],
+  "trap": false,
+  "desc": "Outdoor fiber is ruggedized for outside-plant installations.",
+  "wiki": "Fiber-optic cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-100"
+}

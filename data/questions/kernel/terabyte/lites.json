@@ -1,0 +1,12 @@
+{
+  "id": "kernel-67",
+  "name": "Lites",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Lites is a microkernel-based operating system derived from Mach.",
+  "wiki": "Lites",
+  "url": null,
+  "trap": false
+}

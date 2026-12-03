@@ -1,0 +1,15 @@
+{
+  "name": "Hugging Face Spaces",
+  "aliases": [
+    "HF Spaces"
+  ],
+  "trap": false,
+  "desc": "Hugging Face Spaces can host static websites built with HTML, CSS, and JavaScript using its static SDK.",
+  "wiki": null,
+  "url": "https://huggingface.co/docs/hub/spaces-sdks-static",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-24"
+}

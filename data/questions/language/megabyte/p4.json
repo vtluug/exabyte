@@ -1,0 +1,11 @@
+{
+  "id": "language-153",
+  "name": "P4",
+  "wiki": "P4 (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1145,
+  "desc": "P4 is a programming language for controlling packet forwarding planes in networking devices, such as routers and switches. In contrast to a general purpose language such as C or Python, P4 is a domain-specific language with a number of constructs optimized for network data forwarding. P4 is distributed as open-source,",
+  "page_title": "P4 (programming language)",
+  "trap": false
+}

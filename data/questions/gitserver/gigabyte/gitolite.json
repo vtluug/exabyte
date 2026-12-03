@@ -1,0 +1,12 @@
+{
+  "name": "Gitolite",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gitolite is an SSH-based Git server that manages repository access with a config file and per-branch permissions.",
+  "wiki": "Gitolite",
+  "url": "https://gitolite.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-24"
+}

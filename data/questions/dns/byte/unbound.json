@@ -1,0 +1,15 @@
+{
+  "name": "Unbound",
+  "aliases": [
+    "NLnet Labs Unbound"
+  ],
+  "trap": false,
+  "desc": "Unbound is a validating, recursive, and caching DNS resolver.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-7"
+}

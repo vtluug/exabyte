@@ -1,0 +1,11 @@
+{
+  "id": "os-366",
+  "name": "NOS",
+  "wiki": "NOS (operating system)",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 291,
+  "desc": "NOS (Network Operating System) is a discontinued operating system with time-sharing capabilities, written by Control Data Corporation in 1975. NOS ran on the 60-bit CDC 6000 series of mainframe computers and their successors. NOS replaced the earlier CDC Kronos operating system of the 1970s.",
+  "page_title": "NOS (operating system)",
+  "trap": false
+}

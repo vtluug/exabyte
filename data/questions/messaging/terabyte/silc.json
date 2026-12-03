@@ -1,0 +1,14 @@
+{
+  "name": "SILC",
+  "aliases": [
+    "secure internet live conferencing"
+  ],
+  "trap": false,
+  "desc": "SILC is an open, secure conferencing protocol designed as an IRC alternative.",
+  "wiki": "SILC (protocol)",
+  "url": "https://silc.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-53"
+}

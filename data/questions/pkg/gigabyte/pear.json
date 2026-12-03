@@ -1,0 +1,15 @@
+{
+  "name": "PEAR",
+  "aliases": [
+    "PHP Extension and Application Repository"
+  ],
+  "trap": false,
+  "desc": "PEAR is a PHP package repository and installer for reusable components.",
+  "wiki": null,
+  "url": "https://pear.php.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-45"
+}

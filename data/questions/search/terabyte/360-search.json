@@ -1,0 +1,16 @@
+{
+  "name": "360 Search",
+  "aliases": [
+    "So.com",
+    "Qihoo 360 Search"
+  ],
+  "trap": false,
+  "desc": "A Chinese search engine operated by Qihoo 360, also known as So.com.",
+  "wiki": null,
+  "url": "https://www.so.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-79"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Proton VPN",
+  "aliases": [],
+  "trap": false,
+  "desc": "A VPN service from Proton AG that offers privacy-focused plans and a free tier.",
+  "wiki": "Proton VPN",
+  "url": "https://protonvpn.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-22"
+}

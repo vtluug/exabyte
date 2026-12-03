@@ -1,0 +1,13 @@
+{
+  "name": "Crit-bit tree",
+  "aliases": [],
+  "trap": false,
+  "desc": "Compact binary trie for fast string lookup.",
+  "wiki": "Crit-bit tree",
+  "url": "https://cr.yp.to/critbit.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-73"
+}

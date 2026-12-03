@@ -1,0 +1,14 @@
+{
+  "name": "Free Software Foundation",
+  "aliases": [
+    "FSF"
+  ],
+  "trap": false,
+  "desc": "The Free Software Foundation, founded by Richard Stallman in 1985, promotes free software and stewards the GNU Project.",
+  "wiki": "Free Software Foundation",
+  "url": "https://www.fsf.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-2"
+}

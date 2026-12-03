@@ -1,0 +1,15 @@
+{
+  "name": "Argo Rollouts",
+  "aliases": [
+    "Rollouts"
+  ],
+  "trap": false,
+  "desc": "Argo Rollouts is a Kubernetes controller for progressive delivery strategies such as canary and blue-green deployments.",
+  "wiki": null,
+  "url": "https://argoproj.github.io/rollouts/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-47"
+}

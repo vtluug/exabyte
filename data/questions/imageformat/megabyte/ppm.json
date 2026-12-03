@@ -1,0 +1,15 @@
+{
+  "name": "PPM",
+  "aliases": [
+    "Portable Pixmap"
+  ],
+  "trap": false,
+  "desc": "PPM is a simple uncompressed color image format from Netpbm.",
+  "wiki": "Netpbm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-30"
+}

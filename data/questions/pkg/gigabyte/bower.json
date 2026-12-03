@@ -1,0 +1,13 @@
+{
+  "name": "Bower",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bower is a deprecated package manager for front-end web dependencies.",
+  "wiki": null,
+  "url": "https://bower.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-27"
+}

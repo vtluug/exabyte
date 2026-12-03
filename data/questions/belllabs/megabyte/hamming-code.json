@@ -1,0 +1,14 @@
+{
+  "name": "Hamming code",
+  "aliases": [
+    "Hamming codes"
+  ],
+  "trap": false,
+  "desc": "Richard Hamming created the Hamming code, an error-correcting code, at Bell Labs in 1950.",
+  "wiki": "Hamming code",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-11"
+}

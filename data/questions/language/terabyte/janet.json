@@ -1,0 +1,15 @@
+{
+  "name": "Janet",
+  "aliases": [
+    "Janet language"
+  ],
+  "trap": false,
+  "desc": "Janet is a lightweight, embeddable Lisp dialect with a built-in C API.",
+  "wiki": null,
+  "url": "https://janet-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-513"
+}

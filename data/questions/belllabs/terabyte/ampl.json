@@ -1,0 +1,14 @@
+{
+  "name": "AMPL",
+  "aliases": [
+    "A Mathematical Programming Language"
+  ],
+  "trap": false,
+  "desc": "AMPL is a mathematical modeling language developed at Bell Labs by Robert Fourer, David Gay, and Brian Kernighan.",
+  "wiki": "AMPL",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-43"
+}

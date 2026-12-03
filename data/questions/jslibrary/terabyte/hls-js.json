@@ -1,0 +1,15 @@
+{
+  "name": "hls.js",
+  "aliases": [
+    "hls",
+    "hlsjs"
+  ],
+  "trap": false,
+  "desc": "hls.js is a JavaScript library that plays HTTP Live Streaming (HLS) in browsers via Media Source Extensions.",
+  "wiki": null,
+  "url": "https://github.com/video-dev/hls.js",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-140"
+}

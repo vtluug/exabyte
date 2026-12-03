@@ -1,0 +1,11 @@
+{
+  "id": "language-115",
+  "name": "Joy",
+  "wiki": "Joy (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1707,
+  "desc": "Joy is a purely functional programming language that was produced by Manfred von Thun of La Trobe University in Melbourne, Australia. Joy is based on composition of functions rather than the lambda calculus. It was inspired by the function-level programming style of John Backus's FP.",
+  "page_title": "Joy (programming language)",
+  "trap": false
+}

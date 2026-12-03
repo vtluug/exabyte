@@ -1,0 +1,15 @@
+{
+  "name": "Prosperity Public License",
+  "aliases": [
+    "Prosperity"
+  ],
+  "trap": false,
+  "desc": "The Prosperity Public License is a source-available license for non-commercial use.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-82"
+}

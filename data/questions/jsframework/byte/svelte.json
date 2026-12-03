@@ -1,0 +1,14 @@
+{
+  "name": "Svelte",
+  "aliases": [
+    "sveltejs"
+  ],
+  "trap": false,
+  "desc": "Svelte is a free and open-source component framework that compiles components to efficient imperative JavaScript at build time rather than shipping a runtime.",
+  "wiki": "Svelte",
+  "url": "https://svelte.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-4"
+}

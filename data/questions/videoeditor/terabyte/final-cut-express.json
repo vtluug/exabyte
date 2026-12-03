@@ -1,0 +1,15 @@
+{
+  "name": "Final Cut Express",
+  "aliases": [
+    "FCE"
+  ],
+  "trap": false,
+  "desc": "Discontinued consumer video editor from Apple positioned below Final Cut Pro.",
+  "wiki": "Final Cut Express",
+  "url": "https://en.wikipedia.org/wiki/Final_Cut_Express",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-62"
+}

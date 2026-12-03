@@ -1,0 +1,12 @@
+{
+  "name": "niri",
+  "aliases": [],
+  "trap": false,
+  "desc": "niri is a scrollable-tiling Wayland compositor that arranges windows in an infinite horizontal strip, with per-monitor workspaces.",
+  "wiki": "Niri (window manager)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-56"
+}

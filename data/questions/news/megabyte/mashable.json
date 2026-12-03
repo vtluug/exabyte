@@ -1,0 +1,13 @@
+{
+  "name": "Mashable",
+  "aliases": [],
+  "trap": false,
+  "desc": "Mashable is a digital media site covering technology and internet culture.",
+  "wiki": null,
+  "url": "https://mashable.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-22"
+}

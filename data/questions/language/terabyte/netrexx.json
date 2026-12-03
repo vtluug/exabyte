@@ -1,0 +1,11 @@
+{
+  "id": "language-556",
+  "name": "NetRexx",
+  "wiki": "NetRexx",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 204,
+  "desc": "NetRexx is an open source, originally IBM's, variant of the REXX programming language to run on the Java virtual machine. It supports a classic REXX syntax, with no reserved keywords, along with considerable additions to support object-oriented programming in a manner compatible with Java's object model,",
+  "page_title": "NetRexx",
+  "trap": false
+}

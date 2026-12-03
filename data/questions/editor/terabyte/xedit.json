@@ -1,0 +1,14 @@
+{
+  "name": "XEDIT",
+  "aliases": [
+    "xedit editor"
+  ],
+  "trap": false,
+  "desc": "XEDIT is the line-oriented full-screen editor of IBM's VM/CMS operating system.",
+  "wiki": "XEDIT",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-75"
+}

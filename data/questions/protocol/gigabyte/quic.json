@@ -1,0 +1,15 @@
+{
+  "name": "QUIC",
+  "aliases": [
+    "HTTP/3 transport"
+  ],
+  "trap": false,
+  "desc": "QUIC is a UDP-based transport protocol with built-in encryption, used by HTTP/3.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "protocol-28"
+}

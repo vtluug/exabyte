@@ -1,0 +1,15 @@
+{
+  "name": "Poezio",
+  "aliases": [
+    "Poezio XMPP"
+  ],
+  "trap": false,
+  "desc": "Poezio is a console-based XMPP client written in Python.",
+  "wiki": null,
+  "url": "https://poez.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-65"
+}

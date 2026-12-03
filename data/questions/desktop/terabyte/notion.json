@@ -1,0 +1,15 @@
+{
+  "name": "Notion",
+  "aliases": [
+    "notion wm"
+  ],
+  "trap": false,
+  "desc": "Notion is a tiling window manager for X11, a fork of Ion3.",
+  "wiki": null,
+  "url": "https://notionwm.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "desktop-57"
+}

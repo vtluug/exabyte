@@ -1,0 +1,14 @@
+{
+  "name": "Nitter",
+  "aliases": [
+    "nitter instances"
+  ],
+  "trap": false,
+  "desc": "Nitter is an open-source frontend for Twitter/X that strips ads and tracking; many public instances have shut down.",
+  "wiki": "Nitter",
+  "url": "https://github.com/zedeus/nitter",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-2"
+}

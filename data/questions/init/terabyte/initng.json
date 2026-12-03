@@ -1,0 +1,12 @@
+{
+  "name": "Initng",
+  "aliases": [],
+  "trap": false,
+  "desc": "Initng was an asynchronous init replacement for Linux that aimed to speed boot by starting services in parallel.",
+  "wiki": "Initng",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-29"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Mari0",
+  "aliases": [
+    "Mari0 game"
+  ],
+  "trap": false,
+  "desc": "Open-source platformer that combines Super Mario Bros. with a portal gun.",
+  "wiki": "Mari0",
+  "url": "https://stabyourself.net/mari0/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-13"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GitHub Enterprise Server",
+  "aliases": [
+    "GitHub Enterprise"
+  ],
+  "trap": false,
+  "desc": "GitHub Enterprise Server is the self-hosted edition of GitHub for organizations.",
+  "wiki": null,
+  "url": "https://github.com/enterprise",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "gitserver-22"
+}

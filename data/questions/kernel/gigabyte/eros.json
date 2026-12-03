@@ -1,0 +1,14 @@
+{
+  "id": "kernel-30",
+  "name": "EROS",
+  "aliases": [
+    "eros microkernel"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "EROS is a capability-based microkernel operating system developed at Johns Hopkins University.",
+  "wiki": "EROS (microkernel)",
+  "url": null,
+  "trap": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-88",
+  "name": "fish",
+  "wiki": "friendly interactive shell",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 3074,
+  "desc": "fish (friendly interactive shell; stylized in lowercase) is a Unix-like shell with a focus on interactivity and usability. fish is designed to be feature-rich by default, rather than highly configurable, and does not adhere to POSIX shell standards by design.",
+  "page_title": "Fish (Unix shell)",
+  "trap": false
+}

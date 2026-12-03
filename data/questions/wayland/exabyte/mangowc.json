@@ -1,0 +1,15 @@
+{
+  "name": "MangoWC",
+  "aliases": [
+    "mangowm"
+  ],
+  "trap": false,
+  "desc": "MangoWC is a dynamic tiling Wayland compositor based on dwl with animations and effects.",
+  "wiki": null,
+  "url": "https://github.com/mangowm/mango",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-35"
+}

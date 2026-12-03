@@ -1,0 +1,15 @@
+{
+  "name": "Paradox",
+  "aliases": [
+    "Borland Paradox"
+  ],
+  "trap": false,
+  "desc": "Paradox was a relational database and development tool from Borland.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-87"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tinkercad",
+  "aliases": [],
+  "trap": false,
+  "desc": "Browser-based 3D design and modeling tool for beginners.",
+  "wiki": "Tinkercad",
+  "url": "https://www.tinkercad.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "modeling3d-54"
+}

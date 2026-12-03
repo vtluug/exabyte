@@ -1,0 +1,15 @@
+{
+  "name": "LaTeX Project Public License",
+  "aliases": [
+    "LPPL"
+  ],
+  "trap": false,
+  "desc": "The LaTeX Project Public License is the license used by the LaTeX project for packages and related software.",
+  "wiki": null,
+  "url": "https://www.latex-project.org/lppl/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-76"
+}

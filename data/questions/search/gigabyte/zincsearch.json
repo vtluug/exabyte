@@ -1,0 +1,15 @@
+{
+  "name": "ZincSearch",
+  "aliases": [
+    "Zinc Search"
+  ],
+  "trap": false,
+  "desc": "ZincSearch is a lightweight Elasticsearch-compatible search engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-78"
+}

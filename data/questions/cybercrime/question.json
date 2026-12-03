@@ -1,0 +1,52 @@
+{
+  "id": "cybercrime",
+  "prompt": "Name a cybercrime group",
+  "short": "Cybercrime group",
+  "invalid": [
+    {
+      "match": [
+        "russia",
+        "russian government"
+      ],
+      "message": "That is not a cybercrime group."
+    },
+    {
+      "match": [
+        "hacker",
+        "hackers"
+      ],
+      "message": "That is not a cybercrime group."
+    },
+    {
+      "match": [
+        "ransomware"
+      ],
+      "message": "That is not a cybercrime group."
+    },
+    {
+      "match": [
+        "4chan"
+      ],
+      "message": "That is not a cybercrime group."
+    },
+    {
+      "match": [
+        "wikileaks"
+      ],
+      "message": "That is not a cybercrime group."
+    },
+    {
+      "match": [
+        "nsa",
+        "national security agency"
+      ],
+      "message": "That is not a cybercrime group."
+    },
+    {
+      "match": [
+        "dark web"
+      ],
+      "message": "That is not a cybercrime group."
+    }
+  ]
+}

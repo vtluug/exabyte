@@ -1,0 +1,15 @@
+{
+  "name": "OpenForum Europe",
+  "aliases": [
+    "OFE"
+  ],
+  "trap": false,
+  "desc": "OpenForum Europe is a Brussels-based nonprofit that promotes open standards and open-source software in European policy.",
+  "wiki": null,
+  "url": "https://openforumeurope.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-78"
+}

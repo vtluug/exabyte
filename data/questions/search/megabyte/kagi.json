@@ -1,0 +1,15 @@
+{
+  "name": "Kagi",
+  "aliases": [
+    "Kagi Search"
+  ],
+  "trap": false,
+  "desc": "Kagi is a paid, privacy-focused search engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-30"
+}

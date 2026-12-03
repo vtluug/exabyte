@@ -1,0 +1,16 @@
+{
+  "name": "VBScript",
+  "aliases": [
+    "Visual Basic Script",
+    "Microsoft VBScript"
+  ],
+  "trap": false,
+  "desc": "VBScript is a deprecated scripting language by Microsoft, based on Visual Basic and used in Windows and classic ASP.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/VBScript",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-200"
+}

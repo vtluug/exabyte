@@ -1,0 +1,13 @@
+{
+  "name": "CodeSandbox",
+  "aliases": [],
+  "trap": false,
+  "desc": "CodeSandbox is a cloud development platform and browser IDE for web applications.",
+  "wiki": null,
+  "url": "https://codesandbox.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-21"
+}

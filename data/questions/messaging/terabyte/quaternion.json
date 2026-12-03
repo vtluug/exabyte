@@ -1,0 +1,15 @@
+{
+  "name": "Quaternion",
+  "aliases": [
+    "quaternion matrix"
+  ],
+  "trap": false,
+  "desc": "Quaternion is a cross-platform Qt Matrix client.",
+  "wiki": null,
+  "url": "https://github.com/quotient-im/Quaternion",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "messaging-49"
+}

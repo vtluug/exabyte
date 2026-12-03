@@ -1,0 +1,14 @@
+{
+  "id": "language-487",
+  "name": "F*",
+  "wiki": null,
+  "aliases": [
+    "f star"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "F* is a functional programming language and proof assistant developed by Microsoft Research and Inria.",
+  "page_title": null,
+  "url": null,
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "PECL",
+  "aliases": [
+    "PHP Extension Community Library"
+  ],
+  "trap": false,
+  "desc": "PECL is the PHP Extension Community Library, distributing C extensions.",
+  "wiki": null,
+  "url": "https://pecl.php.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-46"
+}

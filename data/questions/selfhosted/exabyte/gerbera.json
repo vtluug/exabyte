@@ -1,0 +1,14 @@
+{
+  "name": "Gerbera",
+  "aliases": [
+    "Gerbera UPnP"
+  ],
+  "trap": false,
+  "desc": "Gerbera is a self-hosted UPnP and DLNA media server for streaming media to TVs and other devices.",
+  "wiki": "Gerbera (software)",
+  "url": "https://gerbera.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-95"
+}

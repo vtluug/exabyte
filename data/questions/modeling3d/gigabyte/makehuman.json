@@ -1,0 +1,13 @@
+{
+  "name": "MakeHuman",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source tool for creating realistic 3D human characters.",
+  "wiki": "MakeHuman",
+  "url": "https://www.makehumancommunity.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "modeling3d-65"
+}

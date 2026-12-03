@@ -1,0 +1,15 @@
+{
+  "name": "Posteo",
+  "aliases": [
+    "Posteo email"
+  ],
+  "trap": false,
+  "desc": "Posteo is a German email provider focused on privacy, security, and sustainability.",
+  "wiki": null,
+  "url": "https://posteo.de/en",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-28"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-685",
+  "name": "SYMPL",
+  "wiki": "SYMPL",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 96,
+  "desc": "SYMPL is an obsolete programming language developed by the Control Data Corporation (CDC) for use on the CDC 6000 series computer systems in the 1970s and 1980s. It was based on a subset of CDC's version of JOVIAL, as an alternative to assembly language.",
+  "page_title": "SYMPL",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "OPAM",
+  "aliases": [
+    "ocaml opam"
+  ],
+  "trap": false,
+  "desc": "opam is the package manager for OCaml, managing compiler switches, libraries and project dependencies.",
+  "wiki": "Opam",
+  "url": "https://opam.ocaml.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-44"
+}

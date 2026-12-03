@@ -1,0 +1,15 @@
+{
+  "name": "KWinFT",
+  "aliases": [
+    "kwinft compositor"
+  ],
+  "trap": false,
+  "desc": "KWinFT is a fork of KWin focused on a modern compositor architecture and Wayland support.",
+  "wiki": null,
+  "url": "https://gitlab.com/kwinft/kwinft",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-22"
+}

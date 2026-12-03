@@ -1,0 +1,15 @@
+{
+  "name": "KDE",
+  "aliases": [
+    "KDE Community",
+    "KDE e.V."
+  ],
+  "trap": true,
+  "desc": "KDE is an international free-software community that develops the Plasma desktop and a large family of applications.",
+  "wiki": "KDE",
+  "url": "https://kde.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-9"
+}

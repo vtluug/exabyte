@@ -1,0 +1,15 @@
+{
+  "name": "XBM",
+  "aliases": [
+    "X BitMap"
+  ],
+  "trap": false,
+  "desc": "XBM is a monochrome bitmap format used by the X Window System.",
+  "wiki": "X BitMap",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-65"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-74",
+  "name": "pfsense",
+  "wiki": "PfSense",
+  "aliases": [
+    "pf sense"
+  ],
+  "source": "List of operating systems",
+  "views": 6700,
+  "desc": "pfSense is a firewall/router computer software distribution based on FreeBSD. The open source pfSense Community Edition (CE) and pfSense Plus is installed on a physical computer or a virtual machine to make a dedicated firewall/router for a network. It can be configured and upgraded through a web-based interface,",
+  "page_title": "PfSense",
+  "trap": false
+}

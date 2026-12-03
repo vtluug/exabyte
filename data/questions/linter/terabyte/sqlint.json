@@ -1,0 +1,15 @@
+{
+  "name": "sqlint",
+  "aliases": [
+    "SQL lint"
+  ],
+  "trap": false,
+  "desc": "sqlint is a simple SQL linter.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-105"
+}

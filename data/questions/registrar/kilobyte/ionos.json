@@ -1,0 +1,15 @@
+{
+  "name": "IONOS",
+  "aliases": [
+    "1&1 IONOS"
+  ],
+  "trap": false,
+  "desc": "IONOS is a European hosting and domain registrar.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-6"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "kernel-46",
+  "name": "SPARTAN",
+  "wiki": "HelenOS",
+  "aliases": [
+    "SPARTAN kernel",
+    "HelenOS",
+    "spartan microkernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 0,
+  "desc": "",
+  "page_title": "HelenOS",
+  "trap": false
+}

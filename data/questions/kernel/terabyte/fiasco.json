@@ -1,0 +1,15 @@
+{
+  "name": "Fiasco",
+  "aliases": [
+    "Fiasco microkernel"
+  ],
+  "trap": false,
+  "desc": "Fiasco is a microkernel from TU Dresden and a component of the L4Re system.",
+  "wiki": "Fiasco (microkernel)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-61"
+}

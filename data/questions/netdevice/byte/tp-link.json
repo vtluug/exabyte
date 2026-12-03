@@ -1,0 +1,15 @@
+{
+  "name": "TP-Link",
+  "aliases": [
+    "tplink"
+  ],
+  "trap": false,
+  "desc": "TP-Link is a Chinese networking equipment manufacturer known for routers, switches, and Wi-Fi gear.",
+  "wiki": null,
+  "url": "https://www.tp-link.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-5"
+}

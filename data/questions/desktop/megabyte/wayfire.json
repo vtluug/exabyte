@@ -1,0 +1,12 @@
+{
+  "name": "Wayfire",
+  "aliases": [],
+  "trap": false,
+  "desc": "Wayfire is a customizable 3D Wayland compositor based on wlroots, supporting plugins, animations and several layout modes.",
+  "wiki": null,
+  "url": "https://wayfire.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-17"
+}

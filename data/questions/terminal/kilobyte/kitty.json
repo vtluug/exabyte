@@ -1,0 +1,12 @@
+{
+  "name": "kitty",
+  "aliases": [],
+  "trap": true,
+  "desc": "kitty is a GPU-accelerated terminal emulator with tabs, tiling, and graphics support, popular with keyboard-driven Linux users.",
+  "wiki": "Kitty (terminal emulator)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-8"
+}

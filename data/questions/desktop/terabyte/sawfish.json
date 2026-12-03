@@ -1,0 +1,15 @@
+{
+  "name": "Sawfish",
+  "aliases": [
+    "sawmill"
+  ],
+  "trap": false,
+  "desc": "Sawfish is a highly configurable window manager for X11, originally known as Sawmill and scriptable in Lisp.",
+  "wiki": "Sawfish (window manager)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-63"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "APT29",
+  "aliases": [
+    "Cozy Bear",
+    "Midnight Blizzard",
+    "The Dukes"
+  ],
+  "trap": false,
+  "desc": "APT29, also known as Cozy Bear, is a Russian state-linked cyber espionage group.",
+  "wiki": "Cozy Bear",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-8"
+}

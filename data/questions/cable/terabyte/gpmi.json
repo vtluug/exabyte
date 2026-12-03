@@ -1,0 +1,16 @@
+{
+  "name": "GPMI",
+  "aliases": [
+    "General Purpose Media Interface",
+    "Chinese Thunderbolt"
+  ],
+  "trap": false,
+  "desc": "GPMI (General Purpose Media Interface) is a Chinese audio/video and data interface standard positioned as a high-bandwidth alternative to HDMI and Thunderbolt.",
+  "wiki": "GPMI",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "cable-91"
+}

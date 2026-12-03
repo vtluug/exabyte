@@ -1,0 +1,16 @@
+{
+  "name": "Terrapin attack",
+  "aliases": [
+    "CVE-2023-48795",
+    "Terrapin"
+  ],
+  "trap": false,
+  "desc": "A man-in-the-middle attack against SSH that manipulates handshake messages to weaken channel integrity, tracked as CVE-2023-48795.",
+  "wiki": null,
+  "url": "https://terrapin-attack.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-106"
+}

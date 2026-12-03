@@ -1,0 +1,13 @@
+{
+  "name": "lazysizes",
+  "aliases": [],
+  "trap": false,
+  "desc": "lazysizes is a lazy loading library that loads images and other elements as they enter the viewport.",
+  "wiki": null,
+  "url": "https://github.com/aFarkas/lazysizes",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-67"
+}

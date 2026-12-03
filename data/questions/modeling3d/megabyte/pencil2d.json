@@ -1,0 +1,15 @@
+{
+  "name": "Pencil2D",
+  "aliases": [
+    "Pencil 2D"
+  ],
+  "trap": false,
+  "desc": "Pencil2D is a simple open-source 2D animation tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-42"
+}

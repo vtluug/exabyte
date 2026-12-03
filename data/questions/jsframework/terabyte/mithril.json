@@ -1,0 +1,15 @@
+{
+  "name": "Mithril",
+  "aliases": [
+    "mithriljs",
+    "mithril.js"
+  ],
+  "trap": false,
+  "desc": "Mithril is a small JavaScript framework for single-page applications, providing a virtual DOM, routing and XHR utilities in a compact API.",
+  "wiki": "Mithril (JavaScript library)",
+  "url": "https://mithril.js.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-55"
+}

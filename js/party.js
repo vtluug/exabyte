@@ -2,7 +2,6 @@
 (function () {
   "use strict";
   const $ = (id) => document.getElementById(id);
-  const socket = io();
   const NAME_KEY = "exabyte-party-name";
   const OLD_NAME_KEY = "krillion-party-name";
   const legacyName = localStorage.getItem(OLD_NAME_KEY);
@@ -31,15 +30,36 @@
     el.textContent = text || "";
     el.className = "party-error" + (ok ? " ok" : "");
   }
+  const WS_URL = (location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws";
+  let ws = null;
+  let nextRid = 1;
+  const pending = new Map();
+
+  function connect() {
+    ws = new WebSocket(WS_URL);
+    ws.addEventListener("close", onClose);
+    ws.addEventListener("error", onError);
+    ws.addEventListener("message", (event) => onMessage(JSON.parse(event.data)));
+  }
+  function emit(event, payload) {
+    if (!ws || ws.readyState !== WebSocket.OPEN) return;
+    ws.send(JSON.stringify(Object.assign({ t: event }, payload || {})));
+  }
   function emitAck(event, payload, timeout = 5000) {
     return new Promise((resolve) => {
-      let settled = false;
-      socket.timeout(timeout).emit(event, payload, (err, response) => {
-        if (settled) return;
-        settled = true;
-        if (err) resolve({ ok: false, message: "The server did not answer. Try again." });
-        else resolve(response || { ok: false, message: "No response." });
+      if (!ws || ws.readyState !== WebSocket.OPEN) {
+        resolve({ ok: false, message: "Not connected to the party server." });
+        return;
+      }
+      const rid = nextRid++;
+      const timer = setTimeout(() => {
+        if (pending.delete(rid)) resolve({ ok: false, message: "The server did not answer. Try again." });
+      }, timeout);
+      pending.set(rid, (response) => {
+        clearTimeout(timer);
+        resolve(response);
       });
+      ws.send(JSON.stringify(Object.assign({ t: event, rid }, payload || {})));
     });
   }
   function saveName(value) {
@@ -118,7 +138,7 @@
     if (myTurn && lastTurnId !== myId) {
       setTimeout(() => $("answerInput").focus(), 40);
       const pretyped = $("answerInput").value.trim();
-      if (pretyped) setTimeout(() => socket.emit("party:typing", { text: pretyped.slice(0, 80) }), 40);
+      if (pretyped) setTimeout(() => emit("typing", { text: pretyped.slice(0, 80) }), 40);
     }
     lastTurnId = state.currentId;
     if (lastPromptSeq !== state.prompt.seq) {
@@ -230,7 +250,7 @@
     const name = $("createName").value.trim();
     if (name.length < 2) return setMessage($("entryError"), "Pick a name with at least 2 characters.", false);
     saveName(name);
-    const res = await emitAck("party:create", {
+    const res = await emitAck("create", {
       name,
       maxPlayers: Number($("createMax").value),
       lives: Number($("createLives").value),
@@ -246,7 +266,7 @@
     if (name.length < 2) return setMessage($("entryError"), "Pick a name with at least 2 characters.", false);
     if (code.length !== 4) return setMessage($("entryError"), "Room codes are 4 characters.", false);
     saveName(name);
-    const res = await emitAck("party:join", { name, code });
+    const res = await emitAck("join", { name, code });
     if (!res.ok) setMessage($("entryError"), res.message, false);
     else setMessage($("entryError"), "", false);
   });
@@ -264,14 +284,14 @@
     const input = $("answerInput");
     const text = input.value.trim();
     if (!text) return setMessage($("answerFeedback"), "Type an answer first.", false);
-    const res = await emitAck("party:answer", { text });
+    const res = await emitAck("answer", { text });
     if (!res.ok) {
       setMessage($("answerFeedback"), res.message, false);
       input.select();
       return;
     }
     input.value = "";
-    socket.emit("party:typing", { text: "" });
+    emit("typing", { text: "" });
     typing = null;
     renderTyping();
     const feedback = $("answerFeedback");
@@ -280,12 +300,12 @@
     flashQuality(res.tier);
   });
   $("startGameBtn").addEventListener("click", async () => {
-    const res = await emitAck("party:start", {});
+    const res = await emitAck("start", {});
     if (!res.ok) setMessage($("roomError"), res.message, false);
   });
   for (const id of ["roomMax", "roomLives", "roomFuse"]) {
     $(id).addEventListener("change", async () => {
-      const res = await emitAck("party:settings", {
+      const res = await emitAck("settings", {
         maxPlayers: Number($("roomMax").value),
         lives: Number($("roomLives").value),
         fuseSeconds: Number($("roomFuse").value),
@@ -294,11 +314,11 @@
     });
   }
   $("rematchBtn").addEventListener("click", async () => {
-    const res = await emitAck("party:start", {});
+    const res = await emitAck("start", {});
     if (!res.ok) setMessage($("overHint"), res.message, false);
   });
   function leave() {
-    socket.emit("party:leave", {});
+    emit("leave");
     resetToEntry();
   }
   $("leaveRoomBtn").addEventListener("click", leave);
@@ -316,7 +336,7 @@
     if (!state || state.phase !== "playing" || state.currentId !== myId) return;
     clearTimeout(typingTimer);
     typingTimer = setTimeout(() => {
-      socket.emit("party:typing", { text: $("answerInput").value.slice(0, 80) });
+      emit("typing", { text: $("answerInput").value.slice(0, 80) });
     }, 80);
   });
 
@@ -336,52 +356,62 @@
     return { 1: "Byte", 2: "Kilobyte", 3: "Megabyte", 4: "Gigabyte", 5: "Terabyte", 6: "Exabyte" }[tier] || "Answer";
   }
 
-  socket.on("connect", () => {
-    myId = socket.id;
-    $("connStatus").textContent = "ONLINE";
-    if (wasDisconnected && state) {
-      resetToEntry("Connection lost. Rejoin with the room code.");
+  function onMessage(msg) {
+    if (msg.t === "hello") {
+      myId = msg.id;
+      $("connStatus").textContent = "ONLINE";
+      if (wasDisconnected && state) resetToEntry("Connection lost. Rejoin with the room code.");
+      wasDisconnected = false;
+      return;
     }
-    wasDisconnected = false;
-  });
-  socket.on("disconnect", () => {
-    wasDisconnected = true;
-    $("connStatus").textContent = "RECONNECTING…";
-  });
-  socket.on("connect_error", () => {
-    $("connStatus").textContent = "OFFLINE";
-    setMessage($("entryError"), "Cannot reach the party server. Is npm start running?", false);
-  });
-  socket.on("party:state", (next) => {
-    state = next;
-    myId = socket.id;
-    cooldownLeft = next.cooldownRemainingMs || 0;
-    if (state.phase !== "playing") {
-      $("topicBanner").hidden = true;
-      $("topicBanner").classList.remove("show");
+    if (msg.t === "ack") {
+      const resolve = pending.get(msg.rid);
+      pending.delete(msg.rid);
+      if (resolve) resolve(msg);
+      return;
     }
-    render();
-  });
-  socket.on("party:typing", (next) => {
-    typing = next;
-    renderTyping();
-  });
-  socket.on("party:tick", (tick) => {
-    if (state?.phase === "playing") {
+    if (msg.t === "state") {
+      state = msg;
+      cooldownLeft = msg.cooldownRemainingMs || 0;
+      if (state.phase !== "playing") {
+        $("topicBanner").hidden = true;
+        $("topicBanner").classList.remove("show");
+      }
+      render();
+      return;
+    }
+    if (msg.t === "typing") {
+      typing = msg;
+      renderTyping();
+      return;
+    }
+    if (msg.t === "tick" && state?.phase === "playing") {
       const wasCooling = cooldownLeft > 0;
-      if (typeof tick.cooldownRemainingMs === "number") cooldownLeft = tick.cooldownRemainingMs;
-      updateLan(tick);
-      if (state.currentId !== tick.currentId) {
-        state.currentId = tick.currentId;
+      if (typeof msg.cooldownRemainingMs === "number") cooldownLeft = msg.cooldownRemainingMs;
+      updateLan(msg);
+      if (state.currentId !== msg.currentId) {
+        state.currentId = msg.currentId;
         renderGame();
       } else if (wasCooling !== (cooldownLeft > 0)) {
         renderGame();
       }
     }
-  });
+  }
+  function onClose() {
+    for (const resolve of pending.values()) resolve({ ok: false, message: "Connection lost." });
+    pending.clear();
+    wasDisconnected = true;
+    $("connStatus").textContent = "RECONNECTING…";
+    setTimeout(connect, 1000);
+  }
+  function onError() {
+    $("connStatus").textContent = "OFFLINE";
+    setMessage($("entryError"), "Cannot reach the party server. Is the server running?", false);
+  }
 
   initNameFields();
   const params = new URLSearchParams(location.search);
   if (params.get("code")) $("joinCode").value = params.get("code").toUpperCase().slice(0, 4);
   show("screen-entry");
+  connect();
 })();

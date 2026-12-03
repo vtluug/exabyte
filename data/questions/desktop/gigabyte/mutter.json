@@ -1,0 +1,12 @@
+{
+  "name": "Mutter",
+  "aliases": [],
+  "trap": false,
+  "desc": "Mutter is GNOME's Wayland compositor and X11 window manager, providing window management, compositing and part of GNOME Shell's stack.",
+  "wiki": "Mutter (software)",
+  "url": "https://gitlab.gnome.org/GNOME/mutter",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-32"
+}

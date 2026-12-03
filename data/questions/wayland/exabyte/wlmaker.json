@@ -1,0 +1,15 @@
+{
+  "name": "Wlmaker",
+  "aliases": [
+    "wlmaker compositor"
+  ],
+  "trap": false,
+  "desc": "Wlmaker is a Wayland compositor that recreates the look and feel of Window Maker.",
+  "wiki": null,
+  "url": "https://github.com/phkaeser/wlmaker",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-47"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Papa Parse",
+  "aliases": [
+    "papaparse",
+    "papa"
+  ],
+  "trap": false,
+  "desc": "Papa Parse is a CSV parser library for JavaScript that handles large files, delimited text, streaming and worker threads.",
+  "wiki": null,
+  "url": "https://www.papaparse.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-83"
+}

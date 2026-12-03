@@ -1,0 +1,15 @@
+{
+  "name": "Feathers",
+  "aliases": [
+    "feathersjs"
+  ],
+  "trap": false,
+  "desc": "Feathers is a lightweight framework for real-time APIs and microservices.",
+  "wiki": null,
+  "url": "https://feathersjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "jsframework-44"
+}

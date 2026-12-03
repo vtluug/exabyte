@@ -1,0 +1,15 @@
+{
+  "name": "Uno Platform",
+  "aliases": [
+    "Uno"
+  ],
+  "trap": false,
+  "desc": "Uno Platform lets C# and XAML apps run on Windows, Linux, macOS, iOS, Android, and WebAssembly.",
+  "wiki": null,
+  "url": "https://platform.uno",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "uilibrary-76"
+}

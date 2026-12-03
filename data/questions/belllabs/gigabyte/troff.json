@@ -1,0 +1,14 @@
+{
+  "name": "troff",
+  "aliases": [
+    "typesetter roff"
+  ],
+  "trap": false,
+  "desc": "troff is the Bell Labs typesetting system written by Joe Ossanna in the 1970s, still used for Unix manuals.",
+  "wiki": "Troff",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-39"
+}

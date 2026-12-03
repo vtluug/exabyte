@@ -1,0 +1,15 @@
+{
+  "name": "Assembla",
+  "aliases": [
+    "assembla.com"
+  ],
+  "trap": false,
+  "desc": "Assembla is a hosted Git and Subversion platform focused on secure repository management for teams.",
+  "wiki": null,
+  "url": "https://www.assembla.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-14"
+}

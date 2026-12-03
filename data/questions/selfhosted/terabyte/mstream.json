@@ -1,0 +1,15 @@
+{
+  "name": "mStream",
+  "aliases": [
+    "mStream music"
+  ],
+  "trap": false,
+  "desc": "mStream is a self-hosted music streaming server with a web player.",
+  "wiki": null,
+  "url": "https://mstream.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-83"
+}

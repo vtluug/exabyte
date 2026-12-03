@@ -1,0 +1,21 @@
+{
+  "id": "gameengine",
+  "prompt": "Name a game engine",
+  "short": "Game engine",
+  "invalid": [
+    {
+      "match": [
+        "game engine",
+        "engine",
+        "game",
+        "framework",
+        "library",
+        "editor",
+        "graphics",
+        "3d",
+        "programming language"
+      ],
+      "message": "That is not a specific game engine."
+    }
+  ]
+}

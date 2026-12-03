@@ -1,0 +1,15 @@
+{
+  "name": "SWC",
+  "aliases": [
+    "Speedy Web Compiler"
+  ],
+  "trap": false,
+  "desc": "SWC is a fast Rust-based JavaScript and TypeScript compiler.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-36"
+}

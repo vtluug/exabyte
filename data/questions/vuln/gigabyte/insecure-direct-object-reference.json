@@ -1,0 +1,15 @@
+{
+  "name": "Insecure direct object reference",
+  "aliases": [
+    "IDOR",
+    "insecure direct object reference vulnerability"
+  ],
+  "trap": false,
+  "desc": "Insecure direct object reference exposes internal identifiers so users can access records or objects belonging to others.",
+  "wiki": "Insecure direct object reference",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-54"
+}

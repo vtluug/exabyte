@@ -1,0 +1,15 @@
+{
+  "name": "Fuchsia",
+  "aliases": [
+    "Fuchsia OS"
+  ],
+  "trap": false,
+  "desc": "Fuchsia is Google's open-source operating system built on the Zircon microkernel.",
+  "wiki": "Fuchsia (operating system)",
+  "url": "https://fuchsia.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-15"
+}

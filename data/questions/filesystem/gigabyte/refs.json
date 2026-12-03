@@ -1,0 +1,14 @@
+{
+  "name": "ReFS",
+  "aliases": [
+    "Resilient File System"
+  ],
+  "trap": false,
+  "desc": "ReFS is Microsoft's resilient filesystem for Windows Server, focused on integrity and large volumes.",
+  "wiki": "ReFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-39"
+}

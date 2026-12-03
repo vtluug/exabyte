@@ -1,0 +1,15 @@
+{
+  "name": "Orama",
+  "aliases": [
+    "Orama search"
+  ],
+  "trap": false,
+  "desc": "Orama is a full-text and vector search library for JavaScript.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-63"
+}

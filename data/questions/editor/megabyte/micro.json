@@ -1,0 +1,14 @@
+{
+  "name": "Micro",
+  "aliases": [
+    "micro editor"
+  ],
+  "trap": false,
+  "desc": "Micro is a modern terminal text editor written in Go, with mouse support and familiar Ctrl-based keybindings.",
+  "wiki": "Micro (text editor)",
+  "url": "https://micro-editor.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-14"
+}

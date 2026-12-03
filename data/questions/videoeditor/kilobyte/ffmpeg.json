@@ -1,0 +1,13 @@
+{
+  "name": "FFmpeg",
+  "aliases": [],
+  "trap": false,
+  "desc": "FFmpeg is a command-line tool for video conversion, editing, and processing.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-15"
+}

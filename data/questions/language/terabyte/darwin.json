@@ -1,0 +1,11 @@
+{
+  "id": "language-472",
+  "name": "Darwin",
+  "wiki": "Darwin (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 169,
+  "desc": "Darwin is a closed-source programming language developed by Gaston Gonnet and colleagues at ETH Zurich in 1991. It is used to develop the OMA orthology inference software, which was also initially developed by Gonnet. The language backend consists of the kernel,",
+  "page_title": "Darwin (programming language)",
+  "trap": false
+}

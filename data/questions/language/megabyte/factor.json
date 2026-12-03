@@ -1,0 +1,11 @@
+{
+  "id": "language-87",
+  "name": "Factor",
+  "wiki": "Factor (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1310,
+  "desc": "Factor is a stack-oriented programming language created by Slava Pestov. It is dynamically typed, with automatic memory management, and powerful metaprogramming features. The language has a single implementation featuring a self-hosted optimizing compiler and an interactive integrated development environment.",
+  "page_title": "Factor (programming language)",
+  "trap": false
+}

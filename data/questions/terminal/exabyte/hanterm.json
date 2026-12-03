@@ -1,0 +1,12 @@
+{
+  "name": "hanterm",
+  "aliases": [],
+  "trap": false,
+  "desc": "Hanterm is a Korean-language terminal emulator for X11, derived from xterm.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-87"
+}

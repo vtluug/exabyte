@@ -1,0 +1,15 @@
+{
+  "name": "Level3 DNS",
+  "aliases": [
+    "Level 3 DNS"
+  ],
+  "trap": false,
+  "desc": "Level3 DNS was a public resolver operated by Level 3 Communications.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-30"
+}

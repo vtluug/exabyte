@@ -1,0 +1,12 @@
+{
+  "name": "WEBrick",
+  "aliases": [],
+  "trap": false,
+  "desc": "WEBrick is a Ruby HTTP server library included in the standard library, often used for development and small applications.",
+  "wiki": "WEBrick",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-41"
+}

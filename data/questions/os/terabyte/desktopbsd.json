@@ -1,0 +1,13 @@
+{
+  "name": "DesktopBSD",
+  "aliases": [],
+  "trap": false,
+  "desc": "DesktopBSD is a FreeBSD-based desktop operating system that was active in the 2000s.",
+  "wiki": "DesktopBSD",
+  "url": "https://en.wikipedia.org/wiki/DesktopBSD",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-324"
+}

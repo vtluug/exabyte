@@ -1,0 +1,13 @@
+{
+  "name": "Claude Sonnet",
+  "aliases": [],
+  "trap": false,
+  "desc": "Claude Sonnet is the balanced tier in Anthropic's Claude families.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-9"
+}

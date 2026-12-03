@@ -1,0 +1,15 @@
+{
+  "name": "Broken access control",
+  "aliases": [
+    "access control vulnerability",
+    "missing access control"
+  ],
+  "trap": false,
+  "desc": "Broken access control lets users act outside their intended permissions, such as reaching other users' data or admin functions.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-38"
+}

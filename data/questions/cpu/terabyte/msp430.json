@@ -1,0 +1,15 @@
+{
+  "name": "MSP430",
+  "aliases": [
+    "msp 430",
+    "ti msp430"
+  ],
+  "trap": false,
+  "desc": "MSP430 is a family of 16-bit RISC microcontroller architectures from Texas Instruments, designed for ultra-low-power embedded applications.",
+  "wiki": "TI MSP430",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-57"
+}

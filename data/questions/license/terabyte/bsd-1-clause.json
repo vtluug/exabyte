@@ -1,0 +1,13 @@
+{
+  "name": "BSD-1-Clause",
+  "aliases": [],
+  "trap": false,
+  "desc": "The BSD-1-Clause license is a permissive BSD license that requires only retention of the copyright notice.",
+  "wiki": null,
+  "url": "https://opensource.org/license/bsd-1-clause",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-71"
+}

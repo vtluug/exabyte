@@ -1,0 +1,14 @@
+{
+  "name": "Pantheon",
+  "aliases": [
+    "pantheon desktop"
+  ],
+  "trap": false,
+  "desc": "Pantheon is the desktop environment of elementary OS, built around GTK and Vala with a dock, app menu and consistent design language.",
+  "wiki": "Pantheon (desktop environment)",
+  "url": "https://elementary.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-33"
+}

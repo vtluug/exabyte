@@ -1,0 +1,14 @@
+{
+  "name": "AFP",
+  "aliases": [
+    "Apple Filing Protocol"
+  ],
+  "trap": false,
+  "desc": "AFP is Apple's legacy network file-sharing protocol, replaced by SMB on macOS.",
+  "wiki": "Apple Filing Protocol",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-21"
+}

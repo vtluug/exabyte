@@ -1,0 +1,13 @@
+{
+  "name": "Hugo",
+  "aliases": [],
+  "trap": false,
+  "desc": "Hugo is a fast static site generator written in Go.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-4"
+}

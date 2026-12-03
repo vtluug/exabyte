@@ -1,0 +1,15 @@
+{
+  "name": "Koa",
+  "aliases": [
+    "koajs",
+    "koa.js"
+  ],
+  "trap": false,
+  "desc": "Koa is a lightweight Node.js web framework by the Express team, using async functions and a middleware cascade instead of callbacks.",
+  "wiki": "Koa (web framework)",
+  "url": "https://koajs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-26"
+}

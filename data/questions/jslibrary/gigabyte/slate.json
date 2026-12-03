@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-102",
+  "name": "Slate",
+  "aliases": [
+    "slatejs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Slate is a customizable framework for building rich-text editors in JavaScript.",
+  "wiki": null,
+  "url": "https://www.slatejs.org",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GNOME Keyring",
+  "aliases": [
+    "GNOME Keyring daemon"
+  ],
+  "trap": false,
+  "desc": "A daemon and library that stores passwords and encryption keys for the GNOME desktop.",
+  "wiki": "GNOME Keyring",
+  "url": "https://en.wikipedia.org/wiki/GNOME_Keyring",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "passwordmanager-55"
+}

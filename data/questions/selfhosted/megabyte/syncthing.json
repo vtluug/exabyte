@@ -1,0 +1,12 @@
+{
+  "name": "Syncthing",
+  "aliases": [],
+  "trap": false,
+  "desc": "Syncthing is a continuous peer-to-peer file synchronization tool with no central server.",
+  "wiki": "Syncthing",
+  "url": "https://syncthing.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-33"
+}

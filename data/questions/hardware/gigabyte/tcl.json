@@ -1,0 +1,13 @@
+{
+  "name": "TCL",
+  "aliases": [],
+  "trap": false,
+  "desc": "TCL is a Chinese electronics company known for televisions, smartphones, and display panels.",
+  "wiki": null,
+  "url": "https://www.tcl.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-239"
+}

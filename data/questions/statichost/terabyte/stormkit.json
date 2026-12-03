@@ -1,0 +1,14 @@
+{
+  "name": "Stormkit",
+  "aliases": [
+    "stormkit.io"
+  ],
+  "trap": false,
+  "desc": "Stormkit is an open-source, self-hostable static and JAMstack hosting platform with Git deploys and preview environments.",
+  "wiki": null,
+  "url": "https://www.stormkit.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-42"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Azure Queue Storage",
+  "aliases": [
+    "Azure Storage Queue",
+    "Azure Queues"
+  ],
+  "trap": false,
+  "desc": "A managed queue service in Azure Storage for storing large numbers of messages accessed over HTTP.",
+  "wiki": null,
+  "url": "https://azure.microsoft.com/en-us/products/storage/queues",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-62"
+}

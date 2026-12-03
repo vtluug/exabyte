@@ -1,0 +1,15 @@
+{
+  "name": "TinyTake",
+  "aliases": [
+    "Tiny Take"
+  ],
+  "trap": false,
+  "desc": "TinyTake is a screen capture and video recording tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-67"
+}

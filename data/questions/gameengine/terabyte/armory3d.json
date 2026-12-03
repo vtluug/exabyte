@@ -1,0 +1,15 @@
+{
+  "name": "Armory3D",
+  "aliases": [
+    "Armory Engine"
+  ],
+  "trap": false,
+  "desc": "Open-source 3D game engine integrated with Blender.",
+  "wiki": null,
+  "url": "https://armory3d.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-77"
+}

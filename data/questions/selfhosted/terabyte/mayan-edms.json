@@ -1,0 +1,15 @@
+{
+  "name": "Mayan EDMS",
+  "aliases": [
+    "Mayan",
+    "Mayan document management"
+  ],
+  "trap": false,
+  "desc": "Mayan EDMS is a self-hosted electronic document management system with OCR, workflows, and versioning.",
+  "wiki": "Mayan EDMS",
+  "url": "https://www.mayan-edms.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-81"
+}

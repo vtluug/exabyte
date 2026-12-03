@@ -1,0 +1,14 @@
+{
+  "name": "BootX",
+  "aliases": [
+    "bootx bootloader"
+  ],
+  "trap": false,
+  "desc": "BootX is a Linux bootloader for Old World Power Macs that runs as a Mac OS application before starting Linux.",
+  "wiki": "BootX (Linux)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-50"
+}

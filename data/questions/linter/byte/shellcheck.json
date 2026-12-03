@@ -1,0 +1,15 @@
+{
+  "name": "ShellCheck",
+  "aliases": [
+    "Shell Check"
+  ],
+  "trap": false,
+  "desc": "ShellCheck is a static analyzer for shell scripts.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-12"
+}

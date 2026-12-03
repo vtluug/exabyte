@@ -1,0 +1,11 @@
+{
+  "id": "language-461",
+  "name": "CLIST",
+  "wiki": "CLIST",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 175,
+  "desc": "CLIST (Command List; pronounced \"C-List\") is a procedural programming language for Time Sharing Option (TSO) in SVS and MVS systems. It originated in OS/360 Release 20 and has assumed a secondary role since the availability of Rexx in TSO/E Version 2. In its basic form,",
+  "page_title": "CLIST",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Open Compute Project",
+  "aliases": [
+    "OCP"
+  ],
+  "trap": false,
+  "desc": "The Open Compute Project, started by Facebook in 2011, shares open hardware designs for data-center equipment.",
+  "wiki": "Open Compute Project",
+  "url": "https://www.opencompute.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-67"
+}

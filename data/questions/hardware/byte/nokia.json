@@ -1,0 +1,13 @@
+{
+  "name": "Nokia",
+  "aliases": [],
+  "trap": false,
+  "desc": "Nokia is a Finnish telecommunications and consumer electronics company known for mobile phones and network equipment.",
+  "wiki": null,
+  "url": "https://www.nokia.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-15"
+}

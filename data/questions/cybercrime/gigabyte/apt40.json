@@ -1,0 +1,16 @@
+{
+  "name": "APT40",
+  "aliases": [
+    "Leviathan",
+    "TEMP.Periscope"
+  ],
+  "trap": false,
+  "desc": "APT40, or Leviathan, is a Chinese state-linked naval espionage group.",
+  "wiki": "APT40",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cybercrime-26"
+}

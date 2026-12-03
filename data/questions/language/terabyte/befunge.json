@@ -1,0 +1,12 @@
+{
+  "id": "language-446",
+  "name": "Befunge",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Befunge is an esoteric programming language whose programs are two-dimensional grids of instructions.",
+  "wiki": "Befunge",
+  "url": null,
+  "trap": false
+}

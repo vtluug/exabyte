@@ -1,0 +1,11 @@
+{
+  "id": "language-164",
+  "name": "PureScript",
+  "wiki": "PureScript",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1450,
+  "desc": "PureScript is a strongly typed, purely functional programming language that transpiles to JavaScript and, with alternate backends, to C++11, Erlang, and Go. It can be used to develop web applications, server side apps,",
+  "page_title": "PureScript",
+  "trap": false
+}

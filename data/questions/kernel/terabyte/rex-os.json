@@ -1,0 +1,14 @@
+{
+  "id": "kernel-76",
+  "name": "REX OS",
+  "aliases": [
+    "rex"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "REX OS is a microkernel-based real-time operating system.",
+  "wiki": "REX OS",
+  "url": null,
+  "trap": false
+}

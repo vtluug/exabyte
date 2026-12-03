@@ -1,0 +1,15 @@
+{
+  "name": "GNUnet",
+  "aliases": [
+    "GNUnet protocol"
+  ],
+  "trap": false,
+  "desc": "GNUnet is a framework for secure peer-to-peer networking that includes file sharing.",
+  "wiki": "GNUnet",
+  "url": "https://gnunet.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-62"
+}

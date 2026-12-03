@@ -1,0 +1,14 @@
+{
+  "name": "JWM",
+  "aliases": [
+    "joe's window manager"
+  ],
+  "trap": false,
+  "desc": "JWM (Joe's Window Manager) is a lightweight stacking window manager for X11, often used in small distributions such as Puppy Linux.",
+  "wiki": "JWM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-49"
+}

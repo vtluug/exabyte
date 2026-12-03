@@ -1,0 +1,14 @@
+{
+  "name": "PALO",
+  "aliases": [
+    "palo bootloader"
+  ],
+  "trap": false,
+  "desc": "PALO is the Linux bootloader for HP PA-RISC workstations and servers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-40"
+}

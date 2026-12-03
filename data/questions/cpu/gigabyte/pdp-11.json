@@ -1,0 +1,14 @@
+{
+  "name": "PDP-11",
+  "aliases": [
+    "pdp11"
+  ],
+  "trap": false,
+  "desc": "The PDP-11 is Digital Equipment Corporation's 16-bit minicomputer instruction set architecture from 1970, influential in Unix history.",
+  "wiki": "PDP-11",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-33"
+}

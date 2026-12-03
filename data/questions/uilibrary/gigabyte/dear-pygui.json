@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-44",
+  "name": "Dear PyGui",
+  "aliases": [
+    "dearpygui"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Dear PyGui is a Python GUI framework built on Dear ImGui.",
+  "wiki": null,
+  "url": "https://github.com/hoffstadt/DearPyGui",
+  "trap": false
+}

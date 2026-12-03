@@ -1,0 +1,13 @@
+{
+  "id": "os-91",
+  "name": "ThreadX",
+  "wiki": "ThreadX",
+  "aliases": [
+    "azure rtos threadx"
+  ],
+  "source": "List of operating systems",
+  "views": 2555,
+  "desc": "ThreadX is an embedded real-time operating system (RTOS) programmed mostly in the C language. It was originally released in 1997 as ThreadX when Express Logic first developed it, later it was renamed to Azure RTOS (2019) after Express Logic was purchased by Microsoft,",
+  "page_title": "ThreadX",
+  "trap": false
+}

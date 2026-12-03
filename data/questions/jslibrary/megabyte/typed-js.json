@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-45",
+  "name": "Typed.js",
+  "aliases": [
+    "typedjs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Typed.js is a library for typing animations on web pages.",
+  "wiki": null,
+  "url": "https://mattboldt.com/demos/typed-js/",
+  "trap": false
+}

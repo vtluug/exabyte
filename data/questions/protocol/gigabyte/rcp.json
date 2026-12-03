@@ -1,0 +1,14 @@
+{
+  "name": "rcp",
+  "aliases": [
+    "remote copy"
+  ],
+  "trap": false,
+  "desc": "rcp (remote copy) is a historical Unix command and protocol for copying files between hosts over rsh.",
+  "wiki": "Berkeley r-commands",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-29"
+}

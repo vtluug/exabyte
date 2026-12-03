@@ -1,0 +1,14 @@
+{
+  "id": "kernel-8",
+  "name": "XNU",
+  "wiki": "XNU",
+  "aliases": [
+    "Darwin kernel",
+    "xnu kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 11831,
+  "desc": "XNU (\"X is Not Unix\") is the computer operating system (OS) kernel developed at Apple Inc. since December 1996 for use in the Mac OS X (now macOS) operating system and released as free and open-source software as part of the Darwin OS, which, in addition to being the basis for macOS, is also the basis for iOS, iPadOS,",
+  "page_title": "XNU",
+  "trap": true
+}

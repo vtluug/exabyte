@@ -1,0 +1,15 @@
+{
+  "name": "Proteon",
+  "aliases": [
+    "Proteon Inc"
+  ],
+  "trap": false,
+  "desc": "Proteon was an early networking company known for token ring and routers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-78"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-152",
+  "name": "Banyan VINES",
+  "wiki": "Banyan VINES",
+  "aliases": [
+    "vines"
+  ],
+  "source": "List of operating systems",
+  "views": 854,
+  "desc": "Banyan VINES is a discontinued network operating system developed by Banyan Systems for computers running AT&T's UNIX System V. VINES is an acronym for Virtual Integrated NEtwork Service. Like Novell NetWare, VINES's network services are based on the Xerox XNS stack. James Allchin,",
+  "page_title": "Banyan VINES",
+  "trap": false
+}

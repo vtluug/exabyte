@@ -1,0 +1,15 @@
+{
+  "name": "LMR-400",
+  "aliases": [
+    "LMR400"
+  ],
+  "trap": false,
+  "desc": "LMR-400 is a low-loss flexible coaxial cable for radio installations.",
+  "wiki": "LMR-400",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-93"
+}

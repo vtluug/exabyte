@@ -1,0 +1,13 @@
+{
+  "name": "Seerr",
+  "aliases": [],
+  "trap": false,
+  "desc": "Seerr is a self-hosted media discovery and request manager for Jellyfin, Plex, and Emby.",
+  "wiki": null,
+  "url": "https://seerr.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-88"
+}

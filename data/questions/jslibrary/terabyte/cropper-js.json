@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-123",
+  "name": "Cropper.js",
+  "aliases": [
+    "cropperjs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Cropper.js is a JavaScript library for cropping and rotating images in the browser.",
+  "wiki": null,
+  "url": "https://fengyuanchen.github.io/cropperjs/",
+  "trap": false
+}

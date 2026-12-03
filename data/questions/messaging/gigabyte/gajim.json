@@ -1,0 +1,12 @@
+{
+  "name": "Gajim",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gajim is an open-source XMPP desktop client with encryption and plugin support.",
+  "wiki": "Gajim",
+  "url": "https://gajim.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-23"
+}

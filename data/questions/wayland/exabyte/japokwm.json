@@ -1,0 +1,15 @@
+{
+  "name": "japokwm",
+  "aliases": [
+    "japok wm"
+  ],
+  "trap": false,
+  "desc": "japokwm is a dynamic tiling Wayland compositor based on wlroots and inspired by dwm.",
+  "wiki": null,
+  "url": "https://github.com/werererer/japokwm",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "wayland-31"
+}

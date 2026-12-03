@@ -1,0 +1,15 @@
+{
+  "name": "SolidStart",
+  "aliases": [
+    "solid start"
+  ],
+  "trap": false,
+  "desc": "SolidStart is the application framework for SolidJS with routing, data loading, and SSR.",
+  "wiki": null,
+  "url": "https://start.solidjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "jsframework-60"
+}

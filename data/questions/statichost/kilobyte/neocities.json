@@ -1,0 +1,14 @@
+{
+  "name": "Neocities",
+  "aliases": [
+    "neocities.org"
+  ],
+  "trap": true,
+  "desc": "Neocities is a Geocities-inspired, ad-free host for personal static websites, with a strong indie-web community.",
+  "wiki": "Neocities",
+  "url": "https://neocities.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-5"
+}

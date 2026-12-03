@@ -1,0 +1,13 @@
+{
+  "name": "Network World",
+  "aliases": [],
+  "trap": false,
+  "desc": "Networking and enterprise technology news site.",
+  "wiki": "Network World",
+  "url": "https://www.networkworld.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-52"
+}

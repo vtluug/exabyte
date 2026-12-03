@@ -1,0 +1,13 @@
+{
+  "id": "os-427",
+  "name": "BLIS/COBOL",
+  "wiki": "BLIS/COBOL",
+  "aliases": [
+    "blis"
+  ],
+  "source": "List of operating systems",
+  "views": 104,
+  "desc": "BLIS/COBOL is a discontinued operating system that was written in COBOL. It was optimised to compile business applications written in COBOL. BLIS was available on a range of Data General Nova and Data General Eclipse 16-bit minicomputers. It was marketed by Information Processing, Inc. (IPI),",
+  "page_title": "BLIS/COBOL",
+  "trap": false
+}

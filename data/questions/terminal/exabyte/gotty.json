@@ -1,0 +1,12 @@
+{
+  "name": "GoTTY",
+  "aliases": [],
+  "trap": false,
+  "desc": "GoTTY is a Go-based tool that turns a command-line program into a web terminal.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-86"
+}

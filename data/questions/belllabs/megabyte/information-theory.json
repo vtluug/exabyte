@@ -1,0 +1,14 @@
+{
+  "name": "Information theory",
+  "aliases": [
+    "Shannon information theory"
+  ],
+  "trap": false,
+  "desc": "Claude Shannon founded information theory at Bell Labs with his 1948 paper 'A Mathematical Theory of Communication'.",
+  "wiki": "Information theory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-13"
+}

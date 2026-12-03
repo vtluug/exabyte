@@ -1,0 +1,15 @@
+{
+  "name": "MFC",
+  "aliases": [
+    "microsoft foundation class library",
+    "microsoft foundation classes"
+  ],
+  "trap": false,
+  "desc": "MFC (Microsoft Foundation Class Library) is a C++ class library wrapping the Windows API, widely used for classic Windows desktop applications.",
+  "wiki": "Microsoft Foundation Class Library",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-62"
+}

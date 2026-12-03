@@ -1,0 +1,15 @@
+{
+  "name": "DNS rebinding",
+  "aliases": [
+    "DNS rebind",
+    "DNS rebinding attack"
+  ],
+  "trap": false,
+  "desc": "DNS rebinding changes a hostname's resolution between requests so a browser talks to an internal service it should not reach.",
+  "wiki": "DNS rebinding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-86"
+}

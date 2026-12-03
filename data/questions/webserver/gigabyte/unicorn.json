@@ -1,0 +1,15 @@
+{
+  "name": "Unicorn",
+  "aliases": [
+    "Unicorn web server"
+  ],
+  "trap": false,
+  "desc": "Unicorn is a Rack HTTP server for Ruby designed for fast clients and Unix-like operating systems.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Unicorn_(web_server)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-38"
+}

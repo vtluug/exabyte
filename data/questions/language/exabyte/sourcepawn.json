@@ -1,0 +1,15 @@
+{
+  "name": "SourcePawn",
+  "aliases": [
+    "SourcePawn language"
+  ],
+  "trap": false,
+  "desc": "SourcePawn is a scripting language derived from Pawn, used for Source engine server plugins.",
+  "wiki": null,
+  "url": "https://github.com/alliedmodders/sourcepawn",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-679"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Rockstar Advanced Game Engine",
+  "aliases": [
+    "RAGE"
+  ],
+  "trap": false,
+  "desc": "Rockstar Games engine used across its open-world titles.",
+  "wiki": "Rockstar Advanced Game Engine",
+  "url": "https://en.wikipedia.org/wiki/Rockstar_Advanced_Game_Engine",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-71"
+}

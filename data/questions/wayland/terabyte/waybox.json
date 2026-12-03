@@ -1,0 +1,14 @@
+{
+  "id": "wayland-28",
+  "name": "Waybox",
+  "aliases": [
+    "way box"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Waybox is a lightweight stacking Wayland compositor based on wlroots.",
+  "wiki": null,
+  "url": "https://github.com/wmww/waybox",
+  "trap": false
+}

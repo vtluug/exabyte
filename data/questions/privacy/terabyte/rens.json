@@ -1,0 +1,14 @@
+{
+  "name": "rens",
+  "aliases": [
+    "rens lens"
+  ],
+  "trap": false,
+  "desc": "rens is an open-source frontend for Google Lens that performs reverse image searches without Google tracking.",
+  "wiki": null,
+  "url": "https://git.maid.zone/stuff/rens",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-46"
+}

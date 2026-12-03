@@ -1,0 +1,15 @@
+{
+  "name": "Namecheap",
+  "aliases": [
+    "Name Cheap"
+  ],
+  "trap": false,
+  "desc": "Namecheap is a popular domain registrar and hosting provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-3"
+}

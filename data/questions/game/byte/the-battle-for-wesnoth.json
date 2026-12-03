@@ -1,0 +1,14 @@
+{
+  "name": "The Battle for Wesnoth",
+  "aliases": [
+    "Wesnoth"
+  ],
+  "trap": false,
+  "desc": "Free and open-source turn-based strategy game set in a high-fantasy world, known for hex-based combat, campaigns, and an active modding community.",
+  "wiki": "The Battle for Wesnoth",
+  "url": "https://www.wesnoth.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-5"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "distro-105",
+  "name": "blendOS",
+  "aliases": [
+    "blend os"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "blendOS is an Arch-based Linux distribution that blends multiple package managers and containerised environments.",
+  "wiki": "BlendOS",
+  "url": "https://blendos.co",
+  "trap": false
+}

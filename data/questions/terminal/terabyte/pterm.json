@@ -1,0 +1,15 @@
+{
+  "name": "pterm",
+  "aliases": [
+    "pterm terminal"
+  ],
+  "trap": false,
+  "desc": "pterm is the standalone Unix terminal emulator included with the PuTTY suite.",
+  "wiki": "PuTTY",
+  "url": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-69"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Be File System",
+  "aliases": [
+    "BFS",
+    "BeOS file system"
+  ],
+  "trap": false,
+  "desc": "Be File System is BeOS's 64-bit journaling filesystem, known for its database-like attributes.",
+  "wiki": "Be File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-47"
+}

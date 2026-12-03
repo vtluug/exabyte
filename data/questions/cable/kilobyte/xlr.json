@@ -1,0 +1,15 @@
+{
+  "name": "XLR",
+  "aliases": [
+    "XLR cable"
+  ],
+  "trap": false,
+  "desc": "XLR cable is a balanced audio cable common in microphones and pro audio.",
+  "wiki": "XLR connector",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-25"
+}

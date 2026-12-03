@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-26",
+  "name": "Textual",
+  "aliases": [
+    "textual python"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Textual is a Python framework for building terminal user interfaces.",
+  "wiki": null,
+  "url": "https://textual.textualize.io",
+  "trap": false
+}

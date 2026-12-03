@@ -1,0 +1,12 @@
+{
+  "name": "Unity",
+  "aliases": [],
+  "trap": false,
+  "desc": "Unity is a graphical shell and desktop environment developed by Canonical for Ubuntu, noted for its left-side launcher and head-up display.",
+  "wiki": "Unity (user interface)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-16"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "DNS Made Easy",
+  "aliases": [],
+  "trap": false,
+  "desc": "DNS Made Easy is a managed DNS provider owned by DigiCert.",
+  "wiki": null,
+  "url": "https://dnsmadeeasy.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-42"
+}

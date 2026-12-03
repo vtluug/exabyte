@@ -1,0 +1,15 @@
+{
+  "name": "Error Prone",
+  "aliases": [
+    "ErrorProne"
+  ],
+  "trap": false,
+  "desc": "Error Prone is a Java compiler plugin that catches common bugs.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-37"
+}

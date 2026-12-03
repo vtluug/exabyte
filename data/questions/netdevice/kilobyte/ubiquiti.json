@@ -1,0 +1,15 @@
+{
+  "name": "Ubiquiti",
+  "aliases": [
+    "Ubiquiti Networks"
+  ],
+  "trap": false,
+  "desc": "Ubiquiti is an American networking company known for UniFi, EdgeMAX, and wireless broadband gear.",
+  "wiki": null,
+  "url": "https://www.ui.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-15"
+}

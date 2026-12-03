@@ -1,0 +1,15 @@
+{
+  "name": "RenderWare",
+  "aliases": [
+    "RenderWare Engine"
+  ],
+  "trap": false,
+  "desc": "Game engine and middleware used widely in sixth-generation console games.",
+  "wiki": "RenderWare",
+  "url": "https://en.wikipedia.org/wiki/RenderWare",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-70"
+}

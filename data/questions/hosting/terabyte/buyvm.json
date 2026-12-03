@@ -1,0 +1,16 @@
+{
+  "name": "BuyVM",
+  "aliases": [
+    "BuyVM.net",
+    "Frantech"
+  ],
+  "trap": false,
+  "desc": "BuyVM is a Canadian hosting provider offering budget VPS and dedicated servers.",
+  "wiki": null,
+  "url": "https://buyvm.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-75"
+}

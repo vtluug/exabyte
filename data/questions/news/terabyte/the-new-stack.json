@@ -1,0 +1,14 @@
+{
+  "name": "The New Stack",
+  "aliases": [
+    "TNS"
+  ],
+  "trap": false,
+  "desc": "The New Stack is a cloud-native and DevOps news and analysis publication.",
+  "wiki": "The New Stack",
+  "url": "https://thenewstack.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-78"
+}

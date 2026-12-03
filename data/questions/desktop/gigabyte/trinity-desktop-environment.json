@@ -1,0 +1,15 @@
+{
+  "name": "Trinity Desktop Environment",
+  "aliases": [
+    "trinity",
+    "tde"
+  ],
+  "trap": false,
+  "desc": "Trinity Desktop Environment is a fork of KDE 3.5 maintained for users who prefer the classic KDE layout and applications.",
+  "wiki": "Trinity Desktop Environment",
+  "url": "https://www.trinitydesktop.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-39"
+}

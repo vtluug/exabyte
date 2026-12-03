@@ -1,0 +1,14 @@
+{
+  "name": "Divshot",
+  "aliases": [
+    "divshot.com"
+  ],
+  "trap": false,
+  "desc": "Divshot was a static hosting platform for front-end apps, acquired by Google for Firebase in 2015 and shut down that December.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-34"
+}

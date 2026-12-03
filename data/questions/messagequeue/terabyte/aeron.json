@@ -1,0 +1,15 @@
+{
+  "name": "Aeron",
+  "aliases": [
+    "Aeron messaging"
+  ],
+  "trap": false,
+  "desc": "A high-performance messaging and IPC library for reliable UDP unicast and multicast.",
+  "wiki": null,
+  "url": "https://aeron.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-59"
+}

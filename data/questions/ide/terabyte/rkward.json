@@ -1,0 +1,13 @@
+{
+  "name": "RKWard",
+  "aliases": [],
+  "trap": false,
+  "desc": "RKWard is an open source IDE and graphical front end for the R programming language.",
+  "wiki": null,
+  "url": "https://rkward.kde.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-82"
+}

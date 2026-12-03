@@ -1,0 +1,13 @@
+{
+  "id": "os-309",
+  "name": "brickOS",
+  "wiki": "brickOS",
+  "aliases": [
+    "legos"
+  ],
+  "source": "List of operating systems",
+  "views": 256,
+  "desc": "BrickOS is an open-source operating system created by Markus Noga as firmware to operate as an alternative software environment for the Lego Mindstorms Robotic Invention System. BrickOS is the first open-source software made for Lego Mindstorms robots. It allows development using the C, C++,",
+  "page_title": "BrickOS",
+  "trap": false
+}

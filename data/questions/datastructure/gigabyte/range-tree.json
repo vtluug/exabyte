@@ -1,0 +1,13 @@
+{
+  "name": "Range tree",
+  "aliases": [],
+  "trap": false,
+  "desc": "A range tree supports orthogonal range searching.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-65"
+}

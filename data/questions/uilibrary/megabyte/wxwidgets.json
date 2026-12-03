@@ -1,0 +1,14 @@
+{
+  "name": "wxWidgets",
+  "aliases": [
+    "wx widgets"
+  ],
+  "trap": false,
+  "desc": "wxWidgets is a cross-platform C++ GUI toolkit that uses native widgets on each platform, used by applications such as Audacity and FileZilla.",
+  "wiki": "wxWidgets",
+  "url": "https://www.wxwidgets.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-36"
+}

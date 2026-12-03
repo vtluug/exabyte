@@ -1,0 +1,12 @@
+{
+  "name": "Notepadqq",
+  "aliases": [],
+  "trap": false,
+  "desc": "Notepadqq is a free, open-source Notepad++-like text editor for Linux, built with Qt.",
+  "wiki": "Notepadqq",
+  "url": "https://notepadqq.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-65"
+}

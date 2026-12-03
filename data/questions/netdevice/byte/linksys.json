@@ -1,0 +1,13 @@
+{
+  "name": "Linksys",
+  "aliases": [],
+  "trap": false,
+  "desc": "Linksys is a networking brand known for home routers and mesh Wi-Fi systems, now owned by Foxconn.",
+  "wiki": null,
+  "url": "https://www.linksys.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-3"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Kavita",
+  "aliases": [
+    "Kavita reader"
+  ],
+  "trap": false,
+  "desc": "Kavita is a self-hosted reading server for manga, comics, and ebooks with OPDS support and user libraries.",
+  "wiki": "Kavita",
+  "url": "https://www.kavitareader.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-21"
+}

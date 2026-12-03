@@ -1,0 +1,13 @@
+{
+  "name": "EDIUS",
+  "aliases": [],
+  "trap": false,
+  "desc": "Grass Valley nonlinear video editing software for broadcast and post-production.",
+  "wiki": "Edius",
+  "url": "https://en.wikipedia.org/wiki/Edius",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-44"
+}

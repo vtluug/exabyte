@@ -1,0 +1,15 @@
+{
+  "name": "KTX",
+  "aliases": [
+    "Khronos Texture"
+  ],
+  "trap": false,
+  "desc": "KTX is a texture container format for OpenGL and Vulkan.",
+  "wiki": "Khronos Texture",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-50"
+}

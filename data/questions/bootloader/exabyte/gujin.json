@@ -1,0 +1,14 @@
+{
+  "name": "Gujin",
+  "aliases": [
+    "gujin bootloader"
+  ],
+  "trap": false,
+  "desc": "Gujin is a graphical Linux bootloader with a mouse-driven menu that can boot from many filesystems and devices.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-53"
+}

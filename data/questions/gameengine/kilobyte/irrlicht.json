@@ -1,0 +1,15 @@
+{
+  "name": "Irrlicht",
+  "aliases": [
+    "Irrlicht Engine"
+  ],
+  "trap": false,
+  "desc": "Irrlicht is an open-source 3D game engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-22"
+}

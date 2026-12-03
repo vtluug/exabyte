@@ -1,0 +1,13 @@
+{
+  "id": "browser-16",
+  "name": "ChatGPT Atlas",
+  "wiki": "ChatGPT Atlas",
+  "aliases": [
+    "atlas"
+  ],
+  "source": "List of web browsers",
+  "views": 7487,
+  "desc": "ChatGPT Atlas was an AI browser developed by OpenAI. It was based on Chromium and was only available on macOS. The browser integrated ChatGPT into the browsing interface via a sidebar assistant that could answer questions about the current page, summarize content, and rewrite selected text. It used a freemium model,",
+  "page_title": "ChatGPT Atlas",
+  "trap": false
+}

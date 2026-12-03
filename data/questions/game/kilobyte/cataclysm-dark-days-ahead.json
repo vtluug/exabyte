@@ -1,0 +1,15 @@
+{
+  "name": "Cataclysm: Dark Days Ahead",
+  "aliases": [
+    "CDDA",
+    "Cataclysm DDA"
+  ],
+  "trap": true,
+  "desc": "Open-source survival horror roguelike set in post-apocalyptic New England, with deep crafting, vehicle building, and turn-based combat.",
+  "wiki": "Cataclysm: Dark Days Ahead",
+  "url": "https://cataclysmdda.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-7"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-122",
+  "name": "CountUp.js",
+  "aliases": [
+    "countup"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "CountUp.js is a dependency-free animation library for numeric counters.",
+  "wiki": null,
+  "url": "https://inorganik.github.io/countUp.js/",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Batocera.linux",
+  "aliases": [
+    "Batocera"
+  ],
+  "trap": false,
+  "desc": "Batocera.linux is a Linux distribution for retro gaming that supports many emulators and boots from removable media.",
+  "wiki": null,
+  "url": "https://batocera.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-102"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Lazarus Group",
+  "aliases": [
+    "Lazarus",
+    "Hidden Cobra"
+  ],
+  "trap": false,
+  "desc": "Lazarus Group is a North Korean state-linked cyber threat group associated with financial theft and destructive attacks.",
+  "wiki": "Lazarus Group",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-2"
+}

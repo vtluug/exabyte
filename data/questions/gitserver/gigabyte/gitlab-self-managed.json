@@ -1,0 +1,15 @@
+{
+  "name": "GitLab Self-Managed",
+  "aliases": [
+    "GitLab self-hosted"
+  ],
+  "trap": false,
+  "desc": "GitLab Self-Managed is the installable edition of GitLab for hosting Git and CI/CD on your own infrastructure.",
+  "wiki": null,
+  "url": "https://about.gitlab.com/install/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "gitserver-23"
+}

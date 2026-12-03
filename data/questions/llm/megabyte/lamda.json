@@ -1,0 +1,15 @@
+{
+  "name": "LaMDA",
+  "aliases": [
+    "Language Model for Dialogue Applications"
+  ],
+  "trap": false,
+  "desc": "LaMDA is a family of conversational large language models developed by Google.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/LaMDA",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-25"
+}

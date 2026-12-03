@@ -1,0 +1,14 @@
+{
+  "name": "Ubuntu Blog",
+  "aliases": [
+    "Ubuntu News"
+  ],
+  "trap": false,
+  "desc": "The Ubuntu Blog is Canonical's official news site for Ubuntu and related products.",
+  "wiki": null,
+  "url": "https://ubuntu.com/blog",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-80"
+}

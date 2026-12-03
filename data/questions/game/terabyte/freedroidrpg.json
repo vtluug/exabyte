@@ -1,0 +1,14 @@
+{
+  "id": "game-83",
+  "name": "FreedroidRPG",
+  "aliases": [
+    "freedroid"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "FreedroidRPG is an open-source isometric action RPG set in a post-apocalyptic world.",
+  "wiki": "FreedroidRPG",
+  "url": "https://www.freedroid.org",
+  "trap": false
+}

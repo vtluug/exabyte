@@ -1,0 +1,15 @@
+{
+  "name": "ngrok",
+  "aliases": [
+    "ngrok tunnel"
+  ],
+  "trap": false,
+  "desc": "A reverse proxy service that exposes local services through secure public tunnel endpoints.",
+  "wiki": null,
+  "url": "https://ngrok.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-47"
+}

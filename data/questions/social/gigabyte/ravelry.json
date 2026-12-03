@@ -1,0 +1,13 @@
+{
+  "name": "Ravelry",
+  "aliases": [],
+  "trap": false,
+  "desc": "Ravelry is a social network for knitters, crocheters, and fiber artists.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "social-49"
+}

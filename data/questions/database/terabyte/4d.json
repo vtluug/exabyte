@@ -1,0 +1,15 @@
+{
+  "name": "4D",
+  "aliases": [
+    "4th Dimension"
+  ],
+  "trap": false,
+  "desc": "4D is an integrated relational database and application development platform.",
+  "wiki": "4th Dimension (software)",
+  "url": "https://www.4d.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-69"
+}

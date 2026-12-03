@@ -1,0 +1,14 @@
+{
+  "name": "Padding oracle attack",
+  "aliases": [
+    "padding oracle"
+  ],
+  "trap": false,
+  "desc": "A padding oracle attack uses distinguishable decryption errors to recover plaintext or forge ciphertext in CBC-style encryption.",
+  "wiki": "Padding oracle attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-97"
+}

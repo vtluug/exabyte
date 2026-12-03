@@ -1,0 +1,15 @@
+{
+  "name": "Ruby License",
+  "aliases": [
+    "Ruby"
+  ],
+  "trap": false,
+  "desc": "The Ruby License is the license used by the Ruby language.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-65"
+}

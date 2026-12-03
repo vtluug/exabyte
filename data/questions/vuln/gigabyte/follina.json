@@ -1,0 +1,16 @@
+{
+  "name": "Follina",
+  "aliases": [
+    "CVE-2022-30190",
+    "MSDT vulnerability"
+  ],
+  "trap": false,
+  "desc": "A Microsoft Windows vulnerability in the MSDT service, tracked as CVE-2022-30190, exploitable through crafted Office documents.",
+  "wiki": null,
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-30190",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-44"
+}

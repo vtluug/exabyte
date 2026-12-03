@@ -1,0 +1,11 @@
+{
+  "id": "language-468",
+  "name": "Cryptol",
+  "wiki": "Cryptol",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 256,
+  "desc": "Cryptol is a domain-specific programming language for cryptography developed by the Portland, Oregon based software development firm, Galois, Inc. It is free and open-source software released under a BSD 3-clause software license.",
+  "page_title": "Cryptol",
+  "trap": false
+}

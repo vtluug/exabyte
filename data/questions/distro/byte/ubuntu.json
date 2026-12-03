@@ -1,0 +1,13 @@
+{
+  "id": "distro-11",
+  "name": "Ubuntu",
+  "wiki": "Ubuntu",
+  "aliases": [
+    "ubuntu linux"
+  ],
+  "source": "List of Linux distributions",
+  "views": 68072,
+  "desc": "Ubuntu ( uu-BUUN-too) is a Linux distribution based on Debian and composed primarily of free and open-source software. Developed by the British company Canonical and a community of contributors under a meritocratic governance model, Ubuntu is released in multiple official editions: Desktop, Server,",
+  "page_title": "Ubuntu",
+  "trap": false
+}

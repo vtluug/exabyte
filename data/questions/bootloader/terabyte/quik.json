@@ -1,0 +1,14 @@
+{
+  "name": "Quik",
+  "aliases": [
+    "quik bootloader"
+  ],
+  "trap": false,
+  "desc": "Quik is a bootloader for PowerPC Linux on Apple Macintosh and CHRP systems, predating Yaboot.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-42"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Microsoft SQL Server",
+  "aliases": [
+    "SQL Server",
+    "MSSQL"
+  ],
+  "trap": false,
+  "desc": "Microsoft SQL Server is a commercial relational database management system.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-4"
+}

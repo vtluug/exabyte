@@ -1,0 +1,14 @@
+{
+  "id": "kernel-44",
+  "name": "Quark",
+  "aliases": [
+    "quark kernel"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Quark is a microkernel developed at the University of Erlangen-Nuremberg.",
+  "wiki": "Quark (kernel)",
+  "url": null,
+  "trap": false
+}

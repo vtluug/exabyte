@@ -1,0 +1,14 @@
+{
+  "name": "yash",
+  "aliases": [
+    "Yet Another Shell"
+  ],
+  "trap": false,
+  "desc": "yash (Yet Another Shell) is a POSIX-compliant shell that emphasizes strict standards conformance and portability.",
+  "wiki": null,
+  "url": "https://github.com/magicant/yash",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-13"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "VHDL",
+  "aliases": [
+    "VHSIC Hardware Description Language"
+  ],
+  "trap": false,
+  "desc": "VHDL is a hardware description language standardized by IEEE for modeling digital systems.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/VHDL",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-202"
+}

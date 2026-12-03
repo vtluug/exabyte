@@ -1,0 +1,14 @@
+{
+  "name": "UUCP",
+  "aliases": [
+    "Unix-to-Unix Copy"
+  ],
+  "trap": false,
+  "desc": "UUCP (Unix-to-Unix Copy) is a historical suite and protocol for transferring files and mail between Unix systems.",
+  "wiki": "UUCP",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-34"
+}

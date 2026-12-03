@@ -1,0 +1,13 @@
+{
+  "name": "Zyxel",
+  "aliases": [],
+  "trap": false,
+  "desc": "Zyxel is a Taiwanese networking equipment manufacturer for homes and businesses.",
+  "wiki": null,
+  "url": "https://www.zyxel.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-39"
+}

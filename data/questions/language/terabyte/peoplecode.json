@@ -1,0 +1,11 @@
+{
+  "id": "language-570",
+  "name": "PeopleCode",
+  "wiki": "PeopleCode",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 172,
+  "desc": "PeopleCode is a proprietary object-oriented programming language used to express business logic for PeopleSoft applications. Syntactically, PeopleCode is similar to other programming languages, and can be found in both loosely-typed and strongly-typed forms.",
+  "page_title": "PeopleCode",
+  "trap": false
+}

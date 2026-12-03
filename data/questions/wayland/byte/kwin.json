@@ -1,0 +1,15 @@
+{
+  "name": "KWin",
+  "aliases": [
+    "KWin compositor",
+    "KWin WM"
+  ],
+  "trap": false,
+  "desc": "KWin is KDE Plasma's compositor, providing stacking and tiling layouts in Plasma's Wayland session.",
+  "wiki": "KWin",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-1"
+}

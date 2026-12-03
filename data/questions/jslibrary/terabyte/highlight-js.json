@@ -1,0 +1,15 @@
+{
+  "name": "highlight.js",
+  "aliases": [
+    "highlightjs",
+    "hljs"
+  ],
+  "trap": false,
+  "desc": "highlight.js is a syntax highlighting library that detects languages and highlights code in HTML, with many themes and languages.",
+  "wiki": "Highlight.js",
+  "url": "https://highlightjs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-139"
+}

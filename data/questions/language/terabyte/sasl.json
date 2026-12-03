@@ -1,0 +1,11 @@
+{
+  "id": "language-592",
+  "name": "SASL",
+  "wiki": "SASL (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 277,
+  "desc": "SASL (St Andrews Static Language, alternatively St Andrews Standard Language) is a purely functional programming language developed by David Turner at the University of St Andrews in 1972, based on the applicative subset of ISWIM. In 1976 Turner redesigned and reimplemented it as a non-strict (lazy) language.",
+  "page_title": "SASL (programming language)",
+  "trap": false
+}

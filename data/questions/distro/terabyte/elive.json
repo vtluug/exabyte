@@ -1,0 +1,11 @@
+{
+  "id": "distro-210",
+  "name": "Elive",
+  "wiki": "Elive",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 671,
+  "desc": "Elive is a non-commercial Linux distribution based on Debian. It uses the Enlightenment desktop environment, offering a live DVD and a persistent USB image for 32- and 64-bit computers with Intel or AMD x86 processors.",
+  "page_title": "Elive",
+  "trap": false
+}

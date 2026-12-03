@@ -1,0 +1,14 @@
+{
+  "name": "Rigs of Rods",
+  "aliases": [
+    "RoR"
+  ],
+  "trap": false,
+  "desc": "Free and open-source vehicle simulation game using soft-body physics for trucks, cars, aircraft, and destruction.",
+  "wiki": "Rigs of Rods",
+  "url": "https://www.rigsofrods.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-60"
+}

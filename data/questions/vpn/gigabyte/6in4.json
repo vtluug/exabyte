@@ -1,0 +1,15 @@
+{
+  "name": "6in4",
+  "aliases": [
+    "6-in-4"
+  ],
+  "trap": false,
+  "desc": "6in4 tunnels IPv6 packets over IPv4.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-33"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Sandworm",
+  "aliases": [
+    "Sandworm Team",
+    "Voodoo Bear"
+  ],
+  "trap": false,
+  "desc": "Sandworm is a Russian state-linked cyber threat group known for destructive attacks on infrastructure.",
+  "wiki": "Sandworm (hacker group)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-15"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "nanomsg",
+  "aliases": [
+    "nanomsg library"
+  ],
+  "trap": false,
+  "desc": "A socket library that provides common messaging patterns over multiple transports.",
+  "wiki": null,
+  "url": "https://nanomsg.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-69"
+}

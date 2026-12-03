@@ -1,0 +1,15 @@
+{
+  "name": "KTX2",
+  "aliases": [
+    "KTX 2"
+  ],
+  "trap": false,
+  "desc": "KTX2 is the newer Khronos texture container format.",
+  "wiki": "Khronos Texture",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-51"
+}

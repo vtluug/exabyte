@@ -1,0 +1,15 @@
+{
+  "name": "Lipstick",
+  "aliases": [
+    "Lipstick compositor",
+    "Sailfish Lipstick"
+  ],
+  "trap": false,
+  "desc": "Lipstick is Sailfish OS's mobile home screen and Wayland compositor, built with Qt Wayland Compositor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-23"
+}

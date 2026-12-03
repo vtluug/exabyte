@@ -1,0 +1,14 @@
+{
+  "name": "Zulip",
+  "aliases": [
+    "zulip chat"
+  ],
+  "trap": false,
+  "desc": "Zulip is an open-source team chat app built around threaded conversations and topics.",
+  "wiki": "Zulip",
+  "url": "https://zulip.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-17"
+}

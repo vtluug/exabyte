@@ -1,0 +1,15 @@
+{
+  "name": "Wiby",
+  "aliases": [
+    "Wiby search"
+  ],
+  "trap": false,
+  "desc": "Wiby is a search engine for lightweight, old-style websites.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-88"
+}

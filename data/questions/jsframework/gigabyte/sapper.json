@@ -1,0 +1,15 @@
+{
+  "name": "Sapper",
+  "aliases": [
+    "sapperjs"
+  ],
+  "trap": false,
+  "desc": "Sapper was a Svelte-based framework for building server-rendered web applications and was the precursor to SvelteKit.",
+  "wiki": null,
+  "url": "https://github.com/sveltejs/sapper",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-33"
+}

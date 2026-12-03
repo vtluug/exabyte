@@ -1,0 +1,15 @@
+{
+  "name": "Docker",
+  "aliases": [
+    "Docker Engine"
+  ],
+  "trap": false,
+  "desc": "Docker is a platform for building, running, and sharing containerized applications.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-2"
+}

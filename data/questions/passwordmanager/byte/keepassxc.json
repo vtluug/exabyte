@@ -1,0 +1,15 @@
+{
+  "name": "KeePassXC",
+  "aliases": [
+    "KeePass XC"
+  ],
+  "trap": false,
+  "desc": "KeePassXC is a cross-platform, offline KeePass-compatible password manager.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-5"
+}

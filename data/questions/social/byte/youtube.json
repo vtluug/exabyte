@@ -1,0 +1,14 @@
+{
+  "name": "YouTube",
+  "aliases": [
+    "yt"
+  ],
+  "trap": false,
+  "desc": "YouTube is Google's video-sharing social platform with channels, subscriptions, comments, and shorts.",
+  "wiki": "YouTube",
+  "url": "https://youtube.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-9"
+}

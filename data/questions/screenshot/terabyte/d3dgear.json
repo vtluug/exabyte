@@ -1,0 +1,15 @@
+{
+  "name": "D3DGear",
+  "aliases": [
+    "D3D Gear"
+  ],
+  "trap": false,
+  "desc": "D3DGear is a game recording and streaming tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-72"
+}

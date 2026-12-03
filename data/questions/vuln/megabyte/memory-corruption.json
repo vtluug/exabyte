@@ -1,0 +1,14 @@
+{
+  "name": "Memory corruption",
+  "aliases": [
+    "memory corruption vulnerability"
+  ],
+  "trap": false,
+  "desc": "Memory corruption covers bugs that write or read memory incorrectly, such as overflows and dangling pointers.",
+  "wiki": "Memory corruption",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-23"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-103",
+  "name": "Slick Carousel",
+  "aliases": [
+    "slick",
+    "slick-carousel"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Slick is a responsive carousel and slider library for jQuery and vanilla JavaScript.",
+  "wiki": null,
+  "url": "https://kenwheeler.github.io/slick/",
+  "trap": false
+}

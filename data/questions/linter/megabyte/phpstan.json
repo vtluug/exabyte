@@ -1,0 +1,15 @@
+{
+  "name": "PHPStan",
+  "aliases": [
+    "PHP Stan"
+  ],
+  "trap": false,
+  "desc": "PHPStan is a PHP static analysis tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-46"
+}

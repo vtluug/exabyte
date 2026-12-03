@@ -1,0 +1,15 @@
+{
+  "name": "OM1",
+  "aliases": [
+    "OM1 fiber"
+  ],
+  "trap": false,
+  "desc": "OM1 is an older multimode fiber grade for short-distance links.",
+  "wiki": "Multi-mode optical fiber",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-95"
+}

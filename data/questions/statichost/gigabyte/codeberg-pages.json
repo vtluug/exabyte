@@ -1,0 +1,14 @@
+{
+  "name": "Codeberg Pages",
+  "aliases": [
+    "codeberg.page"
+  ],
+  "trap": false,
+  "desc": "Codeberg Pages serves static sites from Codeberg repositories at codeberg.page, run by the nonprofit Codeberg e.V.",
+  "wiki": "Codeberg",
+  "url": "https://codeberg.page/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-18"
+}

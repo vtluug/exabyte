@@ -1,0 +1,13 @@
+{
+  "name": "Sparse matrix",
+  "aliases": [],
+  "trap": false,
+  "desc": "A sparse matrix stores only non-zero elements.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-46"
+}

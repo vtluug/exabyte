@@ -1,0 +1,13 @@
+{
+  "id": "os-290",
+  "name": "z/VM",
+  "wiki": "z/VM",
+  "aliases": [
+    "zvm"
+  ],
+  "source": "List of operating systems",
+  "views": 1064,
+  "desc": "z/VM is the current version in IBM's VM family of virtual machine operating systems. First released in October 2000, z/VM remains in active use and development as of 2024. It is directly based on technology and concepts dating back to the 1960s,",
+  "page_title": "Z/VM",
+  "trap": false
+}

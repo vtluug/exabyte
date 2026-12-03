@@ -1,0 +1,12 @@
+{
+  "id": "hosting-38",
+  "name": "Codeberg Pages",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Codeberg Pages is a static site hosting service for Codeberg repositories.",
+  "wiki": null,
+  "url": "https://codeberg.page",
+  "trap": false
+}

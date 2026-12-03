@@ -1,0 +1,14 @@
+{
+  "name": "TFTP",
+  "aliases": [
+    "Trivial File Transfer Protocol"
+  ],
+  "trap": false,
+  "desc": "TFTP is a simple UDP-based file transfer protocol used for booting devices and moving small files on local networks.",
+  "wiki": "Trivial File Transfer Protocol",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-13"
+}

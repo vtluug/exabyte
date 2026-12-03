@@ -1,0 +1,11 @@
+{
+  "id": "distro-188",
+  "name": "VyOS",
+  "wiki": "VyOS",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 2196,
+  "desc": "VyOS is an open source network operating system Linux distribution based on Debian. VyOS is used for routing, firewall, VPN, and related network functions, and can be deployed on standard amd64 hardware as well as in virtualized and cloud environments.",
+  "page_title": "VyOS",
+  "trap": false
+}

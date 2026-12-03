@@ -1,0 +1,15 @@
+{
+  "name": "SCSI cable",
+  "aliases": [
+    "SCSI ribbon cable"
+  ],
+  "trap": false,
+  "desc": "SCSI cable connects SCSI controllers and peripherals.",
+  "wiki": "SCSI",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-50"
+}

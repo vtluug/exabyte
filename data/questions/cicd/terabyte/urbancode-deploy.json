@@ -1,0 +1,16 @@
+{
+  "name": "UrbanCode Deploy",
+  "aliases": [
+    "IBM UrbanCode Deploy",
+    "uDeploy"
+  ],
+  "trap": false,
+  "desc": "IBM UrbanCode Deploy is an application deployment automation tool for multi-tier environments.",
+  "wiki": "UrbanCode",
+  "url": "https://en.wikipedia.org/wiki/UrbanCode",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-58"
+}

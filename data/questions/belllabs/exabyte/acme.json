@@ -1,0 +1,14 @@
+{
+  "name": "Acme",
+  "aliases": [
+    "Acme editor"
+  ],
+  "trap": false,
+  "desc": "Acme is a Plan 9 text editor and user interface by Rob Pike, controlled through mouse chords and 9P.",
+  "wiki": "Acme (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-66"
+}

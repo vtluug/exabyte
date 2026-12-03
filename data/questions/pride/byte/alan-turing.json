@@ -1,0 +1,15 @@
+{
+  "name": "Alan Turing",
+  "aliases": [
+    "Turing"
+  ],
+  "trap": false,
+  "desc": "Alan Turing was a British mathematician and computer science pioneer who was prosecuted for being gay.",
+  "wiki": "Alan Turing",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "pride-1"
+}

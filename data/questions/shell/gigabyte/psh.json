@@ -1,0 +1,14 @@
+{
+  "id": "shell-19",
+  "name": "psh",
+  "aliases": [
+    "perl shell"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "psh is a Perl-based Unix shell that mixes shell syntax with Perl.",
+  "wiki": "Psh (shell)",
+  "url": null,
+  "trap": false
+}

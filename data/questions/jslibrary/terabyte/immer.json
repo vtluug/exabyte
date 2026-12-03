@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-141",
+  "name": "Immer",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Immer is a library for working with immutable state using normal mutable JavaScript syntax.",
+  "wiki": "Immer",
+  "url": "https://immerjs.github.io/immer/",
+  "trap": false
+}

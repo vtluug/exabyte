@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-47",
+  "name": "Uppy",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Uppy is a modular file uploader for web browsers with support for remote sources and resumable uploads.",
+  "wiki": null,
+  "url": "https://uppy.io",
+  "trap": false
+}

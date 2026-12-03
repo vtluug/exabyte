@@ -1,0 +1,14 @@
+{
+  "id": "language-3",
+  "name": "C",
+  "wiki": "C (programming language)",
+  "aliases": [
+    "ansi c",
+    "c language"
+  ],
+  "source": "List of programming languages",
+  "views": 220666,
+  "desc": "C is a general-purpose programming language created in 1972 by Dennis Ritchie. By design, C gives programmers relatively direct access to the features of typical CPU architectures, customized for the target instruction set. It has been and continues to be used to implement operating systems (especially kernels),",
+  "page_title": "C (programming language)",
+  "trap": false
+}

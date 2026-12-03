@@ -1,0 +1,15 @@
+{
+  "name": "Quill",
+  "aliases": [
+    "quilljs",
+    "quill.js"
+  ],
+  "trap": false,
+  "desc": "Quill is an open-source WYSIWYG editor library for the web, with a modular architecture, Delta format and customizable toolbars.",
+  "wiki": "Quill (software)",
+  "url": "https://quilljs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-94"
+}

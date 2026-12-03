@@ -1,0 +1,16 @@
+{
+  "name": "ProxyShell",
+  "aliases": [
+    "CVE-2021-34473",
+    "Exchange ProxyShell"
+  ],
+  "trap": false,
+  "desc": "A chain of Microsoft Exchange Server vulnerabilities, including CVE-2021-34473, CVE-2021-34523, and CVE-2021-31207, enabling unauthenticated remote code execution.",
+  "wiki": null,
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-34473",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-66"
+}

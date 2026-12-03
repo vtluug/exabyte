@@ -1,0 +1,12 @@
+{
+  "name": "NCSA Telnet",
+  "aliases": [],
+  "trap": false,
+  "desc": "NCSA Telnet is a historical Telnet client with terminal emulation, developed at the University of Illinois in the 1980s.",
+  "wiki": "NCSA Telnet",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-66"
+}

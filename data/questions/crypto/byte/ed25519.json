@@ -1,0 +1,15 @@
+{
+  "name": "Ed25519",
+  "aliases": [
+    "EdDSA"
+  ],
+  "trap": false,
+  "desc": "Ed25519 is a fast, secure elliptic-curve signature scheme.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-6"
+}

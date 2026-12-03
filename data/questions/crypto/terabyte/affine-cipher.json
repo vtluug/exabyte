@@ -1,0 +1,15 @@
+{
+  "name": "Affine cipher",
+  "aliases": [
+    "Affine substitution cipher"
+  ],
+  "trap": false,
+  "desc": "A classical substitution cipher that applies a linear function to each letter's numeric value.",
+  "wiki": "Affine cipher",
+  "url": "https://en.wikipedia.org/wiki/Affine_cipher",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-66"
+}

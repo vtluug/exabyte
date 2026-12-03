@@ -1,0 +1,14 @@
+{
+  "name": "SCCS",
+  "aliases": [
+    "Source Code Control System"
+  ],
+  "trap": false,
+  "desc": "Marc Rochkind developed the Source Code Control System at Bell Labs in 1972, an early version-control system.",
+  "wiki": "Source Code Control System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-35"
+}

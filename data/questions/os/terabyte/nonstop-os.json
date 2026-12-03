@@ -1,0 +1,16 @@
+{
+  "name": "NonStop OS",
+  "aliases": [
+    "HP NonStop OS",
+    "Guardian"
+  ],
+  "trap": false,
+  "desc": "NonStop OS is the fault-tolerant operating system for HPE NonStop servers, formerly known as Guardian.",
+  "wiki": "NonStop OS",
+  "url": "https://en.wikipedia.org/wiki/NonStop_OS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-365"
+}

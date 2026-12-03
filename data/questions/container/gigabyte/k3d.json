@@ -1,0 +1,13 @@
+{
+  "name": "k3d",
+  "aliases": [],
+  "trap": false,
+  "desc": "k3d is a lightweight wrapper that runs K3s Kubernetes clusters in Docker containers.",
+  "wiki": null,
+  "url": "https://k3d.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-41"
+}

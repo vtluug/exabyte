@@ -1,0 +1,14 @@
+{
+  "id": "kernel-49",
+  "name": "Unikraft",
+  "wiki": "Unikraft",
+  "aliases": [
+    "unikraft unikernel",
+    "Unikraft kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 0,
+  "desc": "",
+  "page_title": null,
+  "trap": false
+}

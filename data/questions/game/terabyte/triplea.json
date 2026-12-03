@@ -1,0 +1,13 @@
+{
+  "name": "TripleA",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source turn-based strategy game and engine for Axis and Allies style play.",
+  "wiki": "TripleA",
+  "url": "https://triplea-game.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-108"
+}

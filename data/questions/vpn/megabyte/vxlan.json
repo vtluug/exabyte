@@ -1,0 +1,15 @@
+{
+  "name": "VXLAN",
+  "aliases": [
+    "Virtual Extensible LAN"
+  ],
+  "trap": false,
+  "desc": "VXLAN is a network virtualization overlay protocol.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-31"
+}

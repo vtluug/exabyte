@@ -1,0 +1,15 @@
+{
+  "name": "Optimum",
+  "aliases": [
+    "Altice Optimum"
+  ],
+  "trap": false,
+  "desc": "Optimum is Altice USA's cable and internet brand.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-17"
+}

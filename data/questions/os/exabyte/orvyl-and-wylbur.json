@@ -1,0 +1,14 @@
+{
+  "id": "os-447",
+  "name": "ORVYL and WYLBUR",
+  "wiki": "ORVYL and WYLBUR",
+  "aliases": [
+    "orvyl",
+    "wylbur"
+  ],
+  "source": "List of operating systems",
+  "views": 208,
+  "desc": "ORVYL is a time-sharing monitor developed by Stanford University for IBM System/360 and System/370 computers in 1967\u201368. ORVYL was one of the first time-sharing systems to be made available for IBM computers. Wylbur is a text editor and word processor program designed to work either without ORVYL,",
+  "page_title": "ORVYL and WYLBUR",
+  "trap": false
+}

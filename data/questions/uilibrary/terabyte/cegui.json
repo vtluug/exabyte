@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-83",
+  "name": "CEGUI",
+  "aliases": [
+    "crazy eddies gui"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "CEGUI is a cross-platform C++ GUI library aimed at games and custom interfaces.",
+  "wiki": "CEGUI",
+  "url": "https://cegui.org.uk",
+  "trap": false
+}

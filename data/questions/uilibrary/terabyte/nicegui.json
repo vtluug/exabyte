@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-99",
+  "name": "NiceGUI",
+  "aliases": [
+    "nice gui"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "NiceGUI is a Python library for building browser-based user interfaces.",
+  "wiki": null,
+  "url": "https://nicegui.io",
+  "trap": false
+}

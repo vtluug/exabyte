@@ -1,0 +1,13 @@
+{
+  "name": "Wavelet tree",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tree structure supporting rank and range queries on sequences.",
+  "wiki": "Wavelet Tree",
+  "url": "https://en.wikipedia.org/wiki/Wavelet_Tree",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-82"
+}

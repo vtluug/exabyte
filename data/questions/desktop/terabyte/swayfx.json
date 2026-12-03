@@ -1,0 +1,12 @@
+{
+  "id": "desktop-64",
+  "name": "SwayFX",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "SwayFX is a fork of the Sway Wayland compositor adding visual effects.",
+  "wiki": null,
+  "url": "https://github.com/WillPower3309/swayfx",
+  "trap": false
+}

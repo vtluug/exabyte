@@ -1,0 +1,15 @@
+{
+  "name": "HTTP request smuggling",
+  "aliases": [
+    "request smuggling",
+    "HTTP desync attack"
+  ],
+  "trap": false,
+  "desc": "HTTP request smuggling desynchronizes how front-end and back-end servers parse request boundaries, letting attackers inject requests.",
+  "wiki": "HTTP request smuggling",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-50"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Gomuks",
+  "aliases": [
+    "Gomuks Matrix"
+  ],
+  "trap": false,
+  "desc": "Gomuks is a terminal-based Matrix client written in Go.",
+  "wiki": null,
+  "url": "https://github.com/gomuks/gomuks",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-39"
+}

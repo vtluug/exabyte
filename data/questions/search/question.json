@@ -1,0 +1,21 @@
+{
+  "id": "search",
+  "prompt": "Name a search engine or search library",
+  "short": "Search engine or search library",
+  "invalid": [
+    {
+      "match": [
+        "search",
+        "search engine",
+        "library",
+        "database",
+        "browser",
+        "web",
+        "internet",
+        "query",
+        "index"
+      ],
+      "message": "That is not a specific search engine or search library."
+    }
+  ]
+}

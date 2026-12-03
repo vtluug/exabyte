@@ -1,0 +1,15 @@
+{
+  "name": "WarpStream",
+  "aliases": [
+    "Warp Stream"
+  ],
+  "trap": false,
+  "desc": "WarpStream is a Kafka-compatible streaming platform built on object storage.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-58"
+}

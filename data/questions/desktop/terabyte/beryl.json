@@ -1,0 +1,15 @@
+{
+  "name": "Beryl",
+  "aliases": [
+    "beryl wm"
+  ],
+  "trap": false,
+  "desc": "Beryl was a compositing window manager forked from Compiz, later merged back into Compiz Fusion.",
+  "wiki": "Beryl (window manager)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-42"
+}

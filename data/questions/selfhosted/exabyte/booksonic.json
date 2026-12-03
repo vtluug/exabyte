@@ -1,0 +1,14 @@
+{
+  "name": "Booksonic",
+  "aliases": [
+    "Booksonic Air"
+  ],
+  "trap": false,
+  "desc": "Booksonic is a self-hosted audiobook streaming server based on Subsonic, with apps for mobile listening.",
+  "wiki": "Booksonic",
+  "url": "https://booksonic.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-91"
+}

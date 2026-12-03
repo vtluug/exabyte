@@ -1,0 +1,15 @@
+{
+  "name": "Confluent Platform",
+  "aliases": [
+    "Confluent"
+  ],
+  "trap": false,
+  "desc": "Confluent Platform is a commercial distribution of Apache Kafka.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-26"
+}

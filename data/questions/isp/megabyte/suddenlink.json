@@ -1,0 +1,13 @@
+{
+  "name": "Suddenlink",
+  "aliases": [],
+  "trap": false,
+  "desc": "Suddenlink was a US cable and internet provider now part of Optimum.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-41"
+}

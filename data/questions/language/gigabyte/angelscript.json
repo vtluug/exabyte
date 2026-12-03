@@ -1,0 +1,11 @@
+{
+  "id": "language-218",
+  "name": "AngelScript",
+  "wiki": "AngelScript",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1613,
+  "desc": "AngelScript is an open-source game-oriented compiled scripting language developed by Andreas J\u00f6nsson at AngelCode. AngelScript features static typing, object handles (similar to C++ pointers but garbage collected via reference counting), object-orientation, single inheritance, multiple inheritance with interfaces.",
+  "page_title": "AngelScript",
+  "trap": false
+}

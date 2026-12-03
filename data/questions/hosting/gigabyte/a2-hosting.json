@@ -1,0 +1,15 @@
+{
+  "name": "A2 Hosting",
+  "aliases": [
+    "A2Hosting"
+  ],
+  "trap": false,
+  "desc": "A2 Hosting is a web host known for shared, VPS, and dedicated plans.",
+  "wiki": null,
+  "url": "https://www.a2hosting.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hosting-34"
+}

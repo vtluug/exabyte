@@ -1,0 +1,14 @@
+{
+  "name": "WinGet",
+  "aliases": [
+    "windows package manager"
+  ],
+  "trap": false,
+  "desc": "WinGet is Microsoft's command-line package manager for Windows, using manifests from the Windows Package Manager community repository.",
+  "wiki": "Windows Package Manager",
+  "url": "https://learn.microsoft.com/windows/package-manager/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-55"
+}

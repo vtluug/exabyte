@@ -1,0 +1,15 @@
+{
+  "name": "Kitchener-Waterloo Linux Users Group",
+  "aliases": [
+    "KWLUG"
+  ],
+  "trap": false,
+  "desc": "KWLUG is a Linux users group serving Kitchener-Waterloo and surrounding areas in Ontario.",
+  "wiki": null,
+  "url": "https://kwlug.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-16"
+}

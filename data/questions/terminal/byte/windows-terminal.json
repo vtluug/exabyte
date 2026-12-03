@@ -1,0 +1,12 @@
+{
+  "name": "Windows Terminal",
+  "aliases": [],
+  "trap": false,
+  "desc": "Windows Terminal is Microsoft's modern tabbed terminal host for PowerShell, Command Prompt, and WSL.",
+  "wiki": "Windows Terminal",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-5"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-445",
+  "name": "NewDos/80",
+  "wiki": "NewDos/80",
+  "aliases": [
+    "newdos80"
+  ],
+  "source": "List of operating systems",
+  "views": 168,
+  "desc": "NewDos/80 is a third-party operating system for the Radio Shack TRS-80 line of microcomputers released in 1980. NewDos/80 was developed by Apparat, Inc., of Denver, Colorado. NewDos/80 version 2.0 was released in August 1981. It runs on the TRS-80 Model I and Model III.",
+  "page_title": "NewDos/80",
+  "trap": false
+}

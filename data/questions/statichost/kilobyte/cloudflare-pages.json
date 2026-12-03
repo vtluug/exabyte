@@ -1,0 +1,15 @@
+{
+  "name": "Cloudflare Pages",
+  "aliases": [
+    "cf pages",
+    "pages.dev"
+  ],
+  "trap": true,
+  "desc": "Cloudflare Pages hosts static sites built from Git, with preview deployments, custom domains and Workers integration.",
+  "wiki": "Cloudflare",
+  "url": "https://pages.cloudflare.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-4"
+}

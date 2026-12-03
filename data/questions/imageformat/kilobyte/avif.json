@@ -1,0 +1,15 @@
+{
+  "name": "AVIF",
+  "aliases": [
+    "AV1 Image File Format"
+  ],
+  "trap": false,
+  "desc": "AVIF is an AV1-based image format with strong compression and HDR support.",
+  "wiki": "AVIF",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-9"
+}

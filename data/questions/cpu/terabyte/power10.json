@@ -1,0 +1,13 @@
+{
+  "name": "POWER10",
+  "aliases": [],
+  "trap": false,
+  "desc": "POWER10 is IBM's successor to POWER9, focused on enterprise AI and hybrid cloud workloads.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-61"
+}

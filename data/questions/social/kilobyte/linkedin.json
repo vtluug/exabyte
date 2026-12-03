@@ -1,0 +1,14 @@
+{
+  "name": "LinkedIn",
+  "aliases": [
+    "linked in"
+  ],
+  "trap": true,
+  "desc": "LinkedIn is Microsoft's professional networking and social platform for jobs, careers, and industry content.",
+  "wiki": "LinkedIn",
+  "url": "https://linkedin.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-12"
+}

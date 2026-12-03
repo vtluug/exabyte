@@ -1,0 +1,13 @@
+{
+  "name": "Computer Weekly",
+  "aliases": [],
+  "trap": false,
+  "desc": "UK business technology news publication.",
+  "wiki": "Computer Weekly",
+  "url": "https://en.wikipedia.org/wiki/Computer_Weekly",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-36"
+}

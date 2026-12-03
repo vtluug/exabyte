@@ -1,0 +1,15 @@
+{
+  "name": "graph",
+  "aliases": [
+    "graph tool"
+  ],
+  "trap": false,
+  "desc": "graph is a Bell Labs Unix tool for plotting data.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "belllabs-72"
+}

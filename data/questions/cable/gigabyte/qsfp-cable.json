@@ -1,0 +1,15 @@
+{
+  "name": "QSFP cable",
+  "aliases": [
+    "QSFP"
+  ],
+  "trap": false,
+  "desc": "QSFP cable is a high-density network cable assembly for 40G and faster links.",
+  "wiki": "QSFP",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-79"
+}

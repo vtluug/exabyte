@@ -1,0 +1,15 @@
+{
+  "name": "Codeship",
+  "aliases": [
+    "CloudBees CodeShip"
+  ],
+  "trap": false,
+  "desc": "Codeship is a hosted CI/CD service owned by CloudBees.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-36"
+}

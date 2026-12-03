@@ -1,0 +1,11 @@
+{
+  "id": "language-182",
+  "name": "Simulink",
+  "wiki": "Simulink",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 3220,
+  "desc": "Simulink is a MATLAB-based graphical programming environment for modeling, simulating and analyzing multidomain dynamical systems. Its primary interface is a graphical block diagramming tool and a customizable set of block libraries.",
+  "page_title": "Simulink",
+  "trap": false
+}

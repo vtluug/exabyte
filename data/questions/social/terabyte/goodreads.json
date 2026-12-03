@@ -1,0 +1,12 @@
+{
+  "name": "Goodreads",
+  "aliases": [],
+  "trap": false,
+  "desc": "Goodreads is Amazon's social cataloging site for tracking, rating, and reviewing books.",
+  "wiki": "Goodreads",
+  "url": "https://goodreads.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-68"
+}

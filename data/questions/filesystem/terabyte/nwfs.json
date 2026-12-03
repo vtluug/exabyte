@@ -1,0 +1,15 @@
+{
+  "name": "NWFS",
+  "aliases": [
+    "netware file system"
+  ],
+  "trap": false,
+  "desc": "NWFS is Novell NetWare's traditional file system, supporting FAT-style and NetWare-specific volumes.",
+  "wiki": "NetWare File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-65"
+}

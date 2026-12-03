@@ -1,0 +1,14 @@
+{
+  "id": "game-95",
+  "name": "OpenHV",
+  "aliases": [
+    "open hv"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "OpenHV is an open-source real-time strategy game based on OpenRA.",
+  "wiki": "OpenHV",
+  "url": "https://www.openhv.net",
+  "trap": false
+}

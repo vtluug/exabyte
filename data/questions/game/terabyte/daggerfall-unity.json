@@ -1,0 +1,14 @@
+{
+  "name": "Daggerfall Unity",
+  "aliases": [
+    "DFU"
+  ],
+  "trap": false,
+  "desc": "Open-source recreation of The Elder Scrolls II: Daggerfall in the Unity engine, requiring the original freeware game data.",
+  "wiki": null,
+  "url": "https://www.dfworkshop.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-78"
+}

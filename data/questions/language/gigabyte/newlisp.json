@@ -1,0 +1,11 @@
+{
+  "id": "language-330",
+  "name": "NewLISP",
+  "wiki": "NewLISP",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 496,
+  "desc": "newLISP is a scripting language, a dialect of the Lisp family of programming languages. It was designed and developed by Lutz Mueller. Because of its small resource requirements, newLISP can be used for embedded systems applications. Many functions are built in, including networking functions,",
+  "page_title": "NewLISP",
+  "trap": false
+}

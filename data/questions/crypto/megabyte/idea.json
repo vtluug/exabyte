@@ -1,0 +1,15 @@
+{
+  "name": "IDEA",
+  "aliases": [
+    "International Data Encryption Algorithm"
+  ],
+  "trap": false,
+  "desc": "IDEA is a symmetric block cipher used in PGP.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-35"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "L2TP",
+  "aliases": [
+    "Layer 2 Tunneling Protocol"
+  ],
+  "trap": false,
+  "desc": "L2TP is a tunneling protocol often paired with IPsec for VPNs.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-2"
+}

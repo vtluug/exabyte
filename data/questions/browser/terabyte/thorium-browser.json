@@ -1,0 +1,15 @@
+{
+  "name": "Thorium Browser",
+  "aliases": [
+    "Thorium"
+  ],
+  "trap": false,
+  "desc": "Thorium Browser is a Chromium-based web browser optimized for performance on modern processors.",
+  "wiki": null,
+  "url": "https://thorium.rocks/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-150"
+}

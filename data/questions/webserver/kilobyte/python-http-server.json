@@ -1,0 +1,16 @@
+{
+  "name": "Python http.server",
+  "aliases": [
+    "python -m http.server",
+    "SimpleHTTPServer",
+    "http.server"
+  ],
+  "trap": true,
+  "desc": "Python's http.server module provides a quick built-in static file server, commonly started with python -m http.server.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-5"
+}

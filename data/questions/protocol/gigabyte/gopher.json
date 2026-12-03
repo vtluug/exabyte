@@ -1,0 +1,14 @@
+{
+  "name": "Gopher",
+  "aliases": [
+    "Gopher protocol"
+  ],
+  "trap": false,
+  "desc": "Gopher is an early internet protocol for distributing menus and files, predating the web.",
+  "wiki": "Gopher (protocol)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-23"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "browser-109",
+  "name": "Beaker",
+  "wiki": "Beaker (web browser)",
+  "aliases": [
+    "beaker browser"
+  ],
+  "source": "List of web browsers",
+  "views": 518,
+  "desc": "Beaker is a discontinued free and open-source web browser developed by Blue Link Labs. Beaker Browser peer-to-peer technology allows users to self-publish websites and web apps directly from the browser, without the need to set up and administrate a separate web server or host their content on a third-party server.",
+  "page_title": "Beaker (web browser)",
+  "trap": false
+}

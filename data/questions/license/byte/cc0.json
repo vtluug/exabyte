@@ -1,0 +1,15 @@
+{
+  "name": "CC0",
+  "aliases": [
+    "Creative Commons Zero"
+  ],
+  "trap": false,
+  "desc": "CC0 is a public domain dedication from Creative Commons.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-4"
+}

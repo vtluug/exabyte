@@ -1,0 +1,15 @@
+{
+  "name": "Organic Maps",
+  "aliases": [
+    "OrganicMaps"
+  ],
+  "trap": false,
+  "desc": "Organic Maps is an open-source offline maps and navigation app built on OpenStreetMap data.",
+  "wiki": null,
+  "url": "https://organicmaps.app/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-25"
+}

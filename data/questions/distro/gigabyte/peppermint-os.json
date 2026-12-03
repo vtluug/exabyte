@@ -1,0 +1,13 @@
+{
+  "id": "distro-156",
+  "name": "Peppermint OS",
+  "wiki": "Peppermint OS",
+  "aliases": [
+    "Peppermint"
+  ],
+  "source": "List of Linux distributions",
+  "views": 2435,
+  "desc": "Peppermint OS is a Linux distribution based on Debian and Devuan Stable, and formerly based on Ubuntu. It uses the Xfce desktop environment. It aims to provide a familiar environment for newcomers to Linux that requires relatively low hardware resources to run.",
+  "page_title": "Peppermint OS",
+  "trap": false
+}

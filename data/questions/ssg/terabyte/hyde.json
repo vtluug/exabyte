@@ -1,0 +1,13 @@
+{
+  "name": "Hyde",
+  "aliases": [],
+  "trap": false,
+  "desc": "Hyde is a Python static site generator built on the Jinja2 template engine.",
+  "wiki": null,
+  "url": "https://hyde.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-42"
+}

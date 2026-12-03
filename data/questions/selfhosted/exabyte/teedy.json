@@ -1,0 +1,15 @@
+{
+  "name": "Teedy",
+  "aliases": [
+    "Teedy DMS"
+  ],
+  "trap": false,
+  "desc": "Teedy is a self-hosted document management system with OCR and full-text search.",
+  "wiki": null,
+  "url": "https://teedy.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-100"
+}

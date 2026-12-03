@@ -1,0 +1,13 @@
+{
+  "name": "Waylandcraft",
+  "aliases": [],
+  "trap": false,
+  "desc": "Waylandcraft is a Wayland compositor implemented as a Minecraft mod.",
+  "wiki": "List of display servers",
+  "url": "https://github.com/EVV1E/waylandcraft",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-44"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "COPS",
+  "aliases": [
+    "Calibre OPDS PHP Server"
+  ],
+  "trap": false,
+  "desc": "COPS is a lightweight PHP web app that exposes a Calibre ebook library as an OPDS and HTML catalog.",
+  "wiki": null,
+  "url": "https://github.com/seblucas/cops",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-94"
+}

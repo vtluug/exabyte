@@ -1,0 +1,15 @@
+{
+  "name": "REvil",
+  "aliases": [
+    "Sodinokibi",
+    "Sodin"
+  ],
+  "trap": false,
+  "desc": "REvil, also known as Sodinokibi, was a Russian-speaking ransomware group active in ransomware-as-a-service operations.",
+  "wiki": "REvil",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-4"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Open Database License",
+  "aliases": [
+    "ODbL",
+    "Open Data Commons ODbL"
+  ],
+  "trap": false,
+  "desc": "The Open Database License is an open license for databases that requires attribution and share-alike.",
+  "wiki": null,
+  "url": "https://opendatacommons.org/licenses/odbl/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-61"
+}

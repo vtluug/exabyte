@@ -1,0 +1,15 @@
+{
+  "name": "VTLUUG",
+  "aliases": [
+    "Virginia Tech Linux and Unix Users Group"
+  ],
+  "trap": false,
+  "desc": "VTLUUG is the Virginia Tech Linux and Unix Users Group.",
+  "wiki": null,
+  "url": "https://vtluug.org",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-30"
+}

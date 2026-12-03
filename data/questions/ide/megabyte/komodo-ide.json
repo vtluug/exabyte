@@ -1,0 +1,15 @@
+{
+  "name": "Komodo IDE",
+  "aliases": [
+    "Komodo"
+  ],
+  "trap": false,
+  "desc": "Komodo IDE is a multi-language IDE from ActiveState.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-31"
+}

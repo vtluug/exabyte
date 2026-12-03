@@ -1,0 +1,13 @@
+{
+  "id": "distro-153",
+  "name": "Parabola GNU/Linux-libre",
+  "wiki": "Parabola GNU/Linux-libre",
+  "aliases": [
+    "parabola"
+  ],
+  "source": "List of Linux distributions",
+  "views": 2190,
+  "desc": "Parabola GNU/Linux-libre is a free and open-source Linux distribution based on Arch Linux and Arch Linux ARM for the x86-64, i686, and ARMv7 architectures. It is distinguished from other Arch-based distributions by offering only free software.",
+  "page_title": "Parabola GNU/Linux-libre",
+  "trap": false
+}

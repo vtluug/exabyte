@@ -1,0 +1,15 @@
+{
+  "name": "Jami",
+  "aliases": [
+    "gnu ring",
+    "ring"
+  ],
+  "trap": false,
+  "desc": "Jami, formerly Ring, is an open-source, distributed peer-to-peer messaging and calling app.",
+  "wiki": "Jami (software)",
+  "url": "https://jami.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-8"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kernel-9",
+  "name": "Zircon",
+  "wiki": "Zircon (kernel)",
+  "aliases": [
+    "zircon kernel",
+    "fuchsia os kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 0,
+  "desc": "",
+  "page_title": "Fuchsia (operating system)",
+  "trap": true
+}

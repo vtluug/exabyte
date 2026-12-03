@@ -1,0 +1,14 @@
+{
+  "name": "Monal",
+  "aliases": [
+    "monal im"
+  ],
+  "trap": false,
+  "desc": "Monal is an open-source XMPP client for iOS and macOS.",
+  "wiki": null,
+  "url": "https://monal-im.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-28"
+}

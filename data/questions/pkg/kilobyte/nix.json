@@ -1,0 +1,15 @@
+{
+  "name": "Nix",
+  "aliases": [
+    "nix package manager",
+    "nix-env"
+  ],
+  "trap": true,
+  "desc": "Nix is a purely functional package manager that builds packages in isolation and supports atomic rollbacks.",
+  "wiki": "Nix (package manager)",
+  "url": "https://nixos.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-6"
+}

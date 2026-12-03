@@ -1,0 +1,15 @@
+{
+  "name": "MNG",
+  "aliases": [
+    "Multiple-image Network Graphics"
+  ],
+  "trap": false,
+  "desc": "MNG is a PNG-derived format for animated and multi-image graphics.",
+  "wiki": "MNG",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-53"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "HornetQ",
+  "aliases": [],
+  "trap": false,
+  "desc": "A Java message broker that supported JMS and was later merged into Apache ActiveMQ Artemis.",
+  "wiki": null,
+  "url": "https://hornetq.jboss.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-66"
+}

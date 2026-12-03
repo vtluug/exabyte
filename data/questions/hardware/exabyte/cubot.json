@@ -1,0 +1,13 @@
+{
+  "name": "Cubot",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cubot is a Chinese smartphone brand.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-389"
+}

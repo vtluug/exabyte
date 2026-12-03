@@ -1,0 +1,15 @@
+{
+  "name": "Minds",
+  "aliases": [
+    "Minds.com"
+  ],
+  "trap": false,
+  "desc": "Minds is an open-source social network focused on free speech and creator monetization.",
+  "wiki": null,
+  "url": "https://www.minds.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-44"
+}

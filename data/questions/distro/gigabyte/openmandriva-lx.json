@@ -1,0 +1,13 @@
+{
+  "id": "distro-150",
+  "name": "OpenMandriva Lx",
+  "wiki": "OpenMandriva Lx",
+  "aliases": [
+    "openmandriva"
+  ],
+  "source": "List of Linux distributions",
+  "views": 1936,
+  "desc": "OpenMandriva Lx is a general-purpose Linux distribution maintained by the OpenMandriva Association for x86_64 (64-bit) and ARM computers. It is a community-supported continuation of Mandriva Linux, which was active from 1998 (as Mandrake) until 2011. OpenMandriva is offered in a stable release edition,",
+  "page_title": "OpenMandriva Lx",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-17",
+  "name": "Dropzone",
+  "aliases": [
+    "dropzonejs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Dropzone is a JavaScript library for drag-and-drop file uploads with previews and progress.",
+  "wiki": null,
+  "url": "https://www.dropzone.dev",
+  "trap": false
+}

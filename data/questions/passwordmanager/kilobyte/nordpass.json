@@ -1,0 +1,15 @@
+{
+  "name": "NordPass",
+  "aliases": [
+    "Nord Pass"
+  ],
+  "trap": false,
+  "desc": "NordPass is a password manager from Nord Security.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-12"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "hush",
+  "aliases": [
+    "busybox hush"
+  ],
+  "trap": false,
+  "desc": "hush is BusyBox's small Bourne-compatible shell, designed for embedded systems with limited resources.",
+  "wiki": "BusyBox",
+  "url": "https://busybox.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-30"
+}

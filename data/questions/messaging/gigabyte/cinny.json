@@ -1,0 +1,12 @@
+{
+  "name": "Cinny",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cinny is an open-source, web-based Matrix client with a clean, Discord-like layout.",
+  "wiki": null,
+  "url": "https://cinny.in",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-18"
+}

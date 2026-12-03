@@ -1,0 +1,15 @@
+{
+  "name": "Nominet",
+  "aliases": [
+    "Nominet UK"
+  ],
+  "trap": false,
+  "desc": "Nominet is the registry operator for .uk domain names.",
+  "wiki": null,
+  "url": "https://www.nominet.uk/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-65"
+}

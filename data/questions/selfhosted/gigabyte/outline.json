@@ -1,0 +1,14 @@
+{
+  "name": "Outline",
+  "aliases": [
+    "Outline wiki"
+  ],
+  "trap": false,
+  "desc": "Outline is a self-hosted team wiki and knowledge base with a modern editor and collaborative features.",
+  "wiki": "Outline (software)",
+  "url": "https://www.getoutline.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-57"
+}

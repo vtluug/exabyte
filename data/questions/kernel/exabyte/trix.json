@@ -1,0 +1,13 @@
+{
+  "id": "kernel-99",
+  "name": "Trix",
+  "wiki": "TRIX (operating system)",
+  "aliases": [
+    "Trix kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 231,
+  "desc": "TRIX is a network-oriented research operating system developed in the late 1970s at MIT's Laboratory for Computer Science (LCS) by Professor Steve Ward and his research group. It ran on the NuMachine and had remote procedure call functionality built into its kernel, but was otherwise a Version 7 Unix workalike.",
+  "page_title": "TRIX (operating system)",
+  "trap": false
+}

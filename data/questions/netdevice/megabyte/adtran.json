@@ -1,0 +1,13 @@
+{
+  "name": "Adtran",
+  "aliases": [],
+  "trap": false,
+  "desc": "Adtran is an American networking and telecommunications equipment manufacturer.",
+  "wiki": null,
+  "url": "https://www.adtran.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-16"
+}

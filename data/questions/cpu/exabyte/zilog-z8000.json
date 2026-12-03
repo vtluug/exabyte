@@ -1,0 +1,15 @@
+{
+  "name": "Zilog Z8000",
+  "aliases": [
+    "Z8000"
+  ],
+  "trap": false,
+  "desc": "The Zilog Z8000 is a 16-bit microprocessor family from 1979.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-76"
+}

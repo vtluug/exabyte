@@ -1,0 +1,15 @@
+{
+  "name": "Gideros",
+  "aliases": [
+    "Gideros Mobile"
+  ],
+  "trap": false,
+  "desc": "Gideros is a Lua-based mobile game engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-46"
+}

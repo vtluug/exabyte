@@ -1,0 +1,15 @@
+{
+  "name": "Carrara",
+  "aliases": [
+    "Daz Carrara"
+  ],
+  "trap": false,
+  "desc": "Carrara is a 3D modeling and animation application from Daz 3D.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-58"
+}

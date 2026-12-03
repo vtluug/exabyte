@@ -1,0 +1,11 @@
+{
+  "id": "os-352",
+  "name": "JX",
+  "wiki": "JX (operating system)",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 360,
+  "desc": "JX is a free, open source, microkernel operating system developed by the University of Erlangen with both the kernel and applications implemented using the Java programming language.",
+  "page_title": "JX (operating system)",
+  "trap": false
+}

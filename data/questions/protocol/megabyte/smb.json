@@ -1,0 +1,16 @@
+{
+  "name": "SMB",
+  "aliases": [
+    "SMB/CIFS",
+    "CIFS",
+    "Server Message Block"
+  ],
+  "trap": false,
+  "desc": "SMB (Server Message Block), historically CIFS, is a network file-sharing protocol used mainly by Windows and Samba.",
+  "wiki": "Server Message Block",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-12"
+}

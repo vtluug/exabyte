@@ -1,0 +1,15 @@
+{
+  "name": "Muffin",
+  "aliases": [
+    "Muffin window manager",
+    "Muffin compositor"
+  ],
+  "trap": false,
+  "desc": "Muffin is Cinnamon's Mutter fork and compositor; Cinnamon added an experimental Wayland session on top of it.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-17"
+}

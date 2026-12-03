@@ -1,0 +1,15 @@
+{
+  "name": "DreamHost",
+  "aliases": [
+    "Dream Host"
+  ],
+  "trap": false,
+  "desc": "DreamHost is a web hosting and domain registration company.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-15"
+}

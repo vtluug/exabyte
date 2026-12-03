@@ -1,0 +1,15 @@
+{
+  "name": "GridFTP",
+  "aliases": [
+    "grid ftp"
+  ],
+  "trap": false,
+  "desc": "GridFTP is an extension of FTP designed for high-performance, secure data transfer in grid computing.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "protocol-46"
+}

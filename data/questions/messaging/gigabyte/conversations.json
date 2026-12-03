@@ -1,0 +1,14 @@
+{
+  "name": "Conversations",
+  "aliases": [
+    "conversations xmpp"
+  ],
+  "trap": false,
+  "desc": "Conversations is an open-source XMPP messaging app for Android with OMEMO encryption.",
+  "wiki": "Conversations (software)",
+  "url": "https://conversations.im",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-19"
+}

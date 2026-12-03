@@ -1,0 +1,15 @@
+{
+  "name": "XWD",
+  "aliases": [
+    "X Window Dump"
+  ],
+  "trap": false,
+  "desc": "XWD is a screenshot format used by the X Window System.",
+  "wiki": "X Window Dump",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-90"
+}

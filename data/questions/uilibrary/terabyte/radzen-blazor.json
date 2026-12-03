@@ -1,0 +1,15 @@
+{
+  "name": "Radzen Blazor",
+  "aliases": [
+    "Radzen"
+  ],
+  "trap": false,
+  "desc": "Radzen Blazor is a set of free Blazor UI components.",
+  "wiki": null,
+  "url": "https://blazor.radzen.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "uilibrary-102"
+}

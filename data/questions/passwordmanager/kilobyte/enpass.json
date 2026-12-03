@@ -1,0 +1,15 @@
+{
+  "name": "Enpass",
+  "aliases": [
+    "Enpass Password Manager"
+  ],
+  "trap": false,
+  "desc": "Enpass is a password manager that stores vaults locally or in cloud storage.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-9"
+}

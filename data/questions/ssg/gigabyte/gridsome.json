@@ -1,0 +1,13 @@
+{
+  "name": "Gridsome",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gridsome is a Vue-powered static site generator for building fast websites and apps.",
+  "wiki": null,
+  "url": "https://gridsome.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-26"
+}

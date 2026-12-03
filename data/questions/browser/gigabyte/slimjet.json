@@ -1,0 +1,15 @@
+{
+  "name": "Slimjet",
+  "aliases": [
+    "Slimjet Browser"
+  ],
+  "trap": false,
+  "desc": "Slimjet is a Chromium-based web browser developed by FlashPeak, the maker of SlimBrowser.",
+  "wiki": null,
+  "url": "https://www.slimjet.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-98"
+}

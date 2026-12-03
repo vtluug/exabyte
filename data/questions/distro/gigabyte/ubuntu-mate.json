@@ -1,0 +1,11 @@
+{
+  "id": "distro-182",
+  "name": "Ubuntu MATE",
+  "wiki": "Ubuntu MATE",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 1929,
+  "desc": "Ubuntu MATE is a free and open-source Linux distribution and an official derivative of Ubuntu. Its main differentiation from Ubuntu is that it uses the MATE desktop environment as its default user interface (based on GNOME 2), instead of the GNOME desktop environment that is the default user interface for Ubuntu.",
+  "page_title": "Ubuntu MATE",
+  "trap": false
+}

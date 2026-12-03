@@ -1,0 +1,14 @@
+{
+  "name": "SSHFS",
+  "aliases": [
+    "SSH File System"
+  ],
+  "trap": false,
+  "desc": "SSHFS mounts a remote directory over SSH using FUSE, with no special server-side filesystem support needed.",
+  "wiki": "SSHFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-17"
+}

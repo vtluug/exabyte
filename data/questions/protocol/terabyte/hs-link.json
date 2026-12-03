@@ -1,0 +1,14 @@
+{
+  "id": "protocol-48",
+  "name": "HS/Link",
+  "aliases": [
+    "hslink"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "HS/Link is a bidirectional file transfer protocol used by BBS software.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/HS/Link",
+  "trap": false
+}

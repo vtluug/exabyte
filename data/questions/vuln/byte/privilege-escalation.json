@@ -1,0 +1,15 @@
+{
+  "name": "Privilege escalation",
+  "aliases": [
+    "privesc",
+    "privilege elevation"
+  ],
+  "trap": false,
+  "desc": "Privilege escalation exploits a flaw or misconfiguration to gain higher permissions than intended, such as root or administrator.",
+  "wiki": "Privilege escalation",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-5"
+}

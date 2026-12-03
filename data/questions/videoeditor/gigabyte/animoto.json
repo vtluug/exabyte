@@ -1,0 +1,15 @@
+{
+  "name": "Animoto",
+  "aliases": [
+    "Animoto Video"
+  ],
+  "trap": false,
+  "desc": "Animoto is a cloud-based video creation tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-41"
+}

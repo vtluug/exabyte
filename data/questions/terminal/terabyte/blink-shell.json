@@ -1,0 +1,15 @@
+{
+  "name": "Blink Shell",
+  "aliases": [
+    "blink"
+  ],
+  "trap": false,
+  "desc": "Blink Shell is a professional terminal emulator for iOS and iPadOS with SSH and Mosh support.",
+  "wiki": null,
+  "url": "https://blink.sh/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-52"
+}

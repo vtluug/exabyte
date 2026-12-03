@@ -1,0 +1,13 @@
+{
+  "id": "os-181",
+  "name": "GCOS",
+  "wiki": "General Comprehensive Operating System",
+  "aliases": [
+    "gecos"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "General Comprehensive Operating System",
+  "trap": false
+}

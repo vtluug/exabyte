@@ -1,0 +1,13 @@
+{
+  "id": "os-373",
+  "name": "PalmDOS",
+  "wiki": "PalmDOS",
+  "aliases": [
+    "palm dos"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "DR-DOS",
+  "trap": false
+}

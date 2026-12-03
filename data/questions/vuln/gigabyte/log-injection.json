@@ -1,0 +1,15 @@
+{
+  "name": "Log injection",
+  "aliases": [
+    "log forging"
+  ],
+  "trap": false,
+  "desc": "Log injection inserts forged entries into application logs, which can mislead analysis or exploit log viewers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-56"
+}

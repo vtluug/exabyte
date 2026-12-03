@@ -1,0 +1,14 @@
+{
+  "name": "PieFed",
+  "aliases": [
+    "pie fed"
+  ],
+  "trap": false,
+  "desc": "PieFed is an open-source, federated link-aggregation platform in the Threadiverse.",
+  "wiki": null,
+  "url": "https://piefed.social",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-83"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Airtel",
+  "aliases": [
+    "Bharti Airtel"
+  ],
+  "trap": false,
+  "desc": "Airtel is an Indian telecommunications and internet provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-6"
+}

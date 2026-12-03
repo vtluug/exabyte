@@ -1,0 +1,13 @@
+{
+  "name": "Filebeat",
+  "aliases": [],
+  "trap": false,
+  "desc": "Filebeat is a lightweight log shipper from Elastic.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-28"
+}

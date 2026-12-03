@@ -1,0 +1,15 @@
+{
+  "name": "HDBaseT",
+  "aliases": [
+    "HD BaseT"
+  ],
+  "trap": false,
+  "desc": "HDBaseT carries video, audio, Ethernet, and power over twisted-pair cable.",
+  "wiki": "HDBaseT",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-69"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "GFS2",
+  "aliases": [
+    "Global File System 2"
+  ],
+  "trap": false,
+  "desc": "GFS2 is Red Hat's shared-disk cluster filesystem for high-availability Linux clusters.",
+  "wiki": "GFS2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-30"
+}

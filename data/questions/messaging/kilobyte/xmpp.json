@@ -1,0 +1,14 @@
+{
+  "name": "XMPP",
+  "aliases": [
+    "jabber"
+  ],
+  "trap": true,
+  "desc": "XMPP is an open XML-based messaging protocol, formerly known as Jabber, used by many federated chat apps.",
+  "wiki": "XMPP",
+  "url": "https://xmpp.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-6"
+}

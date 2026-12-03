@@ -1,0 +1,11 @@
+{
+  "id": "browser-163",
+  "name": "AWeb",
+  "wiki": "AWeb",
+  "aliases": [],
+  "source": "List of web browsers",
+  "views": 198,
+  "desc": "AWeb is a web browser for the Amiga range of computers. Originally developed by Yvon Rozijn, AWeb was shipped with version 3.9 of AmigaOS, and is now open source. AWeb supports HTML 3.2, and some 4.01, JavaScript, frames, SSL, and various other Netscape and Internet Explorer features.",
+  "page_title": "AWeb",
+  "trap": false
+}

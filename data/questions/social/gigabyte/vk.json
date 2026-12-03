@@ -1,0 +1,15 @@
+{
+  "name": "VK",
+  "aliases": [
+    "vk.com",
+    "vkontakte"
+  ],
+  "trap": false,
+  "desc": "VK is a major Russian social network with feeds, communities, messaging, and media.",
+  "wiki": "VK (service)",
+  "url": "https://vk.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-55"
+}

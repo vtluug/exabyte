@@ -1,0 +1,14 @@
+{
+  "name": "Atom",
+  "aliases": [
+    "atom editor"
+  ],
+  "trap": false,
+  "desc": "Atom was a free, open-source editor by GitHub (2014-2022), built on Electron and extensible with community packages.",
+  "wiki": "Atom (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-22"
+}

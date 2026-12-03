@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-168",
+  "name": "Decimal.js",
+  "aliases": [
+    "decimal"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Decimal.js provides arbitrary-precision decimal arithmetic for JavaScript.",
+  "wiki": null,
+  "url": "https://mikemcl.github.io/decimal.js/",
+  "trap": false
+}

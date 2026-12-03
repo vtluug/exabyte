@@ -1,0 +1,13 @@
+{
+  "name": "ConnectBot",
+  "aliases": [],
+  "trap": false,
+  "desc": "ConnectBot is an open-source SSH and Telnet client for Android with a terminal emulator.",
+  "wiki": null,
+  "url": "https://connectbot.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-53"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Descript",
+  "aliases": [
+    "Descript Video"
+  ],
+  "trap": false,
+  "desc": "Descript is a text-based video and podcast editor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-26"
+}

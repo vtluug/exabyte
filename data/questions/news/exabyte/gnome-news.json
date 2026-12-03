@@ -1,0 +1,14 @@
+{
+  "name": "GNOME News",
+  "aliases": [
+    "GNOME Blog"
+  ],
+  "trap": false,
+  "desc": "GNOME News is the GNOME project's official news and release blog.",
+  "wiki": null,
+  "url": "https://blogs.gnome.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-83"
+}

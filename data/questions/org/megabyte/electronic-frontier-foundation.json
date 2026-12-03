@@ -1,0 +1,15 @@
+{
+  "name": "Electronic Frontier Foundation",
+  "aliases": [
+    "EFF"
+  ],
+  "trap": false,
+  "desc": "The Electronic Frontier Foundation is a nonprofit defending civil liberties in the digital world.",
+  "wiki": null,
+  "url": "https://www.eff.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "org-16"
+}

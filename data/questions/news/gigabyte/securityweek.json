@@ -1,0 +1,14 @@
+{
+  "name": "SecurityWeek",
+  "aliases": [
+    "Security Week"
+  ],
+  "trap": false,
+  "desc": "SecurityWeek is a cybersecurity news publication covering vulnerabilities, policy, and enterprise security.",
+  "wiki": "SecurityWeek",
+  "url": "https://www.securityweek.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-58"
+}

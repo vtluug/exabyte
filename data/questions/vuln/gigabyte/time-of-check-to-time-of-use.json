@@ -1,0 +1,14 @@
+{
+  "name": "Time-of-check to time-of-use",
+  "aliases": [
+    "TOCTOU"
+  ],
+  "trap": false,
+  "desc": "Time-of-check to time-of-use is a race where a resource changes between a security check and the operation that uses it.",
+  "wiki": "Time-of-check to time-of-use",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-74"
+}

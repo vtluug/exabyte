@@ -1,0 +1,15 @@
+{
+  "name": "Arris",
+  "aliases": [
+    "Arris Group"
+  ],
+  "trap": false,
+  "desc": "Arris is a network equipment maker known for cable modems, gateways, and broadband gear.",
+  "wiki": "Arris International",
+  "url": "https://www.arris.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-19"
+}

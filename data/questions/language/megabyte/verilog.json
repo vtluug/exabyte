@@ -1,0 +1,15 @@
+{
+  "name": "Verilog",
+  "aliases": [
+    "Verilog HDL"
+  ],
+  "trap": false,
+  "desc": "Verilog is a hardware description language used to model and design digital circuits.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Verilog",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-201"
+}

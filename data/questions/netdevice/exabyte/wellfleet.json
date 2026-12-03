@@ -1,0 +1,15 @@
+{
+  "name": "Wellfleet",
+  "aliases": [
+    "Wellfleet Communications"
+  ],
+  "trap": false,
+  "desc": "Wellfleet Communications was a router company that merged with SynOptics to form Bay Networks.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-81"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Intel 80186",
+  "aliases": [
+    "80186"
+  ],
+  "trap": false,
+  "desc": "Intel x86 microprocessor with integrated peripherals.",
+  "wiki": "Intel 80186",
+  "url": "https://en.wikipedia.org/wiki/Intel_80186",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-47"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ProComm Plus",
+  "aliases": [
+    "ProComm"
+  ],
+  "trap": false,
+  "desc": "ProComm Plus is a classic DOS and Windows terminal emulator and communications program for BBS and serial use.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-68"
+}

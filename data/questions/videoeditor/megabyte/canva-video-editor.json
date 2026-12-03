@@ -1,0 +1,15 @@
+{
+  "name": "Canva Video Editor",
+  "aliases": [
+    "Canva Video"
+  ],
+  "trap": false,
+  "desc": "Canva's video editor is a browser-based editing tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-23"
+}

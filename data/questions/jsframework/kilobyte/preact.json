@@ -1,0 +1,14 @@
+{
+  "name": "Preact",
+  "aliases": [
+    "preactjs"
+  ],
+  "trap": true,
+  "desc": "Preact is a fast 3 kB alternative to React with a similar component API, virtual DOM and a compatibility layer for React ecosystem packages.",
+  "wiki": null,
+  "url": "https://preactjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-9"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Limbo",
+  "aliases": [
+    "Limbo language"
+  ],
+  "trap": false,
+  "desc": "Limbo is a concurrent programming language created at Bell Labs for the Inferno operating system.",
+  "wiki": "Limbo (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-51"
+}

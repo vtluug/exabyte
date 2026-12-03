@@ -1,0 +1,14 @@
+{
+  "id": "language-165",
+  "name": "Q",
+  "wiki": "Q (programming language from Kx Systems)",
+  "aliases": [
+    "Q (programming language from Kx Systems)",
+    "Q#"
+  ],
+  "source": "List of programming languages",
+  "views": 2176,
+  "desc": "Q is a programming language for array processing, developed by Arthur Whitney. It is proprietary software, commercialized by KX Systems. Q serves as the query language for kdb+, a disk based and in-memory, column-based database. Kdb+ is based on the language k, a terse variant of the language APL.",
+  "page_title": "Q (programming language from Kx Systems)",
+  "trap": false
+}

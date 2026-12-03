@@ -1,0 +1,13 @@
+{
+  "name": "LXD",
+  "aliases": [],
+  "trap": false,
+  "desc": "LXD is a system container and virtual machine manager built on LXC.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-25"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SourceHut Pages",
+  "aliases": [
+    "srht.site"
+  ],
+  "trap": false,
+  "desc": "SourceHut Pages is a minimalist static hosting service for SourceHut users, published at srht.site.",
+  "wiki": null,
+  "url": "https://srht.site/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-28"
+}

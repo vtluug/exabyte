@@ -1,0 +1,14 @@
+{
+  "name": "The Mana World",
+  "aliases": [
+    "TMW"
+  ],
+  "trap": false,
+  "desc": "Free and open-source 2D MMORPG with pixel art, quests, and a player-driven economy, inspired by early console RPGs.",
+  "wiki": null,
+  "url": "https://www.themanaworld.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-65"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "GNOME Foundation",
+  "aliases": [
+    "GNOME"
+  ],
+  "trap": true,
+  "desc": "The GNOME Foundation is a nonprofit that supports the GNOME desktop environment and its free-software community.",
+  "wiki": "GNOME Foundation",
+  "url": "https://foundation.gnome.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-6"
+}

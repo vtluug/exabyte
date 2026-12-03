@@ -1,0 +1,15 @@
+{
+  "name": "Orbment",
+  "aliases": [
+    "orbment compositor"
+  ],
+  "trap": false,
+  "desc": "Orbment was an early tiling Wayland compositor built on wlc and libinput.",
+  "wiki": null,
+  "url": "https://github.com/Cloudef/orbment",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-40"
+}

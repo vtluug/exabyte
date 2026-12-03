@@ -1,0 +1,16 @@
+{
+  "name": "Ranish Partition Manager",
+  "aliases": [
+    "ranish",
+    "rpm boot manager"
+  ],
+  "trap": false,
+  "desc": "Ranish Partition Manager is a freeware partition editor and boot manager for multi-boot systems.",
+  "wiki": "Ranish Partition Manager",
+  "url": "https://sourceforge.net/projects/ranish/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-54"
+}

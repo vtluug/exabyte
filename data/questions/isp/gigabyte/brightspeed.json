@@ -1,0 +1,13 @@
+{
+  "name": "Brightspeed",
+  "aliases": [],
+  "trap": false,
+  "desc": "Brightspeed is a US fiber and copper broadband provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-48"
+}

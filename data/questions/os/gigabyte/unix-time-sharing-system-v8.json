@@ -1,0 +1,13 @@
+{
+  "id": "os-264",
+  "name": "UNIX Time-Sharing System v8",
+  "wiki": "Version 8 Unix",
+  "aliases": [
+    "unix v8"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "Research Unix",
+  "trap": false
+}

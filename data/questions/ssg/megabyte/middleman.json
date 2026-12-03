@@ -1,0 +1,13 @@
+{
+  "name": "Middleman",
+  "aliases": [],
+  "trap": false,
+  "desc": "Middleman is a Ruby static site generator for building modern websites.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-18"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Elbrus 2000",
+  "aliases": [
+    "e2k",
+    "elbrus"
+  ],
+  "trap": false,
+  "desc": "Elbrus 2000 (E2K) is a Russian VLIW instruction set architecture developed by MCST for Elbrus processors.",
+  "wiki": "Elbrus 2000",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-75"
+}

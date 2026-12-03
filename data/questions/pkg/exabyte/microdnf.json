@@ -1,0 +1,12 @@
+{
+  "name": "Microdnf",
+  "aliases": [],
+  "trap": false,
+  "desc": "microdnf is a minimal DNF implementation for RPM-based container images, using libdnf without the full Python stack.",
+  "wiki": "Microdnf",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-83"
+}

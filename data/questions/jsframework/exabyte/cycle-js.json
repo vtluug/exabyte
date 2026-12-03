@@ -1,0 +1,15 @@
+{
+  "name": "Cycle.js",
+  "aliases": [
+    "cycle",
+    "cyclejs"
+  ],
+  "trap": false,
+  "desc": "Cycle.js is a functional and reactive JavaScript framework where applications are pure functions of streams, using RxJS-style observables.",
+  "wiki": "Cycle.js",
+  "url": "https://cycle.js.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-64"
+}

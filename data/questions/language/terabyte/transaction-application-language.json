@@ -1,0 +1,13 @@
+{
+  "id": "language-610",
+  "name": "Transaction Application Language",
+  "wiki": "Transaction Application Language",
+  "aliases": [
+    "tal"
+  ],
+  "source": "List of programming languages",
+  "views": 311,
+  "desc": "Transaction Application Language or TAL (originally \"Tandem Application Language\") is a block-structured, procedural language optimized for use on Tandem (and later HP NonStop) hardware. TAL resembles a cross between C and Pascal. It was the original system programming language for the Tandem Computers CISC machines,",
+  "page_title": "Transaction Application Language",
+  "trap": false
+}

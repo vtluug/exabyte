@@ -1,0 +1,15 @@
+{
+  "name": "Snyk Code",
+  "aliases": [
+    "Snyk"
+  ],
+  "trap": false,
+  "desc": "Snyk Code is a developer-first static security analyzer.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-53"
+}

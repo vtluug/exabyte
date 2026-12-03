@@ -1,0 +1,16 @@
+{
+  "name": "MIPS",
+  "aliases": [
+    "mips architecture",
+    "mips32",
+    "mips64"
+  ],
+  "trap": true,
+  "desc": "MIPS is a reduced instruction set architecture developed by MIPS Computer Systems, widely used in embedded systems, routers and game consoles.",
+  "wiki": "MIPS architecture",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-7"
+}

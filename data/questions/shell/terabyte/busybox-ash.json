@@ -1,0 +1,15 @@
+{
+  "name": "BusyBox ash",
+  "aliases": [
+    "busybox sh"
+  ],
+  "trap": false,
+  "desc": "BusyBox ash is the Almquist shell implementation bundled in BusyBox for embedded Linux systems.",
+  "wiki": "BusyBox",
+  "url": "https://busybox.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-25"
+}

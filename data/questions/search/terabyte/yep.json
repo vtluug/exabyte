@@ -1,0 +1,16 @@
+{
+  "name": "Yep",
+  "aliases": [
+    "Yep.com",
+    "Yep search"
+  ],
+  "trap": false,
+  "desc": "A search engine launched by Ahrefs in 2022 that shares ad revenue with indexed publishers.",
+  "wiki": "Yep (search engine)",
+  "url": "https://en.wikipedia.org/wiki/Yep_(search_engine)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-89"
+}

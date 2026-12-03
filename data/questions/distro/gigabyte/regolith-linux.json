@@ -1,0 +1,14 @@
+{
+  "id": "distro-160",
+  "name": "Regolith Linux",
+  "aliases": [
+    "regolith"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Regolith Linux is an Ubuntu-based distro built around the i3 tiling window manager.",
+  "wiki": "Regolith Linux",
+  "url": "https://regolith-linux.org",
+  "trap": false
+}

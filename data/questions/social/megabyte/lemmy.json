@@ -1,0 +1,14 @@
+{
+  "name": "Lemmy",
+  "aliases": [
+    "lemmy social"
+  ],
+  "trap": false,
+  "desc": "Lemmy is a free, open-source, federated link-aggregator and discussion platform, similar to Reddit.",
+  "wiki": "Lemmy (social network)",
+  "url": "https://join-lemmy.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-24"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "KWrite",
+  "aliases": [
+    "kwrite editor"
+  ],
+  "trap": false,
+  "desc": "KWrite is a lightweight KDE text editor that shares the Kate editor component and supports syntax highlighting.",
+  "wiki": "KWrite",
+  "url": "https://apps.kde.org/kwrite/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-31"
+}

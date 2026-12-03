@@ -1,0 +1,13 @@
+{
+  "name": "ExpressVPN",
+  "aliases": [],
+  "trap": false,
+  "desc": "A commercial VPN service owned by Kape Technologies, known for its Lightway protocol.",
+  "wiki": "ExpressVPN",
+  "url": "https://www.expressvpn.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-15"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MacVim",
+  "aliases": [],
+  "trap": false,
+  "desc": "MacVim is a macOS graphical front end for Vim with native menus and windows.",
+  "wiki": null,
+  "url": "https://macvim.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-33"
+}

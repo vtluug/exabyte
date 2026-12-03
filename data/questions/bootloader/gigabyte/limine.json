@@ -1,0 +1,15 @@
+{
+  "name": "Limine",
+  "aliases": [
+    "limine bootloader"
+  ],
+  "trap": false,
+  "desc": "Limine is a modern portable bootloader supporting BIOS and UEFI, known for its graphical menu and Linux support.",
+  "wiki": null,
+  "url": "https://limine-bootloader.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-20"
+}

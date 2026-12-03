@@ -1,0 +1,14 @@
+{
+  "name": "systemd",
+  "aliases": [
+    "systemd init"
+  ],
+  "trap": false,
+  "desc": "systemd is a Linux init system and service manager, the default on most major distributions; it also handles logging, timers and device management.",
+  "wiki": "Systemd",
+  "url": "https://systemd.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-1"
+}

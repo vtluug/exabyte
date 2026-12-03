@@ -1,0 +1,15 @@
+{
+  "name": "Patch cable",
+  "aliases": [
+    "patch cord"
+  ],
+  "trap": false,
+  "desc": "Patch cable is a short flexible cable used to connect equipment in a rack or network.",
+  "wiki": "Patch cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-44"
+}

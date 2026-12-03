@@ -1,0 +1,13 @@
+{
+  "name": "Pairing heap",
+  "aliases": [],
+  "trap": false,
+  "desc": "Self-adjusting heap with simple melding and amortized logarithmic operations.",
+  "wiki": "Pairing heap",
+  "url": "https://en.wikipedia.org/wiki/Pairing_heap",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-62"
+}

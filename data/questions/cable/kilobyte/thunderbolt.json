@@ -1,0 +1,15 @@
+{
+  "name": "Thunderbolt",
+  "aliases": [
+    "Thunderbolt cable"
+  ],
+  "trap": false,
+  "desc": "Thunderbolt carries high-speed data, video, and power over a single cable.",
+  "wiki": "Thunderbolt (interface)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-20"
+}

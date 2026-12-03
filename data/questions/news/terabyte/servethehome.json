@@ -1,0 +1,15 @@
+{
+  "name": "ServeTheHome",
+  "aliases": [
+    "STH"
+  ],
+  "trap": false,
+  "desc": "News and reviews site focused on servers and homelab hardware.",
+  "wiki": null,
+  "url": "https://www.servethehome.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-76"
+}

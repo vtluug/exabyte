@@ -1,0 +1,15 @@
+{
+  "name": "Mutter",
+  "aliases": [
+    "Mutter compositor",
+    "GNOME Mutter"
+  ],
+  "trap": false,
+  "desc": "Mutter is GNOME's compositing window manager and the default Wayland compositor for GNOME sessions.",
+  "wiki": "Mutter (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-2"
+}

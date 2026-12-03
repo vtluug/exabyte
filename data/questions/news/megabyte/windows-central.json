@@ -1,0 +1,14 @@
+{
+  "name": "Windows Central",
+  "aliases": [
+    "WindowsCentral"
+  ],
+  "trap": false,
+  "desc": "Windows Central is a Microsoft-focused news and reviews site covering Windows and Xbox.",
+  "wiki": "Windows Central",
+  "url": "https://www.windowscentral.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-31"
+}

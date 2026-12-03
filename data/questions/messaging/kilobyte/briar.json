@@ -1,0 +1,14 @@
+{
+  "name": "Briar",
+  "aliases": [
+    "briar app"
+  ],
+  "trap": true,
+  "desc": "Briar is an open-source, peer-to-peer messenger that syncs over Tor or local networks and works offline.",
+  "wiki": "Briar (software)",
+  "url": "https://briarproject.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-3"
+}

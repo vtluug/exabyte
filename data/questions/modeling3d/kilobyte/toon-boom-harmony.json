@@ -1,0 +1,15 @@
+{
+  "name": "Toon Boom Harmony",
+  "aliases": [
+    "Toon Boom"
+  ],
+  "trap": false,
+  "desc": "Toon Boom Harmony is a professional 2D animation suite.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-23"
+}

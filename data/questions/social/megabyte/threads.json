@@ -1,0 +1,14 @@
+{
+  "name": "Threads",
+  "aliases": [
+    "threads app"
+  ],
+  "trap": false,
+  "desc": "Threads is Meta's text-based social network linked to Instagram and the fediverse.",
+  "wiki": "Threads (social network)",
+  "url": "https://threads.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-32"
+}

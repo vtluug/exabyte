@@ -1,0 +1,15 @@
+{
+  "name": "Apache NiFi",
+  "aliases": [
+    "NiFi"
+  ],
+  "trap": false,
+  "desc": "Apache NiFi is a data flow automation and processing platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-21"
+}

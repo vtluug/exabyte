@@ -1,0 +1,14 @@
+{
+  "name": "Tox",
+  "aliases": [
+    "tox protocol"
+  ],
+  "trap": false,
+  "desc": "Tox is an open-source, peer-to-peer instant messaging and calling protocol designed as a Skype replacement.",
+  "wiki": "Tox (protocol)",
+  "url": "https://tox.chat",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-15"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kernel-53",
+  "name": "Amiga Exec",
+  "wiki": "Exec (Amiga)",
+  "aliases": [
+    "Amiga Exec SG",
+    "Amiga Exec SG (2nd Generation)",
+    "exec",
+    "amigaos exec",
+    "Amiga Exec kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 0,
+  "desc": "",
+  "page_title": "Exec (Amiga)",
+  "trap": false
+}

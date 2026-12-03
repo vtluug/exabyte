@@ -1,0 +1,16 @@
+{
+  "name": "Haystack",
+  "aliases": [
+    "Haystack framework",
+    "deepset Haystack"
+  ],
+  "trap": false,
+  "desc": "An open-source Python framework for building search, question answering, and retrieval pipelines.",
+  "wiki": null,
+  "url": "https://haystack.deepset.ai/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-84"
+}

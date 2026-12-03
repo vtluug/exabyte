@@ -1,0 +1,14 @@
+{
+  "id": "distro-151",
+  "name": "OpenMediaVault",
+  "aliases": [
+    "omv"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "OpenMediaVault is a Debian-based NAS operating system.",
+  "wiki": "OpenMediaVault",
+  "url": "https://www.openmediavault.org",
+  "trap": false
+}

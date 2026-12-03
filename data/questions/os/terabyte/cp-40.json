@@ -1,0 +1,11 @@
+{
+  "id": "os-320",
+  "name": "CP-40",
+  "wiki": "CP-40",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 340,
+  "desc": "CP-40 was a research precursor to CP-67, which in turn was part of IBM's then-revolutionary CP[-67]/CMS \u2013 a virtual machine/virtual memory time-sharing operating system for the IBM System/360 Model 67, and the parent of IBM's VM family. CP-40 ran multiple instances of client operating systems \u2013 particularly CMS,",
+  "page_title": "IBM CP-40",
+  "trap": false
+}

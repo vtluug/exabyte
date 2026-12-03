@@ -1,0 +1,15 @@
+{
+  "name": "Source",
+  "aliases": [
+    "Source Engine"
+  ],
+  "trap": false,
+  "desc": "Source is Valve's game engine used by Half-Life 2 and many other games.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-6"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Prometheus",
+  "aliases": [
+    "Prometheus monitoring"
+  ],
+  "trap": false,
+  "desc": "Prometheus is an open-source monitoring and alerting toolkit with a time-series database.",
+  "wiki": null,
+  "url": "https://prometheus.io",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-12"
+}

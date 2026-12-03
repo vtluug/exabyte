@@ -1,0 +1,15 @@
+{
+  "name": "Org publish",
+  "aliases": [
+    "Org mode publishing"
+  ],
+  "trap": false,
+  "desc": "Org publish is Org mode's built-in system for exporting notes to static HTML pages.",
+  "wiki": "Org-mode",
+  "url": "https://orgmode.org/manual/Publishing.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-45"
+}

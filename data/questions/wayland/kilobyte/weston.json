@@ -1,0 +1,14 @@
+{
+  "name": "Weston",
+  "aliases": [
+    "Weston compositor"
+  ],
+  "trap": true,
+  "desc": "Weston is the reference Wayland compositor maintained by the Wayland project, used for testing, embedded systems, and kiosks.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-6"
+}

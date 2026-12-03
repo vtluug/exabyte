@@ -1,0 +1,15 @@
+{
+  "name": "Remotion",
+  "aliases": [
+    "Remotion Video"
+  ],
+  "trap": false,
+  "desc": "Remotion lets you create videos with React.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-53"
+}

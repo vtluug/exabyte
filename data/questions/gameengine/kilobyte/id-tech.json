@@ -1,0 +1,15 @@
+{
+  "name": "id Tech",
+  "aliases": [
+    "id Tech engine"
+  ],
+  "trap": false,
+  "desc": "id Tech is the family of engines from id Software.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-21"
+}

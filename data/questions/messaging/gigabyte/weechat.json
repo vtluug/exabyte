@@ -1,0 +1,12 @@
+{
+  "name": "WeeChat",
+  "aliases": [],
+  "trap": false,
+  "desc": "WeeChat is a highly extensible, open-source IRC and chat client that runs in a terminal.",
+  "wiki": "WeeChat",
+  "url": "https://weechat.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-36"
+}

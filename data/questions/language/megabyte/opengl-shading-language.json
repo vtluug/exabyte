@@ -1,0 +1,13 @@
+{
+  "id": "language-152",
+  "name": "OpenGL Shading Language",
+  "wiki": "OpenGL Shading Language",
+  "aliases": [
+    "glsl"
+  ],
+  "source": "List of programming languages",
+  "views": 4559,
+  "desc": "OpenGL Shading Language (GLSL) is a high-level shading language with a syntax based on the C programming language. It was created by the OpenGL ARB (OpenGL Architecture Review Board) to give developers more direct control of the graphics pipeline without having to use ARB assembly language or hardware-specific language",
+  "page_title": "OpenGL Shading Language",
+  "trap": false
+}

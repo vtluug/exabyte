@@ -1,0 +1,16 @@
+{
+  "name": "Vue.js",
+  "aliases": [
+    "vue",
+    "vuejs",
+    "vue 3"
+  ],
+  "trap": false,
+  "desc": "Vue.js is a progressive, open-source JavaScript framework for building user interfaces and single-page applications, created by Evan You in 2014.",
+  "wiki": "Vue.js",
+  "url": "https://vuejs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-5"
+}

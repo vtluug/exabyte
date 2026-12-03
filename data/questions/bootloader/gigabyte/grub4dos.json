@@ -1,0 +1,15 @@
+{
+  "name": "GRUB4DOS",
+  "aliases": [
+    "grub for dos",
+    "grub4dos bootloader"
+  ],
+  "trap": false,
+  "desc": "GRUB4DOS is a GRUB-derived bootloader for DOS and Windows that is popular for booting from USB drives and legacy BIOS systems.",
+  "wiki": null,
+  "url": "https://github.com/chenall/grub4dos",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-18"
+}

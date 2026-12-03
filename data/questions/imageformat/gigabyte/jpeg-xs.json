@@ -1,0 +1,15 @@
+{
+  "name": "JPEG XS",
+  "aliases": [
+    "JPXS"
+  ],
+  "trap": false,
+  "desc": "JPEG XS is a low-latency lightweight image compression standard.",
+  "wiki": "JPEG XS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-47"
+}

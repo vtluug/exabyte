@@ -1,0 +1,11 @@
+{
+  "id": "os-396",
+  "name": "Sinclair QDOS",
+  "wiki": "Sinclair QDOS",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 405,
+  "desc": "QDOS is the multitasking operating system found on the Sinclair QL personal computer and its clones. It was designed by Tony Tebby whilst working at Sinclair Research, as an in-house alternative to 68K/OS, which was later cancelled by Sinclair, but released by original authors GST Computer Systems.",
+  "page_title": "Sinclair QDOS",
+  "trap": false
+}

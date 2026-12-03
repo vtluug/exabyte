@@ -1,0 +1,14 @@
+{
+  "name": "Apache Tomcat",
+  "aliases": [
+    "Tomcat"
+  ],
+  "trap": false,
+  "desc": "Apache Tomcat is an open-source Java servlet container and web server implementing the Jakarta Servlet, JSP and WebSocket specifications.",
+  "wiki": "Apache Tomcat",
+  "url": "https://tomcat.apache.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-6"
+}

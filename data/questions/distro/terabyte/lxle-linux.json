@@ -1,0 +1,13 @@
+{
+  "id": "distro-237",
+  "name": "LXLE Linux",
+  "wiki": "LXLE Linux",
+  "aliases": [
+    "LXLE"
+  ],
+  "source": "List of Linux distributions",
+  "views": 596,
+  "desc": "LXLE was a Linux distribution based upon the most recent Ubuntu/Lubuntu LTS release, using the LXDE desktop environment. LXLE is a lightweight distro, with a focus on visual aesthetics, that works well on both old and new hardware.",
+  "page_title": "LXLE Linux",
+  "trap": false
+}

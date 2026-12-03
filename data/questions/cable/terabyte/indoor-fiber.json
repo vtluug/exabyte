@@ -1,0 +1,15 @@
+{
+  "name": "Indoor fiber",
+  "aliases": [
+    "indoor fiber cable"
+  ],
+  "trap": false,
+  "desc": "Indoor fiber is rated for inside-plant cabling.",
+  "wiki": "Fiber-optic cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-92"
+}

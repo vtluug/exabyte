@@ -1,0 +1,15 @@
+{
+  "name": "Bluebird",
+  "aliases": [
+    "bluebirdjs"
+  ],
+  "trap": false,
+  "desc": "Bluebird is a full-featured Promise library for JavaScript known for its performance and debugging tools.",
+  "wiki": null,
+  "url": "https://github.com/petkaantonov/bluebird",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-55"
+}

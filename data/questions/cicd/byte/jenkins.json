@@ -1,0 +1,13 @@
+{
+  "name": "Jenkins",
+  "aliases": [],
+  "trap": false,
+  "desc": "Jenkins is a widely used open-source automation server for CI/CD.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-4"
+}

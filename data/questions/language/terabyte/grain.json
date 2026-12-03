@@ -1,0 +1,15 @@
+{
+  "name": "Grain",
+  "aliases": [
+    "Grain language"
+  ],
+  "trap": false,
+  "desc": "Grain is a functional programming language that compiles to WebAssembly.",
+  "wiki": null,
+  "url": "https://grain-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-502"
+}

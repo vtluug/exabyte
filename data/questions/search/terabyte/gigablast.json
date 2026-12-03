@@ -1,0 +1,15 @@
+{
+  "name": "Gigablast",
+  "aliases": [
+    "Gigablast search"
+  ],
+  "trap": false,
+  "desc": "Gigablast was an independent open-source search engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-83"
+}

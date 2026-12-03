@@ -1,0 +1,15 @@
+{
+  "name": "AWS CodeDeploy",
+  "aliases": [
+    "CodeDeploy"
+  ],
+  "trap": false,
+  "desc": "AWS CodeDeploy is a deployment automation service for applications running on EC2, Lambda, and ECS.",
+  "wiki": null,
+  "url": "https://aws.amazon.com/codedeploy/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-30"
+}

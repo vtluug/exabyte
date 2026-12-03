@@ -1,0 +1,14 @@
+{
+  "name": "TECO",
+  "aliases": [
+    "teco editor"
+  ],
+  "trap": false,
+  "desc": "TECO is a historical character-oriented text editor from the 1960s and an ancestor of Emacs.",
+  "wiki": "TECO (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-43"
+}

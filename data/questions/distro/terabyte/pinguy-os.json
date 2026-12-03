@@ -1,0 +1,13 @@
+{
+  "id": "distro-246",
+  "name": "Pinguy OS",
+  "wiki": "Pinguy OS",
+  "aliases": [
+    "Pinguy"
+  ],
+  "source": "List of Linux distributions",
+  "views": 305,
+  "desc": "Pinguy OS was a Linux distribution for x86-based personal computers. Pinguy OS is based on Ubuntu, a GNOME-based desktop environment, which was discontinued in 2019 due to it no longer being financially viable. Despite no longer receiving any major version updates,",
+  "page_title": "Pinguy OS",
+  "trap": false
+}

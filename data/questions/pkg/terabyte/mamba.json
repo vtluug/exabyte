@@ -1,0 +1,15 @@
+{
+  "name": "Mamba",
+  "aliases": [
+    "Mamba package manager"
+  ],
+  "trap": false,
+  "desc": "Mamba is a fast, Conda-compatible package manager.",
+  "wiki": null,
+  "url": "https://mamba.readthedocs.io/en/latest/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-61"
+}

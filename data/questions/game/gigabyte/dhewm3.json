@@ -1,0 +1,15 @@
+{
+  "name": "dhewm3",
+  "aliases": [
+    "dhewm 3"
+  ],
+  "trap": false,
+  "desc": "dhewm3 is a source port of id Software's Doom 3 engine.",
+  "wiki": null,
+  "url": "https://dhewm3.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "game-39"
+}

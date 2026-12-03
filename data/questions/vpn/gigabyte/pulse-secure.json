@@ -1,0 +1,15 @@
+{
+  "name": "Pulse Secure",
+  "aliases": [
+    "Ivanti Pulse Secure"
+  ],
+  "trap": false,
+  "desc": "Pulse Secure is an enterprise VPN solution now owned by Ivanti.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-50"
+}

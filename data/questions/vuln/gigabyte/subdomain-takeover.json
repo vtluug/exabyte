@@ -1,0 +1,16 @@
+{
+  "name": "Subdomain takeover",
+  "aliases": [
+    "subdomain hijacking",
+    "dangling DNS"
+  ],
+  "trap": false,
+  "desc": "A vulnerability where a dangling DNS record points to an unclaimed service that an attacker can register and control.",
+  "wiki": null,
+  "url": "https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/10-Test_for_Subdomain_Takeover",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-72"
+}

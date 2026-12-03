@@ -1,0 +1,11 @@
+{
+  "id": "distro-276",
+  "name": "Fermi Linux LTS",
+  "wiki": "Fermi Linux LTS",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 188,
+  "desc": "Fermi Linux is the generic name for Linux distributions that are created and used at Fermi National Accelerator Laboratory (Fermilab). These releases have gone under different names: Fermi Linux, Fermi Linux LTS, LTS, Fermi Linux STS, STS, Scientific Linux Fermi, SLF.",
+  "page_title": "Fermi Linux",
+  "trap": false
+}

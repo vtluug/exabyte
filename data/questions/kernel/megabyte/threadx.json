@@ -1,0 +1,16 @@
+{
+  "name": "ThreadX",
+  "aliases": [
+    "Azure RTOS ThreadX",
+    "ThreadX kernel"
+  ],
+  "trap": false,
+  "desc": "ThreadX is a real-time operating system kernel from Express Logic, now maintained by Microsoft as Azure RTOS ThreadX.",
+  "wiki": "ThreadX",
+  "url": "https://github.com/azure-rtos/threadx",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-22"
+}

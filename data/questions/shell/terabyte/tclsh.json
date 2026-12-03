@@ -1,0 +1,15 @@
+{
+  "name": "tclsh",
+  "aliases": [
+    "tcl shell"
+  ],
+  "trap": false,
+  "desc": "tclsh is the standard Tcl command shell, providing an interactive interpreter for Tcl scripts.",
+  "wiki": "Tcl",
+  "url": "https://www.tcl-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-39"
+}

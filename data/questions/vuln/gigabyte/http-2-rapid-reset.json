@@ -1,0 +1,16 @@
+{
+  "name": "HTTP/2 Rapid Reset",
+  "aliases": [
+    "CVE-2023-44487",
+    "Rapid Reset attack"
+  ],
+  "trap": false,
+  "desc": "A denial-of-service technique abusing HTTP/2 stream cancellation, tracked as CVE-2023-44487, used in record-breaking attacks.",
+  "wiki": null,
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-44487",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-52"
+}

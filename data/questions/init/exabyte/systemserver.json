@@ -1,0 +1,15 @@
+{
+  "name": "SystemServer",
+  "aliases": [
+    "serenity system server"
+  ],
+  "trap": false,
+  "desc": "SystemServer is SerenityOS's userspace service manager, starting and supervising core system services.",
+  "wiki": null,
+  "url": "https://github.com/SerenityOS/serenity/tree/master/Userland/Services/SystemServer",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-42"
+}

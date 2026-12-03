@@ -1,0 +1,15 @@
+{
+  "name": "Apache Kudu",
+  "aliases": [
+    "Kudu"
+  ],
+  "trap": false,
+  "desc": "Apache Kudu is a columnar storage engine for fast analytics on changing data.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-44"
+}

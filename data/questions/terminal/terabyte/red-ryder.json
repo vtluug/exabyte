@@ -1,0 +1,14 @@
+{
+  "name": "Red Ryder",
+  "aliases": [
+    "Red Ryder terminal"
+  ],
+  "trap": false,
+  "desc": "Red Ryder is a classic Mac OS terminal emulator from the 1980s, used for BBS and serial connections.",
+  "wiki": "Red Ryder (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-71"
+}

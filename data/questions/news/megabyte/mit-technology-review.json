@@ -1,0 +1,15 @@
+{
+  "name": "MIT Technology Review",
+  "aliases": [
+    "Technology Review"
+  ],
+  "trap": false,
+  "desc": "Technology magazine and news site published by MIT.",
+  "wiki": "MIT Technology Review",
+  "url": "https://www.technologyreview.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-23"
+}

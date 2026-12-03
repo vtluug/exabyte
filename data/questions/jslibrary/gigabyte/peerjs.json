@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-87",
+  "name": "PeerJS",
+  "aliases": [
+    "peer js"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "PeerJS is a JavaScript library that simplifies WebRTC peer-to-peer connections.",
+  "wiki": null,
+  "url": "https://peerjs.com",
+  "trap": false
+}

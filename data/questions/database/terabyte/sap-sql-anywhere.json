@@ -1,0 +1,16 @@
+{
+  "name": "SAP SQL Anywhere",
+  "aliases": [
+    "SQL Anywhere",
+    "Sybase SQL Anywhere"
+  ],
+  "trap": false,
+  "desc": "SAP SQL Anywhere is an embedded relational database management system originally developed by Sybase.",
+  "wiki": "SQL Anywhere",
+  "url": "https://en.wikipedia.org/wiki/SQL_Anywhere",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-80"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "LDAP injection",
+  "aliases": [
+    "LDAP injection attack"
+  ],
+  "trap": false,
+  "desc": "LDAP injection inserts malicious filter syntax into directory queries, potentially bypassing authentication or exposing records.",
+  "wiki": "LDAP injection",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-93"
+}

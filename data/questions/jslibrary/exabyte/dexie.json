@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-169",
+  "name": "Dexie",
+  "aliases": [
+    "dexie.js"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Dexie is a wrapper library for IndexedDB with a concise query API.",
+  "wiki": null,
+  "url": "https://dexie.org",
+  "trap": false
+}

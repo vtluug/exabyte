@@ -1,0 +1,13 @@
+{
+  "name": "MonetDB",
+  "aliases": [],
+  "trap": false,
+  "desc": "MonetDB is an open-source column-store database for analytical workloads.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-56"
+}

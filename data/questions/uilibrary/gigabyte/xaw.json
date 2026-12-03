@@ -1,0 +1,15 @@
+{
+  "name": "Xaw",
+  "aliases": [
+    "x athena widgets",
+    "athena widgets"
+  ],
+  "trap": false,
+  "desc": "Xaw (X Athena Widgets) is a widget set built on the X Toolkit Intrinsics, shipped with X11 and used by classic Unix applications.",
+  "wiki": "X Athena Widgets",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-79"
+}

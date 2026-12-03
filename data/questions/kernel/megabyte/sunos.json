@@ -1,0 +1,13 @@
+{
+  "id": "kernel-21",
+  "name": "SunOS",
+  "wiki": "SunOS",
+  "aliases": [
+    "SunOS kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 5762,
+  "desc": "SunOS is a Unix-branded operating system developed by Sun Microsystems for their workstation and server computer systems from 1982 until the mid-1990s. The SunOS name is usually only used to refer to versions 1.0 to 4.1.4, which were based on BSD,",
+  "page_title": "SunOS",
+  "trap": false
+}

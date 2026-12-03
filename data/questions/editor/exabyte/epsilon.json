@@ -1,0 +1,14 @@
+{
+  "name": "Epsilon",
+  "aliases": [
+    "epsilon editor"
+  ],
+  "trap": false,
+  "desc": "Epsilon is a commercial Emacs-like text editor by Lugaru Software, sold since the 1980s.",
+  "wiki": "Epsilon (text editor)",
+  "url": "https://www.lugaru.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-82"
+}

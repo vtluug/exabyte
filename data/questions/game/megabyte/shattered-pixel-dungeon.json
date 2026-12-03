@@ -1,0 +1,14 @@
+{
+  "name": "Shattered Pixel Dungeon",
+  "aliases": [
+    "Shattered PD"
+  ],
+  "trap": false,
+  "desc": "Open-source roguelike dungeon crawler for Android and desktop, expanding on Pixel Dungeon with new heroes, items, and balance changes.",
+  "wiki": null,
+  "url": "https://shatteredpixel.com/shatteredpd/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-20"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kernel-5",
+  "name": "Fuchsia kernel",
+  "wiki": null,
+  "aliases": [
+    "fuchsia"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "The Fuchsia kernel is Zircon, a microkernel that underpins Google's Fuchsia operating system.",
+  "page_title": null,
+  "url": "https://fuchsia.dev/fuchsia-src/concepts/kernel",
+  "trap": true
+}

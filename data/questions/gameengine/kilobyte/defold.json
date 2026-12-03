@@ -1,0 +1,13 @@
+{
+  "name": "Defold",
+  "aliases": [],
+  "trap": false,
+  "desc": "Defold is a free game engine focused on 2D games.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-16"
+}

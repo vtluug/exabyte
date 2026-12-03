@@ -1,0 +1,15 @@
+{
+  "name": "Edgecore Networks",
+  "aliases": [
+    "Edgecore"
+  ],
+  "trap": false,
+  "desc": "Edgecore Networks makes data center and enterprise switches and network appliances.",
+  "wiki": null,
+  "url": "https://www.edge-core.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-65"
+}

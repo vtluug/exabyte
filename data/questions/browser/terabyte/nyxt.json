@@ -1,0 +1,15 @@
+{
+  "name": "Nyxt",
+  "aliases": [
+    "Nyxt browser"
+  ],
+  "trap": false,
+  "desc": "Nyxt is a keyboard-driven, extensible web browser inspired by Emacs and Vim.",
+  "wiki": null,
+  "url": "https://nyxt.atlas.engineer/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-136"
+}

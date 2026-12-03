@@ -1,0 +1,14 @@
+{
+  "id": "browser-152",
+  "name": "tkWWW",
+  "aliases": [
+    "tk www"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "tkWWW was an early Tcl/Tk-based web browser and editor.",
+  "wiki": "TkWWW",
+  "url": null,
+  "trap": false
+}

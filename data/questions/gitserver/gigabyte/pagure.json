@@ -1,0 +1,12 @@
+{
+  "name": "Pagure",
+  "aliases": [],
+  "trap": false,
+  "desc": "Pagure is a Python-based Git forge used by Fedora, with issues, pull requests and dist-git support.",
+  "wiki": null,
+  "url": "https://pagure.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-29"
+}

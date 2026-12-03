@@ -1,0 +1,15 @@
+{
+  "name": "Trojan",
+  "aliases": [
+    "Trojan-GFW"
+  ],
+  "trap": false,
+  "desc": "Trojan is a proxy protocol that disguises traffic as HTTPS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-28"
+}

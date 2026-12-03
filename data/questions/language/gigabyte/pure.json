@@ -1,0 +1,11 @@
+{
+  "id": "language-369",
+  "name": "Pure",
+  "wiki": "Pure (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 590,
+  "desc": "Pure, successor to the equational language Q, is a dynamically typed, functional programming language based on term rewriting. It has facilities for user-defined operator syntax, macros, arbitrary-precision arithmetic (multiple-precision numbers), and compiling to native code through LLVM.",
+  "page_title": "Pure (programming language)",
+  "trap": false
+}

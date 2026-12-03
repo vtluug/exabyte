@@ -1,0 +1,15 @@
+{
+  "name": "Microsoft Public License",
+  "aliases": [
+    "Ms-PL"
+  ],
+  "trap": false,
+  "desc": "The Microsoft Public License is a permissive license for .NET projects.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-59"
+}

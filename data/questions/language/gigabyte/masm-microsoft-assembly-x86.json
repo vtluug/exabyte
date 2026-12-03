@@ -1,0 +1,14 @@
+{
+  "id": "language-312",
+  "name": "MASM Microsoft Assembly x86",
+  "wiki": "Microsoft Macro Assembler",
+  "aliases": [
+    "masm",
+    "microsoft macro assembler"
+  ],
+  "source": "List of programming languages",
+  "views": 0,
+  "desc": "",
+  "page_title": "Microsoft Macro Assembler",
+  "trap": false
+}

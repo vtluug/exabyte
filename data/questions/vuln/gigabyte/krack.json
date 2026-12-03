@@ -1,0 +1,15 @@
+{
+  "name": "KRACK",
+  "aliases": [
+    "Key Reinstallation Attack",
+    "Key Reinstallation Attacks"
+  ],
+  "trap": false,
+  "desc": "KRACK was a set of key-reinstallation attacks against WPA2 that could decrypt or inject Wi-Fi traffic under certain conditions.",
+  "wiki": "KRACK",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-55"
+}

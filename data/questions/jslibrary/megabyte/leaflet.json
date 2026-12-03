@@ -1,0 +1,15 @@
+{
+  "name": "Leaflet",
+  "aliases": [
+    "leafletjs",
+    "leaflet.js"
+  ],
+  "trap": false,
+  "desc": "Leaflet is an open-source JavaScript library for mobile-friendly interactive maps, with tiles, markers, layers and plugins.",
+  "wiki": "Leaflet (software)",
+  "url": "https://leafletjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-25"
+}

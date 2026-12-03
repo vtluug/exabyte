@@ -1,0 +1,15 @@
+{
+  "name": "Sway",
+  "aliases": [
+    "swaywm",
+    "Sway WM"
+  ],
+  "trap": false,
+  "desc": "Sway is an i3-compatible tiling compositor built on wlroots and configured with a plain-text file.",
+  "wiki": "Sway (window manager)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-3"
+}

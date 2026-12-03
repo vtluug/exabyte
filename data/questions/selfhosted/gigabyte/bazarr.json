@@ -1,0 +1,15 @@
+{
+  "name": "Bazarr",
+  "aliases": [
+    "Bazarr subtitles"
+  ],
+  "trap": false,
+  "desc": "Bazarr is a self-hosted companion app for Sonarr and Radarr that manages subtitles.",
+  "wiki": null,
+  "url": "https://www.bazarr.media/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-41"
+}

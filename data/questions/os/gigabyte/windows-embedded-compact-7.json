@@ -1,0 +1,13 @@
+{
+  "id": "os-278",
+  "name": "Windows Embedded Compact 7",
+  "wiki": "Windows Embedded Compact 7",
+  "aliases": [
+    "windows ce 7"
+  ],
+  "source": "List of operating systems",
+  "views": 1641,
+  "desc": "Windows Embedded Compact 7 (formerly known as Windows Embedded CE 7.0) is the seventh major release of the Windows Embedded CE operating system developed by Microsoft, released on March 1, 2011. Windows Embedded Compact 7 is a real-time OS, separate from the Windows NT line,",
+  "page_title": "Windows Embedded Compact 7",
+  "trap": false
+}

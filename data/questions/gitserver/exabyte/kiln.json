@@ -1,0 +1,12 @@
+{
+  "name": "Kiln",
+  "aliases": [],
+  "trap": false,
+  "desc": "Kiln was Fog Creek's commercial Git and Mercurial hosting and code review product, later discontinued.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-48"
+}

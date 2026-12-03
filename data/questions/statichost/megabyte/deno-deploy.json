@@ -1,0 +1,14 @@
+{
+  "name": "Deno Deploy",
+  "aliases": [
+    "deno.com/deploy"
+  ],
+  "trap": false,
+  "desc": "Deno Deploy is an edge platform for static assets and TypeScript/JavaScript, with global distribution and Git deploys.",
+  "wiki": null,
+  "url": "https://deno.com/deploy",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-7"
+}

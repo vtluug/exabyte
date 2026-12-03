@@ -1,0 +1,16 @@
+{
+  "name": "MPLS VPN",
+  "aliases": [
+    "MPLS virtual private network",
+    "MPLS L3VPN"
+  ],
+  "trap": false,
+  "desc": "A VPN architecture that uses Multiprotocol Label Switching to create private Layer 3 or Layer 2 networks over a provider backbone.",
+  "wiki": "MPLS VPN",
+  "url": "https://en.wikipedia.org/wiki/MPLS_VPN",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-44"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Immich",
+  "aliases": [
+    "Immich Photos"
+  ],
+  "trap": true,
+  "desc": "Immich is a self-hosted photo and video backup solution with mobile apps, face recognition, and timeline browsing.",
+  "wiki": "Immich",
+  "url": "https://immich.app",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-8"
+}

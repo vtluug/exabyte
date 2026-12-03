@@ -1,0 +1,14 @@
+{
+  "name": "The Dark Mod",
+  "aliases": [
+    "TDM"
+  ],
+  "trap": false,
+  "desc": "Free and open-source first-person stealth game inspired by Thief, with a mission editor and many fan-made missions.",
+  "wiki": "The Dark Mod",
+  "url": "https://www.thedarkmod.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-25"
+}

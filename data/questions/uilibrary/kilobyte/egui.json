@@ -1,0 +1,12 @@
+{
+  "name": "egui",
+  "aliases": [],
+  "trap": true,
+  "desc": "egui is an immediate-mode GUI library for Rust, designed for simplicity and portability and often used for developer tools and game editors.",
+  "wiki": null,
+  "url": "https://github.com/emilk/egui",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-8"
+}

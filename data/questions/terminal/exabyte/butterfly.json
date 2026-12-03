@@ -1,0 +1,15 @@
+{
+  "name": "Butterfly",
+  "aliases": [
+    "butterfly terminal"
+  ],
+  "trap": false,
+  "desc": "Butterfly is a web-based terminal emulator written in Python using Tornado.",
+  "wiki": null,
+  "url": "https://github.com/paradoxxxzero/butterfly",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-83"
+}

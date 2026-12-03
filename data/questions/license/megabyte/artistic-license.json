@@ -1,0 +1,15 @@
+{
+  "name": "Artistic License",
+  "aliases": [
+    "Artistic"
+  ],
+  "trap": false,
+  "desc": "The Artistic License is a free software license used by Perl.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-22"
+}

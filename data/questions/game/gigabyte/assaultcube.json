@@ -1,0 +1,13 @@
+{
+  "name": "AssaultCube",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free multiplayer first-person shooter focused on fast tactical play.",
+  "wiki": "AssaultCube",
+  "url": "https://assault.cubers.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-36"
+}

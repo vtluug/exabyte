@@ -1,0 +1,16 @@
+{
+  "name": "GNU Free Documentation License",
+  "aliases": [
+    "GFDL",
+    "GNU FDL"
+  ],
+  "trap": false,
+  "desc": "The GNU Free Documentation License is a copyleft license from the Free Software Foundation for documentation.",
+  "wiki": null,
+  "url": "https://www.gnu.org/licenses/fdl-1.3.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-33"
+}

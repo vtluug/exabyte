@@ -1,0 +1,13 @@
+{
+  "name": "Travis CI",
+  "aliases": [],
+  "trap": false,
+  "desc": "Travis CI is a hosted continuous integration service for open-source and private projects.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-5"
+}

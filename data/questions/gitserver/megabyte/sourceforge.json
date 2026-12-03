@@ -1,0 +1,15 @@
+{
+  "name": "SourceForge",
+  "aliases": [
+    "sourceforge.net"
+  ],
+  "trap": false,
+  "desc": "SourceForge is a software hosting platform that provides Git repositories along with project downloads and collaboration tools.",
+  "wiki": null,
+  "url": "https://sourceforge.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-13"
+}

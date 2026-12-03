@@ -1,0 +1,14 @@
+{
+  "name": "AnandTech",
+  "aliases": [
+    "Anand Tech"
+  ],
+  "trap": true,
+  "desc": "AnandTech was a respected hardware reviews and analysis site covering CPUs, GPUs, and storage.",
+  "wiki": "AnandTech",
+  "url": "https://www.anandtech.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-9"
+}

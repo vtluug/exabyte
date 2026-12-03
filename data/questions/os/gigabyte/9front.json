@@ -1,0 +1,13 @@
+{
+  "id": "os-145",
+  "name": "9front",
+  "wiki": "9front",
+  "aliases": [
+    "9 front"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "Plan 9 from Bell Labs",
+  "trap": false
+}

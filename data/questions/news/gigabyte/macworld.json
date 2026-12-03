@@ -1,0 +1,14 @@
+{
+  "name": "Macworld",
+  "aliases": [
+    "Mac World"
+  ],
+  "trap": false,
+  "desc": "Macworld is an Apple-focused publication covering Macs, iOS, and accessories.",
+  "wiki": "Macworld",
+  "url": "https://www.macworld.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-51"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "LFS",
+  "aliases": [
+    "log-structured file system"
+  ],
+  "trap": false,
+  "desc": "LFS is the log-structured filesystem design from Berkeley that writes all changes sequentially to a log.",
+  "wiki": "Log-structured file system",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-61"
+}

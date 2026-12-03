@@ -1,0 +1,14 @@
+{
+  "name": "LVGL",
+  "aliases": [
+    "light and versatile graphics library"
+  ],
+  "trap": false,
+  "desc": "LVGL (Light and Versatile Graphics Library) is an open-source embedded GUI library for microcontrollers and displays, written in C.",
+  "wiki": "LVGL",
+  "url": "https://lvgl.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-61"
+}

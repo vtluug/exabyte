@@ -1,0 +1,16 @@
+{
+  "name": "Xfwm4",
+  "aliases": [
+    "xfwm",
+    "xfce window manager"
+  ],
+  "trap": false,
+  "desc": "Xfwm4 is the Xfce desktop's window manager, offering compositing and a compact footprint.",
+  "wiki": null,
+  "url": "https://docs.xfce.org/xfce/xfwm4/start",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-65"
+}

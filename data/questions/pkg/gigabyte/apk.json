@@ -1,0 +1,15 @@
+{
+  "name": "apk",
+  "aliases": [
+    "apk-tools",
+    "alpine apk"
+  ],
+  "trap": false,
+  "desc": "apk is the package manager of Alpine Linux, designed for small size and fast operation in containers and embedded systems.",
+  "wiki": null,
+  "url": "https://gitlab.alpinelinux.org/alpine/apk-tools",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-26"
+}

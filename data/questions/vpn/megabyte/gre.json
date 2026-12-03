@@ -1,0 +1,15 @@
+{
+  "name": "GRE",
+  "aliases": [
+    "Generic Routing Encapsulation"
+  ],
+  "trap": false,
+  "desc": "GRE is a tunneling protocol for encapsulating network protocols.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-16"
+}

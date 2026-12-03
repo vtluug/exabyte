@@ -1,0 +1,15 @@
+{
+  "name": "Microsoft Reciprocal License",
+  "aliases": [
+    "Ms-RL"
+  ],
+  "trap": false,
+  "desc": "The Microsoft Reciprocal License is a weak copyleft license.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-77"
+}

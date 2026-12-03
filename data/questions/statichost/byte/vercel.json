@@ -1,0 +1,15 @@
+{
+  "name": "Vercel",
+  "aliases": [
+    "vercel.com",
+    "zeit now"
+  ],
+  "trap": false,
+  "desc": "Vercel is a frontend cloud that deploys static sites and frameworks from Git, adding edge functions and previews.",
+  "wiki": "Vercel",
+  "url": "https://vercel.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-3"
+}

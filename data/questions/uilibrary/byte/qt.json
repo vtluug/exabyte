@@ -1,0 +1,14 @@
+{
+  "name": "Qt",
+  "aliases": [
+    "qt framework"
+  ],
+  "trap": false,
+  "desc": "Qt is a cross-platform C++ application and UI toolkit developed by Trolltech and now maintained by the Qt Company, also usable from Python, Rust and other languages.",
+  "wiki": "Qt (software)",
+  "url": "https://www.qt.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-3"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-567",
+  "name": "ParaSail",
+  "wiki": "ParaSail (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 431,
+  "desc": "Parallel Specification and Implementation Language (ParaSail) is an object-oriented parallel programming language. Its design and ongoing implementation is described in a blog and on its official website. ParaSail uses a pointer-free programming model, where objects can grow and shrink,",
+  "page_title": "ParaSail (programming language)",
+  "trap": false
+}

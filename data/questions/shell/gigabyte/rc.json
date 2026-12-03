@@ -1,0 +1,15 @@
+{
+  "name": "rc",
+  "aliases": [
+    "Plan 9 shell",
+    "Plan 9 rc"
+  ],
+  "trap": false,
+  "desc": "rc is the minimalist shell of Plan 9 from Bell Labs, with a clean syntax, first-class lists and a Unix port via plan9port.",
+  "wiki": "Rc (Unix shell)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-21"
+}

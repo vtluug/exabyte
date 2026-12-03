@@ -1,0 +1,14 @@
+{
+  "id": "protocol-61",
+  "name": "FISH",
+  "aliases": [
+    "files transferred over shell"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "FISH is a file transfer protocol that runs over a remote shell connection.",
+  "wiki": "Files transferred over Shell protocol",
+  "url": null,
+  "trap": false
+}

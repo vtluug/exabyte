@@ -1,0 +1,14 @@
+{
+  "name": "HTTP",
+  "aliases": [
+    "Hypertext Transfer Protocol"
+  ],
+  "trap": false,
+  "desc": "HTTP is the hypertext transfer protocol used by the web; it also transfers files and API payloads between clients and servers.",
+  "wiki": "HTTP",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-2"
+}

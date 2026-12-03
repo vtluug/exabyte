@@ -1,0 +1,15 @@
+{
+  "name": "WhatsApp",
+  "aliases": [
+    "Whats App"
+  ],
+  "trap": false,
+  "desc": "WhatsApp is a messaging app owned by Meta Platforms.",
+  "wiki": null,
+  "url": "https://www.whatsapp.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-7"
+}

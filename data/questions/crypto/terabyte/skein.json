@@ -1,0 +1,13 @@
+{
+  "name": "Skein",
+  "aliases": [],
+  "trap": false,
+  "desc": "Skein is a SHA-3 finalist hash function based on Threefish.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-77"
+}

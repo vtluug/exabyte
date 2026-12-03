@@ -1,0 +1,13 @@
+{
+  "id": "os-254",
+  "name": "TSS/360",
+  "wiki": "TSS/360",
+  "aliases": [
+    "tss360"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "TSS (operating system)",
+  "trap": false
+}

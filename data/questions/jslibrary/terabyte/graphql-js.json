@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-137",
+  "name": "GraphQL.js",
+  "aliases": [
+    "graphql-js",
+    "graphql js"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "GraphQL.js is the reference JavaScript implementation of GraphQL.",
+  "wiki": null,
+  "url": "https://graphql.org/graphql-js",
+  "trap": false
+}

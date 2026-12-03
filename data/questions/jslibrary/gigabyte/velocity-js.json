@@ -1,0 +1,13 @@
+{
+  "name": "Velocity.js",
+  "aliases": [],
+  "trap": false,
+  "desc": "Velocity is an animation engine that provides a fast alternative to jQuery's animate method.",
+  "wiki": null,
+  "url": "http://velocityjs.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-116"
+}

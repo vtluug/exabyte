@@ -1,0 +1,14 @@
+{
+  "name": "LibrePhotos",
+  "aliases": [
+    "LibrePhotos server"
+  ],
+  "trap": false,
+  "desc": "LibrePhotos is a self-hosted photo management service with face recognition, albums, and timeline views.",
+  "wiki": "LibrePhotos",
+  "url": "https://github.com/LibrePhotos/librephotos",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-80"
+}

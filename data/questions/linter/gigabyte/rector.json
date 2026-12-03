@@ -1,0 +1,15 @@
+{
+  "name": "Rector",
+  "aliases": [
+    "Rector PHP"
+  ],
+  "trap": false,
+  "desc": "Rector automates PHP code upgrades and refactoring.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-85"
+}

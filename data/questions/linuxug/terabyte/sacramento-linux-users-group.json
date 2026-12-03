@@ -1,0 +1,15 @@
+{
+  "name": "Sacramento Linux Users Group",
+  "aliases": [
+    "SacLUG"
+  ],
+  "trap": false,
+  "desc": "SacLUG is a Linux users group based in Sacramento, California.",
+  "wiki": null,
+  "url": "https://www.saclug.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-18"
+}

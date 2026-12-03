@@ -1,0 +1,14 @@
+{
+  "name": "Aptitude",
+  "aliases": [
+    "debian aptitude"
+  ],
+  "trap": false,
+  "desc": "Aptitude is a text-based package manager frontend for Debian and Ubuntu, offering search, dependency resolution and a TUI.",
+  "wiki": "Aptitude (software)",
+  "url": "https://wiki.debian.org/Aptitude",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-56"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Recalbox",
+  "aliases": [
+    "Recalbox OS"
+  ],
+  "trap": false,
+  "desc": "Recalbox is a Linux-based retro gaming distribution for Raspberry Pi, PC, and other devices.",
+  "wiki": null,
+  "url": "https://www.recalbox.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-248"
+}

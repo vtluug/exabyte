@@ -1,0 +1,16 @@
+{
+  "name": "LiteOS",
+  "aliases": [
+    "Huawei LiteOS",
+    "LiteOS kernel"
+  ],
+  "trap": false,
+  "desc": "LiteOS is a lightweight real-time kernel from Huawei for IoT devices.",
+  "wiki": "LiteOS",
+  "url": "https://www.huaweicloud.com/product/liteos.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-38"
+}

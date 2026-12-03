@@ -1,0 +1,15 @@
+{
+  "name": "mrsh",
+  "aliases": [
+    "mrsh shell"
+  ],
+  "trap": false,
+  "desc": "mrsh is a minimal POSIX shell implementation based on the public domain Almquist shell.",
+  "wiki": null,
+  "url": "https://github.com/emersion/mrsh",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "shell-34"
+}

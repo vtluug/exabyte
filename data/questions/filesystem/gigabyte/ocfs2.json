@@ -1,0 +1,14 @@
+{
+  "name": "OCFS2",
+  "aliases": [
+    "Oracle Cluster File System 2"
+  ],
+  "trap": false,
+  "desc": "OCFS2 is Oracle's cluster filesystem for shared storage in Linux environments.",
+  "wiki": "OCFS2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-36"
+}

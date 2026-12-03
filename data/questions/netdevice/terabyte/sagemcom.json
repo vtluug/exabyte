@@ -1,0 +1,15 @@
+{
+  "name": "Sagemcom",
+  "aliases": [
+    "Sagemcom Broadband"
+  ],
+  "trap": false,
+  "desc": "Sagemcom is a French manufacturer of broadband gateways and set-top boxes.",
+  "wiki": null,
+  "url": "https://www.sagemcom.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-73"
+}

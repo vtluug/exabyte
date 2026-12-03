@@ -1,0 +1,15 @@
+{
+  "name": "Acronis OS Selector",
+  "aliases": [
+    "os selector"
+  ],
+  "trap": false,
+  "desc": "Acronis OS Selector was a commercial boot manager for choosing between installed operating systems.",
+  "wiki": "Comparison of bootloaders",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-47"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Open Source Initiative",
+  "aliases": [
+    "OSI"
+  ],
+  "trap": true,
+  "desc": "The Open Source Initiative, founded in 1998, maintains the Open Source Definition and approves open-source licenses.",
+  "wiki": "Open Source Initiative",
+  "url": "https://opensource.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-10"
+}

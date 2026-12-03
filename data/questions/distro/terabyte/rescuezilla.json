@@ -1,0 +1,15 @@
+{
+  "name": "Rescuezilla",
+  "aliases": [
+    "Rescuezilla OS"
+  ],
+  "trap": false,
+  "desc": "Rescuezilla is an Ubuntu-based live distribution that provides a graphical interface for Clonezilla backups.",
+  "wiki": null,
+  "url": "https://rescuezilla.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-250"
+}

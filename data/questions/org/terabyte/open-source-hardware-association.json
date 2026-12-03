@@ -1,0 +1,14 @@
+{
+  "name": "Open Source Hardware Association",
+  "aliases": [
+    "OSHWA"
+  ],
+  "trap": false,
+  "desc": "The Open Source Hardware Association promotes open hardware and maintains the Open Source Hardware Definition and certification.",
+  "wiki": "Open Source Hardware Association",
+  "url": "https://www.oshwa.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-74"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Scalate",
+  "aliases": [],
+  "trap": false,
+  "desc": "Scalate is a Scala template engine that supports several template syntaxes.",
+  "wiki": null,
+  "url": "https://scalate.github.io/scalate/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-49"
+}

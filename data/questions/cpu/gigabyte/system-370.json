@@ -1,0 +1,14 @@
+{
+  "id": "cpu-40",
+  "name": "System/370",
+  "aliases": [
+    "ibm system 370"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "IBM System/370 is a 32-bit mainframe architecture and successor to System/360.",
+  "wiki": "IBM System/370",
+  "url": null,
+  "trap": false
+}

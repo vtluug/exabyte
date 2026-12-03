@@ -1,0 +1,15 @@
+{
+  "name": "Bangalore Linux Users Group",
+  "aliases": [
+    "BLUG"
+  ],
+  "trap": false,
+  "desc": "Bangalore Linux Users Group is an Indian community of Linux and free software enthusiasts.",
+  "wiki": null,
+  "url": "https://blug.in/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-2"
+}

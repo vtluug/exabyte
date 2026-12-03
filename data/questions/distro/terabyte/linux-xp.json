@@ -1,0 +1,11 @@
+{
+  "id": "distro-233",
+  "name": "Linux XP",
+  "wiki": "Linux XP",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 562,
+  "desc": "Linux XP was a Fedora Linux-based shareware Linux distribution designed to imitate Windows environment using GNOME desktop; it could run some Microsoft Windows programs using the Wine compatibility layer. Linux XP had to be registered within 99 startups after installation, or the OS would deactivate.",
+  "page_title": "Linux XP",
+  "trap": false
+}

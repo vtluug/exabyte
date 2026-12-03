@@ -1,0 +1,22 @@
+{
+  "id": "database",
+  "prompt": "Name a database engine",
+  "short": "Database engine",
+  "invalid": [
+    {
+      "match": [
+        "database",
+        "db",
+        "sql",
+        "nosql",
+        "table",
+        "query",
+        "server",
+        "cluster",
+        "storage",
+        "spreadsheet"
+      ],
+      "message": "That is not a specific database engine."
+    }
+  ]
+}

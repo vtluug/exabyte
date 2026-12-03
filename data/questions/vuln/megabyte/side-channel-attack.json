@@ -1,0 +1,14 @@
+{
+  "name": "Side-channel attack",
+  "aliases": [
+    "side-channel"
+  ],
+  "trap": false,
+  "desc": "A side-channel attack infers secrets from timing, power, cache, or other physical effects rather than a direct logic flaw.",
+  "wiki": "Side-channel attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-28"
+}

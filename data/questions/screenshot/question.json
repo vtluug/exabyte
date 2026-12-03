@@ -1,0 +1,20 @@
+{
+  "id": "screenshot",
+  "prompt": "Name a screenshot or screen recording tool",
+  "short": "Screenshot or screen recording tool",
+  "invalid": [
+    {
+      "match": [
+        "screenshot",
+        "screen recording",
+        "recording",
+        "capture",
+        "video",
+        "image",
+        "camera",
+        "gif"
+      ],
+      "message": "That is not a specific screenshot or screen recording tool."
+    }
+  ]
+}

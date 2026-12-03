@@ -1,0 +1,14 @@
+{
+  "id": "os-424",
+  "name": "A/ROSE",
+  "wiki": "A/ROSE",
+  "aliases": [
+    "arose",
+    "apple real-time operating system environment"
+  ],
+  "source": "List of operating systems",
+  "views": 208,
+  "desc": "A/ROSE (Apple Real-time Operating System Environment) is a small embedded operating system that runs on Apple Computer's \"Macintosh Coprocessor Platform\", an expansion card for the Macintosh.",
+  "page_title": "A/ROSE",
+  "trap": false
+}

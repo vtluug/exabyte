@@ -1,0 +1,15 @@
+{
+  "name": "wio",
+  "aliases": [
+    "wio compositor"
+  ],
+  "trap": false,
+  "desc": "wio is a Wayland compositor that arranges windows as tiles in a 3D workspace.",
+  "wiki": null,
+  "url": "https://github.com/atx/wio",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "wayland-46"
+}

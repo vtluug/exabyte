@@ -1,0 +1,15 @@
+{
+  "name": "Authentication bypass",
+  "aliases": [
+    "auth bypass",
+    "authentication bypass vulnerability"
+  ],
+  "trap": false,
+  "desc": "Authentication bypass reaches protected functionality without valid credentials by exploiting flawed checks or logic.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-33"
+}

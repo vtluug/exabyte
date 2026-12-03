@@ -1,0 +1,14 @@
+{
+  "name": "Pasted",
+  "aliases": [
+    "pasted pastebin"
+  ],
+  "trap": false,
+  "desc": "Pasted is an open-source frontend for Pastebin that serves pastes without ads or tracking.",
+  "wiki": null,
+  "url": "https://github.com/Dragynfruit/pasted",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-44"
+}

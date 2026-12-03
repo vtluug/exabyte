@@ -1,0 +1,13 @@
+{
+  "name": "Beagle IM",
+  "aliases": [],
+  "trap": false,
+  "desc": "Beagle IM is an open-source XMPP client for macOS.",
+  "wiki": null,
+  "url": "https://beagle.im/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-37"
+}

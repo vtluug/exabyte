@@ -1,0 +1,14 @@
+{
+  "name": "zile",
+  "aliases": [
+    "zile editor"
+  ],
+  "trap": false,
+  "desc": "Zile is a lightweight, Emacs-like text editor written in C with a small memory footprint.",
+  "wiki": "Zile (editor)",
+  "url": "https://www.gnu.org/software/zile/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-21"
+}

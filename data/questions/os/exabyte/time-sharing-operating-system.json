@@ -1,0 +1,13 @@
+{
+  "id": "os-458",
+  "name": "Time Sharing Operating System",
+  "wiki": "Time Sharing Operating System",
+  "aliases": [
+    "Time Sharing"
+  ],
+  "source": "List of operating systems",
+  "views": 177,
+  "desc": "Time Sharing Operating System, or TSOS, is a discontinued operating system for RCA mainframe computers of the Spectra 70 series. TSOS was originally designed in 1968 for the Spectra 70/46, a modified version of the 70/45. TSOS quickly evolved into the Virtual Memory Operating System (VMOS) by 1970.",
+  "page_title": "Time Sharing Operating System",
+  "trap": false
+}

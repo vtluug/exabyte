@@ -1,0 +1,15 @@
+{
+  "name": "Blocky",
+  "aliases": [
+    "Blocky DNS"
+  ],
+  "trap": false,
+  "desc": "Blocky is a self-hosted DNS proxy and ad blocker.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-37"
+}

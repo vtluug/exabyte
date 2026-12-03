@@ -1,0 +1,13 @@
+{
+  "id": "distro-176",
+  "name": "T2 SDE",
+  "wiki": "T2 SDE",
+  "aliases": [
+    "t2"
+  ],
+  "source": "List of Linux distributions",
+  "views": 1127,
+  "desc": "The T2 SDE (System Development Environment) is an open source Linux distribution kit. It is primarily developed by Ren\u00e9 Rebe.",
+  "page_title": "T2 SDE",
+  "trap": false
+}

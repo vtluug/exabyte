@@ -1,0 +1,15 @@
+{
+  "name": "ICNS",
+  "aliases": [
+    "Apple Icon Image"
+  ],
+  "trap": false,
+  "desc": "ICNS is the icon image format used by macOS.",
+  "wiki": "Apple Icon Image format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-25"
+}

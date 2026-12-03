@@ -1,0 +1,15 @@
+{
+  "name": "UTF-8",
+  "aliases": [
+    "UTF8",
+    "universal character set transformation format 8-bit"
+  ],
+  "trap": true,
+  "desc": "Ken Thompson and Rob Pike designed UTF-8 at Bell Labs in 1992 for Plan 9; it became the dominant Unicode encoding.",
+  "wiki": "UTF-8",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-7"
+}

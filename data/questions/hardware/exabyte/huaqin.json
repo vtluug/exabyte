@@ -1,0 +1,15 @@
+{
+  "name": "Huaqin",
+  "aliases": [
+    "Huaqin Technology"
+  ],
+  "trap": false,
+  "desc": "Huaqin is a Chinese ODM that designs and manufactures smartphones, tablets, and IoT devices.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-401"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "AppleInsider",
+  "aliases": [],
+  "trap": false,
+  "desc": "News site covering Apple products, software, and markets.",
+  "wiki": "AppleInsider",
+  "url": "https://en.wikipedia.org/wiki/AppleInsider",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-35"
+}

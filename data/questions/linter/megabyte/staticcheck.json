@@ -1,0 +1,13 @@
+{
+  "name": "staticcheck",
+  "aliases": [],
+  "trap": false,
+  "desc": "staticcheck is a Go static analysis tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-58"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Plex",
+  "aliases": [
+    "Plex Media Server"
+  ],
+  "trap": false,
+  "desc": "Plex is a popular media server for organizing and streaming personal media; the server is proprietary, not open source.",
+  "wiki": "Plex (software)",
+  "url": "https://www.plex.tv",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-3"
+}

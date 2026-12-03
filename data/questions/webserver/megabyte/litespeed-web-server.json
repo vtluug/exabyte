@@ -1,0 +1,15 @@
+{
+  "name": "LiteSpeed Web Server",
+  "aliases": [
+    "LiteSpeed",
+    "LSWS"
+  ],
+  "trap": false,
+  "desc": "LiteSpeed is a proprietary high-performance web server with Apache-compatible configuration and caching, popular in shared hosting.",
+  "wiki": "LiteSpeed Web Server",
+  "url": "https://www.litespeedtech.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-12"
+}

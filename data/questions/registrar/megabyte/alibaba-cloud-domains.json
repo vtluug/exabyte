@@ -1,0 +1,15 @@
+{
+  "name": "Alibaba Cloud Domains",
+  "aliases": [
+    "Aliyun Domains"
+  ],
+  "trap": false,
+  "desc": "Alibaba Cloud Domains is a domain registration service from Alibaba Cloud.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-12"
+}

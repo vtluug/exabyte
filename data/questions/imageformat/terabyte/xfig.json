@@ -1,0 +1,15 @@
+{
+  "name": "XFig",
+  "aliases": [
+    "FIG"
+  ],
+  "trap": false,
+  "desc": "XFig is a vector graphics format used by the XFig editor.",
+  "wiki": "Xfig",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-89"
+}

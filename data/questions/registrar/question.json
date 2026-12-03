@@ -1,0 +1,20 @@
+{
+  "id": "registrar",
+  "prompt": "Name a domain registrar",
+  "short": "Domain registrar",
+  "invalid": [
+    {
+      "match": [
+        "registrar",
+        "domain",
+        "hosting",
+        "web host",
+        "dns",
+        "server",
+        "website",
+        "domain name"
+      ],
+      "message": "That is not a specific domain registrar."
+    }
+  ]
+}

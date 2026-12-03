@@ -1,0 +1,14 @@
+{
+  "name": "Wired",
+  "aliases": [
+    "Wired Magazine"
+  ],
+  "trap": false,
+  "desc": "Wired is a technology and culture magazine and website covering computing, science, and digital society.",
+  "wiki": "Wired (magazine)",
+  "url": "https://www.wired.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-7"
+}

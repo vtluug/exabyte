@@ -1,0 +1,15 @@
+{
+  "name": "Judy array",
+  "aliases": [
+    "Judy"
+  ],
+  "trap": false,
+  "desc": "High-performance sparse dynamic array library and data structure.",
+  "wiki": "Judy array",
+  "url": "https://en.wikipedia.org/wiki/Judy_array",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-77"
+}

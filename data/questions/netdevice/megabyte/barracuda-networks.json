@@ -1,0 +1,15 @@
+{
+  "name": "Barracuda Networks",
+  "aliases": [
+    "Barracuda"
+  ],
+  "trap": false,
+  "desc": "Barracuda Networks is an American security and networking company known for email and web gateways.",
+  "wiki": null,
+  "url": "https://www.barracuda.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-21"
+}

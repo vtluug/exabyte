@@ -1,0 +1,14 @@
+{
+  "name": "Ragnar Locker",
+  "aliases": [
+    "RagnarLocker"
+  ],
+  "trap": false,
+  "desc": "Ragnar Locker was a ransomware group known for targeting critical infrastructure and large organizations.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-63"
+}

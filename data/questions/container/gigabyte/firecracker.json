@@ -1,0 +1,15 @@
+{
+  "name": "Firecracker",
+  "aliases": [
+    "Firecracker microVM"
+  ],
+  "trap": false,
+  "desc": "Firecracker is a lightweight microVM monitor used by AWS Lambda and Fargate.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-37"
+}

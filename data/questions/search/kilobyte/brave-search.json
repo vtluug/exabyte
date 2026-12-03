@@ -1,0 +1,15 @@
+{
+  "name": "Brave Search",
+  "aliases": [
+    "Brave"
+  ],
+  "trap": false,
+  "desc": "Brave Search is an independent search engine from Brave Software.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-12"
+}

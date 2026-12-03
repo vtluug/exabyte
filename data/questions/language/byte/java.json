@@ -1,0 +1,11 @@
+{
+  "id": "language-7",
+  "name": "Java",
+  "wiki": "Java (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 67073,
+  "desc": "Java is a high-level, general-purpose, memory-safe, object-oriented programming language. It is intended to let programmers write once, run anywhere (WORA), meaning that compiled Java code can run on all platforms that support Java without the need to recompile.",
+  "page_title": "Java (programming language)",
+  "trap": false
+}

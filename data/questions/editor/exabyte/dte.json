@@ -1,0 +1,14 @@
+{
+  "name": "dte",
+  "aliases": [
+    "dte editor"
+  ],
+  "trap": false,
+  "desc": "dte is a small, fast terminal text editor by Craig Barnes with Vim-like keybindings and syntax highlighting.",
+  "wiki": "Dte (text editor)",
+  "url": "https://github.com/craigbarnes/dte",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-81"
+}

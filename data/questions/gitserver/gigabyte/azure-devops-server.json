@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Server",
+  "aliases": [],
+  "trap": false,
+  "desc": "Azure DevOps Server is Microsoft's self-hosted version of Azure DevOps, including Git repositories and pipelines.",
+  "wiki": null,
+  "url": "https://azure.microsoft.com/en-us/products/devops/server/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "gitserver-15"
+}

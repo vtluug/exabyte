@@ -1,0 +1,16 @@
+{
+  "name": "OpenAtom Foundation",
+  "aliases": [
+    "OpenAtom",
+    "openatom.org"
+  ],
+  "trap": false,
+  "desc": "The OpenAtom Foundation is a Chinese nonprofit foundation supporting open-source projects and communities.",
+  "wiki": null,
+  "url": "https://www.openatom.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-76"
+}

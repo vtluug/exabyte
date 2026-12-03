@@ -1,0 +1,16 @@
+{
+  "name": "Atari",
+  "aliases": [
+    "Atari SA",
+    "Atari Corporation"
+  ],
+  "trap": false,
+  "desc": "Atari is a brand and company known for early home computers and consoles such as the Atari 2600.",
+  "wiki": "Atari",
+  "url": "https://atari.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-45"
+}

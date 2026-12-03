@@ -1,0 +1,12 @@
+{
+  "name": "mathopd",
+  "aliases": [],
+  "trap": false,
+  "desc": "mathopd is a minimal, high-performance static web server for Unix with virtual hosting and CGI support.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-55"
+}

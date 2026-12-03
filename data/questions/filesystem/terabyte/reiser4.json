@@ -1,0 +1,15 @@
+{
+  "name": "Reiser4",
+  "aliases": [
+    "reiser 4"
+  ],
+  "trap": false,
+  "desc": "Reiser4 is a journaling filesystem developed by Namesys as the successor to ReiserFS.",
+  "wiki": "Reiser4",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "filesystem-68"
+}

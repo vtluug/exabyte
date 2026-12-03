@@ -1,0 +1,15 @@
+{
+  "name": "The Dark Overlord",
+  "aliases": [
+    "TDO"
+  ],
+  "trap": false,
+  "desc": "A cybercriminal group that stole and leaked data from entertainment, healthcare, and other organizations starting in 2016.",
+  "wiki": "The Dark Overlord (hacker group)",
+  "url": "https://en.wikipedia.org/wiki/The_Dark_Overlord_(hacker_group)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-67"
+}

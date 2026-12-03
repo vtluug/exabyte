@@ -1,0 +1,16 @@
+{
+  "name": "Meta Quest Browser",
+  "aliases": [
+    "Oculus Browser",
+    "Quest Browser"
+  ],
+  "trap": false,
+  "desc": "Meta Quest Browser, formerly Oculus Browser, is a Chromium-based web browser for Meta's Quest virtual reality headsets.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Meta_Quest_Browser",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-82"
+}

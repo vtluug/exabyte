@@ -1,0 +1,14 @@
+{
+  "name": "left-pad",
+  "aliases": [
+    "leftpad"
+  ],
+  "trap": true,
+  "desc": "left-pad is a tiny npm package that pads a string on the left; its 2016 unpublishing briefly broke many JavaScript builds and became a packaging meme.",
+  "wiki": "Left-pad",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-9"
+}

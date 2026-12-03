@@ -1,0 +1,15 @@
+{
+  "name": "EdgeDB",
+  "aliases": [
+    "Gel"
+  ],
+  "trap": false,
+  "desc": "EdgeDB is a graph-relational database built on PostgreSQL.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-47"
+}

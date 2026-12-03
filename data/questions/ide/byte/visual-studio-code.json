@@ -1,0 +1,16 @@
+{
+  "name": "Visual Studio Code",
+  "aliases": [
+    "VS Code",
+    "vscode"
+  ],
+  "trap": false,
+  "desc": "Visual Studio Code is Microsoft's extensible source code editor with IDE features.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-6"
+}

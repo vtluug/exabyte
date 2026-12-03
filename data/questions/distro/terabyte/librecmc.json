@@ -1,0 +1,14 @@
+{
+  "id": "distro-229",
+  "name": "LibreCMC",
+  "aliases": [
+    "libre cmc"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "LibreCMC is a fully free GNU/Linux distribution for embedded devices and routers.",
+  "wiki": "LibreCMC",
+  "url": "https://librecmc.org",
+  "trap": false
+}

@@ -1,0 +1,12 @@
+{
+  "name": "LXDE",
+  "aliases": [],
+  "trap": false,
+  "desc": "LXDE is a lightweight X11 desktop environment built with GTK 2, designed for low-resource systems; many of its components moved to LXQt.",
+  "wiki": "LXDE",
+  "url": "https://www.lxde.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-11"
+}

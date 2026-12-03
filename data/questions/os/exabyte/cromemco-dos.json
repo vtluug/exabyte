@@ -1,0 +1,13 @@
+{
+  "id": "os-430",
+  "name": "Cromemco DOS",
+  "wiki": "Cromemco DOS",
+  "aliases": [
+    "cdos"
+  ],
+  "source": "List of operating systems",
+  "views": 127,
+  "desc": "Cromemco DOS or CDOS (an abbreviation for Cromemco Disk Operating System) is a CP/M-like operating system by Cromemco designed to allow users of Cromemco microcomputer systems to create and manipulate disk files using symbolic names.",
+  "page_title": "Cromemco DOS",
+  "trap": false
+}

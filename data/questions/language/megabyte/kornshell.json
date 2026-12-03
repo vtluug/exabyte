@@ -1,0 +1,13 @@
+{
+  "id": "language-122",
+  "name": "KornShell",
+  "wiki": "KornShell",
+  "aliases": [
+    "ksh"
+  ],
+  "source": "List of programming languages",
+  "views": 3728,
+  "desc": "KornShell (ksh) is a Unix shell which was developed by David Korn at Bell Labs in the early 1980s and announced at USENIX on July 14, 1983. The initial development was based on Bourne shell source code. Other early contributors were Bell Labs developers Mike Veach and Pat Sullivan,",
+  "page_title": "KornShell",
+  "trap": false
+}

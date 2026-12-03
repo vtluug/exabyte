@@ -1,0 +1,13 @@
+{
+  "name": "FlokiNET",
+  "aliases": [],
+  "trap": false,
+  "desc": "FlokiNET is an Icelandic hosting provider offering privacy-focused servers and colocation.",
+  "wiki": null,
+  "url": "https://flokinet.is/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-82"
+}

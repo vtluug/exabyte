@@ -1,0 +1,15 @@
+{
+  "name": "Google Borg",
+  "aliases": [
+    "Borg"
+  ],
+  "trap": false,
+  "desc": "Borg is Google's internal cluster manager and a precursor to Kubernetes, used to schedule workloads across large data centers.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Borg_(cluster_manager)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-23"
+}

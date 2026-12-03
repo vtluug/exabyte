@@ -1,0 +1,15 @@
+{
+  "name": "Pkgcore",
+  "aliases": [
+    "pkgcore package manager"
+  ],
+  "trap": false,
+  "desc": "Pkgcore is an alternative package manager for Gentoo Linux.",
+  "wiki": null,
+  "url": "https://github.com/pkgcore/pkgcore",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-86"
+}

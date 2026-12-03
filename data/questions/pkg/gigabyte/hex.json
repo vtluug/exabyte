@@ -1,0 +1,15 @@
+{
+  "name": "Hex",
+  "aliases": [
+    "hex.pm"
+  ],
+  "trap": false,
+  "desc": "Hex is the package manager for the Erlang ecosystem, used by Mix and Rebar3.",
+  "wiki": null,
+  "url": "https://hex.pm",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-38"
+}

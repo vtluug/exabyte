@@ -1,0 +1,12 @@
+{
+  "id": "uilibrary-91",
+  "name": "IUP",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "IUP is a portable C library for building graphical user interfaces.",
+  "wiki": "IUP (software)",
+  "url": "https://www.tecgraf.puc-rio.br/iup/",
+  "trap": false
+}

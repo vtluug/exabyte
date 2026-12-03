@@ -1,0 +1,15 @@
+{
+  "name": "OCuLink cable",
+  "aliases": [
+    "OCuLink"
+  ],
+  "trap": false,
+  "desc": "OCuLink cable carries PCI Express or SATA signals over a compact connector.",
+  "wiki": "OCuLink",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-94"
+}

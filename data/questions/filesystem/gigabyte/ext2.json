@@ -1,0 +1,14 @@
+{
+  "name": "ext2",
+  "aliases": [
+    "Second Extended Filesystem"
+  ],
+  "trap": false,
+  "desc": "ext2 is a classic non-journaling Linux filesystem, still used for small or flash-based volumes.",
+  "wiki": "Ext2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-29"
+}

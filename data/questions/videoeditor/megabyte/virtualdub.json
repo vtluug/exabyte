@@ -1,0 +1,15 @@
+{
+  "name": "VirtualDub",
+  "aliases": [
+    "Virtual Dub"
+  ],
+  "trap": false,
+  "desc": "VirtualDub is a video capture and processing tool for Windows.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-37"
+}

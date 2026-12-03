@@ -1,0 +1,11 @@
+{
+  "id": "language-351",
+  "name": "Pharo",
+  "wiki": "Pharo",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1565,
+  "desc": "Pharo is a cross-platform implementation of the classic Smalltalk-80 programming language and runtime system. It is based on the OpenSmalltalk virtual machine (VM) named Cog, which evaluates a dynamic, reflective, and object-oriented programming language with a syntax closely resembling Smalltalk-80.",
+  "page_title": "Pharo",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "NYLUG",
+  "aliases": [
+    "New York Linux Users Group"
+  ],
+  "trap": false,
+  "desc": "NYLUG is the New York Linux Users Group.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-6"
+}

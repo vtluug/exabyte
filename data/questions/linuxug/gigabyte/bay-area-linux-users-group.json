@@ -1,0 +1,15 @@
+{
+  "name": "Bay Area Linux Users Group",
+  "aliases": [
+    "BALUG"
+  ],
+  "trap": false,
+  "desc": "BALUG is a Linux users group serving the San Francisco Bay Area.",
+  "wiki": null,
+  "url": "https://www.balug.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-3"
+}

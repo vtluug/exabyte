@@ -1,0 +1,14 @@
+{
+  "name": "Intel i860",
+  "aliases": [
+    "i860"
+  ],
+  "trap": false,
+  "desc": "The Intel i860 is a 32-bit RISC instruction set architecture from 1989, used in early graphics and parallel computing systems.",
+  "wiki": "Intel i860",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-49"
+}

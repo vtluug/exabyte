@@ -1,0 +1,15 @@
+{
+  "name": "Depthcharge",
+  "aliases": [
+    "depthcharge payload"
+  ],
+  "trap": false,
+  "desc": "Depthcharge is Chrome OS's coreboot payload that verifies and boots the Chrome OS kernel.",
+  "wiki": null,
+  "url": "https://chromium.googlesource.com/chromiumos/platform/depthcharge",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "bootloader-51"
+}

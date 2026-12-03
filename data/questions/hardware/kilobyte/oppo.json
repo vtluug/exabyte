@@ -1,0 +1,13 @@
+{
+  "name": "Oppo",
+  "aliases": [],
+  "trap": false,
+  "desc": "Oppo is a Chinese consumer electronics brand owned by BBK Electronics, known for smartphones and audio gear.",
+  "wiki": null,
+  "url": "https://www.oppo.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-34"
+}

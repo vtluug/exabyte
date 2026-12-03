@@ -1,0 +1,15 @@
+{
+  "name": "eSATA",
+  "aliases": [
+    "eSATA cable"
+  ],
+  "trap": false,
+  "desc": "eSATA is an external SATA cable standard for external drives.",
+  "wiki": "Serial ATA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-35"
+}

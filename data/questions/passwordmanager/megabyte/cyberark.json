@@ -1,0 +1,15 @@
+{
+  "name": "CyberArk",
+  "aliases": [
+    "CyberArk Privileged Access"
+  ],
+  "trap": false,
+  "desc": "CyberArk is an enterprise privileged access management platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-19"
+}

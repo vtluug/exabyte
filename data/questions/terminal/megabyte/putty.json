@@ -1,0 +1,12 @@
+{
+  "name": "PuTTY",
+  "aliases": [],
+  "trap": false,
+  "desc": "PuTTY is a long-standing free SSH and Telnet client whose Windows UI doubles as a terminal emulator.",
+  "wiki": "PuTTY",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-13"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GlobalProtect",
+  "aliases": [
+    "Palo Alto GlobalProtect"
+  ],
+  "trap": false,
+  "desc": "GlobalProtect is Palo Alto Networks' VPN solution.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-38"
+}

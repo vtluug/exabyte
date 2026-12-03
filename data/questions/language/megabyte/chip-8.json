@@ -1,0 +1,11 @@
+{
+  "id": "language-57",
+  "name": "CHIP-8",
+  "wiki": "CHIP-8",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 8545,
+  "desc": "CHIP-8 is an interpreted programming language, developed by Joseph Weisbecker on his 1802 microprocessor. It was initially used on the COSMAC VIP and Telmac 1800, which were 8-bit microcomputers made in the mid-1970s. CHIP-8 was designed to use less memory than other programming languages like BASIC,",
+  "page_title": "CHIP-8",
+  "trap": false
+}

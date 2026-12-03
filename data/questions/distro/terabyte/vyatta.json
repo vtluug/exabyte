@@ -1,0 +1,11 @@
+{
+  "id": "distro-270",
+  "name": "Vyatta",
+  "wiki": "Vyatta",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 787,
+  "desc": "Vyatta is a software-based virtual router, virtual firewall and VPN product for Internet Protocol networks (IPv4 and IPv6). A free download of Vyatta has been available since March 2006. The system is a specialized Debian-based Linux distribution with networking applications such as Quagga, OpenVPN, and many others.",
+  "page_title": "Vyatta",
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Codefresh",
+  "aliases": [],
+  "trap": false,
+  "desc": "Codefresh is a CI/CD platform focused on containers and Kubernetes.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-34"
+}

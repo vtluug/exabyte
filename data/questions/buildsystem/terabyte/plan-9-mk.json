@@ -1,0 +1,13 @@
+{
+  "name": "Plan 9 mk",
+  "aliases": [],
+  "trap": false,
+  "desc": "Plan 9 mk is the build tool from Plan 9 and 9front that reads mkfiles to rebuild targets.",
+  "wiki": null,
+  "url": "https://9fans.github.io/plan9port/man/man1/mk.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-69"
+}

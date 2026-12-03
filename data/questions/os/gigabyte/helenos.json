@@ -1,0 +1,13 @@
+{
+  "id": "os-185",
+  "name": "HelenOS",
+  "wiki": "HelenOS",
+  "aliases": [
+    "helen os"
+  ],
+  "source": "List of operating systems",
+  "views": 1043,
+  "desc": "HelenOS is an operating system based on a multiserver microkernel design. The source code of HelenOS is written in C and published under the BSD-3-Clause license. The system is described as a \"research development open-source operating system\".",
+  "page_title": "HelenOS",
+  "trap": false
+}

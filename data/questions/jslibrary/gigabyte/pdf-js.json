@@ -1,0 +1,14 @@
+{
+  "name": "PDF.js",
+  "aliases": [
+    "pdfjs"
+  ],
+  "trap": false,
+  "desc": "PDF.js is a Mozilla-developed JavaScript library that renders PDF documents in web browsers using HTML5 canvas.",
+  "wiki": "PDF.js",
+  "url": "https://mozilla.github.io/pdf.js",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-85"
+}

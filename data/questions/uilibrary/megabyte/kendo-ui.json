@@ -1,0 +1,15 @@
+{
+  "name": "Kendo UI",
+  "aliases": [
+    "Kendo"
+  ],
+  "trap": false,
+  "desc": "Kendo UI is a commercial UI library from Progress Telerik for building web apps with JavaScript frameworks.",
+  "wiki": null,
+  "url": "https://www.telerik.com/kendo-ui",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-16"
+}

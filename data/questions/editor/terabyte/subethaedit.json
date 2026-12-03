@@ -1,0 +1,13 @@
+{
+  "name": "SubEthaEdit",
+  "aliases": [],
+  "trap": false,
+  "desc": "SubEthaEdit is a macOS text editor known for real-time collaborative editing.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/SubEthaEdit",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-70"
+}

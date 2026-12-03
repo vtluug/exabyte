@@ -1,0 +1,15 @@
+{
+  "name": "OCFS",
+  "aliases": [
+    "oracle cluster file system"
+  ],
+  "trap": false,
+  "desc": "OCFS was Oracle's first cluster filesystem for Linux, superseded by OCFS2.",
+  "wiki": "OCFS2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-81"
+}

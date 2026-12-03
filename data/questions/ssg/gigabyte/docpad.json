@@ -1,0 +1,13 @@
+{
+  "name": "DocPad",
+  "aliases": [],
+  "trap": false,
+  "desc": "DocPad is a Node.js static site generator with a plugin ecosystem.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-25"
+}

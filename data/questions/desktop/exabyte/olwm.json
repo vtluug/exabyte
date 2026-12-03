@@ -1,0 +1,15 @@
+{
+  "name": "olwm",
+  "aliases": [
+    "open look window manager"
+  ],
+  "trap": false,
+  "desc": "olwm is the OPEN LOOK window manager for the X Window System, used on Sun and AT&T Unix workstations.",
+  "wiki": "OPEN LOOK",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-76"
+}

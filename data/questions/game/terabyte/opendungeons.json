@@ -1,0 +1,12 @@
+{
+  "id": "game-94",
+  "name": "OpenDungeons",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "OpenDungeons is an open-source real-time strategy game about building and defending dungeons.",
+  "wiki": "OpenDungeons",
+  "url": "https://opendungeons.github.io",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "id": "os-17",
+  "name": "Plan 9 from Bell Labs",
+  "wiki": "Plan 9 from Bell Labs",
+  "aliases": [
+    "Plan 9",
+    "plan9"
+  ],
+  "source": "List of operating systems",
+  "views": 20654,
+  "desc": "Plan 9 from Bell Labs is an operating system designed by the Computing Science Research Center (CSRC) at Bell Labs in the mid-1980s, built on the UNIX concepts first developed there in the late 1960s. Since 2000, Plan 9 has been free and open-source.",
+  "page_title": "Plan 9 from Bell Labs",
+  "trap": true
+}

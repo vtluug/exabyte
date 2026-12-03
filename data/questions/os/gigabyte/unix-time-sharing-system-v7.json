@@ -1,0 +1,14 @@
+{
+  "id": "os-263",
+  "name": "UNIX Time-Sharing System v7",
+  "wiki": "Version 7 Unix",
+  "aliases": [
+    "unix v7",
+    "version 7 unix"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "Version 7 Unix",
+  "trap": false
+}

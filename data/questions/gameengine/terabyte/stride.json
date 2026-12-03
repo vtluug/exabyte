@@ -1,0 +1,16 @@
+{
+  "name": "Stride",
+  "aliases": [
+    "Stride Game Engine",
+    "Xenko"
+  ],
+  "trap": false,
+  "desc": "Open-source C# game engine formerly known as Xenko.",
+  "wiki": "Stride (game engine)",
+  "url": "https://www.stride3d.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-80"
+}

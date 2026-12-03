@@ -1,0 +1,69 @@
+{
+  "id": "desktop",
+  "prompt": "Name a desktop environment or window manager",
+  "short": "Desktop/WM",
+  "invalid": [
+    {
+      "match": [
+        "windows",
+        "windows 10",
+        "windows 11",
+        "macos",
+        "chromeos"
+      ],
+      "message": "That is not a desktop environment or window manager."
+    },
+    {
+      "match": [
+        "wayland"
+      ],
+      "message": "That is not a desktop environment or window manager."
+    },
+    {
+      "match": [
+        "x11",
+        "xorg",
+        "x window system"
+      ],
+      "message": "That is not a desktop environment or window manager."
+    },
+    {
+      "match": [
+        "ubuntu",
+        "fedora",
+        "arch linux",
+        "debian"
+      ],
+      "message": "That is not a desktop environment or window manager."
+    },
+    {
+      "match": [
+        "bash",
+        "zsh",
+        "fish"
+      ],
+      "message": "That is not a desktop environment or window manager."
+    },
+    {
+      "match": [
+        "polybar",
+        "waybar"
+      ],
+      "message": "That is not a desktop environment or window manager."
+    },
+    {
+      "match": [
+        "gdm",
+        "lightdm",
+        "sddm"
+      ],
+      "message": "That is not a desktop environment or window manager."
+    },
+    {
+      "match": [
+        "systemd"
+      ],
+      "message": "That is not a desktop environment or window manager."
+    }
+  ]
+}

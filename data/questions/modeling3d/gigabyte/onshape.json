@@ -1,0 +1,13 @@
+{
+  "name": "Onshape",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cloud-based parametric CAD platform from PTC.",
+  "wiki": "Onshape",
+  "url": "https://www.onshape.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "modeling3d-68"
+}

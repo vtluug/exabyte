@@ -1,0 +1,15 @@
+{
+  "name": "CCD",
+  "aliases": [
+    "charge-coupled device",
+    "charge coupled device"
+  ],
+  "trap": false,
+  "desc": "Willard Boyle and George E. Smith invented the charge-coupled device at Bell Labs in 1969; it enabled digital imaging.",
+  "wiki": "Charge-coupled device",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-23"
+}

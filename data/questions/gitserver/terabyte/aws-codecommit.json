@@ -1,0 +1,14 @@
+{
+  "name": "AWS CodeCommit",
+  "aliases": [
+    "CodeCommit"
+  ],
+  "trap": false,
+  "desc": "AWS CodeCommit is Amazon's managed Git repository service, integrated with IAM and other AWS developer tools.",
+  "wiki": null,
+  "url": "https://aws.amazon.com/codecommit/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-31"
+}

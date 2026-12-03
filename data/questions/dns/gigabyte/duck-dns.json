@@ -1,0 +1,13 @@
+{
+  "name": "Duck DNS",
+  "aliases": [],
+  "trap": false,
+  "desc": "Duck DNS is a free dynamic DNS service for pointing a hostname at a changing IP address.",
+  "wiki": null,
+  "url": "https://www.duckdns.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-45"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Voder",
+  "aliases": [
+    "Bell Labs Voder"
+  ],
+  "trap": false,
+  "desc": "The Voder, a keyboard-operated speech synthesizer, was demonstrated by Bell Labs at the 1939 World's Fair.",
+  "wiki": "Voder",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-42"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Authentik",
+  "aliases": [],
+  "trap": false,
+  "desc": "Authentik is an open-source identity provider with SSO and policy flows.",
+  "wiki": null,
+  "url": "https://goauthentik.io",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-39"
+}

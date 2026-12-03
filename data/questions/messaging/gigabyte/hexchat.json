@@ -1,0 +1,12 @@
+{
+  "name": "HexChat",
+  "aliases": [],
+  "trap": false,
+  "desc": "HexChat is an open-source graphical IRC client for Windows and Unix-like systems.",
+  "wiki": null,
+  "url": "https://hexchat.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-24"
+}

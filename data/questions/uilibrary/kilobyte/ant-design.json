@@ -1,0 +1,15 @@
+{
+  "name": "Ant Design",
+  "aliases": [
+    "AntD"
+  ],
+  "trap": false,
+  "desc": "Ant Design is a React UI library with enterprise-focused components and design guidelines.",
+  "wiki": null,
+  "url": "https://ant.design",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "uilibrary-5"
+}

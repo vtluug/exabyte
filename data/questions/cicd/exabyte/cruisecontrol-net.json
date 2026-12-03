@@ -1,0 +1,15 @@
+{
+  "name": "CruiseControl.NET",
+  "aliases": [
+    "CCNet"
+  ],
+  "trap": false,
+  "desc": "CruiseControl.NET is a .NET continuous integration server.",
+  "wiki": "CruiseControl",
+  "url": "https://cruisecontrolnet.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-61"
+}

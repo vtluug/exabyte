@@ -1,0 +1,13 @@
+{
+  "name": "Gearman",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gearman is a distributed job queue and worker system.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-49"
+}

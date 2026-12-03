@@ -1,0 +1,15 @@
+{
+  "name": "Nyquist\u2013Shannon sampling theorem",
+  "aliases": [
+    "Nyquist-Shannon theorem",
+    "sampling theorem"
+  ],
+  "trap": false,
+  "desc": "Harry Nyquist and Claude Shannon developed the sampling theorem at Bell Labs, underpinning digital signal processing.",
+  "wiki": "Nyquist\u2013Shannon sampling theorem",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-29"
+}

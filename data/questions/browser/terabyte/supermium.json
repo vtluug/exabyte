@@ -1,0 +1,13 @@
+{
+  "name": "Supermium",
+  "aliases": [],
+  "trap": false,
+  "desc": "Supermium is a Chromium-based web browser designed to run on older Windows versions, including XP and Vista.",
+  "wiki": null,
+  "url": "https://github.com/win32ss/supermium",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-148"
+}

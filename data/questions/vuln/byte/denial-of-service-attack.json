@@ -1,0 +1,16 @@
+{
+  "name": "Denial-of-service attack",
+  "aliases": [
+    "DoS",
+    "DDoS",
+    "denial of service"
+  ],
+  "trap": false,
+  "desc": "A denial-of-service attack exhausts a system's resources or bandwidth so legitimate users cannot access it; DDoS uses many sources.",
+  "wiki": "Denial-of-service attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-3"
+}

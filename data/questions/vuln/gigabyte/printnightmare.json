@@ -1,0 +1,15 @@
+{
+  "name": "PrintNightmare",
+  "aliases": [
+    "Print Nightmare",
+    "CVE-2021-34527"
+  ],
+  "trap": false,
+  "desc": "PrintNightmare was a Windows Print Spooler flaw that allowed remote code execution and privilege escalation.",
+  "wiki": "PrintNightmare",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-64"
+}

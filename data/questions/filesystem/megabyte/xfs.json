@@ -1,0 +1,12 @@
+{
+  "name": "XFS",
+  "aliases": [],
+  "trap": false,
+  "desc": "XFS is a high-performance 64-bit journaling filesystem from SGI, and the default on Red Hat Enterprise Linux.",
+  "wiki": "XFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-20"
+}

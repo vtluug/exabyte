@@ -1,0 +1,14 @@
+{
+  "name": "BleepingComputer",
+  "aliases": [
+    "Bleeping Computer"
+  ],
+  "trap": false,
+  "desc": "BleepingComputer is a cybersecurity and technology news site covering malware, breaches, and patches.",
+  "wiki": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-66"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Mozilla Foundation",
+  "aliases": [
+    "Mozilla"
+  ],
+  "trap": false,
+  "desc": "The Mozilla Foundation is a nonprofit founded in 2003 that supports the open web and oversees Mozilla projects including Firefox.",
+  "wiki": "Mozilla Foundation",
+  "url": "https://foundation.mozilla.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-4"
+}

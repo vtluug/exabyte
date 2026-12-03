@@ -1,0 +1,15 @@
+{
+  "name": "GeoTIFF",
+  "aliases": [
+    "Geo TIFF"
+  ],
+  "trap": false,
+  "desc": "GeoTIFF is TIFF with geospatial metadata.",
+  "wiki": "GeoTIFF",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-46"
+}

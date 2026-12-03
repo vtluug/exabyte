@@ -1,0 +1,16 @@
+{
+  "name": "Pawn",
+  "aliases": [
+    "Pawn language",
+    "Pawn scripting language"
+  ],
+  "trap": false,
+  "desc": "Pawn is a small, embeddable scripting language used for game server modifications such as SA-MP.",
+  "wiki": null,
+  "url": "https://www.compuphase.com/pawn/pawn.htm",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-569"
+}

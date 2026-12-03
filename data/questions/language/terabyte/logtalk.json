@@ -1,0 +1,11 @@
+{
+  "id": "language-534",
+  "name": "Logtalk",
+  "wiki": "Logtalk",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 347,
+  "desc": "Logtalk is an object-oriented logic programming language that extends and leverages the Prolog language with a feature set suitable for programming in the large. It provides support for encapsulation and data hiding, separation of concerns and enhanced code reuse.",
+  "page_title": "Logtalk",
+  "trap": false
+}

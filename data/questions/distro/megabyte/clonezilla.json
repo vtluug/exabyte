@@ -1,0 +1,15 @@
+{
+  "name": "Clonezilla",
+  "aliases": [
+    "Clonezilla Live"
+  ],
+  "trap": false,
+  "desc": "Clonezilla is a Debian-based live distribution for disk imaging, cloning, and backup.",
+  "wiki": null,
+  "url": "https://clonezilla.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-32"
+}

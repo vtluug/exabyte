@@ -1,0 +1,11 @@
+{
+  "id": "os-431",
+  "name": "CSI-DOS",
+  "wiki": "CSI-DOS",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 90,
+  "desc": "CSI-DOS is an operating system, created in Samara, for the Soviet Elektronika BK-0011M and Elektronika BK-0011 microcomputers. CSI-DOS did not support the earlier BK-0010. CSI-DOS used its own unique file system and only supported a color graphics video mode.",
+  "page_title": "CSI-DOS",
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "jGRASP",
+  "aliases": [],
+  "trap": false,
+  "desc": "jGRASP is a lightweight IDE for Java and other languages.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-79"
+}

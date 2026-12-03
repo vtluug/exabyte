@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-43",
+  "name": "SWR",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "SWR is a React data-fetching library built around stale-while-revalidate caching.",
+  "wiki": null,
+  "url": "https://swr.vercel.app",
+  "trap": false
+}

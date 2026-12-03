@@ -1,0 +1,14 @@
+{
+  "id": "language-413",
+  "name": "Vim script",
+  "wiki": "Vim (text editor)",
+  "aliases": [
+    "vimscript",
+    "viml"
+  ],
+  "source": "List of programming languages",
+  "views": 0,
+  "desc": "",
+  "page_title": "Vim (text editor)",
+  "trap": false
+}

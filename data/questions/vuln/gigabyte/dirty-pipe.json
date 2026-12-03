@@ -1,0 +1,15 @@
+{
+  "name": "Dirty Pipe",
+  "aliases": [
+    "DirtyPipe",
+    "CVE-2022-0847"
+  ],
+  "trap": false,
+  "desc": "Dirty Pipe was a Linux kernel pipe-buffer flaw that let local users overwrite read-only files and gain privileges on affected kernels.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-42"
+}

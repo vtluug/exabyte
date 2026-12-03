@@ -1,0 +1,13 @@
+{
+  "name": "SQLite",
+  "aliases": [],
+  "trap": false,
+  "desc": "SQLite is a small, embedded relational database engine stored in a single file.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-10"
+}

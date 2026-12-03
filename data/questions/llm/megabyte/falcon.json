@@ -1,0 +1,15 @@
+{
+  "name": "Falcon",
+  "aliases": [
+    "TII Falcon"
+  ],
+  "trap": false,
+  "desc": "Falcon is a family of open-weight language models from TII.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-18"
+}

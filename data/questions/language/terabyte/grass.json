@@ -1,0 +1,11 @@
+{
+  "id": "language-503",
+  "name": "GRASS",
+  "wiki": "GRASS (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 324,
+  "desc": "GRASS (GRAphics Symbiosis System) is a programming language created to script 2D vector graphics animations. GRASS is similar to BASIC in syntax, but adds numerous instructions for specifying 2D object animation, including scaling, translation and rotation over time.",
+  "page_title": "GRASS (programming language)",
+  "trap": false
+}

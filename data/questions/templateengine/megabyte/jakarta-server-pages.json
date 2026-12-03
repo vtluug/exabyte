@@ -1,0 +1,16 @@
+{
+  "name": "Jakarta Server Pages",
+  "aliases": [
+    "JSP",
+    "JavaServer Pages"
+  ],
+  "trap": false,
+  "desc": "Jakarta Server Pages, formerly JavaServer Pages, is a Java technology for generating dynamic web pages on the server.",
+  "wiki": "Jakarta Server Pages",
+  "url": "https://jakarta.ee/specifications/pages/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-20"
+}

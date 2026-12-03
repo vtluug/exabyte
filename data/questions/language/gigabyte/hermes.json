@@ -1,0 +1,11 @@
+{
+  "id": "language-282",
+  "name": "Hermes",
+  "wiki": "Hermes (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 439,
+  "desc": "Hermes is a language for distributed programming that was developed at IBM's Thomas J. Watson Research Center from 1986 through 1992, with an open-source compiler and run-time system. Hermes' primary features included: Language support of processes and interprocess communication.",
+  "page_title": "Hermes (programming language)",
+  "trap": false
+}

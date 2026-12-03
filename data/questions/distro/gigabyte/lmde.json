@@ -1,0 +1,13 @@
+{
+  "id": "distro-137",
+  "name": "LMDE",
+  "wiki": "Linux Mint Debian Edition",
+  "aliases": [
+    "linux mint debian edition"
+  ],
+  "source": "List of Linux distributions",
+  "views": 0,
+  "desc": "",
+  "page_title": "Linux Mint",
+  "trap": false
+}

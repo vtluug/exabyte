@@ -1,0 +1,15 @@
+{
+  "name": "Marvell",
+  "aliases": [
+    "Marvell Technology"
+  ],
+  "trap": false,
+  "desc": "Marvell is a semiconductor company that makes networking, storage, and processor chips.",
+  "wiki": null,
+  "url": "https://www.marvell.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-29"
+}

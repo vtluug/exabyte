@@ -1,0 +1,15 @@
+{
+  "name": "Adabas",
+  "aliases": [
+    "Software AG Adabas"
+  ],
+  "trap": false,
+  "desc": "Adabas is a mainframe database management system from Software AG.",
+  "wiki": "ADABAS",
+  "url": "https://en.wikipedia.org/wiki/ADABAS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-70"
+}

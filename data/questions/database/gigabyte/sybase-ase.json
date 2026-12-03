@@ -1,0 +1,15 @@
+{
+  "name": "Sybase ASE",
+  "aliases": [
+    "Adaptive Server Enterprise"
+  ],
+  "trap": false,
+  "desc": "Sybase ASE is a commercial relational database from SAP.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-64"
+}

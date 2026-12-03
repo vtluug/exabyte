@@ -1,0 +1,14 @@
+{
+  "name": "npm",
+  "aliases": [
+    "node package manager"
+  ],
+  "trap": false,
+  "desc": "npm is the default package manager for Node.js, distributing JavaScript packages through the npm registry.",
+  "wiki": "Npm",
+  "url": "https://www.npmjs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-2"
+}

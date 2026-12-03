@@ -1,0 +1,15 @@
+{
+  "name": "CodeLite",
+  "aliases": [
+    "Code Lite"
+  ],
+  "trap": false,
+  "desc": "CodeLite is an open-source C, C++, PHP, and Node.js IDE.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-43"
+}

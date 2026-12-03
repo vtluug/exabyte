@@ -1,0 +1,13 @@
+{
+  "id": "distro-99",
+  "name": "ArchBang",
+  "wiki": "ArchBang",
+  "aliases": [
+    "arch bang"
+  ],
+  "source": "List of Linux distributions",
+  "views": 1172,
+  "desc": "ArchBang Linux, also briefly known as GreenBANG, is a simple lightweight rolling release Linux distribution based on a minimal Arch Linux operating system with the i3 tiling window manager, previously using the Openbox stacking window manager.",
+  "page_title": "ArchBang",
+  "trap": false
+}

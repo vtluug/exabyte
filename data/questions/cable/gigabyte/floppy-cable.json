@@ -1,0 +1,15 @@
+{
+  "name": "Floppy cable",
+  "aliases": [
+    "floppy ribbon cable"
+  ],
+  "trap": false,
+  "desc": "Floppy cable is a ribbon cable for connecting floppy disk drives.",
+  "wiki": "Floppy disk",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-67"
+}

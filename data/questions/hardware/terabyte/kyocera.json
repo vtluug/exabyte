@@ -1,0 +1,13 @@
+{
+  "name": "Kyocera",
+  "aliases": [],
+  "trap": false,
+  "desc": "Kyocera is a Japanese electronics company known for printers, ceramics, and rugged phones.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-309"
+}

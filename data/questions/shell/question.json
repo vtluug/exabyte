@@ -1,0 +1,75 @@
+{
+  "id": "shell",
+  "prompt": "Name a Linux shell",
+  "short": "Linux shell",
+  "invalid": [
+    {
+      "match": [
+        "xterm",
+        "urxvt",
+        "rxvt",
+        "kitty",
+        "alacritty",
+        "konsole",
+        "gnome-terminal",
+        "wezterm",
+        "iterm2",
+        "windows terminal",
+        "terminal",
+        "console"
+      ],
+      "message": "That is not a Linux shell."
+    },
+    {
+      "match": [
+        "tmux",
+        "screen",
+        "byobu",
+        "zellij"
+      ],
+      "message": "That is not a Linux shell."
+    },
+    {
+      "match": [
+        "python",
+        "perl",
+        "ruby",
+        "node",
+        "nodejs",
+        "javascript",
+        "lua",
+        "php"
+      ],
+      "message": "That is not a Linux shell."
+    },
+    {
+      "match": [
+        "cmd",
+        "cmd.exe",
+        "command prompt",
+        "command.com"
+      ],
+      "message": "That is not a Linux shell."
+    },
+    {
+      "match": [
+        "ssh",
+        "telnet",
+        "sudo",
+        "su",
+        "doas"
+      ],
+      "message": "That is not a Linux shell."
+    },
+    {
+      "match": [
+        "vim",
+        "vi",
+        "emacs",
+        "nano",
+        "ed"
+      ],
+      "message": "That is not a Linux shell."
+    }
+  ]
+}

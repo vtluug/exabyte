@@ -1,0 +1,15 @@
+{
+  "name": "Recode",
+  "aliases": [
+    "Recode Decode"
+  ],
+  "trap": false,
+  "desc": "Recode was a technology news site founded by Kara Swisher and Walt Mossberg, later folded into Vox.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-56"
+}

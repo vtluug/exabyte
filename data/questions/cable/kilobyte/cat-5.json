@@ -1,0 +1,16 @@
+{
+  "name": "Cat 5",
+  "aliases": [
+    "CAT5",
+    "Category 5"
+  ],
+  "trap": false,
+  "desc": "Cat 5 is a twisted-pair Ethernet cable category rated for 100 Mbit/s.",
+  "wiki": "Category 5 cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-12"
+}

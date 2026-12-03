@@ -1,0 +1,13 @@
+{
+  "name": "KeePassX",
+  "aliases": [],
+  "trap": false,
+  "desc": "A discontinued open-source KeePass-compatible password manager for Linux, Windows, and macOS.",
+  "wiki": "KeePassX",
+  "url": "https://www.keepassx.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "passwordmanager-56"
+}

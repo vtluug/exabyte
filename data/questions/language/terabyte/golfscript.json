@@ -1,0 +1,12 @@
+{
+  "id": "language-498",
+  "name": "GolfScript",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "GolfScript is a stack-based esoteric language designed for code golf.",
+  "wiki": null,
+  "url": "https://golfscript.com",
+  "trap": false
+}

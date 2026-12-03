@@ -1,0 +1,14 @@
+{
+  "id": "kernel-35",
+  "name": "K42",
+  "aliases": [
+    "k42 kernel"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "K42 is an open-source research kernel for cache-coherent multiprocessors, developed at IBM Research.",
+  "wiki": "K42",
+  "url": null,
+  "trap": false
+}

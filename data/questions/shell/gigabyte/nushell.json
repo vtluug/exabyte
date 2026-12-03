@@ -1,0 +1,15 @@
+{
+  "name": "nushell",
+  "aliases": [
+    "Nu shell",
+    "nu"
+  ],
+  "trap": false,
+  "desc": "Nushell is a modern structured-data shell that treats command output as tables and supports many data formats in pipelines.",
+  "wiki": null,
+  "url": "https://www.nushell.sh/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-16"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "EFISTUB",
+  "aliases": [
+    "efi boot stub"
+  ],
+  "trap": false,
+  "desc": "EFISTUB is the Linux kernel's built-in EFI boot stub, allowing the kernel to be launched directly by UEFI firmware.",
+  "wiki": null,
+  "url": "https://docs.kernel.org/admin-guide/efi-stub.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-31"
+}

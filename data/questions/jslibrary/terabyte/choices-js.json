@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-121",
+  "name": "Choices.js",
+  "aliases": [
+    "choicesjs",
+    "choices"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Choices.js is a lightweight, configurable select box and input library.",
+  "wiki": null,
+  "url": "https://choices-js.github.io/Choices/",
+  "trap": false
+}

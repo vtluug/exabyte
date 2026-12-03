@@ -1,0 +1,16 @@
+{
+  "name": "Sogou",
+  "aliases": [
+    "Sogou search",
+    "Sogou.com"
+  ],
+  "trap": false,
+  "desc": "A Chinese search engine and technology company founded in 2004, known for its input method and search services.",
+  "wiki": "Sogou",
+  "url": "https://en.wikipedia.org/wiki/Sogou",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-70"
+}

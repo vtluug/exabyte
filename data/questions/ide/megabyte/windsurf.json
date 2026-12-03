@@ -1,0 +1,15 @@
+{
+  "name": "Windsurf",
+  "aliases": [
+    "Windsurf IDE"
+  ],
+  "trap": false,
+  "desc": "Windsurf is an AI-powered integrated development environment from Cognition, formerly Codeium.",
+  "wiki": null,
+  "url": "https://windsurf.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-37"
+}

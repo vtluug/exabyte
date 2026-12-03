@@ -1,0 +1,15 @@
+{
+  "name": "Spotlight",
+  "aliases": [
+    "macOS Spotlight"
+  ],
+  "trap": false,
+  "desc": "Spotlight is macOS's built-in search system.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-42"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Roxen",
+  "aliases": [
+    "Roxen WebServer"
+  ],
+  "trap": false,
+  "desc": "Roxen is a web server and content management platform developed by Roxen Internet Software.",
+  "wiki": null,
+  "url": "https://roxen.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-58"
+}

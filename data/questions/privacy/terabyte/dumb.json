@@ -1,0 +1,14 @@
+{
+  "name": "Dumb",
+  "aliases": [
+    "dumb genius"
+  ],
+  "trap": false,
+  "desc": "Dumb is an open-source frontend for Genius lyrics that removes ads, trackers, and heavy scripts.",
+  "wiki": null,
+  "url": "https://github.com/rramiachraf/dumb",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-40"
+}

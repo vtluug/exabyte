@@ -1,0 +1,17 @@
+{
+  "id": "os-46",
+  "name": "IBM AIX",
+  "wiki": "IBM AIX",
+  "aliases": [
+    "VM/IX",
+    "IX/370",
+    "AIX/370",
+    "AIX/ESA",
+    "AIX"
+  ],
+  "source": "List of operating systems",
+  "views": 9367,
+  "desc": "AIX (pronounced ay-eye-EKS) is a series of proprietary Unix operating systems developed and sold by IBM since 1986. The name stands for \"Advanced Interactive eXecutive\". Current versions are designed to work with Power ISA based server and workstation computers such as IBM's Power line.",
+  "page_title": "IBM AIX",
+  "trap": false
+}

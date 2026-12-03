@@ -1,0 +1,15 @@
+{
+  "name": "ORA",
+  "aliases": [
+    "OpenRaster"
+  ],
+  "trap": false,
+  "desc": "ORA is the OpenRaster layered image format.",
+  "wiki": "OpenRaster",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-55"
+}

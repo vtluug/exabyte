@@ -1,0 +1,13 @@
+{
+  "id": "os-285",
+  "name": "Workplace OS",
+  "wiki": "Workplace OS",
+  "aliases": [
+    "Workplace"
+  ],
+  "source": "List of operating systems",
+  "views": 1401,
+  "desc": "Workplace OS was an IBM operating system project that unsuccessfully attempted to replace multiple operating systems with compatibility \"personalities\" running on a Mach-based microkernel.",
+  "page_title": "Workplace OS",
+  "trap": false
+}

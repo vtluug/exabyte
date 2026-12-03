@@ -1,0 +1,15 @@
+{
+  "name": "Corel VideoStudio",
+  "aliases": [
+    "VideoStudio"
+  ],
+  "trap": false,
+  "desc": "Corel VideoStudio is a consumer video editing suite.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-25"
+}

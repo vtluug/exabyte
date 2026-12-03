@@ -1,0 +1,12 @@
+{
+  "name": "LessTif",
+  "aliases": [],
+  "trap": false,
+  "desc": "LessTif is a free reimplementation of the Motif toolkit, created to run Motif-based Unix applications without proprietary libraries.",
+  "wiki": "LessTif",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-113"
+}

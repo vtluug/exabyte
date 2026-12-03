@@ -1,0 +1,12 @@
+{
+  "name": "MegaGlest",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free and open-source real-time strategy game with fantasy factions, resource gathering, and multiplayer, forked from Glest.",
+  "wiki": "MegaGlest",
+  "url": "https://megaglest.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-49"
+}

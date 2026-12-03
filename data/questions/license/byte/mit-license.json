@@ -1,0 +1,15 @@
+{
+  "name": "MIT License",
+  "aliases": [
+    "MIT"
+  ],
+  "trap": false,
+  "desc": "The MIT License is a short permissive software license.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-8"
+}

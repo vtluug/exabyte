@@ -1,0 +1,14 @@
+{
+  "name": "Chocolatey",
+  "aliases": [
+    "choco"
+  ],
+  "trap": false,
+  "desc": "Chocolatey is a package manager for Windows, distributing community-maintained packages and automating software installation.",
+  "wiki": "Chocolatey",
+  "url": "https://chocolatey.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-32"
+}

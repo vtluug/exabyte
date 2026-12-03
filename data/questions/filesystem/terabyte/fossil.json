@@ -1,0 +1,14 @@
+{
+  "name": "Fossil",
+  "aliases": [
+    "Fossil file system"
+  ],
+  "trap": false,
+  "desc": "Fossil is Plan 9's archival filesystem, designed to work with the Venti content-addressed store.",
+  "wiki": "Fossil (file system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-52"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Zilog Z180",
+  "aliases": [
+    "Z180"
+  ],
+  "trap": false,
+  "desc": "Zilog Z80-compatible microprocessor with integrated peripherals.",
+  "wiki": "Zilog Z180",
+  "url": "https://en.wikipedia.org/wiki/Zilog_Z180",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-71"
+}

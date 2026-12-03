@@ -1,0 +1,15 @@
+{
+  "name": "i3",
+  "aliases": [
+    "i3wm",
+    "i3 wm"
+  ],
+  "trap": false,
+  "desc": "i3 is a popular tiling window manager for X11, known for keyboard-driven workflows, manual tiling and its plain-text configuration file.",
+  "wiki": "I3 (window manager)",
+  "url": "https://i3wm.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-2"
+}

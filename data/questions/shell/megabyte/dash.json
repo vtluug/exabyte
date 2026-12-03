@@ -1,0 +1,14 @@
+{
+  "name": "dash",
+  "aliases": [
+    "Debian Almquist shell"
+  ],
+  "trap": false,
+  "desc": "dash is a small, fast POSIX shell (the Debian Almquist shell) used as /bin/sh on Debian and Ubuntu for boot scripts.",
+  "wiki": "Almquist shell",
+  "url": "http://gondor.apana.org.au/~herbert/dash/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-7"
+}

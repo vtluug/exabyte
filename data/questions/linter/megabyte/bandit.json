@@ -1,0 +1,15 @@
+{
+  "name": "Bandit",
+  "aliases": [
+    "Bandit Python"
+  ],
+  "trap": false,
+  "desc": "Bandit is a security linter for Python.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-33"
+}

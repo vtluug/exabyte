@@ -1,0 +1,15 @@
+{
+  "name": "Parler",
+  "aliases": [
+    "Parler Social"
+  ],
+  "trap": false,
+  "desc": "Parler is a social network launched in 2018 and popular with US conservatives.",
+  "wiki": null,
+  "url": "https://www.parler.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-28"
+}

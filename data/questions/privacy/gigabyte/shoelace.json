@@ -1,0 +1,14 @@
+{
+  "name": "Shoelace",
+  "aliases": [
+    "shoelace threads"
+  ],
+  "trap": false,
+  "desc": "Shoelace is a privacy-friendly frontend for Meta's Threads that provides a cleaner, tracker-free view.",
+  "wiki": null,
+  "url": "https://git.sr.ht/~nixgoat/shoelace",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-32"
+}

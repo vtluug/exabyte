@@ -1,0 +1,15 @@
+{
+  "name": "GN",
+  "aliases": [
+    "Generate Ninja"
+  ],
+  "trap": false,
+  "desc": "GN is a meta-build system that generates Ninja files, used by Chromium and other large projects.",
+  "wiki": null,
+  "url": "https://gn.googlesource.com/gn/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-45"
+}

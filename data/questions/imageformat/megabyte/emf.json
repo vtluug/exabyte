@@ -1,0 +1,15 @@
+{
+  "name": "EMF",
+  "aliases": [
+    "Enhanced Metafile"
+  ],
+  "trap": false,
+  "desc": "EMF is a newer Windows vector metafile format.",
+  "wiki": "Enhanced Metafile",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-21"
+}

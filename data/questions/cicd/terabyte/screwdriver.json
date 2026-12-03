@@ -1,0 +1,15 @@
+{
+  "name": "Screwdriver",
+  "aliases": [
+    "Screwdriver CI"
+  ],
+  "trap": false,
+  "desc": "Screwdriver is an open-source CI/CD platform originally developed at Yahoo.",
+  "wiki": null,
+  "url": "https://screwdriver.cd/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-56"
+}

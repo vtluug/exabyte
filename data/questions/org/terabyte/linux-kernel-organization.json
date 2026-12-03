@@ -1,0 +1,15 @@
+{
+  "name": "Linux Kernel Organization",
+  "aliases": [
+    "kernel.org"
+  ],
+  "trap": false,
+  "desc": "The Linux Kernel Organization is a California nonprofit that operates kernel.org and supports Linux kernel development.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Linux_Kernel_Organization",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-65"
+}

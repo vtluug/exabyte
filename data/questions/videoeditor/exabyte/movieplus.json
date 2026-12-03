@@ -1,0 +1,15 @@
+{
+  "name": "MoviePlus",
+  "aliases": [
+    "Serif MoviePlus"
+  ],
+  "trap": false,
+  "desc": "Discontinued consumer non-linear video editor from Serif.",
+  "wiki": "MoviePlus",
+  "url": "https://en.wikipedia.org/wiki/MoviePlus",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-70"
+}

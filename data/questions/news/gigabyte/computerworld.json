@@ -1,0 +1,14 @@
+{
+  "name": "Computerworld",
+  "aliases": [
+    "Computer World"
+  ],
+  "trap": false,
+  "desc": "Computerworld is an enterprise IT news publication covering business technology and careers.",
+  "wiki": "Computerworld",
+  "url": "https://www.computerworld.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-37"
+}

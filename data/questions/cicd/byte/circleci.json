@@ -1,0 +1,13 @@
+{
+  "name": "CircleCI",
+  "aliases": [],
+  "trap": false,
+  "desc": "CircleCI is a cloud-based continuous integration and delivery platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-1"
+}

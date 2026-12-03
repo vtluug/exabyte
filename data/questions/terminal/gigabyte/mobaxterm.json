@@ -1,0 +1,12 @@
+{
+  "name": "MobaXterm",
+  "aliases": [],
+  "trap": false,
+  "desc": "MobaXterm is a Windows terminal and SSH client that also bundles an X server and remote file browser.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-37"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-368",
+  "name": "OpenSolaris for System z",
+  "wiki": "OpenSolaris for System z",
+  "aliases": [
+    "opensolaris system z"
+  ],
+  "source": "List of operating systems",
+  "views": 210,
+  "desc": "OpenSolaris for System z is a discontinued port of the OpenSolaris operating system to the IBM System z line of mainframe computers.",
+  "page_title": "OpenSolaris for System z",
+  "trap": false
+}

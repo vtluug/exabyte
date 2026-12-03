@@ -1,0 +1,13 @@
+{
+  "name": "Siskin IM",
+  "aliases": [],
+  "trap": false,
+  "desc": "Siskin IM is an open-source XMPP client for iOS.",
+  "wiki": null,
+  "url": "https://siskin.im/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-54"
+}

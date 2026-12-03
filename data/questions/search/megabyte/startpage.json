@@ -1,0 +1,15 @@
+{
+  "name": "Startpage",
+  "aliases": [
+    "Start Page"
+  ],
+  "trap": false,
+  "desc": "Startpage is a privacy-focused search engine that proxies Google results.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-43"
+}

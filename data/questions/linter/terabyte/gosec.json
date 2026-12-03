@@ -1,0 +1,15 @@
+{
+  "name": "gosec",
+  "aliases": [
+    "Go security checker"
+  ],
+  "trap": false,
+  "desc": "gosec is a security-focused static analysis tool for Go source code.",
+  "wiki": null,
+  "url": "https://github.com/securego/gosec",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-100"
+}

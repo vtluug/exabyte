@@ -1,0 +1,15 @@
+{
+  "name": "Gab",
+  "aliases": [
+    "Gab Social"
+  ],
+  "trap": false,
+  "desc": "Gab is a social network launched in 2016 and known for its free-speech stance.",
+  "wiki": null,
+  "url": "https://gab.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-22"
+}

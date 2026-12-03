@@ -1,0 +1,15 @@
+{
+  "name": "MikroTik",
+  "aliases": [
+    "Mikro Tik"
+  ],
+  "trap": false,
+  "desc": "MikroTik is a Latvian networking equipment manufacturer known for RouterOS and affordable routers.",
+  "wiki": null,
+  "url": "https://mikrotik.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-30"
+}

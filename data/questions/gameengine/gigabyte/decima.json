@@ -1,0 +1,15 @@
+{
+  "name": "Decima",
+  "aliases": [
+    "Decima Engine"
+  ],
+  "trap": false,
+  "desc": "Guerrilla Games engine used for Horizon and Death Stranding.",
+  "wiki": "Decima (game engine)",
+  "url": "https://en.wikipedia.org/wiki/Decima_(game_engine)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-60"
+}

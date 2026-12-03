@@ -1,0 +1,12 @@
+{
+  "name": "ReiserFS",
+  "aliases": [],
+  "trap": true,
+  "desc": "ReiserFS was an early Linux journaling filesystem known for efficient small-file handling; it has been removed from the mainline kernel.",
+  "wiki": "ReiserFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-6"
+}

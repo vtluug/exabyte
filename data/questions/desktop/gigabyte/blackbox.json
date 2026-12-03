@@ -1,0 +1,15 @@
+{
+  "name": "Blackbox",
+  "aliases": [
+    "blackbox wm"
+  ],
+  "trap": false,
+  "desc": "Blackbox is a minimalist window manager for X11 with a focus on speed and a clean look.",
+  "wiki": null,
+  "url": "https://github.com/bbidulock/blackboxwm",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "desktop-23"
+}

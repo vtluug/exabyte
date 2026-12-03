@@ -1,0 +1,12 @@
+{
+  "name": "Pleroma",
+  "aliases": [],
+  "trap": false,
+  "desc": "Pleroma is a lightweight, free, open-source federated microblogging server compatible with ActivityPub.",
+  "wiki": "Pleroma (software)",
+  "url": "https://pleroma.social",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-48"
+}

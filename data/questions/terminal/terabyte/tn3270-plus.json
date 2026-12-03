@@ -1,0 +1,12 @@
+{
+  "name": "TN3270 Plus",
+  "aliases": [],
+  "trap": false,
+  "desc": "TN3270 Plus is a Windows terminal emulator for IBM 3270 and 5250 mainframe sessions.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-76"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Bluesky",
+  "aliases": [
+    "bsky"
+  ],
+  "trap": false,
+  "desc": "Bluesky is a decentralized microblogging social network built on the AT Protocol.",
+  "wiki": "Bluesky",
+  "url": "https://bsky.app",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-20"
+}

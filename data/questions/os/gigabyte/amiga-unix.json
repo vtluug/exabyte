@@ -1,0 +1,13 @@
+{
+  "id": "os-147",
+  "name": "Amiga Unix",
+  "wiki": "Amiga Unix",
+  "aliases": [
+    "amix"
+  ],
+  "source": "List of operating systems",
+  "views": 636,
+  "desc": "Amiga Unix (informally known as Amix) is a discontinued full port of AT&T Unix System V Release 4 operating system developed by Commodore-Amiga, Inc. in 1990 for the Amiga computer family as an alternative to AmigaOS, which shipped by default.",
+  "page_title": "Amiga Unix",
+  "trap": false
+}

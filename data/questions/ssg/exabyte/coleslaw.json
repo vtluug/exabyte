@@ -1,0 +1,13 @@
+{
+  "name": "Coleslaw",
+  "aliases": [],
+  "trap": false,
+  "desc": "Coleslaw is a static site generator written in Common Lisp.",
+  "wiki": null,
+  "url": "https://github.com/coleslaw-org/coleslaw",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-51"
+}

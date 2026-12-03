@@ -1,0 +1,14 @@
+{
+  "name": "Piwigo",
+  "aliases": [
+    "Piwigo gallery"
+  ],
+  "trap": false,
+  "desc": "Piwigo is an open-source photo gallery and image management platform that can be self-hosted.",
+  "wiki": "Piwigo",
+  "url": "https://piwigo.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-59"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "browser-131",
+  "name": "Lunascape",
+  "wiki": "Lunascape",
+  "aliases": [],
+  "source": "List of web browsers",
+  "views": 742,
+  "desc": "Lunascape is a web browser developed by Lunascape Corporation in Tokyo, Japan. It is unusual in that it contains three rendering engines: Gecko (used in Mozilla Firefox), WebKit (used in Apple's Safari), and Trident (used in Microsoft Internet Explorer). The user can switch between layout engines seamlessly.",
+  "page_title": "Lunascape",
+  "trap": false
+}

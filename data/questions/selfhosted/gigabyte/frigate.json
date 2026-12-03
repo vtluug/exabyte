@@ -1,0 +1,14 @@
+{
+  "name": "Frigate",
+  "aliases": [
+    "Frigate NVR"
+  ],
+  "trap": false,
+  "desc": "Frigate is a self-hosted network video recorder with real-time AI object detection for IP cameras.",
+  "wiki": null,
+  "url": "https://frigate.video",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-47"
+}

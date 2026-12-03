@@ -1,0 +1,15 @@
+{
+  "name": "Cheroot",
+  "aliases": [
+    "Cheroot server"
+  ],
+  "trap": false,
+  "desc": "Cheroot is a pure-Python HTTP server used by CherryPy and other WSGI applications.",
+  "wiki": null,
+  "url": "https://cheroot.cherrypy.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-46"
+}

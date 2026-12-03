@@ -1,0 +1,16 @@
+{
+  "name": "Google Colab",
+  "aliases": [
+    "Colab",
+    "Colaboratory"
+  ],
+  "trap": false,
+  "desc": "Google Colab is a hosted Jupyter notebook environment for writing and running Python in the browser.",
+  "wiki": null,
+  "url": "https://colab.research.google.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-29"
+}

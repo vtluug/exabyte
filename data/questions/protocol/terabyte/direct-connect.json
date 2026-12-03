@@ -1,0 +1,14 @@
+{
+  "name": "Direct Connect",
+  "aliases": [
+    "Direct Connect protocol"
+  ],
+  "trap": false,
+  "desc": "Direct Connect is a peer-to-peer file-sharing protocol used by DC++ and hub-based communities.",
+  "wiki": "Direct Connect (protocol)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-40"
+}

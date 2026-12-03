@@ -1,0 +1,15 @@
+{
+  "name": "x3270",
+  "aliases": [
+    "x3270 terminal"
+  ],
+  "trap": false,
+  "desc": "x3270 is an IBM 3270 terminal emulator for the X Window System.",
+  "wiki": null,
+  "url": "https://x3270.miraheze.org/wiki/Main_Page",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-80"
+}

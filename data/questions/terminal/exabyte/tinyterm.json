@@ -1,0 +1,13 @@
+{
+  "name": "TinyTERM",
+  "aliases": [],
+  "trap": false,
+  "desc": "TinyTERM is a terminal emulator for Windows and macOS from Century Software.",
+  "wiki": null,
+  "url": "https://www.centurysoftware.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-96"
+}

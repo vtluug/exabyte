@@ -1,0 +1,15 @@
+{
+  "name": "Comcast",
+  "aliases": [
+    "Xfinity"
+  ],
+  "trap": false,
+  "desc": "Comcast is a major US cable and internet service provider, marketed as Xfinity.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-2"
+}

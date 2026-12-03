@@ -1,0 +1,13 @@
+{
+  "name": "markdownlint",
+  "aliases": [],
+  "trap": false,
+  "desc": "markdownlint is a style checker for Markdown files.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-24"
+}

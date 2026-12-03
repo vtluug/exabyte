@@ -1,0 +1,15 @@
+{
+  "name": "Riak",
+  "aliases": [
+    "Riak KV"
+  ],
+  "trap": false,
+  "desc": "Riak is a distributed NoSQL key-value database designed for high availability and scalability.",
+  "wiki": null,
+  "url": "https://riak.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-79"
+}

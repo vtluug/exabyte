@@ -1,0 +1,13 @@
+{
+  "name": "Twofish",
+  "aliases": [],
+  "trap": false,
+  "desc": "Twofish is a symmetric block cipher and AES finalist.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-24"
+}

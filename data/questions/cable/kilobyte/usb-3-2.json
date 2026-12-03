@@ -1,0 +1,16 @@
+{
+  "name": "USB 3.2",
+  "aliases": [
+    "USB 3",
+    "USB3"
+  ],
+  "trap": false,
+  "desc": "USB 3.2 is a family of SuperSpeed USB generations and cable types.",
+  "wiki": "USB 3.0",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-24"
+}

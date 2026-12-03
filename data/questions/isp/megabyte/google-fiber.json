@@ -1,0 +1,13 @@
+{
+  "name": "Google Fiber",
+  "aliases": [],
+  "trap": false,
+  "desc": "Google Fiber is a fiber-to-the-home internet service from Google.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-31"
+}

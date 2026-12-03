@@ -1,0 +1,14 @@
+{
+  "name": "Netlify",
+  "aliases": [
+    "netlify.com"
+  ],
+  "trap": false,
+  "desc": "Netlify is a JAMstack hosting platform with Git-based deploys, previews, forms and serverless functions alongside static files.",
+  "wiki": "Netlify",
+  "url": "https://www.netlify.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-2"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Shottr",
+  "aliases": [
+    "Shottr App"
+  ],
+  "trap": false,
+  "desc": "macOS screenshot and annotation tool with scrolling capture.",
+  "wiki": null,
+  "url": "https://shottr.cc/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-77"
+}

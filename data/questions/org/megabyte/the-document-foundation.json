@@ -1,0 +1,14 @@
+{
+  "name": "The Document Foundation",
+  "aliases": [
+    "TDF"
+  ],
+  "trap": false,
+  "desc": "The Document Foundation, founded in 2010, is the nonprofit behind LibreOffice and the Open Document Format ecosystem.",
+  "wiki": "The Document Foundation",
+  "url": "https://www.documentfoundation.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-25"
+}

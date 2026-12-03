@@ -1,0 +1,13 @@
+{
+  "name": "Milvus",
+  "aliases": [],
+  "trap": false,
+  "desc": "Milvus is an open-source vector database for similarity search.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-33"
+}

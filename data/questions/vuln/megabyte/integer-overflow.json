@@ -1,0 +1,15 @@
+{
+  "name": "Integer overflow",
+  "aliases": [
+    "integer wrap",
+    "integer overflow vulnerability"
+  ],
+  "trap": false,
+  "desc": "An integer overflow occurs when arithmetic exceeds a type's range and wraps around, producing unexpected values or undersized allocations.",
+  "wiki": "Integer overflow",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-18"
+}

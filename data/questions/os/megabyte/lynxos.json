@@ -1,0 +1,13 @@
+{
+  "id": "os-52",
+  "name": "LynxOS",
+  "wiki": "LynxOS",
+  "aliases": [
+    "lynx os"
+  ],
+  "source": "List of operating systems",
+  "views": 2127,
+  "desc": "The LynxOS RTOS is a Unix-like real-time operating system from Lynx Software Technologies (formerly \"LynuxWorks\"). Sometimes known as the Lynx Operating System, LynxOS features full POSIX conformance and, more recently, Linux compatibility. LynxOS is mostly used in real-time embedded systems,",
+  "page_title": "LynxOS",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Shellshock",
+  "aliases": [
+    "Bash bug",
+    "CVE-2014-6271"
+  ],
+  "trap": false,
+  "desc": "Shellshock was a Bash flaw in environment-variable function parsing that let attackers execute commands through crafted HTTP headers and other inputs.",
+  "wiki": "Shellshock (software bug)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-27"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Qubicle",
+  "aliases": [
+    "Qubicle Voxel"
+  ],
+  "trap": false,
+  "desc": "Qubicle is a voxel modeling tool for games.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-70"
+}

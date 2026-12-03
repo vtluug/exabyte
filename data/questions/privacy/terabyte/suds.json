@@ -1,0 +1,14 @@
+{
+  "name": "Suds",
+  "aliases": [
+    "suds snopes"
+  ],
+  "trap": false,
+  "desc": "Suds is an open-source frontend for Snopes fact-checking articles that strips ads and trackers.",
+  "wiki": null,
+  "url": "https://codeberg.org/cobra/Suds",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-48"
+}

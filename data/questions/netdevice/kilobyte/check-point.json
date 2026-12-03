@@ -1,0 +1,15 @@
+{
+  "name": "Check Point",
+  "aliases": [
+    "Check Point Software"
+  ],
+  "trap": false,
+  "desc": "Check Point Software Technologies is an Israeli security company known for firewalls and VPN products.",
+  "wiki": null,
+  "url": "https://www.checkpoint.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-7"
+}

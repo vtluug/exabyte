@@ -1,0 +1,16 @@
+{
+  "name": "Tales of Maj'Eyal",
+  "aliases": [
+    "ToME",
+    "ToME4"
+  ],
+  "trap": false,
+  "desc": "Open-source roguelike RPG with tactical combat and deep character builds.",
+  "wiki": "Tales of Maj'Eyal",
+  "url": "https://te4.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-64"
+}

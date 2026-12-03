@@ -1,0 +1,15 @@
+{
+  "name": "Rome",
+  "aliases": [
+    "Rome Tools"
+  ],
+  "trap": false,
+  "desc": "Rome was a unified JavaScript toolchain that became Biome.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-87"
+}

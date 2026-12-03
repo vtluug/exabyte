@@ -1,0 +1,12 @@
+{
+  "name": "Cwtch",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cwtch is an open-source, metadata-resistant messaging app built on Tor onion services.",
+  "wiki": null,
+  "url": "https://cwtch.im",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-63"
+}

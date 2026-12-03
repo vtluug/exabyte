@@ -1,0 +1,14 @@
+{
+  "name": "Konsole",
+  "aliases": [
+    "KDE Konsole"
+  ],
+  "trap": false,
+  "desc": "Konsole is KDE's terminal emulator, known for tabs, split views, and profiles.",
+  "wiki": "Konsole",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-4"
+}

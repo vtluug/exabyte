@@ -1,0 +1,13 @@
+{
+  "name": "Trunk cable",
+  "aliases": [],
+  "trap": false,
+  "desc": "Trunk cable bundles many fibers or pairs for backbone connections.",
+  "wiki": "Trunk cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-86"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "DaisyUI",
+  "aliases": [
+    "Daisy UI"
+  ],
+  "trap": false,
+  "desc": "DaisyUI is a Tailwind CSS component library.",
+  "wiki": null,
+  "url": "https://daisyui.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "uilibrary-43"
+}

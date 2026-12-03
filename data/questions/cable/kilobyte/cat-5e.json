@@ -1,0 +1,16 @@
+{
+  "name": "Cat 5e",
+  "aliases": [
+    "CAT5e",
+    "Category 5e"
+  ],
+  "trap": false,
+  "desc": "Cat 5e is an enhanced twisted-pair cable rated for Gigabit Ethernet.",
+  "wiki": "Category 5 cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-13"
+}

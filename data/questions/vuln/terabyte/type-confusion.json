@@ -1,0 +1,15 @@
+{
+  "name": "Type confusion",
+  "aliases": [
+    "type confusion vulnerability",
+    "type confusion bug"
+  ],
+  "trap": false,
+  "desc": "Type confusion makes a program treat an object as the wrong type, leading to invalid memory access or logic errors.",
+  "wiki": "Type confusion",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-107"
+}

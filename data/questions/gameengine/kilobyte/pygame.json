@@ -1,0 +1,13 @@
+{
+  "name": "pygame",
+  "aliases": [],
+  "trap": false,
+  "desc": "pygame is a Python library for making games.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-31"
+}

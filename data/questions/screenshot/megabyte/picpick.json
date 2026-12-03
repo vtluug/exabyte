@@ -1,0 +1,15 @@
+{
+  "name": "PicPick",
+  "aliases": [
+    "Pic Pick"
+  ],
+  "trap": false,
+  "desc": "PicPick is an all-in-one screen capture and image editor for Windows.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-35"
+}

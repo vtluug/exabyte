@@ -1,0 +1,14 @@
+{
+  "name": "QED",
+  "aliases": [
+    "qed editor"
+  ],
+  "trap": false,
+  "desc": "QED is a historical line-oriented text editor from the 1960s, later extended at Bell Labs.",
+  "wiki": "QED (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-86"
+}

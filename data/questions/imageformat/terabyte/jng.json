@@ -1,0 +1,15 @@
+{
+  "name": "JNG",
+  "aliases": [
+    "JPEG Network Graphics"
+  ],
+  "trap": false,
+  "desc": "JNG is a PNG-derived container for JPEG image data.",
+  "wiki": "JNG",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-74"
+}

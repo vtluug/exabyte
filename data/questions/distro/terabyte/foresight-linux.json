@@ -1,0 +1,13 @@
+{
+  "id": "distro-214",
+  "name": "Foresight Linux",
+  "wiki": "Foresight Linux",
+  "aliases": [
+    "Foresight"
+  ],
+  "source": "List of Linux distributions",
+  "views": 246,
+  "desc": "Foresight Linux was a Linux distribution comprising free and proprietary software with the goal of showcasing the latest in Linux desktop technologies. Foresight was developed by the Foresight community and is based on rPath, it also follows a rolling release cycle, instead of a time-based release schedule.",
+  "page_title": "Foresight Linux",
+  "trap": false
+}

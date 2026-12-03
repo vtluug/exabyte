@@ -1,0 +1,15 @@
+{
+  "name": "Metapad",
+  "aliases": [
+    "meta pad"
+  ],
+  "trap": false,
+  "desc": "Metapad is a small, fast Notepad replacement for Windows.",
+  "wiki": null,
+  "url": "https://metapad.sourceforge.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "editor-84"
+}

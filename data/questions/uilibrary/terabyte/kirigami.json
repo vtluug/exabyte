@@ -1,0 +1,12 @@
+{
+  "name": "Kirigami",
+  "aliases": [],
+  "trap": false,
+  "desc": "Kirigami is a KDE UI framework built on Qt Quick for creating convergent apps that adapt between phones, tablets and desktops.",
+  "wiki": null,
+  "url": "https://invent.kde.org/frameworks/kirigami",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-93"
+}

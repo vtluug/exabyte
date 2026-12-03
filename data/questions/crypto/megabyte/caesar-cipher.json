@@ -1,0 +1,15 @@
+{
+  "name": "Caesar cipher",
+  "aliases": [
+    "Caesar shift"
+  ],
+  "trap": false,
+  "desc": "The Caesar cipher shifts letters by a fixed amount and is one of the oldest ciphers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-28"
+}

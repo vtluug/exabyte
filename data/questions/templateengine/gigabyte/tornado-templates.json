@@ -1,0 +1,15 @@
+{
+  "name": "Tornado templates",
+  "aliases": [
+    "Tornado template engine"
+  ],
+  "trap": false,
+  "desc": "Tornado templates are the Python templating system built into the Tornado web framework.",
+  "wiki": null,
+  "url": "https://www.tornadoweb.org/en/stable/template.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-34"
+}

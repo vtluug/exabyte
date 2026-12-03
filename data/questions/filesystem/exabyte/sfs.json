@@ -1,0 +1,15 @@
+{
+  "name": "SFS",
+  "aliases": [
+    "smart file system"
+  ],
+  "trap": false,
+  "desc": "SFS is a journaling filesystem for Amiga systems, known for its speed and robustness.",
+  "wiki": "Smart File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-85"
+}

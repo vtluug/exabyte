@@ -1,0 +1,15 @@
+{
+  "name": "Enigma",
+  "aliases": [
+    "Enigma machine"
+  ],
+  "trap": false,
+  "desc": "Enigma was a rotor cipher machine used by Germany in World War II.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-48"
+}

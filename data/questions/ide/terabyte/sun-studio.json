@@ -1,0 +1,13 @@
+{
+  "name": "Sun Studio",
+  "aliases": [],
+  "trap": false,
+  "desc": "Sun Studio was Sun Microsystems' C, C++, and Fortran IDE.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-83"
+}

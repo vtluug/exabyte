@@ -1,0 +1,15 @@
+{
+  "name": "ChaiScript",
+  "aliases": [
+    "ChaiScript language"
+  ],
+  "trap": false,
+  "desc": "ChaiScript is an embeddable scripting language for C++ with a header-only implementation.",
+  "wiki": null,
+  "url": "https://chaiscript.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-457"
+}

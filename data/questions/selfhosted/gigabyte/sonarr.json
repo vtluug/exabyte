@@ -1,0 +1,14 @@
+{
+  "name": "Sonarr",
+  "aliases": [
+    "Sonarr TV"
+  ],
+  "trap": false,
+  "desc": "Sonarr is a self-hosted PVR for TV shows that monitors feeds, grabs releases, and renames files.",
+  "wiki": "Sonarr",
+  "url": "https://sonarr.tv",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-62"
+}

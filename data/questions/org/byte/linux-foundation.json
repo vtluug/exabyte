@@ -1,0 +1,14 @@
+{
+  "name": "Linux Foundation",
+  "aliases": [
+    "LF"
+  ],
+  "trap": false,
+  "desc": "The Linux Foundation is a nonprofit founded in 2000 that supports Linux and hosts many open-source projects and funds.",
+  "wiki": "Linux Foundation",
+  "url": "https://www.linuxfoundation.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-3"
+}

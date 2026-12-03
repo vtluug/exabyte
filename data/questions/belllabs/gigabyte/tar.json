@@ -1,0 +1,16 @@
+{
+  "name": "tar",
+  "aliases": [
+    "tape archive",
+    "tarball"
+  ],
+  "trap": false,
+  "desc": "tar is the Unix tape archiver, originally developed at Bell Laboratories.",
+  "wiki": "Tar (computing)",
+  "url": "https://en.wikipedia.org/wiki/Tar_(computing)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-37"
+}

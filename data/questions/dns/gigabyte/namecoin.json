@@ -1,0 +1,15 @@
+{
+  "name": "Namecoin",
+  "aliases": [
+    "Namecoin DNS"
+  ],
+  "trap": false,
+  "desc": "Namecoin is a decentralized naming system based on blockchain technology.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-51"
+}

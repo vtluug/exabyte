@@ -1,0 +1,47 @@
+{
+  "id": "vuln",
+  "prompt": "Name a cybersecurity vulnerability",
+  "short": "Cybersecurity vulnerability",
+  "invalid": [
+    {
+      "match": [
+        "phishing",
+        "phishing attack"
+      ],
+      "message": "That is not a cybersecurity vulnerability."
+    },
+    {
+      "match": [
+        "ransomware"
+      ],
+      "message": "That is not a cybersecurity vulnerability."
+    },
+    {
+      "match": [
+        "cve",
+        "cve id"
+      ],
+      "message": "That is not a cybersecurity vulnerability."
+    },
+    {
+      "match": [
+        "firewall"
+      ],
+      "message": "That is not a cybersecurity vulnerability."
+    },
+    {
+      "match": [
+        "brute force",
+        "brute-force attack"
+      ],
+      "message": "That is not a cybersecurity vulnerability."
+    },
+    {
+      "match": [
+        "trojan",
+        "trojan horse"
+      ],
+      "message": "That is not a cybersecurity vulnerability."
+    }
+  ]
+}

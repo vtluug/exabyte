@@ -1,0 +1,11 @@
+{
+  "id": "distro-172",
+  "name": "Source Mage",
+  "wiki": "Source Mage",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 971,
+  "desc": "Source Mage is a source-based Linux distribution descended from Sorcerer. Components of this operating system are downloaded as source code and compiled locally on the user's computer.",
+  "page_title": "Source Mage",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Redlib",
+  "aliases": [
+    "libreddit"
+  ],
+  "trap": true,
+  "desc": "Redlib, formerly Libreddit, is an open-source frontend for Reddit that avoids ads, tracking, and client-side JavaScript.",
+  "wiki": null,
+  "url": "https://github.com/redlib-org/redlib",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-5"
+}

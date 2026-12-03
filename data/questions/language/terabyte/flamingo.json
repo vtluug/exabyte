@@ -1,0 +1,15 @@
+{
+  "id": "language-492",
+  "name": "Flamingo",
+  "wiki": null,
+  "aliases": [
+    "flamingo language",
+    "flamingo lang"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "Flamingo is a small scripting language for the AQUA build system, implemented in C with a Tree-sitter grammar. It is intentionally non-Turing-complete.",
+  "page_title": null,
+  "url": "https://github.com/inobulles/flamingo",
+  "trap": false
+}

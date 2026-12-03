@@ -1,0 +1,13 @@
+{
+  "id": "distro-82",
+  "name": "Trisquel GNU/Linux",
+  "wiki": "Trisquel GNU/Linux",
+  "aliases": [
+    "trisquel"
+  ],
+  "source": "List of Linux distributions",
+  "views": 2644,
+  "desc": "Trisquel (full name Trisquel GNU/Linux) is a computer operating system, a Linux distribution, derived from another distribution, Ubuntu. The project aims for a fully free software system without proprietary software or firmware and uses a version of Ubuntu's modified kernel,",
+  "page_title": "Trisquel",
+  "trap": false
+}

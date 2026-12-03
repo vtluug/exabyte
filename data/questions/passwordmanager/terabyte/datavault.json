@@ -1,0 +1,15 @@
+{
+  "name": "DataVault",
+  "aliases": [
+    "Data Vault"
+  ],
+  "trap": false,
+  "desc": "DataVault is a password manager for mobile devices.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-53"
+}

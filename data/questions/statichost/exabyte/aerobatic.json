@@ -1,0 +1,14 @@
+{
+  "name": "Aerobatic",
+  "aliases": [
+    "aerobatic.io"
+  ],
+  "trap": false,
+  "desc": "Aerobatic was a static hosting add-on for Bitbucket, offering Git deploys, custom domains and wildcard SSL; it is now discontinued.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-44"
+}

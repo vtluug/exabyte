@@ -1,0 +1,13 @@
+{
+  "name": "DietPi",
+  "aliases": [],
+  "trap": false,
+  "desc": "DietPi is a lightweight Debian-based Linux distribution optimized for single-board computers and low-resource systems.",
+  "wiki": null,
+  "url": "https://dietpi.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-117"
+}

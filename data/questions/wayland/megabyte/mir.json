@@ -1,0 +1,15 @@
+{
+  "name": "Mir",
+  "aliases": [
+    "Mir compositor",
+    "Mir display server"
+  ],
+  "trap": false,
+  "desc": "Mir is Canonical's Wayland compositor and display server, now used by Ubuntu Frame and other embedded products.",
+  "wiki": "Mir (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-7"
+}

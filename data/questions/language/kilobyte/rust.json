@@ -1,0 +1,13 @@
+{
+  "id": "language-29",
+  "name": "Rust",
+  "wiki": "Rust (programming language)",
+  "aliases": [
+    "rustlang"
+  ],
+  "source": "List of programming languages",
+  "views": 208967,
+  "desc": "Rust is a general-purpose programming language that emphasizes performance, type safety, concurrency, and memory safety. Rust supports multiple programming paradigms. It was influenced by ideas from functional programming, including immutability, higher-order functions, algebraic data types, and pattern matching.",
+  "page_title": "Rust (programming language)",
+  "trap": true
+}

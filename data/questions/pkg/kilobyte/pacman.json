@@ -1,0 +1,14 @@
+{
+  "name": "pacman",
+  "aliases": [
+    "arch pacman"
+  ],
+  "trap": true,
+  "desc": "pacman is the package manager of Arch Linux, using simple binary packages and a rolling-release repository model.",
+  "wiki": null,
+  "url": "https://archlinux.org/pacman/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-7"
+}

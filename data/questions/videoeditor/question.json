@@ -1,0 +1,20 @@
+{
+  "id": "videoeditor",
+  "prompt": "Name a video editor",
+  "short": "Video editor",
+  "invalid": [
+    {
+      "match": [
+        "video editor",
+        "editor",
+        "video",
+        "editing",
+        "software",
+        "tool",
+        "movie",
+        "film"
+      ],
+      "message": "That is not a specific video editor."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "MPO",
+  "aliases": [
+    "MPO cable"
+  ],
+  "trap": false,
+  "desc": "MPO is a multi-fiber cable and connector standard for high-density links.",
+  "wiki": "MPO connector",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-73"
+}

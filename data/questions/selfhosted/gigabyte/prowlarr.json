@@ -1,0 +1,14 @@
+{
+  "name": "Prowlarr",
+  "aliases": [
+    "Prowlarr indexer"
+  ],
+  "trap": false,
+  "desc": "Prowlarr is a self-hosted indexer manager that centralizes torrent and Usenet indexers for the Servarr apps.",
+  "wiki": "Prowlarr",
+  "url": "https://prowlarr.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-60"
+}

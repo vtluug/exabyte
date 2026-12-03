@@ -1,0 +1,15 @@
+{
+  "name": "STREAMS",
+  "aliases": [
+    "Unix STREAMS"
+  ],
+  "trap": false,
+  "desc": "STREAMS is a System V interprocess communication framework developed at AT&T Bell Laboratories.",
+  "wiki": "STREAMS",
+  "url": "https://en.wikipedia.org/wiki/STREAMS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-59"
+}

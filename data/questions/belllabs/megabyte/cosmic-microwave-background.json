@@ -1,0 +1,16 @@
+{
+  "name": "Cosmic microwave background",
+  "aliases": [
+    "CMB",
+    "cosmic microwave background radiation"
+  ],
+  "trap": false,
+  "desc": "The cosmic microwave background was discovered by Arno Penzias and Robert Wilson at Bell Labs in 1964.",
+  "wiki": "Cosmic microwave background",
+  "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-9"
+}

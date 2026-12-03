@@ -1,0 +1,14 @@
+{
+  "name": "UBIFS",
+  "aliases": [
+    "Unsorted Block Image File System"
+  ],
+  "trap": false,
+  "desc": "UBIFS is a flash filesystem for embedded Linux that works on top of the UBI wear-leveling layer.",
+  "wiki": "UBIFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-70"
+}

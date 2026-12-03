@@ -1,0 +1,13 @@
+{
+  "name": "Farbfeld",
+  "aliases": [],
+  "trap": false,
+  "desc": "Farbfeld is a simple uncompressed RGBA image format.",
+  "wiki": "Farbfeld",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-71"
+}

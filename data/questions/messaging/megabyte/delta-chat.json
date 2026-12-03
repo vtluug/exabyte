@@ -1,0 +1,14 @@
+{
+  "name": "Delta Chat",
+  "aliases": [
+    "deltachat"
+  ],
+  "trap": false,
+  "desc": "Delta Chat is an open-source messenger that uses email as its transport and works with existing mail accounts.",
+  "wiki": null,
+  "url": "https://delta.chat",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-7"
+}

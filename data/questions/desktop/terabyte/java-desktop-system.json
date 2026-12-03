@@ -1,0 +1,16 @@
+{
+  "name": "Java Desktop System",
+  "aliases": [
+    "jds",
+    "sun java desktop system"
+  ],
+  "trap": false,
+  "desc": "Java Desktop System was Sun's GNOME-based desktop environment for Solaris and Linux.",
+  "wiki": "Java Desktop System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-48"
+}

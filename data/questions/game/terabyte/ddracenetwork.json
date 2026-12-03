@@ -1,0 +1,14 @@
+{
+  "name": "DDraceNetwork",
+  "aliases": [
+    "DDNet"
+  ],
+  "trap": false,
+  "desc": "Open-source cooperative platformer built on Teeworlds, where teams use grappling hooks and weapons to complete race maps.",
+  "wiki": null,
+  "url": "https://ddnet.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-79"
+}

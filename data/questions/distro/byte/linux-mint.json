@@ -1,0 +1,13 @@
+{
+  "id": "distro-5",
+  "name": "Linux Mint",
+  "wiki": "Linux Mint",
+  "aliases": [
+    "mint"
+  ],
+  "source": "List of Linux distributions",
+  "views": 42416,
+  "desc": "Linux Mint is a community-developed Linux distribution for x86-64 systems, based on Ubuntu. First released in 2006, Linux Mint is often noted for its ease of use, out-of-the-box functionality, and appeal to desktop users. It comes bundled with a selection of free and open-source software.",
+  "page_title": "Linux Mint",
+  "trap": false
+}

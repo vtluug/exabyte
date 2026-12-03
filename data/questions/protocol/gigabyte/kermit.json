@@ -1,0 +1,14 @@
+{
+  "name": "Kermit",
+  "aliases": [
+    "Kermit protocol"
+  ],
+  "trap": false,
+  "desc": "Kermit is a serial and network file-transfer protocol known for reliability over unreliable connections.",
+  "wiki": "Kermit (protocol)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-25"
+}

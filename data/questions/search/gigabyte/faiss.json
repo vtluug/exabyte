@@ -1,0 +1,15 @@
+{
+  "name": "Faiss",
+  "aliases": [
+    "Facebook AI Similarity Search"
+  ],
+  "trap": false,
+  "desc": "An open-source library from Meta for efficient similarity search and clustering of dense vectors.",
+  "wiki": null,
+  "url": "https://faiss.ai/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-56"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "browser-132",
+  "name": "MidasWWW",
+  "aliases": [
+    "midas"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "MidasWWW was an early Unix web browser that supported inline images.",
+  "wiki": "MidasWWW",
+  "url": null,
+  "trap": false
+}

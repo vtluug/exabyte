@@ -1,0 +1,13 @@
+{
+  "name": "Tinywl",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tinywl is the minimal reference compositor shipped with wlroots for learning and testing.",
+  "wiki": null,
+  "url": "https://gitlab.freedesktop.org/wlroots/wlroots/-/tree/master/tinywl",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-43"
+}

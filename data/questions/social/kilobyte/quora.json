@@ -1,0 +1,15 @@
+{
+  "name": "Quora",
+  "aliases": [
+    "Quora.com"
+  ],
+  "trap": false,
+  "desc": "Quora is a question-and-answer platform where users ask and answer questions.",
+  "wiki": null,
+  "url": "https://www.quora.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-16"
+}

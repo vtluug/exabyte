@@ -1,0 +1,15 @@
+{
+  "name": "Hapi",
+  "aliases": [
+    "hapi.js",
+    "hapijs"
+  ],
+  "trap": false,
+  "desc": "Hapi is a config-driven Node.js web framework from Walmart Labs, emphasizing input validation, authentication and reusable plugins.",
+  "wiki": "Hapi (web framework)",
+  "url": "https://hapi.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-23"
+}

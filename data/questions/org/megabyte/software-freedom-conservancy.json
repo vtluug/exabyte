@@ -1,0 +1,15 @@
+{
+  "name": "Software Freedom Conservancy",
+  "aliases": [
+    "SFC",
+    "Conservancy"
+  ],
+  "trap": false,
+  "desc": "Software Freedom Conservancy, founded in 2006, provides fiscal sponsorship and legal support to free-software projects.",
+  "wiki": "Software Freedom Conservancy",
+  "url": "https://sfconservancy.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-22"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Tandy",
+  "aliases": [
+    "Tandy Corporation",
+    "RadioShack"
+  ],
+  "trap": false,
+  "desc": "Tandy Corporation owned RadioShack and produced TRS-80 computers and electronics.",
+  "wiki": "Tandy Corporation",
+  "url": "https://en.wikipedia.org/wiki/Tandy_Corporation",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-236"
+}

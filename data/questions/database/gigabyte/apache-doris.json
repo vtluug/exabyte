@@ -1,0 +1,15 @@
+{
+  "name": "Apache Doris",
+  "aliases": [
+    "Doris"
+  ],
+  "trap": false,
+  "desc": "Apache Doris is a real-time analytical database for high-performance SQL queries.",
+  "wiki": null,
+  "url": "https://doris.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-41"
+}

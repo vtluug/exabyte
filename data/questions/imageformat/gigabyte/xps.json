@@ -1,0 +1,15 @@
+{
+  "name": "XPS",
+  "aliases": [
+    "XML Paper Specification"
+  ],
+  "trap": false,
+  "desc": "XPS is Microsoft's XML-based document and vector graphics format.",
+  "wiki": "Open XML Paper Specification",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-67"
+}

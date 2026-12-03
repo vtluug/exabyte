@@ -1,0 +1,14 @@
+{
+  "name": "hikari",
+  "aliases": [
+    "Hikari compositor"
+  ],
+  "trap": false,
+  "desc": "Hikari is a stacking Wayland compositor with workspaces and optional tiling, built on wlroots.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-21"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-46",
+  "name": "AWK",
+  "wiki": "AWK",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 10924,
+  "desc": "AWK () is a scripting language designed for text processing and typically used as a data extraction and reporting tool. Like sed and grep, it is a filter, and it is a standard feature of most Unix-like operating systems. The shell command that runs the AWK processor is named awk.",
+  "page_title": "AWK",
+  "trap": false
+}

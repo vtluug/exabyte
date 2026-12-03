@@ -1,0 +1,16 @@
+{
+  "name": "Closure Templates",
+  "aliases": [
+    "Soy",
+    "Soy templates"
+  ],
+  "trap": false,
+  "desc": "Closure Templates, also known as Soy, is Google's template system for Java and JavaScript.",
+  "wiki": null,
+  "url": "https://github.com/google/closure-templates",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-28"
+}

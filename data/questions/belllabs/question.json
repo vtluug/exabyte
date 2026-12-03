@@ -1,0 +1,51 @@
+{
+  "id": "belllabs",
+  "prompt": "Name something made at Bell Labs",
+  "short": "Bell Labs invention",
+  "invalid": [
+    {
+      "match": [
+        "bash"
+      ],
+      "message": "That is not something made at Bell Labs."
+    },
+    {
+      "match": [
+        "linux"
+      ],
+      "message": "That is not something made at Bell Labs."
+    },
+    {
+      "match": [
+        "go",
+        "golang"
+      ],
+      "message": "That is not something made at Bell Labs."
+    },
+    {
+      "match": [
+        "python"
+      ],
+      "message": "That is not something made at Bell Labs."
+    },
+    {
+      "match": [
+        "integrated circuit",
+        "microchip"
+      ],
+      "message": "That is not something made at Bell Labs."
+    },
+    {
+      "match": [
+        "ethernet"
+      ],
+      "message": "That is not something made at Bell Labs."
+    },
+    {
+      "match": [
+        "java"
+      ],
+      "message": "That is not something made at Bell Labs."
+    }
+  ]
+}

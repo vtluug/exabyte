@@ -1,0 +1,15 @@
+{
+  "name": "Ramda",
+  "aliases": [
+    "ramdajs",
+    "ramda.js"
+  ],
+  "trap": true,
+  "desc": "Ramda is a functional JavaScript library emphasizing curried, composable functions and immutable data, with a data-last API.",
+  "wiki": null,
+  "url": "https://ramdajs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-10"
+}

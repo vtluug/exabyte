@@ -1,0 +1,15 @@
+{
+  "name": "Jing",
+  "aliases": [
+    "TechSmith Jing"
+  ],
+  "trap": false,
+  "desc": "Jing was a simple screenshot and screen recording tool from TechSmith.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-75"
+}

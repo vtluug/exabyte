@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-44",
+  "name": "TanStack Query",
+  "aliases": [
+    "react query",
+    "react-query"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "TanStack Query is a data-fetching and server-state library for JavaScript frameworks.",
+  "wiki": null,
+  "url": "https://tanstack.com/query",
+  "trap": false
+}

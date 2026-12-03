@@ -1,0 +1,15 @@
+{
+  "name": "JFS2",
+  "aliases": [
+    "jfs2 aix"
+  ],
+  "trap": false,
+  "desc": "JFS2 is IBM's enhanced journaling filesystem for AIX, adding support for larger volumes and files.",
+  "wiki": "JFS (file system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-78"
+}

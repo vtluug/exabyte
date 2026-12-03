@@ -1,0 +1,13 @@
+{
+  "id": "browser-35",
+  "name": "Mullvad Browser",
+  "wiki": "Mullvad Browser",
+  "aliases": [
+    "Mullvad"
+  ],
+  "source": "List of web browsers",
+  "views": 21964,
+  "desc": "Mullvad is a commercial VPN service based in Sweden. The name \"Mullvad\" is the word for \"mole\" in the Swedish language. Mullvad operates using the WireGuard protocol. It also supports Shadowsocks as a bridge protocol for censorship circumvention. Mullvad's VPN client software is publicly available under the GPLv3,",
+  "page_title": "Mullvad",
+  "trap": false
+}

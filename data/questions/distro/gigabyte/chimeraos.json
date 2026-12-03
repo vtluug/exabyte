@@ -1,0 +1,13 @@
+{
+  "name": "ChimeraOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "ChimeraOS is an Arch-based Linux distribution that turns a PC into a gaming console.",
+  "wiki": null,
+  "url": "https://chimeraos.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-111"
+}

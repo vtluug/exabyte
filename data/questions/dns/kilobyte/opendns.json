@@ -1,0 +1,15 @@
+{
+  "name": "OpenDNS",
+  "aliases": [
+    "Cisco OpenDNS"
+  ],
+  "trap": false,
+  "desc": "OpenDNS is a public DNS resolver with content filtering.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-20"
+}

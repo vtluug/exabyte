@@ -1,0 +1,15 @@
+{
+  "name": "CodeWarrior",
+  "aliases": [
+    "Metrowerks CodeWarrior"
+  ],
+  "trap": false,
+  "desc": "CodeWarrior is an IDE and toolchain family used for embedded and legacy platform development.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/CodeWarrior",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-44"
+}

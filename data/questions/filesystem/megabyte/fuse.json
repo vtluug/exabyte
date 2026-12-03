@@ -1,0 +1,15 @@
+{
+  "name": "FUSE",
+  "aliases": [
+    "Filesystem in Userspace"
+  ],
+  "trap": false,
+  "desc": "FUSE is a userspace filesystem framework that lets unprivileged programs implement filesystems.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "filesystem-10"
+}

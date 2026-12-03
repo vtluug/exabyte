@@ -1,0 +1,15 @@
+{
+  "name": "Gala",
+  "aliases": [
+    "Gala window manager",
+    "Gala compositor"
+  ],
+  "trap": false,
+  "desc": "Gala is the Mutter-based window manager and compositor for elementary OS, which made its Wayland session default in 8.1.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-14"
+}

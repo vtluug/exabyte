@@ -1,0 +1,15 @@
+{
+  "name": "Bleve",
+  "aliases": [
+    "Bleve search"
+  ],
+  "trap": false,
+  "desc": "Bleve is a text indexing and search library for Go.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-53"
+}

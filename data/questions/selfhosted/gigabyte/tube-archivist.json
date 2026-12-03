@@ -1,0 +1,14 @@
+{
+  "name": "Tube Archivist",
+  "aliases": [
+    "TubeArchivist"
+  ],
+  "trap": false,
+  "desc": "Tube Archivist is a self-hosted YouTube archiver that downloads, indexes, and plays videos from a local library.",
+  "wiki": "Tube Archivist",
+  "url": "https://www.tubearchivist.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-65"
+}

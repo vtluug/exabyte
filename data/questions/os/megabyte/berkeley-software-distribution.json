@@ -1,0 +1,14 @@
+{
+  "id": "os-28",
+  "name": "Berkeley Software Distribution",
+  "wiki": "Berkeley Software Distribution",
+  "aliases": [
+    "bsd",
+    "berkeley unix"
+  ],
+  "source": "List of operating systems",
+  "views": 20357,
+  "desc": "The Berkeley Software Distribution (BSD) or Berkeley UNIX is a discontinued Unix based operating system developed and distributed by the Computer Systems Research Group at the University of California, Berkeley. In contemporary usage, BSD is an umbrella term for derivatives such as FreeBSD, OpenBSD or NetBSD.",
+  "page_title": "Berkeley Software Distribution",
+  "trap": false
+}

@@ -1,0 +1,16 @@
+{
+  "name": "k-d tree",
+  "aliases": [
+    "KD tree",
+    "k-dimensional tree"
+  ],
+  "trap": false,
+  "desc": "A k-d tree organizes points in k-dimensional space.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-20"
+}

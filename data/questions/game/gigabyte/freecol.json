@@ -1,0 +1,12 @@
+{
+  "id": "game-45",
+  "name": "FreeCol",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "FreeCol is an open-source colonization strategy game inspired by Sid Meier's Colonization.",
+  "wiki": "FreeCol",
+  "url": "https://www.freecol.org",
+  "trap": false
+}

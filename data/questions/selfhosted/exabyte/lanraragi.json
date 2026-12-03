@@ -1,0 +1,13 @@
+{
+  "name": "Lanraragi",
+  "aliases": [],
+  "trap": false,
+  "desc": "Lanraragi is a self-hosted web application for archiving and reading manga and doujinshi.",
+  "wiki": null,
+  "url": "https://github.com/Difegue/LANraragi",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-98"
+}

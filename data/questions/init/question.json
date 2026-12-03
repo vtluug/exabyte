@@ -1,0 +1,52 @@
+{
+  "id": "init",
+  "prompt": "Name an init service",
+  "short": "Init service",
+  "invalid": [
+    {
+      "match": [
+        "bash",
+        "sh",
+        "zsh",
+        "fish"
+      ],
+      "message": "That is not an init service."
+    },
+    {
+      "match": [
+        "grub",
+        "grub2",
+        "lilo",
+        "systemd-boot"
+      ],
+      "message": "That is not an init service."
+    },
+    {
+      "match": [
+        "systemctl"
+      ],
+      "message": "That is not an init service."
+    },
+    {
+      "match": [
+        "cron",
+        "crontab"
+      ],
+      "message": "That is not an init service."
+    },
+    {
+      "match": [
+        "rc.local",
+        "rclocal"
+      ],
+      "message": "That is not an init service."
+    },
+    {
+      "match": [
+        "initramfs",
+        "initrd"
+      ],
+      "message": "That is not an init service."
+    }
+  ]
+}

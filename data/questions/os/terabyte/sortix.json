@@ -1,0 +1,12 @@
+{
+  "id": "os-399",
+  "name": "Sortix",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Sortix is a small self-hosting Unix-like operating system written from scratch.",
+  "wiki": "Sortix",
+  "url": "https://sortix.org",
+  "trap": false
+}

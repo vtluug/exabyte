@@ -1,0 +1,13 @@
+{
+  "name": "BuildMaster",
+  "aliases": [],
+  "trap": false,
+  "desc": "BuildMaster is a CI/CD and release automation tool from Inedo.",
+  "wiki": null,
+  "url": "https://inedo.com/buildmaster",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-48"
+}

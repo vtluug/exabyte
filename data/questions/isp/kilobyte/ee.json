@@ -1,0 +1,15 @@
+{
+  "name": "EE",
+  "aliases": [
+    "Everything Everywhere"
+  ],
+  "trap": false,
+  "desc": "EE is a UK mobile and broadband provider owned by BT.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-13"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-413",
+  "name": "TripOS",
+  "wiki": "TripOS",
+  "aliases": [
+    "trip os"
+  ],
+  "source": "List of operating systems",
+  "views": 549,
+  "desc": "TRIPOS (Trivial Portable Operating System) is a computer operating system. Development started in 1976 at the Computer Laboratory of Cambridge University and it was headed by Dr. Martin Richards. The first version appeared in January 1978 and it originally ran on a PDP-11.",
+  "page_title": "TRIPOS",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "X",
+  "aliases": [
+    "twitter",
+    "x.com"
+  ],
+  "trap": false,
+  "desc": "X, formerly Twitter, is a microblogging social network owned by Elon Musk's X Corp.",
+  "wiki": "X (social network)",
+  "url": "https://x.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-8"
+}

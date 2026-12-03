@@ -1,0 +1,14 @@
+{
+  "name": "Day.js",
+  "aliases": [
+    "dayjs"
+  ],
+  "trap": false,
+  "desc": "Day.js is a small, immutable date library with a Moment.js-compatible API for parsing, formatting and manipulating dates.",
+  "wiki": null,
+  "url": "https://day.js.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-167"
+}

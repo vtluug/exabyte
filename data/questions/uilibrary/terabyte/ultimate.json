@@ -1,0 +1,15 @@
+{
+  "id": "uilibrary-107",
+  "name": "Ultimate++",
+  "aliases": [
+    "upp",
+    "ultimate plus plus"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Ultimate++ is a C++ cross-platform rapid application development framework and GUI toolkit.",
+  "wiki": "Ultimate++",
+  "url": "https://www.ultimatepp.org",
+  "trap": false
+}

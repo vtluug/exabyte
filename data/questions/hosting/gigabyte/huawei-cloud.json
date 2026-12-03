@@ -1,0 +1,15 @@
+{
+  "name": "Huawei Cloud",
+  "aliases": [
+    "Huawei Cloud Computing"
+  ],
+  "trap": false,
+  "desc": "Huawei Cloud is the cloud computing and hosting division of Huawei.",
+  "wiki": null,
+  "url": "https://www.huaweicloud.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-49"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-59",
+  "name": "Glide.js",
+  "aliases": [
+    "glidejs",
+    "glide"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Glide.js is a dependency-free JavaScript slider and carousel.",
+  "wiki": null,
+  "url": "https://glidejs.com",
+  "trap": false
+}

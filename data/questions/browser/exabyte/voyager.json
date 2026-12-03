@@ -1,0 +1,13 @@
+{
+  "id": "browser-173",
+  "name": "Voyager",
+  "wiki": "Voyager (web browser)",
+  "aliases": [
+    "voyager browser"
+  ],
+  "source": "List of web browsers",
+  "views": 196,
+  "desc": "Voyager is a discontinued web browser for the Amiga range of computers, developed by VaporWare. Voyager supports HTML 3.2 and some HTML 4, JavaScript, frames, SSL, Flash, and various other Internet Explorer and Netscape Navigator features. Voyager is also available for the MorphOS and CaOS operating systems.",
+  "page_title": "Voyager (web browser)",
+  "trap": false
+}

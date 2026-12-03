@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-131",
+  "name": "FilePond",
+  "aliases": [
+    "file pond"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "FilePond is a flexible JavaScript file upload library with image previews and validation.",
+  "wiki": null,
+  "url": "https://pqina.nl/filepond/",
+  "trap": false
+}

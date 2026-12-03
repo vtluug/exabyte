@@ -1,0 +1,14 @@
+{
+  "name": "X Consortium",
+  "aliases": [
+    "X Consortium Inc."
+  ],
+  "trap": false,
+  "desc": "The X Consortium was a 1993 nonprofit that managed the X Window System before the X.Org Foundation took over.",
+  "wiki": "X Consortium",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-83"
+}

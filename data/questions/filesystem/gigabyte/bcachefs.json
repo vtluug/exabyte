@@ -1,0 +1,12 @@
+{
+  "name": "bcachefs",
+  "aliases": [],
+  "trap": false,
+  "desc": "bcachefs is a copy-on-write Linux filesystem with checksums, compression, snapshots, and storage tiering.",
+  "wiki": "Bcachefs",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-23"
+}

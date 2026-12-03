@@ -1,0 +1,13 @@
+{
+  "name": "Quarto",
+  "aliases": [],
+  "trap": false,
+  "desc": "Quarto is an open-source scientific and technical publishing system that can render static sites.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-33"
+}

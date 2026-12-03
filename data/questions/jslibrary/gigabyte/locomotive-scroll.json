@@ -1,0 +1,13 @@
+{
+  "name": "Locomotive Scroll",
+  "aliases": [],
+  "trap": false,
+  "desc": "Locomotive Scroll is a library for smooth scrolling and parallax effects on web pages.",
+  "wiki": null,
+  "url": "https://scroll.locomotive.ca/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-71"
+}

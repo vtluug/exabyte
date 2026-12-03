@@ -1,0 +1,16 @@
+{
+  "name": "Amazon Route 53",
+  "aliases": [
+    "Route 53",
+    "Route53"
+  ],
+  "trap": false,
+  "desc": "Amazon Route 53 is AWS's authoritative DNS and domain service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-1"
+}

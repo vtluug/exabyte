@@ -1,0 +1,15 @@
+{
+  "name": "AdonisJS",
+  "aliases": [
+    "adonis js"
+  ],
+  "trap": false,
+  "desc": "AdonisJS is a TypeScript-first Node.js framework with an opinionated MVC structure.",
+  "wiki": null,
+  "url": "https://adonisjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "jsframework-18"
+}

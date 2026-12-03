@@ -1,0 +1,15 @@
+{
+  "name": "Ladder line",
+  "aliases": [
+    "window line"
+  ],
+  "trap": false,
+  "desc": "Ladder line is an open-wire transmission cable for radio antennas.",
+  "wiki": "Ladder line",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-70"
+}

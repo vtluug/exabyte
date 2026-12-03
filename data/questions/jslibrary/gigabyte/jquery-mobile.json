@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-64",
+  "name": "jQuery Mobile",
+  "aliases": [
+    "jquerymobile"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "jQuery Mobile is a touch-optimized web framework for building mobile web apps with jQuery.",
+  "wiki": "jQuery Mobile",
+  "url": "https://jquerymobile.com",
+  "trap": false
+}

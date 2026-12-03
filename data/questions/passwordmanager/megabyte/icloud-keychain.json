@@ -1,0 +1,15 @@
+{
+  "name": "iCloud Keychain",
+  "aliases": [
+    "iCloud Passwords"
+  ],
+  "trap": false,
+  "desc": "Apple's service for syncing passwords, passkeys, and credit card data across Apple devices.",
+  "wiki": "iCloud Keychain",
+  "url": "https://support.apple.com/en-us/109016",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "passwordmanager-24"
+}

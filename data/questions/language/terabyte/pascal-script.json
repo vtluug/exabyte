@@ -1,0 +1,11 @@
+{
+  "id": "language-568",
+  "name": "Pascal Script",
+  "wiki": "Pascal Script",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 369,
+  "desc": "Pascal Script is a scripting language based on the programming language Pascal that facilitates automated runtime control over scriptable applications and server software. It is implemented by a free scripting engine that includes a compiler and an interpreter for byte code.",
+  "page_title": "Pascal Script",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Hash set",
+  "aliases": [
+    "HashSet"
+  ],
+  "trap": false,
+  "desc": "A hash set stores unique elements using hashing.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-19"
+}

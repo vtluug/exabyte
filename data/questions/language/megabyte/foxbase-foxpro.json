@@ -1,0 +1,13 @@
+{
+  "id": "language-91",
+  "name": "FoxBase/FoxPro",
+  "wiki": "FoxPro (programming language)",
+  "aliases": [
+    "foxbase"
+  ],
+  "source": "List of programming languages",
+  "views": 4391,
+  "desc": "FoxPro is a text-based procedurally oriented programming language and database management system (DBMS), and it is also an object-oriented programming language, originally published by Fox Software and later by Microsoft, for MS-DOS, Windows, Macintosh, and UNIX. The final published release of FoxPro was 2.6.",
+  "page_title": "FoxPro",
+  "trap": false
+}

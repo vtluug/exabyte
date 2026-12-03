@@ -1,0 +1,14 @@
+{
+  "name": "m4",
+  "aliases": [
+    "m4 macro processor"
+  ],
+  "trap": false,
+  "desc": "m4 is a macro processor written by Dennis Ritchie and Brian Kernighan at Bell Labs in 1977.",
+  "wiki": "M4 (computer language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-28"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "browser-2",
+  "name": "Firefox",
+  "wiki": "Firefox",
+  "aliases": [
+    "Mozilla Firefox",
+    "phoenix",
+    "ff"
+  ],
+  "source": "List of web browsers",
+  "views": 153521,
+  "desc": "Mozilla Firefox, or simply Firefox, is a free and open-source web browser developed by the Mozilla Foundation and its subsidiary, the Mozilla Corporation. It uses the Gecko rendering engine to display web pages, which implements current and anticipated web standards. The software is available for Windows, macOS,",
+  "page_title": "Firefox",
+  "trap": false
+}

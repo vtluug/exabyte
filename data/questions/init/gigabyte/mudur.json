@@ -1,0 +1,14 @@
+{
+  "name": "Mudur",
+  "aliases": [
+    "mudur init"
+  ],
+  "trap": false,
+  "desc": "Mudur is the init system developed for the Pardus Linux distribution, using dependency-based service startup.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-18"
+}

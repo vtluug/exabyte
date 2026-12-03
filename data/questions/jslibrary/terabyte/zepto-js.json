@@ -1,0 +1,15 @@
+{
+  "name": "Zepto.js",
+  "aliases": [
+    "zepto",
+    "zeptojs"
+  ],
+  "trap": false,
+  "desc": "Zepto.js is a minimalist JavaScript library with a jQuery-compatible API, aimed at mobile browsers with a small footprint.",
+  "wiki": "Zepto (JavaScript library)",
+  "url": "https://zeptojs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-159"
+}

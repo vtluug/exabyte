@@ -1,0 +1,11 @@
+{
+  "id": "language-681",
+  "name": "SR",
+  "wiki": "SR (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 72,
+  "desc": "SR (short for Synchronizing Resources) is a programming language designed for concurrent programming. Resources encapsulate processes and the variables they share, and can be separately compiled. Operations provide the primary mechanism for process interaction.",
+  "page_title": "SR (programming language)",
+  "trap": false
+}

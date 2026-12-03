@@ -1,0 +1,15 @@
+{
+  "name": "dtksh",
+  "aliases": [
+    "desktop kornshell"
+  ],
+  "trap": false,
+  "desc": "dtksh is the Desktop KornShell, a ksh93 variant distributed with the Common Desktop Environment.",
+  "wiki": "KornShell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-26"
+}

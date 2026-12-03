@@ -1,0 +1,13 @@
+{
+  "id": "distro-198",
+  "name": "Bedrock Linux",
+  "wiki": "Bedrock Linux",
+  "aliases": [
+    "Bedrock"
+  ],
+  "source": "List of Linux distributions",
+  "views": 576,
+  "desc": "Bedrock Linux is a meta Linux distribution with a modular design philosophy which enables the user to integrate chosen features of otherwise disparate distros. Bedrock Linux's development began 2009-06-06; its latest version 0.7.31 was released 2026-01-12,",
+  "page_title": "Bedrock Linux",
+  "trap": false
+}

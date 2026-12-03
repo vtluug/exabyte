@@ -1,0 +1,12 @@
+{
+  "name": "nosh",
+  "aliases": [],
+  "trap": false,
+  "desc": "nosh is a supervision suite and init replacement built around daemontools-style service directories.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-19"
+}

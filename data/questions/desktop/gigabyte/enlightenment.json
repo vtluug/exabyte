@@ -1,0 +1,12 @@
+{
+  "name": "Enlightenment",
+  "aliases": [],
+  "trap": false,
+  "desc": "Enlightenment is a lightweight window manager and desktop shell for X11 and Wayland, known for its compositing effects and the EFL toolkit.",
+  "wiki": "Enlightenment (software)",
+  "url": "https://www.enlightenment.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-27"
+}

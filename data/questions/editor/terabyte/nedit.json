@@ -1,0 +1,13 @@
+{
+  "name": "NEdit",
+  "aliases": [],
+  "trap": false,
+  "desc": "NEdit is a Motif-based text editor for Unix and Linux systems.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/NEdit",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-63"
+}

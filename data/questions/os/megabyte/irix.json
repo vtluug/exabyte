@@ -1,0 +1,11 @@
+{
+  "id": "os-50",
+  "name": "IRIX",
+  "wiki": "IRIX",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 5122,
+  "desc": "IRIX (, EYE-ricks, a portmanteau of IRIS and UNIX) is a discontinued operating system developed by Silicon Graphics (SGI) to run on the company's proprietary MIPS workstations and servers. It is based on UNIX System V with BSD extensions.",
+  "page_title": "IRIX",
+  "trap": false
+}

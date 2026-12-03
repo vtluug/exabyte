@@ -1,0 +1,15 @@
+{
+  "name": "PVR",
+  "aliases": [
+    "PowerVR texture"
+  ],
+  "trap": false,
+  "desc": "PVR is a texture container format used by PowerVR graphics.",
+  "wiki": "PowerVR",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-61"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "AppGameKit",
+  "aliases": [
+    "AGK"
+  ],
+  "trap": false,
+  "desc": "AppGameKit is a game development platform with BASIC and C++ APIs.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-41"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "2Wire",
+  "aliases": [
+    "Two Wire"
+  ],
+  "trap": false,
+  "desc": "2Wire made DSL modems, residential gateways, and home networking equipment.",
+  "wiki": "2Wire",
+  "url": "https://en.wikipedia.org/wiki/2Wire",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-61"
+}

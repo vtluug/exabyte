@@ -1,0 +1,15 @@
+{
+  "name": "CryEngine",
+  "aliases": [
+    "Cry Engine"
+  ],
+  "trap": false,
+  "desc": "CryEngine is a game engine known for high-fidelity graphics.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-15"
+}

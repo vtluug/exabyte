@@ -1,0 +1,13 @@
+{
+  "name": "Bundler",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bundler is the dependency manager for Ruby projects.",
+  "wiki": null,
+  "url": "https://bundler.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-9"
+}

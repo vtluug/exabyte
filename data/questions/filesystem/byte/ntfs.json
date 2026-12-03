@@ -1,0 +1,14 @@
+{
+  "name": "NTFS",
+  "aliases": [
+    "New Technology File System"
+  ],
+  "trap": false,
+  "desc": "NTFS is Microsoft's default journaling filesystem for Windows, with ACLs, compression, and journaling.",
+  "wiki": "NTFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-4"
+}

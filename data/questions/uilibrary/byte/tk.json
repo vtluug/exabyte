@@ -1,0 +1,14 @@
+{
+  "name": "Tk",
+  "aliases": [
+    "tk toolkit"
+  ],
+  "trap": false,
+  "desc": "Tk is a free and open-source cross-platform widget toolkit, most often used with Tcl and Python's Tkinter, known for its simple scripting interface.",
+  "wiki": "Tk (software)",
+  "url": "https://www.tcl.tk",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-4"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-146",
+  "name": "LokiJS",
+  "aliases": [
+    "lokijs",
+    "loki js"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "LokiJS is an in-memory JavaScript database with persistence and indexing.",
+  "wiki": "LokiJS",
+  "url": "https://techfort.github.io/LokiJS/",
+  "trap": false
+}

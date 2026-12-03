@@ -1,0 +1,13 @@
+{
+  "id": "browser-5",
+  "name": "Microsoft Edge",
+  "wiki": "Microsoft Edge",
+  "aliases": [
+    "Edge"
+  ],
+  "source": "List of web browsers",
+  "views": 38915,
+  "desc": "Microsoft Edge is a proprietary cross-platform web browser created by Microsoft and based on the Chromium open-source project, superseding Edge Legacy. In Windows 11, Edge is the only browser available from Microsoft. However, a bypass is available to open Internet Explorer.",
+  "page_title": "Microsoft Edge",
+  "trap": false
+}

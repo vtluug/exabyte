@@ -1,0 +1,15 @@
+{
+  "name": "Heartbleed",
+  "aliases": [
+    "Heartbleed bug",
+    "CVE-2014-0160"
+  ],
+  "trap": false,
+  "desc": "Heartbleed was an OpenSSL bug that leaked memory contents, including keys and credentials, through a malformed TLS heartbeat request.",
+  "wiki": "Heartbleed",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-4"
+}

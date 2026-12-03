@@ -1,0 +1,15 @@
+{
+  "name": "Valve",
+  "aliases": [
+    "Valve Corporation"
+  ],
+  "trap": false,
+  "desc": "Valve is an American company that makes the Steam Deck handheld and Valve Index VR hardware.",
+  "wiki": "Valve Corporation",
+  "url": "https://www.valvesoftware.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-126"
+}

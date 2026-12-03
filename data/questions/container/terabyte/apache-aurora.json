@@ -1,0 +1,15 @@
+{
+  "name": "Apache Aurora",
+  "aliases": [
+    "Aurora"
+  ],
+  "trap": false,
+  "desc": "Apache Aurora was a Mesos-based scheduler for long-running services and cron jobs at scale.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Apache_Aurora",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-56"
+}

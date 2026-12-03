@@ -1,0 +1,15 @@
+{
+  "name": "H3C",
+  "aliases": [
+    "H3C Technologies"
+  ],
+  "trap": false,
+  "desc": "H3C is a Chinese networking and enterprise IT company spun out of Huawei and 3Com.",
+  "wiki": null,
+  "url": "https://www.h3c.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-27"
+}

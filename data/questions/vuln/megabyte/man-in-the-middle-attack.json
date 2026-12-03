@@ -1,0 +1,16 @@
+{
+  "name": "Man-in-the-middle attack",
+  "aliases": [
+    "MITM",
+    "man in the middle",
+    "MITM attack"
+  ],
+  "trap": false,
+  "desc": "A man-in-the-middle attack intercepts or alters communication between two parties who believe they are talking directly.",
+  "wiki": "Man-in-the-middle attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-21"
+}

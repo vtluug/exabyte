@@ -1,0 +1,13 @@
+{
+  "name": "Reliant UNIX",
+  "aliases": [],
+  "trap": false,
+  "desc": "Reliant UNIX is a Unix operating system from Siemens that succeeded SINIX.",
+  "wiki": "Reliant UNIX",
+  "url": "https://en.wikipedia.org/wiki/Reliant_UNIX",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-388"
+}

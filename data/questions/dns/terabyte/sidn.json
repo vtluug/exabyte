@@ -1,0 +1,15 @@
+{
+  "name": "SIDN",
+  "aliases": [
+    "SIDN.nl"
+  ],
+  "trap": false,
+  "desc": "SIDN is the registry operator for .nl domain names.",
+  "wiki": null,
+  "url": "https://www.sidn.nl/en",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-67"
+}

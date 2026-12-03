@@ -1,0 +1,12 @@
+{
+  "name": "FVWM",
+  "aliases": [],
+  "trap": false,
+  "desc": "FVWM is a highly configurable virtual window manager for X11, derived from twm and known for its long history and scripting flexibility.",
+  "wiki": "FVWM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-44"
+}

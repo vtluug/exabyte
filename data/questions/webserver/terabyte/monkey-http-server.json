@@ -1,0 +1,14 @@
+{
+  "name": "Monkey HTTP Server",
+  "aliases": [
+    "Monkey"
+  ],
+  "trap": false,
+  "desc": "Monkey is a lightweight open-source web server written in C, designed for embedded Linux and low-resource environments.",
+  "wiki": null,
+  "url": "https://monkey-project.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-57"
+}

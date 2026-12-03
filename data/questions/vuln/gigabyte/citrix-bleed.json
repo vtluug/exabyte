@@ -1,0 +1,15 @@
+{
+  "name": "Citrix Bleed",
+  "aliases": [
+    "CVE-2023-4966"
+  ],
+  "trap": false,
+  "desc": "An out-of-bounds read vulnerability in Citrix NetScaler ADC and Gateway, tracked as CVE-2023-4966, that leaked session tokens.",
+  "wiki": null,
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4966",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-40"
+}

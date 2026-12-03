@@ -1,0 +1,14 @@
+{
+  "name": "LXTerminal",
+  "aliases": [
+    "LXDE Terminal"
+  ],
+  "trap": false,
+  "desc": "LXTerminal is the lightweight VTE-based terminal emulator of the LXDE desktop.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-36"
+}

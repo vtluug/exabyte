@@ -1,0 +1,15 @@
+{
+  "name": "IBM HTTP Server",
+  "aliases": [
+    "IHS"
+  ],
+  "trap": false,
+  "desc": "IBM HTTP Server is an Apache-based web server distributed with IBM WebSphere and other IBM products.",
+  "wiki": null,
+  "url": "https://www.ibm.com/products/http-server",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-25"
+}

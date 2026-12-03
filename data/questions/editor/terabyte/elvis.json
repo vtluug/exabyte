@@ -1,0 +1,14 @@
+{
+  "name": "Elvis",
+  "aliases": [
+    "elvis editor"
+  ],
+  "trap": false,
+  "desc": "Elvis is a vi-compatible text editor by Steve Kirkendall with a curses interface and multiple display modes.",
+  "wiki": "Elvis (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-54"
+}

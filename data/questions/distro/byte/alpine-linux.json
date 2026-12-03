@@ -1,0 +1,13 @@
+{
+  "id": "distro-1",
+  "name": "Alpine Linux",
+  "wiki": "Alpine Linux",
+  "aliases": [
+    "alpine"
+  ],
+  "source": "List of Linux distributions",
+  "views": 18245,
+  "desc": "Alpine Linux is a Linux distribution \"designed for power users who appreciate security, simplicity and resource efficiency\". It uses musl, BusyBox, and OpenRC instead of glibc, GNU Core Utilities, and systemd, respectively. This makes Alpine one of the few Linux distributions not to be based on systemd. For security,",
+  "page_title": "Alpine Linux",
+  "trap": false
+}

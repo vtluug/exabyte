@@ -1,0 +1,15 @@
+{
+  "id": "os-47",
+  "name": "IBM i",
+  "wiki": "IBM i",
+  "aliases": [
+    "ibmi",
+    "os/400",
+    "os400"
+  ],
+  "source": "List of operating systems",
+  "views": 6167,
+  "desc": "IBM i, the i standing for integrated, is an operating system developed by IBM for IBM Power Systems. It was originally released in 1988 as OS/400, as the sole operating system of the IBM AS/400 line of systems. It was renamed to i5/OS in 2004, before being renamed a second time to IBM i in 2008.",
+  "page_title": "IBM i",
+  "trap": false
+}

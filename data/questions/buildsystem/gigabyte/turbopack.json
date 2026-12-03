@@ -1,0 +1,15 @@
+{
+  "name": "Turbopack",
+  "aliases": [
+    "Turbo Pack"
+  ],
+  "trap": false,
+  "desc": "Turbopack is Vercel's Rust-based incremental bundler.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-54"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Streamlabs Desktop",
+  "aliases": [
+    "Streamlabs OBS"
+  ],
+  "trap": false,
+  "desc": "Streamlabs Desktop is a live streaming and recording app based on OBS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-40"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "VideoLAN",
+  "aliases": [
+    "VideoLAN Organization"
+  ],
+  "trap": false,
+  "desc": "VideoLAN is a French nonprofit organization best known for the VLC media player and the x264 and x265 codecs.",
+  "wiki": "VideoLAN",
+  "url": "https://www.videolan.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-27"
+}

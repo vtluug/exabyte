@@ -1,0 +1,15 @@
+{
+  "name": "PowerShell",
+  "aliases": [
+    "pwsh",
+    "PowerShell Core"
+  ],
+  "trap": false,
+  "desc": "PowerShell is Microsoft's cross-platform task-automation shell and scripting language, available on Linux as pwsh.",
+  "wiki": "PowerShell",
+  "url": "https://github.com/PowerShell/PowerShell",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-9"
+}

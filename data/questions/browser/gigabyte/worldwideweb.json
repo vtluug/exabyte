@@ -1,0 +1,15 @@
+{
+  "id": "browser-105",
+  "name": "WorldWideWeb",
+  "aliases": [
+    "nexus browser",
+    "world wide web browser"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "WorldWideWeb was the first web browser, written by Tim Berners-Lee in 1990 and later renamed Nexus.",
+  "wiki": "WorldWideWeb",
+  "url": null,
+  "trap": false
+}

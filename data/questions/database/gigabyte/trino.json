@@ -1,0 +1,16 @@
+{
+  "name": "Trino",
+  "aliases": [
+    "TrinoDB",
+    "PrestoSQL"
+  ],
+  "trap": false,
+  "desc": "Trino is a distributed SQL query engine for querying large data sources.",
+  "wiki": "Trino (SQL query engine)",
+  "url": "https://trino.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-65"
+}

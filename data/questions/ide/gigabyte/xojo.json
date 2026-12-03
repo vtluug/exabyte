@@ -1,0 +1,13 @@
+{
+  "name": "Xojo",
+  "aliases": [],
+  "trap": false,
+  "desc": "Xojo is a cross-platform development environment and language.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-70"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Kimsuky",
+  "aliases": [
+    "APT43"
+  ],
+  "trap": false,
+  "desc": "Kimsuky is a North Korean state-linked cyber espionage group that targets think tanks, academics, and government entities.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-57"
+}

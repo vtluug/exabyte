@@ -1,0 +1,16 @@
+{
+  "name": "Highcharts",
+  "aliases": [
+    "Highcharts JS",
+    "highcharts.com"
+  ],
+  "trap": false,
+  "desc": "Highcharts is a charting library for interactive charts that is free for personal and noncommercial use.",
+  "wiki": null,
+  "url": "https://www.highcharts.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-20"
+}

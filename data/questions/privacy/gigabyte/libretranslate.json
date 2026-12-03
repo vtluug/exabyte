@@ -1,0 +1,13 @@
+{
+  "name": "LibreTranslate",
+  "aliases": [],
+  "trap": false,
+  "desc": "LibreTranslate is an open-source, self-hostable machine translation service.",
+  "wiki": null,
+  "url": "https://github.com/LibreTranslate/LibreTranslate",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-21"
+}

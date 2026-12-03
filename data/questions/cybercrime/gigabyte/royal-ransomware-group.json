@@ -1,0 +1,17 @@
+{
+  "name": "Royal ransomware group",
+  "aliases": [
+    "Royal",
+    "BlackSuit",
+    "Royal ransomware"
+  ],
+  "trap": false,
+  "desc": "A ransomware group that emerged in 2022 and was linked to the BlackSuit rebrand, known for double extortion attacks.",
+  "wiki": null,
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-061a",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-41"
+}

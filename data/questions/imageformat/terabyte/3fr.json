@@ -1,0 +1,15 @@
+{
+  "name": "3FR",
+  "aliases": [
+    "Hasselblad Raw"
+  ],
+  "trap": false,
+  "desc": "3FR is Hasselblad's raw image format.",
+  "wiki": "Raw image format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-68"
+}

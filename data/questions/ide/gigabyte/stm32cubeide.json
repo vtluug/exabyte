@@ -1,0 +1,15 @@
+{
+  "name": "STM32CubeIDE",
+  "aliases": [
+    "STM32 Cube IDE"
+  ],
+  "trap": false,
+  "desc": "STM32CubeIDE is STMicroelectronics' IDE for STM32 microcontrollers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-64"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Vim",
+  "aliases": [
+    "vim editor"
+  ],
+  "trap": false,
+  "desc": "Vim is a free, modal terminal text editor based on vi, developed by Bram Moolenaar and highly configurable through Vimscript.",
+  "wiki": "Vim (text editor)",
+  "url": "https://www.vim.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-3"
+}

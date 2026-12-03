@@ -1,0 +1,15 @@
+{
+  "name": "Talos Linux",
+  "aliases": [
+    "Talos"
+  ],
+  "trap": false,
+  "desc": "Talos Linux is a minimal, immutable operating system built for Kubernetes.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-55"
+}

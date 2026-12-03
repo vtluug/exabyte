@@ -1,0 +1,15 @@
+{
+  "name": "Tuta",
+  "aliases": [
+    "Tutanota"
+  ],
+  "trap": false,
+  "desc": "Tuta is a German encrypted email service formerly known as Tutanota.",
+  "wiki": null,
+  "url": "https://tuta.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-15"
+}

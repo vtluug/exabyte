@@ -1,0 +1,13 @@
+{
+  "name": "Endless OS",
+  "aliases": [],
+  "trap": false,
+  "desc": "Endless OS is a Linux distribution focused on easy desktop computing and offline access to educational content.",
+  "wiki": null,
+  "url": "https://endlessos.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-119"
+}

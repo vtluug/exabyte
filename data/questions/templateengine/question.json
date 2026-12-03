@@ -1,0 +1,25 @@
+{
+  "id": "templateengine",
+  "prompt": "Name a templating engine",
+  "short": "Templating engine",
+  "invalid": [
+    {
+      "match": [
+        "template",
+        "templating",
+        "html",
+        "css",
+        "javascript",
+        "python",
+        "php",
+        "ruby",
+        "react",
+        "vue",
+        "angular",
+        "framework",
+        "markdown"
+      ],
+      "message": "That is not a specific templating engine."
+    }
+  ]
+}

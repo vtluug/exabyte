@@ -1,0 +1,15 @@
+{
+  "name": "Skaffold",
+  "aliases": [
+    "Skaffold CLI"
+  ],
+  "trap": false,
+  "desc": "Skaffold is a command-line tool from Google for continuous development and deployment of Kubernetes applications.",
+  "wiki": null,
+  "url": "https://skaffold.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-57"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "units",
+  "aliases": [
+    "units converter"
+  ],
+  "trap": false,
+  "desc": "units is a Unix unit conversion program originally from Bell Labs.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "belllabs-76"
+}

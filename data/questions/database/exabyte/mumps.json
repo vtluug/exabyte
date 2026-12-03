@@ -1,0 +1,15 @@
+{
+  "name": "MUMPS",
+  "aliases": [
+    "M"
+  ],
+  "trap": false,
+  "desc": "MUMPS is a historical hierarchical database and programming language used in healthcare.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-86"
+}

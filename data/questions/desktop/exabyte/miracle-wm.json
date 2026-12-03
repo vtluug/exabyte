@@ -1,0 +1,14 @@
+{
+  "name": "Miracle WM",
+  "aliases": [
+    "miraclewm"
+  ],
+  "trap": false,
+  "desc": "Miracle WM is a tiling window manager built on the Mir display server, offering i3-like keybindings and Wayland support.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-74"
+}

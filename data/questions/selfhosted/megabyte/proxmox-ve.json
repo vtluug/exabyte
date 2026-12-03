@@ -1,0 +1,16 @@
+{
+  "name": "Proxmox VE",
+  "aliases": [
+    "Proxmox",
+    "Proxmox Virtual Environment"
+  ],
+  "trap": false,
+  "desc": "Proxmox VE is an open-source virtualization platform for VMs and containers.",
+  "wiki": null,
+  "url": "https://www.proxmox.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-30"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Apache Continuum",
+  "aliases": [
+    "Continuum"
+  ],
+  "trap": false,
+  "desc": "Apache Continuum is a discontinued continuous integration server for Apache projects.",
+  "wiki": null,
+  "url": "https://continuum.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-59"
+}

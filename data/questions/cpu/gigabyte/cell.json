@@ -1,0 +1,16 @@
+{
+  "name": "Cell",
+  "aliases": [
+    "Cell Broadband Engine",
+    "Cell B.E."
+  ],
+  "trap": false,
+  "desc": "IBM, Sony, and Toshiba multicore microprocessor used in the PlayStation 3.",
+  "wiki": "Cell (microprocessor)",
+  "url": "https://en.wikipedia.org/wiki/Cell_(microprocessor)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-23"
+}

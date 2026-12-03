@@ -1,0 +1,14 @@
+{
+  "id": "language-649",
+  "name": "Janus",
+  "wiki": "Janus (concurrent constraint programming language)",
+  "aliases": [
+    "Janus (concurrent constraint programming language)",
+    "Janus (time-reversible computing programming language)"
+  ],
+  "source": "List of programming languages",
+  "views": 135,
+  "desc": "Janus is a computer programming language partially described by K. Kahn and Vijay A. Saraswat in the paper \"Actors as a special case of concurrent constraint (logic) programming\" in 1990. It is a concurrent constraint language without backtracking. Janus models concurrency through the use of bag channels.",
+  "page_title": "Janus (concurrent constraint programming language)",
+  "trap": false
+}

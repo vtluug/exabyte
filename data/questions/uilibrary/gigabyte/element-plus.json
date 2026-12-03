@@ -1,0 +1,15 @@
+{
+  "name": "Element Plus",
+  "aliases": [
+    "Element Plus UI"
+  ],
+  "trap": false,
+  "desc": "Element Plus is a Vue 3 component library for building desktop web interfaces.",
+  "wiki": null,
+  "url": "https://element-plus.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-47"
+}

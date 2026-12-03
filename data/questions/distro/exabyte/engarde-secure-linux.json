@@ -1,0 +1,13 @@
+{
+  "id": "distro-275",
+  "name": "EnGarde Secure Linux",
+  "wiki": "EnGarde Secure Linux",
+  "aliases": [
+    "EnGarde Secure"
+  ],
+  "source": "List of Linux distributions",
+  "views": 90,
+  "desc": "EnGarde Secure Linux was an open source server-only Linux distribution developed by Guardian Digital. EnGarde incorporates open source tools such as Postfix, BIND, and the LAMP stack. The platform includes services for web hosting, DNS and email, and others. Since 2005,",
+  "page_title": "EnGarde Secure Linux",
+  "trap": false
+}

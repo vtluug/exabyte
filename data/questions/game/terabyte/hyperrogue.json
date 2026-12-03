@@ -1,0 +1,12 @@
+{
+  "name": "HyperRogue",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free and open-source roguelike set in a hyperbolic plane, with unusual geometry, many worlds, and turn-based combat.",
+  "wiki": "HyperRogue",
+  "url": "https://www.roguetemple.com/z/hyper/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-87"
+}

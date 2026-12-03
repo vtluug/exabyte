@@ -1,0 +1,14 @@
+{
+  "name": "SwayFX",
+  "aliases": [
+    "Sway FX"
+  ],
+  "trap": false,
+  "desc": "SwayFX is a fork of Sway that adds visual effects such as blur, rounded corners, and shadows.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-18"
+}

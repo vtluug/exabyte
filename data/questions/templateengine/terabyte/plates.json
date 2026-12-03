@@ -1,0 +1,15 @@
+{
+  "name": "Plates",
+  "aliases": [
+    "PlatesPHP"
+  ],
+  "trap": false,
+  "desc": "Plates is a native PHP templating system that uses plain PHP templates.",
+  "wiki": null,
+  "url": "https://platesphp.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-48"
+}

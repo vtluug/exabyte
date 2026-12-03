@@ -1,0 +1,15 @@
+{
+  "name": "Pantheon Terminal",
+  "aliases": [
+    "io.elementary.terminal"
+  ],
+  "trap": false,
+  "desc": "Pantheon Terminal is the terminal emulator for elementary OS.",
+  "wiki": null,
+  "url": "https://github.com/elementary/terminal",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "terminal-67"
+}

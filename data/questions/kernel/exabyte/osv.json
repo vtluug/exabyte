@@ -1,0 +1,14 @@
+{
+  "id": "kernel-91",
+  "name": "OSv",
+  "wiki": "OSv",
+  "aliases": [
+    "osv unikernel",
+    "OSv kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 372,
+  "desc": "OSv (stylized OSv) is a cloud computing focused computer operating system released on September 16, 2013. It is a special-purpose operating system built to run as a guest on top of a virtual machine, thus it does not include drivers for bare-metal hardware. It is a unikernel,",
+  "page_title": "OSv",
+  "trap": false
+}

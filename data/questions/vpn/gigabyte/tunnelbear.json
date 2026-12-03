@@ -1,0 +1,13 @@
+{
+  "name": "TunnelBear",
+  "aliases": [],
+  "trap": false,
+  "desc": "A consumer VPN service owned by McAfee that emphasizes simple, country-based connections.",
+  "wiki": "TunnelBear",
+  "url": "https://www.tunnelbear.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-55"
+}

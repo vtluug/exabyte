@@ -1,0 +1,15 @@
+{
+  "name": "Dat",
+  "aliases": [
+    "Dat protocol"
+  ],
+  "trap": false,
+  "desc": "Dat is a peer-to-peer file sharing protocol using append-only hypercore logs.",
+  "wiki": "Dat (software)",
+  "url": "https://dat.foundation/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-39"
+}

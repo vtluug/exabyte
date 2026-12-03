@@ -1,0 +1,13 @@
+{
+  "name": "Gettr",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gettr is a social media platform launched in 2021 by allies of Donald Trump.",
+  "wiki": null,
+  "url": "https://gettr.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-23"
+}

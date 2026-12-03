@@ -1,0 +1,15 @@
+{
+  "name": "AWS Amplify Hosting",
+  "aliases": [
+    "amplify hosting",
+    "aws amplify"
+  ],
+  "trap": false,
+  "desc": "AWS Amplify Hosting deploys static and server-rendered front ends from Git, with a global CDN, previews and custom domains.",
+  "wiki": null,
+  "url": "https://aws.amazon.com/amplify/hosting/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-13"
+}

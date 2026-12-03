@@ -1,0 +1,12 @@
+{
+  "id": "distro-147",
+  "name": "Nitrux",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Nitrux is a Debian-based Linux distribution using the NX Desktop and AppImages.",
+  "wiki": "Nitrux",
+  "url": "https://nxos.org",
+  "trap": false
+}

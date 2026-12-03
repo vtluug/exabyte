@@ -1,0 +1,15 @@
+{
+  "name": "Apache Flink",
+  "aliases": [
+    "Flink"
+  ],
+  "trap": false,
+  "desc": "Apache Flink is a stream processing framework with event-time semantics.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-20"
+}

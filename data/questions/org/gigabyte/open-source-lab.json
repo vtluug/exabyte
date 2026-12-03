@@ -1,0 +1,15 @@
+{
+  "name": "Open Source Lab",
+  "aliases": [
+    "OSU Open Source Lab",
+    "OSL"
+  ],
+  "trap": false,
+  "desc": "The Open Source Lab at Oregon State University provides hosting and infrastructure for open-source projects.",
+  "wiki": "Open Source Lab",
+  "url": "https://osuosl.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-43"
+}

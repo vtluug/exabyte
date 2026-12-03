@@ -1,0 +1,13 @@
+{
+  "name": "Kile",
+  "aliases": [],
+  "trap": false,
+  "desc": "Kile is a KDE text editor for writing and compiling LaTeX documents.",
+  "wiki": null,
+  "url": "https://kile.sourceforge.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-57"
+}

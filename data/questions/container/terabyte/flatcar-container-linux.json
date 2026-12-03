@@ -1,0 +1,15 @@
+{
+  "name": "Flatcar Container Linux",
+  "aliases": [
+    "Flatcar"
+  ],
+  "trap": false,
+  "desc": "Flatcar Container Linux is a minimal, auto-updating container OS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-62"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kernel-40",
+  "name": "MirageOS",
+  "wiki": "MirageOS",
+  "aliases": [
+    "mirage os",
+    "MirageOS kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 0,
+  "desc": "",
+  "page_title": "Unikernel",
+  "trap": false
+}

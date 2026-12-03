@@ -1,0 +1,13 @@
+{
+  "name": "esbuild",
+  "aliases": [],
+  "trap": false,
+  "desc": "esbuild is an extremely fast JavaScript and CSS bundler.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-15"
+}

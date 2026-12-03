@@ -1,0 +1,13 @@
+{
+  "name": "Jed",
+  "aliases": [],
+  "trap": false,
+  "desc": "Jed is a lightweight programmable text editor with Emacs-like key bindings and S-Lang scripting.",
+  "wiki": null,
+  "url": "https://www.jedsoft.org/jed/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-56"
+}

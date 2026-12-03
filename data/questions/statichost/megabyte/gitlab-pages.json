@@ -1,0 +1,14 @@
+{
+  "name": "GitLab Pages",
+  "aliases": [
+    "gitlab.io"
+  ],
+  "trap": false,
+  "desc": "GitLab Pages publishes static sites from GitLab repositories and CI pipelines, with custom domains and access control.",
+  "wiki": "GitLab",
+  "url": "https://docs.gitlab.com/ee/user/project/pages/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-9"
+}

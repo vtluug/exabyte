@@ -1,0 +1,14 @@
+{
+  "id": "cpu-51",
+  "name": "LatticeMico32",
+  "aliases": [
+    "mico32"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "LatticeMico32 is an open-source 32-bit RISC soft-core processor architecture.",
+  "wiki": "LatticeMico32",
+  "url": null,
+  "trap": false
+}

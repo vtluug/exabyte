@@ -1,0 +1,13 @@
+{
+  "name": "KDevelop",
+  "aliases": [],
+  "trap": false,
+  "desc": "KDevelop is a free, open-source IDE for KDE and C/C++ development.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-30"
+}

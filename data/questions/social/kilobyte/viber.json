@@ -1,0 +1,15 @@
+{
+  "name": "Viber",
+  "aliases": [
+    "Rakuten Viber"
+  ],
+  "trap": false,
+  "desc": "Viber is a messaging and calling app owned by Rakuten.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "social-18"
+}

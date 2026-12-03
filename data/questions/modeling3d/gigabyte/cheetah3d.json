@@ -1,0 +1,15 @@
+{
+  "name": "Cheetah3D",
+  "aliases": [
+    "Cheetah 3D"
+  ],
+  "trap": false,
+  "desc": "Cheetah3D is a 3D modeling and animation app for macOS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-60"
+}

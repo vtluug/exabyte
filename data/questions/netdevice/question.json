@@ -1,0 +1,82 @@
+{
+  "id": "netdevice",
+  "prompt": "Name a network device manufacturer",
+  "short": "Network device manufacturer",
+  "invalid": [
+    {
+      "match": [
+        "router",
+        "switch",
+        "firewall",
+        "access point",
+        "modem",
+        "gateway",
+        "ethernet",
+        "wifi",
+        "wi-fi",
+        "tcp/ip",
+        "ip",
+        "dns",
+        "dhcp",
+        "vpn",
+        "poe",
+        "lan",
+        "wan",
+        "vlan"
+      ],
+      "message": "That is a device type or protocol, not a manufacturer."
+    },
+    {
+      "match": [
+        "openwrt",
+        "pfsense",
+        "opnsense",
+        "dd-wrt",
+        "tomato",
+        "vyos",
+        "routeros",
+        "unifi",
+        "amplifi",
+        "edgeos",
+        "junos",
+        "ios",
+        "nx-os",
+        "eos",
+        "pan-os",
+        "fortios",
+        "sophos xg",
+        "cisco ios"
+      ],
+      "message": "That is software or a product line, not a manufacturer."
+    },
+    {
+      "match": [
+        "google",
+        "microsoft",
+        "apple",
+        "amazon",
+        "meta",
+        "netflix",
+        "youtube",
+        "cloudflare",
+        "akamai",
+        "aws",
+        "azure",
+        "comcast",
+        "verizon",
+        "at&t",
+        "starlink",
+        "spacex"
+      ],
+      "message": "That is a service, platform, or ISP, not a network device manufacturer."
+    },
+    {
+      "match": [
+        "ieee",
+        "ietf",
+        "wi-fi alliance"
+      ],
+      "message": "That is a standards organization, not a manufacturer."
+    }
+  ]
+}

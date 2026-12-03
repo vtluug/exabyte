@@ -1,0 +1,14 @@
+{
+  "name": "MILO",
+  "aliases": [
+    "milo bootloader"
+  ],
+  "trap": false,
+  "desc": "MILO is a Linux bootloader for DEC Alpha systems, loading the kernel from SRM or ARC firmware.",
+  "wiki": "MILO (bootloader)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-37"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Proton Drive",
+  "aliases": [
+    "ProtonDrive"
+  ],
+  "trap": false,
+  "desc": "Proton Drive is an end-to-end encrypted cloud storage service from Proton.",
+  "wiki": null,
+  "url": "https://proton.me/drive",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-10"
+}

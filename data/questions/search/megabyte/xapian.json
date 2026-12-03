@@ -1,0 +1,13 @@
+{
+  "name": "Xapian",
+  "aliases": [],
+  "trap": false,
+  "desc": "Xapian is an open-source search engine library.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-49"
+}

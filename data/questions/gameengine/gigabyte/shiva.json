@@ -1,0 +1,15 @@
+{
+  "name": "ShiVa",
+  "aliases": [
+    "ShiVa3D"
+  ],
+  "trap": false,
+  "desc": "ShiVa is a 3D game engine and authoring tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-73"
+}

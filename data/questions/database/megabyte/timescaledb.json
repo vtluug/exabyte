@@ -1,0 +1,13 @@
+{
+  "name": "TimescaleDB",
+  "aliases": [],
+  "trap": false,
+  "desc": "TimescaleDB is a time-series extension for PostgreSQL.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-39"
+}

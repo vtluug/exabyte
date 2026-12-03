@@ -1,0 +1,12 @@
+{
+  "name": "AiR-BOOT",
+  "aliases": [],
+  "trap": false,
+  "desc": "AiR-BOOT is a compact x86 boot manager designed to fit in the master boot record while supporting many partitions and operating systems.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-48"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "browser-128",
+  "name": "IBM WebExplorer",
+  "wiki": "IBM WebExplorer",
+  "aliases": [
+    "webexplorer"
+  ],
+  "source": "List of web browsers",
+  "views": 347,
+  "desc": "IBM WebExplorer was an early web browser designed at IBM facilities in the Research Triangle Park for OS/2.",
+  "page_title": "IBM WebExplorer",
+  "trap": false
+}

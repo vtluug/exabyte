@@ -1,0 +1,15 @@
+{
+  "name": "X.Org Foundation",
+  "aliases": [
+    "X.Org",
+    "XOrg Foundation"
+  ],
+  "trap": false,
+  "desc": "The X.Org Foundation is a nonprofit that develops and maintains the X Window System and related graphics software.",
+  "wiki": "X.Org Foundation",
+  "url": "https://www.x.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-29"
+}

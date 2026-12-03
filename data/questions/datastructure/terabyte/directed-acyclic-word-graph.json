@@ -1,0 +1,15 @@
+{
+  "name": "Directed acyclic word graph",
+  "aliases": [
+    "DAWG"
+  ],
+  "trap": false,
+  "desc": "Minimal automaton storing a set of strings as a directed acyclic graph.",
+  "wiki": "Directed acyclic word graph",
+  "url": "https://en.wikipedia.org/wiki/DAWG",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-74"
+}

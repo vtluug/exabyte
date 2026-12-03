@@ -1,0 +1,14 @@
+{
+  "id": "os-155",
+  "name": "Burroughs MCP",
+  "wiki": "Burroughs MCP",
+  "aliases": [
+    "mcp",
+    "master control program"
+  ],
+  "source": "List of operating systems",
+  "views": 939,
+  "desc": "The MCP (Master Control Program) is the operating system of the Burroughs B5000/B5500/B5700 and the B6500 and successors, including the Unisys Clearpath/MCP systems. MCP was originally written in 1961 in ESPOL (Executive Systems Problem Oriented Language). In the 1970s,",
+  "page_title": "Burroughs MCP",
+  "trap": false
+}

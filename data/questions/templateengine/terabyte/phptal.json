@@ -1,0 +1,13 @@
+{
+  "name": "PHPTAL",
+  "aliases": [],
+  "trap": false,
+  "desc": "PHPTAL is a PHP implementation of the TAL template language.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-47"
+}

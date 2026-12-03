@@ -1,0 +1,15 @@
+{
+  "name": "NewPipe",
+  "aliases": [
+    "newpipe app"
+  ],
+  "trap": false,
+  "desc": "NewPipe is a lightweight Android YouTube and media frontend that does not use Google services.",
+  "wiki": null,
+  "url": "https://newpipe.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "privacy-24"
+}

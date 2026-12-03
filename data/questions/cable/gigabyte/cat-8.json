@@ -1,0 +1,16 @@
+{
+  "name": "Cat 8",
+  "aliases": [
+    "CAT8",
+    "Category 8"
+  ],
+  "trap": false,
+  "desc": "Cat 8 is a high-bandwidth twisted-pair cable for short 40 Gigabit runs.",
+  "wiki": "Category 8 cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-63"
+}

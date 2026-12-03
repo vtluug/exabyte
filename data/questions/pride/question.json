@@ -1,0 +1,22 @@
+{
+  "id": "pride",
+  "prompt": "Name a gay person in tech",
+  "short": "Gay person in tech",
+  "invalid": [
+    {
+      "match": [
+        "gay",
+        "lesbian",
+        "lgbt",
+        "lgbtq",
+        "pride",
+        "rainbow",
+        "homosexual",
+        "queer",
+        "grindr"
+      ],
+      "message": "That is an identity, symbol, or app, not a person."
+    }
+  ],
+  "secret": true
+}

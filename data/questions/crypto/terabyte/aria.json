@@ -1,0 +1,15 @@
+{
+  "name": "ARIA",
+  "aliases": [
+    "ARIA cipher"
+  ],
+  "trap": false,
+  "desc": "A South Korean block cipher standardized in RFC 5794 and used in Korean cryptographic systems.",
+  "wiki": "ARIA (cipher)",
+  "url": "https://datatracker.ietf.org/doc/rfc5794/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-67"
+}

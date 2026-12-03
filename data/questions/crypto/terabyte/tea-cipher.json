@@ -1,0 +1,16 @@
+{
+  "name": "TEA cipher",
+  "aliases": [
+    "Tiny Encryption Algorithm",
+    "TEA block cipher"
+  ],
+  "trap": false,
+  "desc": "A simple 64-bit block cipher designed for ease of implementation in software.",
+  "wiki": "Tiny Encryption Algorithm",
+  "url": "https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-80"
+}

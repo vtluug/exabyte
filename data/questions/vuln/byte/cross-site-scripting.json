@@ -1,0 +1,14 @@
+{
+  "name": "Cross-site scripting",
+  "aliases": [
+    "XSS"
+  ],
+  "trap": false,
+  "desc": "Cross-site scripting injects attacker-controlled script into pages viewed by other users, letting it run in their browser.",
+  "wiki": "Cross-site scripting",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-2"
+}

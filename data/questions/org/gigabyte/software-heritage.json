@@ -1,0 +1,15 @@
+{
+  "name": "Software Heritage",
+  "aliases": [
+    "Software Heritage Foundation"
+  ],
+  "trap": false,
+  "desc": "Software Heritage archives and preserves source code for future generations.",
+  "wiki": null,
+  "url": "https://www.softwareheritage.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "org-53"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SSI injection",
+  "aliases": [
+    "server-side includes injection"
+  ],
+  "trap": false,
+  "desc": "SSI injection inserts server-side include directives into pages that the server later evaluates.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-103"
+}

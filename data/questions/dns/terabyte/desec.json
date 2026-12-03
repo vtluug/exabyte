@@ -1,0 +1,15 @@
+{
+  "name": "deSEC",
+  "aliases": [
+    "desec.io"
+  ],
+  "trap": false,
+  "desc": "deSEC is a free DNS hosting service focused on DNSSEC.",
+  "wiki": null,
+  "url": "https://desec.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-61"
+}

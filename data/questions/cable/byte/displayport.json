@@ -1,0 +1,16 @@
+{
+  "name": "DisplayPort",
+  "aliases": [
+    "Display Port",
+    "DP cable"
+  ],
+  "trap": false,
+  "desc": "DisplayPort is a digital display interface and cable standard.",
+  "wiki": "DisplayPort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-2"
+}

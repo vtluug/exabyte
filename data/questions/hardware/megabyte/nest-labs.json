@@ -1,0 +1,16 @@
+{
+  "name": "Nest Labs",
+  "aliases": [
+    "Nest",
+    "Nest Labs Inc."
+  ],
+  "trap": false,
+  "desc": "Nest Labs makes smart thermostats, cameras, and home devices and is owned by Google.",
+  "wiki": "Nest Labs",
+  "url": "https://nest.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-96"
+}

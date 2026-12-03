@@ -1,0 +1,14 @@
+{
+  "name": "Ion",
+  "aliases": [
+    "ion wm"
+  ],
+  "trap": false,
+  "desc": "Ion is an early keyboard-driven tiling window manager for X11 by Tuomo Valkonen, known for its tabbed frames and Lua configuration.",
+  "wiki": "Ion (window manager)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-46"
+}

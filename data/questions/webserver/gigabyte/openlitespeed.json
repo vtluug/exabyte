@@ -1,0 +1,14 @@
+{
+  "name": "OpenLiteSpeed",
+  "aliases": [
+    "OLS"
+  ],
+  "trap": false,
+  "desc": "OpenLiteSpeed is the open-source edition of LiteSpeed Web Server, offering event-driven HTTP serving and built-in caching.",
+  "wiki": null,
+  "url": "https://openlitespeed.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-32"
+}

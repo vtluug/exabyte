@@ -1,0 +1,15 @@
+{
+  "name": "Starlink",
+  "aliases": [
+    "SpaceX Starlink"
+  ],
+  "trap": false,
+  "desc": "Starlink is SpaceX's satellite internet service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-22"
+}

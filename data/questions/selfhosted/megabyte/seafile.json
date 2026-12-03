@@ -1,0 +1,14 @@
+{
+  "name": "Seafile",
+  "aliases": [
+    "Seafile Server"
+  ],
+  "trap": false,
+  "desc": "Seafile is an open-source file sync and sharing platform with desktop and mobile clients and library versioning.",
+  "wiki": "Seafile",
+  "url": "https://www.seafile.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-31"
+}

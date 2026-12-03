@@ -1,0 +1,13 @@
+{
+  "name": "X-Moto",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source 2D motorbike trials game with physics-based controls.",
+  "wiki": "X-Moto",
+  "url": "https://xmoto.tuxfamily.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-72"
+}

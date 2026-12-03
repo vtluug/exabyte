@@ -1,0 +1,15 @@
+{
+  "name": "Regolith",
+  "aliases": [
+    "regolith desktop",
+    "regolith linux"
+  ],
+  "trap": false,
+  "desc": "Regolith is an i3-based desktop environment for Ubuntu and Debian that adds a GNOME-backed session, status bar and keybindings.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-61"
+}

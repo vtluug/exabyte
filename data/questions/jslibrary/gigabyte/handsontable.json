@@ -1,0 +1,15 @@
+{
+  "name": "Handsontable",
+  "aliases": [
+    "handsontable.js"
+  ],
+  "trap": false,
+  "desc": "Handsontable is a JavaScript data grid component with spreadsheet-like editing and formulas.",
+  "wiki": null,
+  "url": "https://handsontable.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-60"
+}

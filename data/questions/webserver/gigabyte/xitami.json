@@ -1,0 +1,12 @@
+{
+  "name": "Xitami",
+  "aliases": [],
+  "trap": false,
+  "desc": "Xitami was a compact multi-platform web server from iMatix known for its small size and Windows support.",
+  "wiki": "Xitami",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-42"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "RedwoodJS",
+  "aliases": [
+    "redwood js"
+  ],
+  "trap": false,
+  "desc": "RedwoodJS is a full-stack JavaScript framework for building GraphQL-backed web applications.",
+  "wiki": null,
+  "url": "https://redwoodjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "jsframework-30"
+}

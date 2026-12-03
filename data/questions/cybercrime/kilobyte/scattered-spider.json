@@ -1,0 +1,15 @@
+{
+  "name": "Scattered Spider",
+  "aliases": [
+    "Octo Tempest",
+    "UNC3944"
+  ],
+  "trap": true,
+  "desc": "Scattered Spider is an English-speaking cybercrime group known for social engineering and ransomware intrusions.",
+  "wiki": "Scattered Spider",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-6"
+}

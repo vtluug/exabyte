@@ -1,0 +1,12 @@
+{
+  "name": "Freeciv",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free and open-source turn-based strategy game inspired by Civilization, supporting single-player and multiplayer across many platforms.",
+  "wiki": "Freeciv",
+  "url": "https://freeciv.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-44"
+}

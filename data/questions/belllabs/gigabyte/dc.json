@@ -1,0 +1,15 @@
+{
+  "name": "dc",
+  "aliases": [
+    "desk calculator"
+  ],
+  "trap": false,
+  "desc": "dc is an arbitrary-precision reverse-polish calculator from Unix, traditionally paired with bc.",
+  "wiki": null,
+  "url": "https://www.gnu.org/software/bc/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "belllabs-24"
+}

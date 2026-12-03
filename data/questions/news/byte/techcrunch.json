@@ -1,0 +1,14 @@
+{
+  "name": "TechCrunch",
+  "aliases": [
+    "TC"
+  ],
+  "trap": false,
+  "desc": "TechCrunch is a technology news site focused on startups, venture capital, and the tech industry.",
+  "wiki": "TechCrunch",
+  "url": "https://techcrunch.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-4"
+}

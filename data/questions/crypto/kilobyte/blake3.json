@@ -1,0 +1,13 @@
+{
+  "name": "BLAKE3",
+  "aliases": [],
+  "trap": false,
+  "desc": "BLAKE3 is a fast cryptographic hash function based on BLAKE2.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-12"
+}

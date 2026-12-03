@@ -1,0 +1,13 @@
+{
+  "name": "Zend Studio",
+  "aliases": [],
+  "trap": false,
+  "desc": "Zend Studio is a commercial PHP IDE.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-71"
+}

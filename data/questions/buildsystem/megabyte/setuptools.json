@@ -1,0 +1,13 @@
+{
+  "name": "setuptools",
+  "aliases": [],
+  "trap": false,
+  "desc": "setuptools is a Python packaging and build library that extends distutils and powers most Python packages.",
+  "wiki": null,
+  "url": "https://setuptools.pypa.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-35"
+}

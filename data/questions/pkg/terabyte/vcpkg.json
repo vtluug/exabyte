@@ -1,0 +1,14 @@
+{
+  "name": "vcpkg",
+  "aliases": [
+    "vc pkg"
+  ],
+  "trap": false,
+  "desc": "vcpkg is a cross-platform C and C++ package manager, developed by Microsoft and integrated with CMake and Visual Studio.",
+  "wiki": "Vcpkg",
+  "url": "https://vcpkg.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-73"
+}

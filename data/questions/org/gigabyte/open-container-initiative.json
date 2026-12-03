@@ -1,0 +1,14 @@
+{
+  "name": "Open Container Initiative",
+  "aliases": [
+    "OCI"
+  ],
+  "trap": false,
+  "desc": "The Open Container Initiative, founded in 2015, defines open standards for container formats and runtimes.",
+  "wiki": "Open Container Initiative",
+  "url": "https://opencontainers.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-40"
+}

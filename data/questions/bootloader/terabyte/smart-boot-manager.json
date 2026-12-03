@@ -1,0 +1,14 @@
+{
+  "name": "Smart Boot Manager",
+  "aliases": [
+    "sbm"
+  ],
+  "trap": false,
+  "desc": "Smart Boot Manager (SBM) is a tiny boot manager that can boot from floppy, CD or hard disk, often used to bootstrap machines with limited BIOS support.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-43"
+}

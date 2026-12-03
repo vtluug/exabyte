@@ -1,0 +1,12 @@
+{
+  "id": "game-100",
+  "name": "Pingus",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Pingus is an open-source puzzle game inspired by Lemmings, starring penguins.",
+  "wiki": "Pingus",
+  "url": "https://pingus.seul.org",
+  "trap": false
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Forgejo",
+  "aliases": [],
+  "trap": false,
+  "desc": "Forgejo is a community-governed fork of Gitea, used by Codeberg and available for self-hosting.",
+  "wiki": "Forgejo",
+  "url": "https://forgejo.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-7"
+}

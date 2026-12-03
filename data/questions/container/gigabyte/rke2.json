@@ -1,0 +1,13 @@
+{
+  "name": "RKE2",
+  "aliases": [],
+  "trap": false,
+  "desc": "RKE2 is Rancher's security-focused Kubernetes distribution.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-52"
+}

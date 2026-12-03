@@ -1,0 +1,13 @@
+{
+  "name": "Google Domains",
+  "aliases": [],
+  "trap": false,
+  "desc": "Google Domains was Google's domain registration service, sold to Squarespace.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-19"
+}

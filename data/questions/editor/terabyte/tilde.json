@@ -1,0 +1,14 @@
+{
+  "name": "Tilde",
+  "aliases": [
+    "tilde editor"
+  ],
+  "trap": false,
+  "desc": "Tilde is a terminal text editor with familiar document-editor keybindings such as Ctrl+S and Ctrl+Q.",
+  "wiki": "Tilde (text editor)",
+  "url": "https://github.com/gphalkes/tilde",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-72"
+}

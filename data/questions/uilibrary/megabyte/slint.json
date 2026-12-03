@@ -1,0 +1,12 @@
+{
+  "name": "Slint",
+  "aliases": [],
+  "trap": false,
+  "desc": "Slint is a declarative UI toolkit for Rust, C++ and JavaScript, targeting embedded and desktop applications with a custom markup language.",
+  "wiki": null,
+  "url": "https://slint.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-20"
+}

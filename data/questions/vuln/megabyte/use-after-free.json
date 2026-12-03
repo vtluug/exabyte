@@ -1,0 +1,14 @@
+{
+  "name": "Use-after-free",
+  "aliases": [
+    "UAF"
+  ],
+  "trap": false,
+  "desc": "A use-after-free accesses memory after it has been freed, which can crash a program or enable code execution.",
+  "wiki": "Dangling pointer",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-31"
+}

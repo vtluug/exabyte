@@ -1,0 +1,14 @@
+{
+  "name": "Server-side request forgery",
+  "aliases": [
+    "SSRF"
+  ],
+  "trap": true,
+  "desc": "Server-side request forgery tricks a server into making requests to internal or arbitrary destinations on the attacker's behalf.",
+  "wiki": "Server-side request forgery",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-8"
+}

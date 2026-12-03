@@ -1,0 +1,15 @@
+{
+  "name": "Vocoder",
+  "aliases": [
+    "voice encoder"
+  ],
+  "trap": false,
+  "desc": "The vocoder was invented by Homer Dudley at Bell Labs in the 1930s for speech analysis and synthesis.",
+  "wiki": "Vocoder",
+  "url": "https://en.wikipedia.org/wiki/Vocoder",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-64"
+}

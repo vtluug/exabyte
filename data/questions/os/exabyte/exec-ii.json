@@ -1,0 +1,11 @@
+{
+  "id": "os-439",
+  "name": "EXEC II",
+  "wiki": "UNIVAC EXEC II",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 48,
+  "desc": "EXEC II is a discontinued operating system developed for the UNIVAC 1107 by Computer Sciences Corporation (CSC) while under contract to UNIVAC to develop the machine's COBOL compiler. They developed EXEC II because Univac's EXEC I operating system development was late.",
+  "page_title": "UNIVAC EXEC II",
+  "trap": false
+}

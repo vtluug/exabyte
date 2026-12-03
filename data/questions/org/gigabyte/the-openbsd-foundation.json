@@ -1,0 +1,12 @@
+{
+  "name": "The OpenBSD Foundation",
+  "aliases": [],
+  "trap": false,
+  "desc": "The OpenBSD Foundation is a Canadian nonprofit that funds the OpenBSD operating system and related projects such as OpenSSH.",
+  "wiki": "The OpenBSD Foundation",
+  "url": "https://www.openbsdfoundation.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-56"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Cabal",
+  "aliases": [
+    "cabal-install",
+    "haskell cabal"
+  ],
+  "trap": false,
+  "desc": "Cabal is Haskell's package and build system, with cabal-install fetching packages from Hackage.",
+  "wiki": "Cabal (software)",
+  "url": "https://www.haskell.org/cabal/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-29"
+}

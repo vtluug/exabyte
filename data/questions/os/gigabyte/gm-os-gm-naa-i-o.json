@@ -1,0 +1,14 @@
+{
+  "id": "os-182",
+  "name": "GM OS & GM-NAA I/O",
+  "wiki": "GM-NAA I/O",
+  "aliases": [
+    "gm-naa i/o",
+    "gm os"
+  ],
+  "source": "List of operating systems",
+  "views": 1701,
+  "desc": "The GM-NAA I/O input/output system of General Motors and North American Aviation was the first operating system for the IBM 704 computer. It was created in 1956 by Robert L. Patrick of General Motors Research and Owen Mock of North American Aviation.",
+  "page_title": "GM-NAA I/O",
+  "trap": false
+}

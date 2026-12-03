@@ -1,0 +1,15 @@
+{
+  "name": "Owl Carousel",
+  "aliases": [
+    "owl carousel 2"
+  ],
+  "trap": false,
+  "desc": "Owl Carousel is a jQuery plugin for responsive, touch-enabled carousels.",
+  "wiki": null,
+  "url": "https://owlcarousel2.github.io/OwlCarousel2/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-81"
+}

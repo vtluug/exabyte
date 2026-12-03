@@ -1,0 +1,15 @@
+{
+  "name": "Meilisearch",
+  "aliases": [
+    "Meili Search"
+  ],
+  "trap": false,
+  "desc": "Meilisearch is a fast, open-source search engine with typo tolerance.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-9"
+}

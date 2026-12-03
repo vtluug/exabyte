@@ -1,0 +1,14 @@
+{
+  "name": "velox",
+  "aliases": [
+    "Velox compositor"
+  ],
+  "trap": false,
+  "desc": "Velox is a minimalist tiling Wayland compositor inspired by dwm and built on the swc library.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-26"
+}

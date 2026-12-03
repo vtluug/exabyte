@@ -1,0 +1,15 @@
+{
+  "name": "Windows 8",
+  "aliases": [
+    "Win8"
+  ],
+  "trap": false,
+  "desc": "Windows 8 is a Microsoft operating system released in 2012 with a touch-oriented Start screen.",
+  "wiki": "Windows 8",
+  "url": "https://en.wikipedia.org/wiki/Windows_8",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-109"
+}

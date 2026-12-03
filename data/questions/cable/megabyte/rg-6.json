@@ -1,0 +1,15 @@
+{
+  "name": "RG-6",
+  "aliases": [
+    "RG6"
+  ],
+  "trap": false,
+  "desc": "RG-6 is a common coaxial cable for television and satellite signals.",
+  "wiki": "RG-6",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-45"
+}

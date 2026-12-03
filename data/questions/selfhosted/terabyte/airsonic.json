@@ -1,0 +1,14 @@
+{
+  "name": "Airsonic",
+  "aliases": [
+    "Airsonic music server"
+  ],
+  "trap": false,
+  "desc": "Airsonic is a free, web-based media streamer and fork of Subsonic focused on music libraries.",
+  "wiki": "Airsonic",
+  "url": "https://airsonic.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-68"
+}

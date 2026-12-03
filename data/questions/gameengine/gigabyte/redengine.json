@@ -1,0 +1,13 @@
+{
+  "name": "REDengine",
+  "aliases": [],
+  "trap": false,
+  "desc": "CD Projekt Red game engine used for The Witcher and Cyberpunk 2077.",
+  "wiki": "REDengine",
+  "url": "https://en.wikipedia.org/wiki/REDengine",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-69"
+}

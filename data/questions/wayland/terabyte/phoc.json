@@ -1,0 +1,14 @@
+{
+  "name": "Phoc",
+  "aliases": [
+    "Phoc compositor"
+  ],
+  "trap": false,
+  "desc": "Phoc is the wlroots-based Wayland compositor that powers the Phosh mobile shell.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-24"
+}

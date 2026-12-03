@@ -1,0 +1,15 @@
+{
+  "name": "Alien Arena",
+  "aliases": [
+    "Alien Arena 2007"
+  ],
+  "trap": false,
+  "desc": "Free arena first-person shooter built on the id Tech 3 engine.",
+  "wiki": "Alien Arena",
+  "url": "https://en.wikipedia.org/wiki/Alien_Arena",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-33"
+}

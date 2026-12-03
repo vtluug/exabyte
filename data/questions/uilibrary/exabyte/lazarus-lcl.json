@@ -1,0 +1,15 @@
+{
+  "name": "Lazarus LCL",
+  "aliases": [
+    "lazarus component library",
+    "lcl"
+  ],
+  "trap": false,
+  "desc": "The Lazarus Component Library (LCL) is the cross-platform UI framework of the Lazarus IDE, wrapping native widgets for Free Pascal applications.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-112"
+}

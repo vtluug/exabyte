@@ -1,0 +1,15 @@
+{
+  "name": "Kyber",
+  "aliases": [
+    "CRYSTALS-Kyber"
+  ],
+  "trap": false,
+  "desc": "Kyber is a post-quantum key encapsulation mechanism selected by NIST.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-37"
+}

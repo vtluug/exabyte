@@ -1,0 +1,13 @@
+{
+  "name": "AOLserver",
+  "aliases": [],
+  "trap": false,
+  "desc": "AOLserver was an open-source multithreaded web server with built-in Tcl scripting and database access.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/AOLserver",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-44"
+}

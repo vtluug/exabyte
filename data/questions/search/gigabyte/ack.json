@@ -1,0 +1,15 @@
+{
+  "name": "ack",
+  "aliases": [
+    "ack-grep"
+  ],
+  "trap": false,
+  "desc": "ack is a grep-like search tool optimized for programmers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-51"
+}

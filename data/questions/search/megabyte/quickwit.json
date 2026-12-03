@@ -1,0 +1,15 @@
+{
+  "name": "Quickwit",
+  "aliases": [
+    "Quick Wit"
+  ],
+  "trap": false,
+  "desc": "Quickwit is a search engine for logs and other large datasets.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-37"
+}

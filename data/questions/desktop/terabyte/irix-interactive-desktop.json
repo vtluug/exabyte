@@ -1,0 +1,16 @@
+{
+  "name": "IRIX Interactive Desktop",
+  "aliases": [
+    "irix desktop",
+    "iid"
+  ],
+  "trap": false,
+  "desc": "IRIX Interactive Desktop was Silicon Graphics' Motif-based desktop environment for IRIX.",
+  "wiki": "IRIX Interactive Desktop",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-47"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SSTP",
+  "aliases": [
+    "Secure Socket Tunneling Protocol"
+  ],
+  "trap": false,
+  "desc": "SSTP is a Microsoft VPN protocol that tunnels over TLS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-25"
+}

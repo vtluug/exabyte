@@ -1,0 +1,15 @@
+{
+  "name": "9P",
+  "aliases": [
+    "9P protocol",
+    "Plan 9 file protocol"
+  ],
+  "trap": false,
+  "desc": "9P is the file protocol used by Plan 9, designed at Bell Labs to access files and services uniformly over a network.",
+  "wiki": "9P (protocol)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-21"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-232",
+  "name": "RIOT",
+  "wiki": "RIOT (operating system)",
+  "aliases": [
+    "riot os"
+  ],
+  "source": "List of operating systems",
+  "views": 599,
+  "desc": "RIOT is a small operating system for networked, memory-constrained systems with a focus on low-power wireless Internet of things (IoT) devices. It is open-source software, released under the GNU Lesser General Public License (LGPL).",
+  "page_title": "RIOT (operating system)",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Source 2",
+  "aliases": [
+    "Source Engine 2"
+  ],
+  "trap": false,
+  "desc": "Source 2 is Valve's successor to the Source engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-35"
+}

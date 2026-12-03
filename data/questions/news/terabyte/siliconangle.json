@@ -1,0 +1,14 @@
+{
+  "name": "SiliconANGLE",
+  "aliases": [
+    "Silicon Angle"
+  ],
+  "trap": false,
+  "desc": "SiliconANGLE is an enterprise technology news site focused on cloud, AI, and data.",
+  "wiki": "SiliconANGLE",
+  "url": "https://siliconangle.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-77"
+}

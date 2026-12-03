@@ -1,0 +1,15 @@
+{
+  "name": "PipeCD",
+  "aliases": [
+    "PipeCD GitOps"
+  ],
+  "trap": false,
+  "desc": "PipeCD is a GitOps continuous delivery platform for Kubernetes and other deployment targets.",
+  "wiki": null,
+  "url": "https://pipecd.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-62"
+}

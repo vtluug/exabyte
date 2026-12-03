@@ -1,0 +1,15 @@
+{
+  "name": "s6",
+  "aliases": [
+    "s6 init",
+    "s6-svscan"
+  ],
+  "trap": false,
+  "desc": "s6 is a small, supervision-focused init and service management suite from skarnet, built on daemontools ideas.",
+  "wiki": null,
+  "url": "https://skarnet.org/software/s6/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-7"
+}

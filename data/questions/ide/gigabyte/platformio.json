@@ -1,0 +1,15 @@
+{
+  "name": "PlatformIO",
+  "aliases": [
+    "Platform IO"
+  ],
+  "trap": false,
+  "desc": "PlatformIO is an embedded development platform and IDE extension.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-58"
+}

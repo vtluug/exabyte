@@ -1,0 +1,15 @@
+{
+  "name": "god",
+  "aliases": [
+    "god process monitor"
+  ],
+  "trap": false,
+  "desc": "god is a Ruby-based process monitoring framework that starts, restarts and monitors services.",
+  "wiki": null,
+  "url": "https://github.com/mojombo/god",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-38"
+}

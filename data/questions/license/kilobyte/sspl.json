@@ -1,0 +1,15 @@
+{
+  "name": "SSPL",
+  "aliases": [
+    "Server Side Public License"
+  ],
+  "trap": false,
+  "desc": "The SSPL is a source-available license with service-provider copyleft terms.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-19"
+}

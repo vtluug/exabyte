@@ -1,0 +1,14 @@
+{
+  "name": "InfoWorld",
+  "aliases": [
+    "Info World"
+  ],
+  "trap": false,
+  "desc": "InfoWorld is an enterprise technology publication covering software development, cloud, and IT.",
+  "wiki": "InfoWorld",
+  "url": "https://www.infoworld.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-46"
+}

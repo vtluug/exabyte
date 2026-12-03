@@ -1,0 +1,15 @@
+{
+  "name": "Directus",
+  "aliases": [
+    "Directus CMS"
+  ],
+  "trap": false,
+  "desc": "Directus is an open-source headless CMS and data platform for SQL databases.",
+  "wiki": null,
+  "url": "https://directus.io",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-44"
+}

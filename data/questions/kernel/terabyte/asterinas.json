@@ -1,0 +1,13 @@
+{
+  "id": "kernel-54",
+  "name": "Asterinas",
+  "wiki": "Asterinas",
+  "aliases": [
+    "Asterinas kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 0,
+  "desc": "",
+  "page_title": null,
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Amazon MQ",
+  "aliases": [
+    "AWS Amazon MQ"
+  ],
+  "trap": false,
+  "desc": "A managed message broker service from AWS that supports Apache ActiveMQ and RabbitMQ.",
+  "wiki": null,
+  "url": "https://aws.amazon.com/amazon-mq/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-39"
+}

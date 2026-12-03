@@ -1,0 +1,15 @@
+{
+  "name": "script.aculo.us",
+  "aliases": [
+    "scriptaculous",
+    "script.aculo.us library"
+  ],
+  "trap": false,
+  "desc": "script.aculo.us is a JavaScript library of visual effects, drag-and-drop and controls built on Prototype.js, popular in the Rails era.",
+  "wiki": "Script.aculo.us",
+  "url": "https://script.aculo.us",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-155"
+}

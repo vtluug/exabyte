@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-73",
+  "name": "Luxon",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Luxon is a modern JavaScript library for dates and times.",
+  "wiki": null,
+  "url": "https://moment.github.io/luxon",
+  "trap": false
+}

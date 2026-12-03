@@ -1,0 +1,15 @@
+{
+  "name": "Transmeta Crusoe",
+  "aliases": [
+    "Crusoe"
+  ],
+  "trap": false,
+  "desc": "Low-power x86-compatible microprocessor with code morphing.",
+  "wiki": "Transmeta Crusoe",
+  "url": "https://en.wikipedia.org/wiki/Transmeta_Crusoe",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-66"
+}

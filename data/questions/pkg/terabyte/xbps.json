@@ -1,0 +1,15 @@
+{
+  "name": "xbps",
+  "aliases": [
+    "xbps-install",
+    "void xbps"
+  ],
+  "trap": false,
+  "desc": "XBPS is the package manager of Void Linux, with the xbps-install and xbps-query tools and source packages via xbps-src.",
+  "wiki": "Xbps",
+  "url": "https://github.com/void-linux/xbps",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-74"
+}

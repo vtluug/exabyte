@@ -1,0 +1,15 @@
+{
+  "name": "Oracle Database",
+  "aliases": [
+    "Oracle DB"
+  ],
+  "trap": false,
+  "desc": "Oracle Database is a commercial relational database system from Oracle.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-7"
+}

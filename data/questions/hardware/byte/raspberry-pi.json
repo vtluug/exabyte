@@ -1,0 +1,16 @@
+{
+  "name": "Raspberry Pi",
+  "aliases": [
+    "Raspberry Pi Foundation",
+    "RPi"
+  ],
+  "trap": false,
+  "desc": "Raspberry Pi designs and sells low-cost single-board computers and related hardware.",
+  "wiki": "Raspberry Pi",
+  "url": "https://www.raspberrypi.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-18"
+}

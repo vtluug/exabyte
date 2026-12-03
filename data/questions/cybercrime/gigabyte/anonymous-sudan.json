@@ -1,0 +1,16 @@
+{
+  "name": "Anonymous Sudan",
+  "aliases": [
+    "Storm-1359",
+    "Anonymous Sudan group"
+  ],
+  "trap": false,
+  "desc": "A hacktivist group that launched disruptive DDoS attacks on governments, banks, and technology services in 2023 and 2024.",
+  "wiki": "Anonymous Sudan",
+  "url": "https://en.wikipedia.org/wiki/Anonymous_Sudan",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-18"
+}

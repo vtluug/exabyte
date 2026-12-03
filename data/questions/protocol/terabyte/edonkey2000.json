@@ -1,0 +1,15 @@
+{
+  "name": "eDonkey2000",
+  "aliases": [
+    "eDonkey",
+    "ed2k"
+  ],
+  "trap": false,
+  "desc": "eDonkey2000, or ed2k, was a peer-to-peer file-sharing protocol and client popular in the early 2000s.",
+  "wiki": "EDonkey network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-41"
+}

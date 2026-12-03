@@ -1,0 +1,12 @@
+{
+  "id": "os-322",
+  "name": "CuriOS",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "CuriOS is a small research operating system written in Rust.",
+  "wiki": null,
+  "url": "https://github.com/CuriOS-Project/CuriOS",
+  "trap": false
+}

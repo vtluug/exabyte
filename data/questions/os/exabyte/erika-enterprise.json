@@ -1,0 +1,13 @@
+{
+  "id": "os-437",
+  "name": "ERIKA Enterprise",
+  "wiki": "ERIKA Enterprise",
+  "aliases": [
+    "erika"
+  ],
+  "source": "List of operating systems",
+  "views": 198,
+  "desc": "ERIKA Enterprise is a real-time operating system (RTOS) kernel for embedded systems, which is OSEK/VDX certified. It is free and open source software released under a GNU General Public License (GPL). The RTOS also includes RT-Druid, an integrated development environment (IDE) based on Eclipse.",
+  "page_title": "ERIKA Enterprise",
+  "trap": false
+}

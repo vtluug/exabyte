@@ -1,0 +1,15 @@
+{
+  "name": "SVGZ",
+  "aliases": [
+    "Compressed SVG"
+  ],
+  "trap": false,
+  "desc": "SVGZ is a gzip-compressed SVG image file.",
+  "wiki": "SVG",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-64"
+}

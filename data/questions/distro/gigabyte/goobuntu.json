@@ -1,0 +1,11 @@
+{
+  "id": "distro-127",
+  "name": "Goobuntu",
+  "wiki": "Goobuntu",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 650,
+  "desc": "Goobuntu was a Linux distribution based on Ubuntu LTS (long-term support). It was used by almost 10,000 Google employees. It added a number of packages for in-house use, including security features and disabled the installation of some applications, but was otherwise similar. Thomas Bushnell,",
+  "page_title": "Goobuntu",
+  "trap": false
+}

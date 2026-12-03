@@ -1,0 +1,15 @@
+{
+  "name": "PSScriptAnalyzer",
+  "aliases": [
+    "PowerShell Script Analyzer"
+  ],
+  "trap": false,
+  "desc": "PSScriptAnalyzer is a static code checker for PowerShell modules and scripts.",
+  "wiki": null,
+  "url": "https://github.com/PowerShell/PSScriptAnalyzer",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-83"
+}

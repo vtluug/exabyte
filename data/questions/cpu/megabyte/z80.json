@@ -1,0 +1,15 @@
+{
+  "name": "Z80",
+  "aliases": [
+    "zilog z80",
+    "z-80"
+  ],
+  "trap": false,
+  "desc": "The Zilog Z80 is an 8-bit microprocessor architecture from 1976 used in the ZX Spectrum, Game Boy, CP/M machines and embedded devices.",
+  "wiki": "Zilog Z80",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-20"
+}

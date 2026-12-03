@@ -1,0 +1,15 @@
+{
+  "name": "supervisord",
+  "aliases": [
+    "supervisor"
+  ],
+  "trap": false,
+  "desc": "supervisord is a Python process control system that supervises long-running programs.",
+  "wiki": null,
+  "url": "http://supervisord.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "init-9"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Freenet",
+  "aliases": [
+    "Freenet protocol"
+  ],
+  "trap": false,
+  "desc": "Freenet is a decentralized peer-to-peer network for publishing and retrieving files anonymously.",
+  "wiki": "Freenet",
+  "url": "https://freenetproject.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-42"
+}

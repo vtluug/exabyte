@@ -1,0 +1,14 @@
+{
+  "id": "os-354",
+  "name": "KnightOS",
+  "aliases": [
+    "knight os"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "KnightOS is a Unix-like operating system for TI graphing calculators.",
+  "wiki": "KnightOS",
+  "url": "https://knightos.org",
+  "trap": false
+}

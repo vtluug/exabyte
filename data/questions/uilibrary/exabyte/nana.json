@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-116",
+  "name": "Nana",
+  "aliases": [
+    "nana c++"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Nana is a C++ GUI library with a modern widget API.",
+  "wiki": "Nana (C++ library)",
+  "url": "https://nana.sourceforge.io",
+  "trap": false
+}

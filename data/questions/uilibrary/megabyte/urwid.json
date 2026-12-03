@@ -1,0 +1,12 @@
+{
+  "id": "uilibrary-29",
+  "name": "Urwid",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Urwid is a Python library for building console user interfaces.",
+  "wiki": "Urwid",
+  "url": "https://urwid.org",
+  "trap": false
+}

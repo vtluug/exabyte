@@ -1,0 +1,18 @@
+{
+  "id": "linuxug",
+  "prompt": "Name a Linux user group",
+  "short": "Linux user group",
+  "invalid": [
+    {
+      "match": [
+        "linux",
+        "unix",
+        "gnu",
+        "lug",
+        "user group",
+        "linux users group"
+      ],
+      "message": "That is not a specific Linux user group."
+    }
+  ]
+}

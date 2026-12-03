@@ -1,0 +1,15 @@
+{
+  "name": "Kata Containers",
+  "aliases": [
+    "Kata"
+  ],
+  "trap": false,
+  "desc": "Kata Containers runs containers in lightweight virtual machines for isolation.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-42"
+}

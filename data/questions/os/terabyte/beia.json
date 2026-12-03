@@ -1,0 +1,13 @@
+{
+  "id": "os-305",
+  "name": "BeIA",
+  "wiki": "BeIA",
+  "aliases": [
+    "beos for internet appliances"
+  ],
+  "source": "List of operating systems",
+  "views": 510,
+  "desc": "BeIA (BeOS for Internet Appliances) is a discontinued operating system for embedded systems, developed by Be Inc. from 2000 to 2001. It was a minimized version of their BeOS operating system and was developed for the x86 and PowerPC architectures. The BeIA system presents a browser-based interface to the user.",
+  "page_title": "BeIA",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Fedora CoreOS",
+  "aliases": [
+    "FCOS"
+  ],
+  "trap": false,
+  "desc": "Fedora CoreOS is an automatically updating, immutable Linux distribution for containerized workloads.",
+  "wiki": null,
+  "url": "https://fedoraproject.org/coreos/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-121"
+}

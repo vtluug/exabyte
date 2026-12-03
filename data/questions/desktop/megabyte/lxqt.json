@@ -1,0 +1,12 @@
+{
+  "name": "LXQt",
+  "aliases": [],
+  "trap": false,
+  "desc": "LXQt is a lightweight Qt-based desktop environment formed by the merger of the LXDE and Razor-qt projects.",
+  "wiki": "LXQt",
+  "url": "https://lxqt-project.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-12"
+}

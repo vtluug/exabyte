@@ -1,0 +1,21 @@
+{
+  "id": "ide",
+  "prompt": "Name an IDE",
+  "short": "IDE",
+  "invalid": [
+    {
+      "match": [
+        "ide",
+        "editor",
+        "text editor",
+        "compiler",
+        "debugger",
+        "language",
+        "framework",
+        "terminal",
+        "operating system"
+      ],
+      "message": "That is not a specific IDE."
+    }
+  ]
+}

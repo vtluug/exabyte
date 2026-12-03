@@ -1,0 +1,12 @@
+{
+  "name": "thttpd",
+  "aliases": [],
+  "trap": false,
+  "desc": "thttpd is a small, simple open-source web server designed for low memory use and efficient serving of static content.",
+  "wiki": "Thttpd",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-15"
+}

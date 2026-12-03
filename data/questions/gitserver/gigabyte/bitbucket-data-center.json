@@ -1,0 +1,15 @@
+{
+  "name": "Bitbucket Data Center",
+  "aliases": [
+    "Bitbucket Server"
+  ],
+  "trap": false,
+  "desc": "Bitbucket Data Center is Atlassian's self-hosted Git server for teams.",
+  "wiki": null,
+  "url": "https://www.atlassian.com/software/bitbucket/enterprise",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "gitserver-17"
+}

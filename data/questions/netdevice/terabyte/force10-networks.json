@@ -1,0 +1,15 @@
+{
+  "name": "Force10 Networks",
+  "aliases": [
+    "Force10"
+  ],
+  "trap": false,
+  "desc": "Force10 Networks was a networking company known for data center switches, acquired by Dell.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-68"
+}

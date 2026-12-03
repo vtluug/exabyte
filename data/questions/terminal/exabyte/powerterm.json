@@ -1,0 +1,13 @@
+{
+  "name": "PowerTerm",
+  "aliases": [],
+  "trap": false,
+  "desc": "PowerTerm is Ericom's family of terminal emulators for IBM, UNIX and legacy host systems.",
+  "wiki": null,
+  "url": "https://www.ericom.com/powertem/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-91"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Ruijie Networks",
+  "aliases": [
+    "Ruijie"
+  ],
+  "trap": false,
+  "desc": "Ruijie Networks is a Chinese networking company known for enterprise switches and wireless gear.",
+  "wiki": null,
+  "url": "https://www.ruijienetworks.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-59"
+}

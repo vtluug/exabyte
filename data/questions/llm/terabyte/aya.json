@@ -1,0 +1,15 @@
+{
+  "name": "Aya",
+  "aliases": [
+    "Cohere Aya"
+  ],
+  "trap": false,
+  "desc": "Aya is a multilingual large language model family developed by Cohere Labs for research.",
+  "wiki": null,
+  "url": "https://cohere.com/research/aya",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-42"
+}

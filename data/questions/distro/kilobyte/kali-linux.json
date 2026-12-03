@@ -1,0 +1,13 @@
+{
+  "id": "distro-16",
+  "name": "Kali Linux",
+  "wiki": "Kali Linux",
+  "aliases": [
+    "kali"
+  ],
+  "source": "List of Linux distributions",
+  "views": 18612,
+  "desc": "Kali Linux is a Linux distribution designed for digital forensics and penetration testing. It is maintained and funded by Offensive Security. The software is based on the testing branch of the Debian Linux Distribution: most packages Kali uses are imported from the Debian repositories.",
+  "page_title": "Kali Linux",
+  "trap": true
+}

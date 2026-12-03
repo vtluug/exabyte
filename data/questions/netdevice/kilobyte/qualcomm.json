@@ -1,0 +1,15 @@
+{
+  "name": "Qualcomm",
+  "aliases": [
+    "Qualcomm Technologies"
+  ],
+  "trap": false,
+  "desc": "Qualcomm is a semiconductor company known for wireless and networking chips.",
+  "wiki": null,
+  "url": "https://www.qualcomm.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-13"
+}

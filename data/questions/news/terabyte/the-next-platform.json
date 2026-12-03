@@ -1,0 +1,13 @@
+{
+  "name": "The Next Platform",
+  "aliases": [],
+  "trap": false,
+  "desc": "News and analysis site covering high-end computing infrastructure.",
+  "wiki": null,
+  "url": "https://www.nextplatform.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-79"
+}

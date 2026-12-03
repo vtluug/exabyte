@@ -1,0 +1,16 @@
+{
+  "name": "Salt Typhoon",
+  "aliases": [
+    "GhostEmperor",
+    "Earth Estries"
+  ],
+  "trap": false,
+  "desc": "Salt Typhoon is a Chinese state-linked group linked to telecom network intrusions.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cybercrime-42"
+}

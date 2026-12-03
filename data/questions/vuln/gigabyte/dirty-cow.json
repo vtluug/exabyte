@@ -1,0 +1,15 @@
+{
+  "name": "Dirty COW",
+  "aliases": [
+    "DirtyCOW",
+    "CVE-2016-5195"
+  ],
+  "trap": false,
+  "desc": "Dirty COW was a Linux kernel race condition in copy-on-write handling that let local users gain write access to read-only memory.",
+  "wiki": "Dirty COW",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-41"
+}

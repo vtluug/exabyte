@@ -1,0 +1,16 @@
+{
+  "name": "OFS",
+  "aliases": [
+    "original file system",
+    "amiga ofs"
+  ],
+  "trap": false,
+  "desc": "OFS was the original Amiga filesystem, using a flat block structure before the Fast File System.",
+  "wiki": "Amiga Fast File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-82"
+}

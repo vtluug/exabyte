@@ -1,0 +1,15 @@
+{
+  "name": "VMess",
+  "aliases": [
+    "VMess protocol"
+  ],
+  "trap": false,
+  "desc": "VMess is a proxy protocol used by v2ray.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-30"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "DotLiquid",
+  "aliases": [],
+  "trap": false,
+  "desc": "DotLiquid is a .NET port of the Liquid template language.",
+  "wiki": null,
+  "url": "https://github.com/dotliquid/dotliquid",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-39"
+}

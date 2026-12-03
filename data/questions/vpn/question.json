@@ -1,0 +1,22 @@
+{
+  "id": "vpn",
+  "prompt": "Name a VPN or tunnel protocol",
+  "short": "VPN or tunnel protocol",
+  "invalid": [
+    {
+      "match": [
+        "vpn",
+        "tunnel",
+        "proxy",
+        "protocol",
+        "encryption",
+        "cipher",
+        "server",
+        "client",
+        "network",
+        "internet"
+      ],
+      "message": "That is not a specific VPN or tunnel protocol."
+    }
+  ]
+}

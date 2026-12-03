@@ -1,0 +1,13 @@
+{
+  "name": "101domain",
+  "aliases": [],
+  "trap": false,
+  "desc": "101domain is an international domain registrar specializing in country-code domains.",
+  "wiki": null,
+  "url": "https://www.101domain.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "registrar-27"
+}

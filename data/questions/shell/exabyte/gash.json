@@ -1,0 +1,15 @@
+{
+  "name": "gash",
+  "aliases": [
+    "guile ash"
+  ],
+  "trap": false,
+  "desc": "Gash is a POSIX-compatible shell written in Guile Scheme.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "shell-44"
+}

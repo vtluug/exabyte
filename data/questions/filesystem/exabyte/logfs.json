@@ -1,0 +1,15 @@
+{
+  "name": "LogFS",
+  "aliases": [
+    "log fs"
+  ],
+  "trap": false,
+  "desc": "LogFS was a flash filesystem for Linux designed to scale to large flash devices; it was removed from the kernel.",
+  "wiki": "LogFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "filesystem-79"
+}

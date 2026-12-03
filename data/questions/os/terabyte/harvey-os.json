@@ -1,0 +1,14 @@
+{
+  "id": "os-337",
+  "name": "Harvey OS",
+  "aliases": [
+    "harvey"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Harvey OS is a Plan 9 derivative that runs on x86-64 and uses GCC.",
+  "wiki": "Harvey OS",
+  "url": "https://harvey-os.org",
+  "trap": false
+}

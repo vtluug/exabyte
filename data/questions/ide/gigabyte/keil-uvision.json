@@ -1,0 +1,15 @@
+{
+  "name": "Keil uVision",
+  "aliases": [
+    "uVision"
+  ],
+  "trap": false,
+  "desc": "Keil uVision is an IDE for ARM microcontroller development.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-53"
+}

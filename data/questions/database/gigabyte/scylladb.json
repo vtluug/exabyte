@@ -1,0 +1,15 @@
+{
+  "name": "ScyllaDB",
+  "aliases": [
+    "Scylla"
+  ],
+  "trap": false,
+  "desc": "ScyllaDB is a Cassandra-compatible distributed NoSQL database written in C++.",
+  "wiki": "ScyllaDB",
+  "url": "https://www.scylladb.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-61"
+}

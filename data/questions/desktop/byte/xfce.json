@@ -1,0 +1,14 @@
+{
+  "name": "Xfce",
+  "aliases": [
+    "xfce4"
+  ],
+  "trap": false,
+  "desc": "Xfce is a lightweight free and open-source desktop environment for Unix-like systems, built with GTK and designed to be fast and low on resources.",
+  "wiki": "Xfce",
+  "url": "https://www.xfce.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-4"
+}

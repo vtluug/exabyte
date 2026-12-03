@@ -1,0 +1,15 @@
+{
+  "name": "systemd-resolved",
+  "aliases": [
+    "resolved"
+  ],
+  "trap": false,
+  "desc": "systemd-resolved is the DNS resolver service in systemd.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-23"
+}

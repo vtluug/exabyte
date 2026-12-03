@@ -1,0 +1,16 @@
+{
+  "name": "Hurricane Electric",
+  "aliases": [
+    "HE.net",
+    "Hurricane Electric Internet Services"
+  ],
+  "trap": false,
+  "desc": "Hurricane Electric is an American internet service provider and operator of a large IPv6 backbone.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Hurricane_Electric",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-52"
+}

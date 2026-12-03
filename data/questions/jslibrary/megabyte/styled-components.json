@@ -1,0 +1,13 @@
+{
+  "name": "styled-components",
+  "aliases": [],
+  "trap": false,
+  "desc": "styled-components is a CSS-in-JS library that lets React components define their own styles.",
+  "wiki": null,
+  "url": "https://styled-components.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-41"
+}

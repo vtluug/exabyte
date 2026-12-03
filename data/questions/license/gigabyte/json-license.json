@@ -1,0 +1,13 @@
+{
+  "name": "JSON License",
+  "aliases": [],
+  "trap": false,
+  "desc": "The JSON License is a permissive license with a good-not-evil clause.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-57"
+}

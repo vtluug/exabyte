@@ -1,0 +1,12 @@
+{
+  "name": "ZMODEM",
+  "aliases": [],
+  "trap": false,
+  "desc": "ZMODEM is a fast serial file-transfer protocol with sliding windows and resume support, popular on BBSes.",
+  "wiki": "ZMODEM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-16"
+}

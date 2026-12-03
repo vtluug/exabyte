@@ -1,0 +1,12 @@
+{
+  "name": "Konversation",
+  "aliases": [],
+  "trap": false,
+  "desc": "Konversation is an open-source IRC client for KDE.",
+  "wiki": "Konversation",
+  "url": "https://apps.kde.org/konversation/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-44"
+}

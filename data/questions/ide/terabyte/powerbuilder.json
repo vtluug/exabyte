@@ -1,0 +1,15 @@
+{
+  "name": "PowerBuilder",
+  "aliases": [
+    "Sybase PowerBuilder"
+  ],
+  "trap": false,
+  "desc": "PowerBuilder is a rapid application development IDE for Windows.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-81"
+}

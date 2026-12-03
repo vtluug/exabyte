@@ -1,0 +1,15 @@
+{
+  "name": "Screenity",
+  "aliases": [
+    "Screenity Recorder"
+  ],
+  "trap": false,
+  "desc": "Open-source screen recorder and annotation extension for Chrome.",
+  "wiki": null,
+  "url": "https://screenity.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-76"
+}

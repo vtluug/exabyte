@@ -1,0 +1,11 @@
+{
+  "id": "distro-226",
+  "name": "Kanotix",
+  "wiki": "Kanotix",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 694,
+  "desc": "Kanotix, also referred to as KANOTIX, is an operating system based on Debian, with advanced hardware detection. It can run from an optical disc drive or other media i.e. USB-stick without using a hard disk drive. Kanotix uses KDE Software Compilation as the default desktop environment.",
+  "page_title": "Kanotix",
+  "trap": false
+}

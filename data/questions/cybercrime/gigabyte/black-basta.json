@@ -1,0 +1,14 @@
+{
+  "name": "Black Basta",
+  "aliases": [
+    "BlackBasta"
+  ],
+  "trap": false,
+  "desc": "Black Basta is a ransomware group believed to have emerged from the Conti ecosystem.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-28"
+}

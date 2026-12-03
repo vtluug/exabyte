@@ -1,0 +1,15 @@
+{
+  "name": "DragonBones",
+  "aliases": [
+    "Dragon Bones"
+  ],
+  "trap": false,
+  "desc": "DragonBones is a 2D skeletal animation tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-31"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Ente",
+  "aliases": [
+    "Ente Photos"
+  ],
+  "trap": false,
+  "desc": "Ente is an end-to-end encrypted photo storage service with self-hostable server and mobile apps.",
+  "wiki": null,
+  "url": "https://ente.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-74"
+}

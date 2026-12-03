@@ -1,0 +1,15 @@
+{
+  "name": "Perplexity",
+  "aliases": [
+    "Perplexity AI"
+  ],
+  "trap": false,
+  "desc": "Perplexity is an AI-powered search and answer engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-35"
+}

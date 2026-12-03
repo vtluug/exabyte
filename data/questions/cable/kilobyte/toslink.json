@@ -1,0 +1,15 @@
+{
+  "name": "TOSLINK",
+  "aliases": [
+    "optical audio cable"
+  ],
+  "trap": false,
+  "desc": "TOSLINK is a fiber-optic audio cable standard for digital audio.",
+  "wiki": "TOSLINK",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-21"
+}

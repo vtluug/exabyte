@@ -1,0 +1,14 @@
+{
+  "name": "Floating UI",
+  "aliases": [
+    "floatingui"
+  ],
+  "trap": false,
+  "desc": "Floating UI is a JavaScript positioning library for tooltips, popovers and dropdowns, succeeding Popper with React and vanilla bindings.",
+  "wiki": null,
+  "url": "https://floating-ui.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-134"
+}

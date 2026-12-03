@@ -1,0 +1,14 @@
+{
+  "name": "RequireJS",
+  "aliases": [
+    "require.js"
+  ],
+  "trap": false,
+  "desc": "RequireJS is a JavaScript module loader implementing Asynchronous Module Definition (AMD), used to organize browser dependencies.",
+  "wiki": "RequireJS",
+  "url": "https://requirejs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-153"
+}

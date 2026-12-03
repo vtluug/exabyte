@@ -1,0 +1,15 @@
+{
+  "name": "CyberLink PowerDirector",
+  "aliases": [
+    "PowerDirector"
+  ],
+  "trap": false,
+  "desc": "PowerDirector is a consumer video editor from CyberLink.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-14"
+}

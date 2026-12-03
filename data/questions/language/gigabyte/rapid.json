@@ -1,0 +1,11 @@
+{
+  "id": "language-372",
+  "name": "RAPID",
+  "wiki": "RAPID",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 388,
+  "desc": "RAPID is a high-level programming language used to control ABB industrial robots. RAPID was introduced along with the S4 Control System in 1994 by ABB, superseding the ARLA programming language. Features in the language include: Routine parameters: Procedures - used as a subprogram.",
+  "page_title": "RAPID",
+  "trap": false
+}

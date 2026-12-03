@@ -1,0 +1,12 @@
+{
+  "name": "NetBSD Foundation",
+  "aliases": [],
+  "trap": false,
+  "desc": "The NetBSD Foundation is a nonprofit that supports the NetBSD operating system and its community.",
+  "wiki": "NetBSD Foundation",
+  "url": "https://www.netbsd.org/foundation/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-66"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-169",
+  "name": "Domain/OS",
+  "wiki": "Domain/OS",
+  "aliases": [
+    "Aegis"
+  ],
+  "source": "List of operating systems",
+  "views": 1299,
+  "desc": "Domain/OS is the discontinued operating system used by the Apollo/Domain line of workstations manufactured by Apollo Computer. It was originally launched in 1981 as AEGIS, and was rebranded to Domain/OS in 1988 when Unix environments were added to the operating system.",
+  "page_title": "Domain/OS",
+  "trap": false
+}

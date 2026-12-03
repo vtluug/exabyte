@@ -1,0 +1,13 @@
+{
+  "name": "The Washington Post",
+  "aliases": [],
+  "trap": false,
+  "desc": "The Washington Post is an American newspaper with technology and policy reporting.",
+  "wiki": null,
+  "url": "https://www.washingtonpost.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-18"
+}

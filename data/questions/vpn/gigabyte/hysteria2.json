@@ -1,0 +1,15 @@
+{
+  "name": "Hysteria2",
+  "aliases": [
+    "Hysteria 2"
+  ],
+  "trap": false,
+  "desc": "Hysteria2 is the second generation of the Hysteria proxy protocol.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-41"
+}

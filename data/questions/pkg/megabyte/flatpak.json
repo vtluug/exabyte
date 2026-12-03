@@ -1,0 +1,12 @@
+{
+  "name": "Flatpak",
+  "aliases": [],
+  "trap": false,
+  "desc": "Flatpak is a cross-distribution package manager for sandboxed desktop applications, distributed through remotes such as Flathub.",
+  "wiki": "Flatpak",
+  "url": "https://flatpak.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-14"
+}

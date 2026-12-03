@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-42",
+  "name": "Swiper",
+  "aliases": [
+    "swiperjs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Swiper is a modern touch slider and carousel library for JavaScript.",
+  "wiki": null,
+  "url": "https://swiperjs.com",
+  "trap": false
+}

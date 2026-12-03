@@ -1,0 +1,15 @@
+{
+  "name": "MacPaint",
+  "aliases": [
+    "PNTG"
+  ],
+  "trap": false,
+  "desc": "MacPaint is a classic 1-bit Macintosh image format.",
+  "wiki": "MacPaint",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-75"
+}

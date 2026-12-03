@@ -1,0 +1,11 @@
+{
+  "id": "language-674",
+  "name": "S/SL",
+  "wiki": "S/SL programming language",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 91,
+  "desc": "The Syntax/Semantic Language (S/SL) is an executable high level specification language for recursive descent parsers, semantic analyzers and code generators developed by James Cordy, Ric Holt and David Wortman at the University of Toronto in 1980.",
+  "page_title": "S/SL programming language",
+  "trap": false
+}

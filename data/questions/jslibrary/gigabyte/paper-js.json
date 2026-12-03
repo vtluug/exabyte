@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-84",
+  "name": "Paper.js",
+  "aliases": [
+    "paperjs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Paper.js is an open-source vector graphics scripting framework for the canvas.",
+  "wiki": "Paper.js",
+  "url": "http://paperjs.org",
+  "trap": false
+}

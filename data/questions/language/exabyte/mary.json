@@ -1,0 +1,11 @@
+{
+  "id": "language-656",
+  "name": "Mary",
+  "wiki": "Mary (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 130,
+  "desc": "Mary is a programming language designed and implemented by Mark Rain at RUNIT in Trondheim, Norway during the 1970s. It borrowed many features from ALGOL 68 but was designed for systems programming (machine-oriented programming), with a subset of operations being reserved for higher-level usage.",
+  "page_title": "Mary (programming language)",
+  "trap": false
+}

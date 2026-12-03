@@ -1,0 +1,12 @@
+{
+  "name": "Plone Foundation",
+  "aliases": [],
+  "trap": false,
+  "desc": "The Plone Foundation is a nonprofit that holds trademarks and supports the Plone content management system.",
+  "wiki": "Plone Foundation",
+  "url": "https://plone.org/foundation",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-50"
+}

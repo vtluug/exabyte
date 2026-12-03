@@ -1,0 +1,13 @@
+{
+  "name": "Min-max heap",
+  "aliases": [],
+  "trap": false,
+  "desc": "Double-ended priority queue supporting access to both minimum and maximum.",
+  "wiki": "Min-max heap",
+  "url": "https://en.wikipedia.org/wiki/Min-max_heap",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-79"
+}

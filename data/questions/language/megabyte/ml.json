@@ -1,0 +1,13 @@
+{
+  "id": "language-137",
+  "name": "ML",
+  "wiki": "ML (programming language)",
+  "aliases": [
+    "meta language"
+  ],
+  "source": "List of programming languages",
+  "views": 8891,
+  "desc": "ML (Meta Language) is the metalanguage developed for the Edinburgh LCF theorem prover in the 1970s. It is an early statically typed, functional language with polymorphic type inference in the Hindley\u2013Milner style, and other features like exceptions and mutable variables.",
+  "page_title": "ML (programming language)",
+  "trap": false
+}

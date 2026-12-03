@@ -1,0 +1,14 @@
+{
+  "name": "Mealie",
+  "aliases": [
+    "Mealie recipes"
+  ],
+  "trap": false,
+  "desc": "Mealie is a self-hosted recipe manager and meal planner with a web UI and REST API.",
+  "wiki": "Mealie",
+  "url": "https://mealie.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-23"
+}

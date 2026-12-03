@@ -1,0 +1,15 @@
+{
+  "name": "Cheerio",
+  "aliases": [
+    "cheeriojs"
+  ],
+  "trap": false,
+  "desc": "Cheerio is a fast jQuery-like library for parsing and manipulating HTML and XML on the server.",
+  "wiki": null,
+  "url": "https://cheerio.js.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-56"
+}

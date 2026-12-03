@@ -1,0 +1,12 @@
+{
+  "name": "Guake",
+  "aliases": [],
+  "trap": false,
+  "desc": "Guake is a drop-down terminal for GNOME that slides down from the top of the screen.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-34"
+}

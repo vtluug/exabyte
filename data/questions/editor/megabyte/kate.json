@@ -1,0 +1,14 @@
+{
+  "name": "Kate",
+  "aliases": [
+    "kate editor"
+  ],
+  "trap": false,
+  "desc": "Kate is a free, open-source text editor for KDE Plasma, offering syntax highlighting, sessions and a built-in terminal.",
+  "wiki": "Kate (text editor)",
+  "url": "https://kate-editor.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-13"
+}

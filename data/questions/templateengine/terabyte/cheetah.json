@@ -1,0 +1,15 @@
+{
+  "name": "Cheetah",
+  "aliases": [
+    "Cheetah3"
+  ],
+  "trap": false,
+  "desc": "Cheetah is a Python-powered template engine and code generator.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-37"
+}

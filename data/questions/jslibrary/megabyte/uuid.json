@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-48",
+  "name": "uuid",
+  "aliases": [
+    "uuidjs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "uuid is a JavaScript library for generating RFC-compliant universally unique identifiers.",
+  "wiki": null,
+  "url": "https://github.com/uuidjs/uuid",
+  "trap": false
+}

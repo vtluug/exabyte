@@ -1,0 +1,14 @@
+{
+  "name": "fish",
+  "aliases": [
+    "Friendly Interactive Shell"
+  ],
+  "trap": true,
+  "desc": "fish is a user-friendly interactive shell with syntax highlighting, autosuggestions and sensible defaults out of the box.",
+  "wiki": "Fish (Unix shell)",
+  "url": "https://fishshell.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-3"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Doubly linked list",
+  "aliases": [],
+  "trap": false,
+  "desc": "A doubly linked list links each node to both neighbors.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-17"
+}

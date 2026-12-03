@@ -1,0 +1,14 @@
+{
+  "name": "mk",
+  "aliases": [
+    "mk build tool"
+  ],
+  "trap": false,
+  "desc": "mk is the Plan 9 build tool developed at Bell Labs as a simpler successor to make.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-52"
+}

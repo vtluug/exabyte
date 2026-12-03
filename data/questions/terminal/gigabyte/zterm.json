@@ -1,0 +1,12 @@
+{
+  "name": "ZTerm",
+  "aliases": [],
+  "trap": false,
+  "desc": "ZTerm is a Macintosh terminal emulator introduced in 1992, named for its high-performance Zmodem support.",
+  "wiki": "ZTerm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-50"
+}

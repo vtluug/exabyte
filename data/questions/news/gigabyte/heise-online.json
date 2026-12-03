@@ -1,0 +1,14 @@
+{
+  "name": "Heise Online",
+  "aliases": [
+    "Heise"
+  ],
+  "trap": false,
+  "desc": "Heise Online is a German technology news site covering IT, security, and digital culture.",
+  "wiki": "Heise online",
+  "url": "https://www.heise.de",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-45"
+}

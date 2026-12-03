@@ -1,0 +1,13 @@
+{
+  "name": "PostCSS",
+  "aliases": [],
+  "trap": false,
+  "desc": "PostCSS is a tool for transforming CSS with JavaScript plugins.",
+  "wiki": null,
+  "url": "https://postcss.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-35"
+}

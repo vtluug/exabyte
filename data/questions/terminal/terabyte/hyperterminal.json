@@ -1,0 +1,12 @@
+{
+  "name": "HyperTerminal",
+  "aliases": [],
+  "trap": false,
+  "desc": "HyperTerminal is the terminal emulator bundled with older Windows versions for dial-up, serial, and Telnet connections.",
+  "wiki": "HyperACCESS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-60"
+}

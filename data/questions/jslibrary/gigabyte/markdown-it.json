@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-74",
+  "name": "markdown-it",
+  "aliases": [
+    "markdownit"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "markdown-it is a fast, pluggable Markdown parser for JavaScript.",
+  "wiki": null,
+  "url": "https://github.com/markdown-it/markdown-it",
+  "trap": false
+}

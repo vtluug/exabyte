@@ -1,0 +1,15 @@
+{
+  "name": "NextDNS",
+  "aliases": [
+    "Next DNS"
+  ],
+  "trap": false,
+  "desc": "NextDNS is a configurable cloud-based DNS resolver with filtering.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-17"
+}

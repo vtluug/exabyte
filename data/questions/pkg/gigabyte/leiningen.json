@@ -1,0 +1,15 @@
+{
+  "name": "Leiningen",
+  "aliases": [
+    "lein"
+  ],
+  "trap": false,
+  "desc": "Leiningen is a build and dependency management tool for Clojure.",
+  "wiki": null,
+  "url": "https://leiningen.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-39"
+}

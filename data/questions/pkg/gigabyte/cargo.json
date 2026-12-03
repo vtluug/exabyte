@@ -1,0 +1,12 @@
+{
+  "name": "Cargo",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cargo is Rust's build system and package manager, fetching crates and managing dependencies and workspaces.",
+  "wiki": null,
+  "url": "https://doc.rust-lang.org/cargo/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-30"
+}

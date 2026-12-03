@@ -1,0 +1,15 @@
+{
+  "name": "LICEcap",
+  "aliases": [
+    "LICE Cap"
+  ],
+  "trap": false,
+  "desc": "LICEcap captures screen regions to animated GIF.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-31"
+}

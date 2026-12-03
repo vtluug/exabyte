@@ -1,0 +1,16 @@
+{
+  "name": "ClojureScript",
+  "aliases": [
+    "ClojureScript language",
+    "ClojureScript compiler"
+  ],
+  "trap": false,
+  "desc": "ClojureScript is a compiler for Clojure that targets JavaScript.",
+  "wiki": null,
+  "url": "https://clojurescript.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-243"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Royal TS",
+  "aliases": [
+    "RoyalTS"
+  ],
+  "trap": false,
+  "desc": "Royal TS is a commercial connection management tool for remote systems.",
+  "wiki": null,
+  "url": "https://www.royalapps.com/ts/win/features",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "terminal-72"
+}

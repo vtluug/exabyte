@@ -1,0 +1,14 @@
+{
+  "name": "Owncast",
+  "aliases": [
+    "Owncast live"
+  ],
+  "trap": false,
+  "desc": "Owncast is a self-hosted live video streaming and chat server compatible with the ActivityPub network.",
+  "wiki": "Owncast",
+  "url": "https://owncast.online",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-58"
+}

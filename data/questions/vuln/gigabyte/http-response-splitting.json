@@ -1,0 +1,15 @@
+{
+  "name": "HTTP response splitting",
+  "aliases": [
+    "response splitting"
+  ],
+  "trap": false,
+  "desc": "HTTP response splitting uses CRLF injection to add attacker-controlled headers or body content to a response.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-51"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "OBEX",
+  "aliases": [
+    "Object Exchange",
+    "OBEX FTP"
+  ],
+  "trap": false,
+  "desc": "OBEX is a communications protocol for exchanging objects and files over Bluetooth and infrared.",
+  "wiki": "OBEX",
+  "url": "https://en.wikipedia.org/wiki/OBEX",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-51"
+}

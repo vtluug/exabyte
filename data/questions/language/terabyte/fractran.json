@@ -1,0 +1,12 @@
+{
+  "id": "language-496",
+  "name": "FRACTRAN",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "FRACTRAN is a Turing-complete esoteric language based on iterated multiplication by fractions, invented by John Conway.",
+  "wiki": "FRACTRAN",
+  "url": null,
+  "trap": false
+}

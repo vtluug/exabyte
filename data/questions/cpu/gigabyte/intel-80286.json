@@ -1,0 +1,16 @@
+{
+  "name": "Intel 80286",
+  "aliases": [
+    "80286",
+    "286"
+  ],
+  "trap": false,
+  "desc": "The Intel 80286 is a 16-bit x86 microprocessor with protected mode, used in IBM PC/AT compatibles.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-26"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "browser-21",
+  "name": "Firefox for Android",
+  "wiki": "Firefox for Android",
+  "aliases": [
+    "firefox android"
+  ],
+  "source": "List of web browsers",
+  "views": 4074,
+  "desc": "Firefox for Android is a web browser developed by Mozilla for Android smartphones and tablet computers. As with its desktop version, it uses the Gecko layout engine, and supports features such as synchronization with Firefox Sync, and add-ons.",
+  "page_title": "Firefox for Android",
+  "trap": false
+}

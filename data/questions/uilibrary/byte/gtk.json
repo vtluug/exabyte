@@ -1,0 +1,15 @@
+{
+  "name": "GTK",
+  "aliases": [
+    "gimp toolkit",
+    "gtk4"
+  ],
+  "trap": false,
+  "desc": "GTK (formerly GTK+) is a free and open-source cross-platform widget toolkit, originally built for GIMP and used by GNOME and many Linux desktops.",
+  "wiki": "GTK",
+  "url": "https://www.gtk.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-2"
+}

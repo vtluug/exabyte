@@ -1,0 +1,11 @@
+{
+  "id": "language-27",
+  "name": "Haskell",
+  "wiki": "Haskell",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 20686,
+  "desc": "Haskell () is a general-purpose, statically typed, purely functional programming language with type inference and lazy evaluation. Haskell pioneered several programming language features including type classes for type-safe operator overloading and monadic input/output (IO). It is named after logician Haskell Curry.",
+  "page_title": "Haskell",
+  "trap": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "os-201",
+  "name": "MFT",
+  "wiki": "MFT (operating system)",
+  "aliases": [
+    "MFT II",
+    "multiple fixed tasks"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "OS/360 and successors",
+  "trap": false
+}

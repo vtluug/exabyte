@@ -1,0 +1,13 @@
+{
+  "id": "browser-165",
+  "name": "DR-WebSpyder",
+  "wiki": "DR-WebSpyder",
+  "aliases": [
+    "embrowser"
+  ],
+  "source": "List of web browsers",
+  "views": 207,
+  "desc": "DR-WebSpyder is a DOS web browser, mail client and operating system runtime environment that was developed by Caldera UK in 1997. It was based on the DR-DOS operating system and networking components from Novell as well as the Arachne web browser by Michal Pol\u00e1k of xChaos software.",
+  "page_title": "DR-WebSpyder",
+  "trap": false
+}

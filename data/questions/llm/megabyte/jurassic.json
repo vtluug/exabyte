@@ -1,0 +1,15 @@
+{
+  "name": "Jurassic",
+  "aliases": [
+    "AI21 Jurassic"
+  ],
+  "trap": false,
+  "desc": "Jurassic is a family of language models from AI21 Labs.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-24"
+}

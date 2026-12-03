@@ -1,0 +1,13 @@
+{
+  "name": "Octree",
+  "aliases": [],
+  "trap": false,
+  "desc": "An octree partitions 3D space into eight octants recursively.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-41"
+}

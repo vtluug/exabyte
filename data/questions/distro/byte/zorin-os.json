@@ -1,0 +1,13 @@
+{
+  "id": "distro-12",
+  "name": "Zorin OS",
+  "wiki": "Zorin OS",
+  "aliases": [
+    "zorin"
+  ],
+  "source": "List of Linux distributions",
+  "views": 13770,
+  "desc": "Zorin OS is an operating system based on Ubuntu which provides both free and paid versions. It uses a GNOME and Xfce 4 desktop environment by default, although the desktop is heavily customized and is for users more familiar with Windows, Chrome OS and macOS.",
+  "page_title": "Zorin OS",
+  "trap": false
+}

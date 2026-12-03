@@ -1,0 +1,15 @@
+{
+  "name": "Dancing links",
+  "aliases": [
+    "DLX"
+  ],
+  "trap": false,
+  "desc": "Dancing links is a technique for backtracking on exact cover problems.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-56"
+}

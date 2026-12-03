@@ -1,0 +1,15 @@
+{
+  "name": "EternalBlue",
+  "aliases": [
+    "Eternal Blue",
+    "MS17-010"
+  ],
+  "trap": false,
+  "desc": "EternalBlue was an NSA-developed SMBv1 exploit leaked in 2017 and used by WannaCry and NotPetya.",
+  "wiki": "EternalBlue",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-17"
+}

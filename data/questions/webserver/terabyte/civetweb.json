@@ -1,0 +1,12 @@
+{
+  "name": "CivetWeb",
+  "aliases": [],
+  "trap": false,
+  "desc": "CivetWeb is an embeddable MIT-licensed C web server with optional CGI, SSL and Lua support, derived from Mongoose.",
+  "wiki": null,
+  "url": "https://github.com/civetweb/civetweb",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-47"
+}

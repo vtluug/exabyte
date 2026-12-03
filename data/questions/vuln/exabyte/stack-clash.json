@@ -1,0 +1,14 @@
+{
+  "name": "Stack clash",
+  "aliases": [
+    "stack clash attack"
+  ],
+  "trap": false,
+  "desc": "Stack clash exploits missing stack probing so a large stack allocation skips guard pages and collides with adjacent memory.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-117"
+}

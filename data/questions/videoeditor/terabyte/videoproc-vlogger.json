@@ -1,0 +1,15 @@
+{
+  "name": "VideoProc Vlogger",
+  "aliases": [
+    "VideoProc"
+  ],
+  "trap": false,
+  "desc": "Free video editing software from Digiarty.",
+  "wiki": null,
+  "url": "https://www.videoproc.com/video-editing-software/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-67"
+}

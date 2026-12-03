@@ -1,0 +1,14 @@
+{
+  "name": "kexecboot",
+  "aliases": [
+    "kexecboot bootloader"
+  ],
+  "trap": false,
+  "desc": "kexecboot is a Linux bootloader that uses kexec to start another kernel directly, commonly used on embedded and handheld devices.",
+  "wiki": null,
+  "url": "https://github.com/antonblanchard/kexecboot",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-19"
+}

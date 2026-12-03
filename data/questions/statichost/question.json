@@ -1,0 +1,54 @@
+{
+  "id": "statichost",
+  "prompt": "Name a static site host",
+  "short": "Static site host",
+  "invalid": [
+    {
+      "match": [
+        "github"
+      ],
+      "message": "That is not a static site host."
+    },
+    {
+      "match": [
+        "cloudflare"
+      ],
+      "message": "That is not a static site host."
+    },
+    {
+      "match": [
+        "nginx",
+        "apache",
+        "apache http server",
+        "caddy"
+      ],
+      "message": "That is not a static site host."
+    },
+    {
+      "match": [
+        "wordpress",
+        "wix",
+        "squarespace",
+        "google sites"
+      ],
+      "message": "That is not a static site host."
+    },
+    {
+      "match": [
+        "hugo",
+        "jekyll",
+        "gatsby",
+        "hexo"
+      ],
+      "message": "That is not a static site host."
+    },
+    {
+      "match": [
+        "digitalocean",
+        "linode",
+        "vultr"
+      ],
+      "message": "That is not a static site host."
+    }
+  ]
+}

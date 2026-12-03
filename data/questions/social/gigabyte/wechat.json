@@ -1,0 +1,14 @@
+{
+  "name": "WeChat",
+  "aliases": [
+    "weixin"
+  ],
+  "trap": false,
+  "desc": "WeChat is Tencent's Chinese super-app combining messaging, social feeds, payments, and mini-programs.",
+  "wiki": "WeChat",
+  "url": "https://wechat.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-57"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Three.js",
+  "aliases": [
+    "ThreeJS"
+  ],
+  "trap": false,
+  "desc": "Three.js is a popular JavaScript 3D library often used for web games.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-36"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Twinax",
+  "aliases": [
+    "Twinaxial cable"
+  ],
+  "trap": false,
+  "desc": "Twinax is a shielded twin-conductor cable used for high-speed differential links.",
+  "wiki": "Twinaxial cabling",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-57"
+}

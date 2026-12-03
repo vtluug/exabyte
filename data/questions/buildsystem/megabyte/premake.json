@@ -1,0 +1,15 @@
+{
+  "name": "Premake",
+  "aliases": [
+    "Premake5"
+  ],
+  "trap": false,
+  "desc": "Premake generates project files for multiple build tools.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-32"
+}

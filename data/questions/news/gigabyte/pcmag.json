@@ -1,0 +1,14 @@
+{
+  "name": "PCMag",
+  "aliases": [
+    "PC Magazine"
+  ],
+  "trap": false,
+  "desc": "PCMag is a consumer technology reviews and news publication.",
+  "wiki": "PC Magazine",
+  "url": "https://www.pcmag.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-54"
+}

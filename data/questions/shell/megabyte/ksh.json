@@ -1,0 +1,16 @@
+{
+  "name": "ksh",
+  "aliases": [
+    "KornShell",
+    "Korn shell",
+    "ksh93"
+  ],
+  "trap": false,
+  "desc": "ksh (KornShell) is a Bourne-compatible shell from Bell Labs with associative arrays, arithmetic and job control; ksh93 is its modern variant.",
+  "wiki": "KornShell",
+  "url": "https://www.kornshell.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-8"
+}

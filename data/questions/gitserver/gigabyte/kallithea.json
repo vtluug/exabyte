@@ -1,0 +1,12 @@
+{
+  "name": "Kallithea",
+  "aliases": [],
+  "trap": false,
+  "desc": "Kallithea is a self-hosted source-code management system supporting Git and Mercurial, with a web UI and code review.",
+  "wiki": null,
+  "url": "https://kallithea-scm.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-27"
+}

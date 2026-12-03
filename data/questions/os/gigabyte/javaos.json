@@ -1,0 +1,13 @@
+{
+  "id": "os-192",
+  "name": "JavaOS",
+  "wiki": "JavaOS",
+  "aliases": [
+    "java os"
+  ],
+  "source": "List of operating systems",
+  "views": 1572,
+  "desc": "JavaOS is a discontinued operating system based on a Java virtual machine. It was originally developed by Sun Microsystems. Unlike Windows, macOS, Unix, or Unix-like systems which are primarily written in the C or C++ programming languages, JavaOS is primarily written in Java. It is now considered a legacy system.",
+  "page_title": "JavaOS",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Cold boot attack",
+  "aliases": [
+    "cold boot"
+  ],
+  "trap": false,
+  "desc": "A cold boot attack recovers encryption keys or data from memory after a reboot by exploiting DRAM remanence.",
+  "wiki": "Cold boot attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-83"
+}

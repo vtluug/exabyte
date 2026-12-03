@@ -1,0 +1,13 @@
+{
+  "name": "Android Police",
+  "aliases": [],
+  "trap": false,
+  "desc": "News and reviews site focused on Android devices and apps.",
+  "wiki": "Android Police",
+  "url": "https://www.androidpolice.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-34"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "language-514",
+  "name": "Jank",
+  "wiki": null,
+  "aliases": [
+    "jank lang",
+    "jank language",
+    "jank-lang"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "jank is a native Clojure dialect that compiles to C++ and provides deep C++ interop, built on LLVM with a Clang-based JIT.",
+  "page_title": null,
+  "url": "https://jank-lang.org/",
+  "trap": false
+}

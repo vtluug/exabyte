@@ -1,0 +1,12 @@
+{
+  "name": "Nostr",
+  "aliases": [],
+  "trap": false,
+  "desc": "Nostr is an open, decentralized protocol for social networking with censorship-resistant relays and clients.",
+  "wiki": "Nostr",
+  "url": "https://nostr.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-46"
+}

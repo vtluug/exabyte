@@ -1,0 +1,12 @@
+{
+  "id": "language-459",
+  "name": "CJam",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "CJam is a stack-based code-golf language derived from GolfScript.",
+  "wiki": null,
+  "url": "https://sourceforge.net/projects/cjam/",
+  "trap": false
+}

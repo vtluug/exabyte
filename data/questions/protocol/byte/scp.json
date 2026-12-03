@@ -1,0 +1,15 @@
+{
+  "name": "SCP",
+  "aliases": [
+    "Secure Copy",
+    "secure copy protocol"
+  ],
+  "trap": false,
+  "desc": "SCP (secure copy protocol) copies files between hosts over SSH using a simple remote-copy command.",
+  "wiki": "Secure copy protocol",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-4"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "OmniOS",
+  "aliases": [
+    "OmniOS CE",
+    "OmniOS Community Edition"
+  ],
+  "trap": false,
+  "desc": "OmniOS is an illumos-based server operating system distributed as OmniOS Community Edition.",
+  "wiki": "OmniOS",
+  "url": "https://omnios.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-219"
+}

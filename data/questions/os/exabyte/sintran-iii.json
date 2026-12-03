@@ -1,0 +1,13 @@
+{
+  "id": "os-454",
+  "name": "SINTRAN III",
+  "wiki": "SINTRAN III",
+  "aliases": [
+    "sintran"
+  ],
+  "source": "List of operating systems",
+  "views": 91,
+  "desc": "Sintran III is a real-time, multitasking, multi-user operating system used with Norsk Data minicomputers from 1974. Unlike its predecessors Sintran I and II, it was written entirely by Norsk Data, in Nord Programming Language (Nord PL, NPL), an intermediate language for Norsk Data computers.",
+  "page_title": "Sintran III",
+  "trap": false
+}

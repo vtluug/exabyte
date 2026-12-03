@@ -1,0 +1,14 @@
+{
+  "name": "Gunicorn",
+  "aliases": [
+    "Green Unicorn"
+  ],
+  "trap": false,
+  "desc": "Gunicorn is a pre-fork Python WSGI HTTP server commonly used to run Django, Flask and other Python web applications.",
+  "wiki": "Gunicorn",
+  "url": "https://gunicorn.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-8"
+}

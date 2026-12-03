@@ -1,0 +1,14 @@
+{
+  "name": "rEFInd",
+  "aliases": [
+    "rEFIt"
+  ],
+  "trap": true,
+  "desc": "rEFInd is a graphical UEFI boot manager forked from rEFIt, widely used for dual-booting macOS, Windows and Linux.",
+  "wiki": "REFInd",
+  "url": "https://www.rodsbooks.com/refind/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-2"
+}

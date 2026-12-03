@@ -1,0 +1,15 @@
+{
+  "name": "Aho-Corasick automaton",
+  "aliases": [
+    "Aho Corasick"
+  ],
+  "trap": false,
+  "desc": "Aho-Corasick matches multiple patterns in one pass.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-28"
+}

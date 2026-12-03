@@ -1,0 +1,14 @@
+{
+  "name": "Brief",
+  "aliases": [
+    "brief editor"
+  ],
+  "trap": false,
+  "desc": "Brief is a historical programmer's text editor for DOS and Windows, known for its macro language.",
+  "wiki": "Brief (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-79"
+}

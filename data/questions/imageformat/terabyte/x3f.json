@@ -1,0 +1,15 @@
+{
+  "name": "X3F",
+  "aliases": [
+    "Sigma Raw"
+  ],
+  "trap": false,
+  "desc": "X3F is Sigma's raw image format for Foveon sensors.",
+  "wiki": "Raw image format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-88"
+}

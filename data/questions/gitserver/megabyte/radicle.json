@@ -1,0 +1,12 @@
+{
+  "name": "Radicle",
+  "aliases": [],
+  "trap": false,
+  "desc": "Radicle is a peer-to-peer, decentralized code collaboration system built on Git, with no central hosting server.",
+  "wiki": null,
+  "url": "https://radicle.xyz",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-11"
+}

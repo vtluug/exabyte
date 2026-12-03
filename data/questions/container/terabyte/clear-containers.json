@@ -1,0 +1,15 @@
+{
+  "name": "Clear Containers",
+  "aliases": [
+    "Intel Clear Containers"
+  ],
+  "trap": false,
+  "desc": "Clear Containers was Intel's hypervisor-based container runtime that later merged into Kata Containers.",
+  "wiki": null,
+  "url": "https://github.com/clearcontainers/runtime",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-60"
+}

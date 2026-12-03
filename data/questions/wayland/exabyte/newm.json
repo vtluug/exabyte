@@ -1,0 +1,15 @@
+{
+  "name": "newm",
+  "aliases": [
+    "newm compositor"
+  ],
+  "trap": false,
+  "desc": "newm is a Wayland compositor designed for pen and touch input, built on wlroots.",
+  "wiki": null,
+  "url": "https://github.com/jbuchermn/newm",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "wayland-38"
+}

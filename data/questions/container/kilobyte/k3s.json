@@ -1,0 +1,13 @@
+{
+  "name": "K3s",
+  "aliases": [],
+  "trap": false,
+  "desc": "K3s is a lightweight certified Kubernetes distribution from Rancher.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-12"
+}

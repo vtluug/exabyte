@@ -1,0 +1,14 @@
+{
+  "name": "Bitbucket",
+  "aliases": [
+    "Atlassian Bitbucket"
+  ],
+  "trap": true,
+  "desc": "Bitbucket is Atlassian's Git hosting service, integrated with Jira and available in cloud and self-hosted editions.",
+  "wiki": "Bitbucket",
+  "url": "https://bitbucket.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-3"
+}

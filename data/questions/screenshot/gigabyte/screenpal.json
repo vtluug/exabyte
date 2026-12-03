@@ -1,0 +1,15 @@
+{
+  "name": "ScreenPal",
+  "aliases": [
+    "Screencast-O-Matic"
+  ],
+  "trap": false,
+  "desc": "ScreenPal is a screen recording and video editing service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-64"
+}

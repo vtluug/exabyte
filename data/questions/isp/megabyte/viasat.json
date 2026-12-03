@@ -1,0 +1,15 @@
+{
+  "name": "Viasat",
+  "aliases": [
+    "Viasat Internet"
+  ],
+  "trap": false,
+  "desc": "Viasat is a satellite internet and communications provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-45"
+}

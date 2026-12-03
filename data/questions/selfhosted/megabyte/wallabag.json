@@ -1,0 +1,12 @@
+{
+  "name": "Wallabag",
+  "aliases": [],
+  "trap": false,
+  "desc": "Wallabag is a self-hosted read-later application that saves articles and strips them to a readable view.",
+  "wiki": "Wallabag",
+  "url": "https://wallabag.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-37"
+}

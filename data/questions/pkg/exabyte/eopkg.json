@@ -1,0 +1,12 @@
+{
+  "id": "pkg-78",
+  "name": "eopkg",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "eopkg is the package manager used by Solus Linux.",
+  "wiki": "Eopkg",
+  "url": "https://getsol.us",
+  "trap": false
+}

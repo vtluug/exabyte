@@ -1,0 +1,14 @@
+{
+  "name": "RxJS",
+  "aliases": [
+    "rx"
+  ],
+  "trap": true,
+  "desc": "RxJS is a reactive programming library for JavaScript using observables and operators to compose asynchronous and event-based programs.",
+  "wiki": "RxJS",
+  "url": "https://rxjs.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-12"
+}

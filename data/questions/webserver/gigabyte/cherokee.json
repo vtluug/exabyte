@@ -1,0 +1,14 @@
+{
+  "name": "Cherokee",
+  "aliases": [
+    "Cherokee HTTP Server"
+  ],
+  "trap": false,
+  "desc": "Cherokee was a lightweight open-source web server with a web-based administration interface and modular configuration.",
+  "wiki": "Cherokee (web server)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-21"
+}

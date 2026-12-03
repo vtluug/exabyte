@@ -1,0 +1,15 @@
+{
+  "name": "GreenGeeks",
+  "aliases": [
+    "Green Geeks"
+  ],
+  "trap": false,
+  "desc": "GreenGeeks is a web host powered by renewable energy.",
+  "wiki": null,
+  "url": "https://www.greengeeks.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hosting-47"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Artistic Style",
+  "aliases": [
+    "astyle"
+  ],
+  "trap": false,
+  "desc": "Artistic Style is a source code indenter and formatter for C, C++, C#, and Java.",
+  "wiki": null,
+  "url": "https://astyle.sourceforge.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-96"
+}

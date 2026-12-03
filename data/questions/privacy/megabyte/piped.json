@@ -1,0 +1,15 @@
+{
+  "name": "Piped",
+  "aliases": [
+    "piped.video"
+  ],
+  "trap": false,
+  "desc": "Piped is a privacy-friendly YouTube frontend with a lightweight interface and no Google tracking.",
+  "wiki": null,
+  "url": "https://piped.video",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "privacy-9"
+}

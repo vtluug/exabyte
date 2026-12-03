@@ -1,0 +1,15 @@
+{
+  "name": "Unfuddle",
+  "aliases": [
+    "unfuddle.com"
+  ],
+  "trap": false,
+  "desc": "Unfuddle is a hosted Git and Subversion service that bundles repositories with issue tracking.",
+  "wiki": null,
+  "url": "https://unfuddle.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-43"
+}

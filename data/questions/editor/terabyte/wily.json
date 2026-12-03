@@ -1,0 +1,14 @@
+{
+  "name": "Wily",
+  "aliases": [
+    "wily editor"
+  ],
+  "trap": false,
+  "desc": "Wily is a Unix reimplementation of the Acme text editor from Plan 9, created by Gary Capell.",
+  "wiki": "Wily (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-74"
+}

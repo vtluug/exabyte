@@ -1,0 +1,15 @@
+{
+  "name": "OpenTomb",
+  "aliases": [
+    "Open Tomb"
+  ],
+  "trap": false,
+  "desc": "OpenTomb is an open-source engine for Tomb Raider 1-5.",
+  "wiki": null,
+  "url": "https://github.com/opentomb/OpenTomb",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "game-98"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Meshmixer",
+  "aliases": [
+    "Mesh Mixer"
+  ],
+  "trap": false,
+  "desc": "Meshmixer is a tool for working with triangle meshes.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-36"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "runit",
+  "aliases": [],
+  "trap": false,
+  "desc": "runit is a small, daemontools-inspired init and service supervision suite used by Void Linux and others.",
+  "wiki": "Runit",
+  "url": "http://smarden.org/runit/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-6"
+}

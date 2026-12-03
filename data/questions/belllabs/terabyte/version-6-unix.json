@@ -1,0 +1,15 @@
+{
+  "name": "Version 6 Unix",
+  "aliases": [
+    "V6 Unix"
+  ],
+  "trap": false,
+  "desc": "Version 6 Unix was the first widely distributed Unix release from Bell Labs, shipped in 1975.",
+  "wiki": "Version 6 Unix",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "belllabs-62"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Gitea",
+  "aliases": [],
+  "trap": true,
+  "desc": "Gitea is a lightweight self-hosted Git service written in Go, with a web UI, issues and pull requests.",
+  "wiki": "Gitea",
+  "url": "https://about.gitea.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-5"
+}

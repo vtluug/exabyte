@@ -1,0 +1,15 @@
+{
+  "name": "Notepad4",
+  "aliases": [
+    "notepad 4"
+  ],
+  "trap": false,
+  "desc": "Notepad4 is a fork of Notepad2 with additional features and Unicode support.",
+  "wiki": null,
+  "url": "https://github.com/zufuliu/notepad4",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "editor-85"
+}

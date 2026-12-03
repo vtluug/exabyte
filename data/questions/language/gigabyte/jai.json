@@ -1,0 +1,15 @@
+{
+  "name": "Jai",
+  "aliases": [
+    "Jai language"
+  ],
+  "trap": false,
+  "desc": "Jai is a high-performance programming language being developed by Jonathan Blow for game development.",
+  "wiki": null,
+  "url": "https://github.com/BSVino/JaiPrimer",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-291"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "DigitalOcean Spaces",
+  "aliases": [
+    "DO Spaces"
+  ],
+  "trap": false,
+  "desc": "DigitalOcean Spaces is S3-compatible object storage that can serve a static website directly from a bucket.",
+  "wiki": null,
+  "url": "https://docs.digitalocean.com/products/spaces/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-20"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Oracle Cloud DNS",
+  "aliases": [
+    "OCI DNS",
+    "Oracle DNS"
+  ],
+  "trap": false,
+  "desc": "Oracle Cloud DNS is the managed DNS service in Oracle Cloud Infrastructure.",
+  "wiki": null,
+  "url": "https://www.oracle.com/cloud/networking/dns/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-53"
+}

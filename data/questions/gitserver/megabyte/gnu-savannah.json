@@ -1,0 +1,14 @@
+{
+  "name": "GNU Savannah",
+  "aliases": [
+    "Savannah"
+  ],
+  "trap": false,
+  "desc": "GNU Savannah is the Free Software Foundation's Git and Mercurial hosting platform for GNU and free-software projects.",
+  "wiki": "GNU Savannah",
+  "url": "https://savannah.gnu.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-8"
+}

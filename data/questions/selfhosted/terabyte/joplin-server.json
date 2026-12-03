@@ -1,0 +1,14 @@
+{
+  "name": "Joplin Server",
+  "aliases": [
+    "Joplin sync server"
+  ],
+  "trap": false,
+  "desc": "Joplin Server is the self-hosted sync and sharing backend for the Joplin open-source note-taking app.",
+  "wiki": "Joplin (software)",
+  "url": "https://joplinapp.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-77"
+}

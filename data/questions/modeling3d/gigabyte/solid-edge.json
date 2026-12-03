@@ -1,0 +1,13 @@
+{
+  "name": "Solid Edge",
+  "aliases": [],
+  "trap": false,
+  "desc": "Siemens parametric 3D CAD software for product design.",
+  "wiki": "Solid Edge",
+  "url": "https://solidedge.siemens.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "modeling3d-72"
+}

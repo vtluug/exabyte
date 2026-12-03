@@ -1,0 +1,13 @@
+{
+  "name": "Frog",
+  "aliases": [],
+  "trap": false,
+  "desc": "Frog is a static site generator for Racket.",
+  "wiki": null,
+  "url": "https://github.com/greghendershott/frog",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-52"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Drone",
+  "aliases": [
+    "Drone CI"
+  ],
+  "trap": false,
+  "desc": "Drone is a container-native continuous delivery platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-12"
+}

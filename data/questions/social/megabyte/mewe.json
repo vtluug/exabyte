@@ -1,0 +1,15 @@
+{
+  "name": "MeWe",
+  "aliases": [
+    "MeWe Social"
+  ],
+  "trap": false,
+  "desc": "MeWe is a social network marketed as privacy-focused and ad-free.",
+  "wiki": null,
+  "url": "https://mewe.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-25"
+}

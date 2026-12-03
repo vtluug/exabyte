@@ -1,0 +1,15 @@
+{
+  "name": "Pub",
+  "aliases": [
+    "Dart Pub"
+  ],
+  "trap": false,
+  "desc": "Pub is the package manager for the Dart programming language.",
+  "wiki": null,
+  "url": "https://pub.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-48"
+}

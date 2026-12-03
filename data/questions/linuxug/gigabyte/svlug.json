@@ -1,0 +1,15 @@
+{
+  "name": "SVLUG",
+  "aliases": [
+    "Silicon Valley Linux Users Group"
+  ],
+  "trap": false,
+  "desc": "SVLUG is the Silicon Valley Linux Users Group.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-8"
+}

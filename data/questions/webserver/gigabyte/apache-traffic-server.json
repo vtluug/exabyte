@@ -1,0 +1,16 @@
+{
+  "name": "Apache Traffic Server",
+  "aliases": [
+    "Traffic Server",
+    "ATS"
+  ],
+  "trap": false,
+  "desc": "Apache Traffic Server is a fast, scalable caching proxy and CDN edge server.",
+  "wiki": null,
+  "url": "https://trafficserver.apache.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "webserver-19"
+}

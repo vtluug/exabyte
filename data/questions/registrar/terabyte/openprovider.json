@@ -1,0 +1,13 @@
+{
+  "name": "Openprovider",
+  "aliases": [],
+  "trap": false,
+  "desc": "Openprovider is a wholesale domain registrar based in the Netherlands.",
+  "wiki": null,
+  "url": "https://www.openprovider.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "registrar-63"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GPU Screen Recorder",
+  "aliases": [],
+  "trap": false,
+  "desc": "GPU Screen Recorder is a fast screen recorder using GPU encoding.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-54"
+}

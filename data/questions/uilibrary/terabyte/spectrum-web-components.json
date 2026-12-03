@@ -1,0 +1,15 @@
+{
+  "name": "Spectrum Web Components",
+  "aliases": [
+    "Adobe Spectrum"
+  ],
+  "trap": false,
+  "desc": "Spectrum Web Components is Adobe's implementation of the Spectrum design system using web components.",
+  "wiki": null,
+  "url": "https://opensource.adobe.com/spectrum-web-components/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-104"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Video.js",
+  "aliases": [
+    "videojs"
+  ],
+  "trap": false,
+  "desc": "Video.js is an open-source HTML5 video player library with a customizable skin, plugins, captions and streaming format support.",
+  "wiki": "Video.js",
+  "url": "https://videojs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-50"
+}

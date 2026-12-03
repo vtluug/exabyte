@@ -1,0 +1,13 @@
+{
+  "name": "Dialyzer",
+  "aliases": [],
+  "trap": false,
+  "desc": "Dialyzer is a static analysis tool for Erlang and Elixir that detects type and discrepancy errors.",
+  "wiki": null,
+  "url": "https://www.erlang.org/doc/apps/dialyzer/dialyzer.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-72"
+}

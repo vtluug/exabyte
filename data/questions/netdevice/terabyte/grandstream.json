@@ -1,0 +1,15 @@
+{
+  "name": "Grandstream",
+  "aliases": [
+    "Grandstream Networks"
+  ],
+  "trap": false,
+  "desc": "Grandstream Networks makes VoIP gateways, IP phones, and networking equipment.",
+  "wiki": "Grandstream Networks",
+  "url": "https://www.grandstream.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-70"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-446",
+  "name": "NOS/VE",
+  "wiki": "NOS/VE",
+  "aliases": [
+    "nosve"
+  ],
+  "source": "List of operating systems",
+  "views": 128,
+  "desc": "NOS/VE (Network Operating System / Virtual Environment) is a discontinued operating system with time-sharing capabilities, written by Control Data Corporation in the 1980s. It is a virtual memory operating system, employing the 64-bit virtual mode of the CDC Cyber 180 series computers.",
+  "page_title": "NOS/VE",
+  "trap": false
+}

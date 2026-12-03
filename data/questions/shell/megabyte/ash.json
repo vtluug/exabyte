@@ -1,0 +1,14 @@
+{
+  "name": "ash",
+  "aliases": [
+    "Almquist shell"
+  ],
+  "trap": false,
+  "desc": "ash (Almquist shell) is a lightweight Bourne-compatible shell used in BSD systems and embedded Linux; dash is a descendant.",
+  "wiki": "Almquist shell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-5"
+}

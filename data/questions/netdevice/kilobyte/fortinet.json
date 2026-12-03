@@ -1,0 +1,15 @@
+{
+  "name": "Fortinet",
+  "aliases": [
+    "Fortinet Inc"
+  ],
+  "trap": false,
+  "desc": "Fortinet is a cybersecurity and networking company known for FortiGate firewalls.",
+  "wiki": null,
+  "url": "https://www.fortinet.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-8"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Chelsio",
+  "aliases": [
+    "Chelsio Communications"
+  ],
+  "trap": false,
+  "desc": "Chelsio Communications makes high-speed Ethernet adapters and storage networking hardware.",
+  "wiki": "Chelsio",
+  "url": "https://en.wikipedia.org/wiki/Chelsio",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-64"
+}

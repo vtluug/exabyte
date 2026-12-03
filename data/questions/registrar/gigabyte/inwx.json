@@ -1,0 +1,15 @@
+{
+  "name": "INWX",
+  "aliases": [
+    "INWX Domains"
+  ],
+  "trap": false,
+  "desc": "INWX is a German domain registrar.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-39"
+}

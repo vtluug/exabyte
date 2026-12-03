@@ -1,0 +1,15 @@
+{
+  "name": "Little Kernel",
+  "aliases": [
+    "lk",
+    "little kernel bootloader"
+  ],
+  "trap": false,
+  "desc": "Little Kernel (LK) is a small embedded bootloader and kernel that became the basis of Qualcomm's Android boot chain and Google's Zircon.",
+  "wiki": null,
+  "url": "https://github.com/littlekernel/lk",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-21"
+}

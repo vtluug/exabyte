@@ -1,0 +1,14 @@
+{
+  "name": "libadwaita",
+  "aliases": [
+    "adwaita library"
+  ],
+  "trap": false,
+  "desc": "libadwaita is a GTK library that provides GNOME's Adwaita design system, widgets and adaptive layout helpers for modern GNOME apps.",
+  "wiki": "Libadwaita",
+  "url": "https://gitlab.gnome.org/GNOME/libadwaita",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-94"
+}

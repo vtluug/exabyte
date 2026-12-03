@@ -1,0 +1,11 @@
+{
+  "id": "distro-20",
+  "name": "Android-x86",
+  "wiki": "Android-x86",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 3397,
+  "desc": "Android-x86 was an unofficial port of the Android mobile operating system (developed by the Open Handset Alliance) for the Intel x86 platform. It is an open source project designed to make Android run on devices powered by x86 processors (such as PCs), rather than RISC-based ARM chips.",
+  "page_title": "Android-x86",
+  "trap": false
+}

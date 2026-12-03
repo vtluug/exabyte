@@ -1,0 +1,12 @@
+{
+  "name": "bspwm",
+  "aliases": [],
+  "trap": true,
+  "desc": "bspwm is a tiling window manager for X11 that represents windows as leaves of a binary space partitioning tree and is controlled via bspc.",
+  "wiki": null,
+  "url": "https://github.com/baskerville/bspwm",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-6"
+}

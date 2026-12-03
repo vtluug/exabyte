@@ -1,0 +1,14 @@
+{
+  "name": "mg",
+  "aliases": [
+    "mg editor"
+  ],
+  "trap": false,
+  "desc": "mg is a small, Emacs-compatible text editor included in OpenBSD and other Unix-like systems.",
+  "wiki": "Mg (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-61"
+}

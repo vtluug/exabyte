@@ -1,0 +1,12 @@
+{
+  "name": "NeoChat",
+  "aliases": [],
+  "trap": false,
+  "desc": "NeoChat is an open-source Matrix client from KDE built with Kirigami.",
+  "wiki": null,
+  "url": "https://apps.kde.org/neochat/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-29"
+}

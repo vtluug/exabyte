@@ -1,0 +1,16 @@
+{
+  "name": "SideWinder",
+  "aliases": [
+    "Rattlesnake",
+    "SideWinder APT"
+  ],
+  "trap": false,
+  "desc": "A suspected India-linked cyberespionage group, also tracked as Rattlesnake, that targets government and military networks in South Asia.",
+  "wiki": null,
+  "url": "https://attack.mitre.org/groups/G0121/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-64"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "HDFS",
+  "aliases": [
+    "Hadoop Distributed File System"
+  ],
+  "trap": false,
+  "desc": "HDFS is the Hadoop Distributed File System, designed for large batch workloads on commodity servers.",
+  "wiki": "Apache Hadoop",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-32"
+}

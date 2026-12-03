@@ -1,0 +1,12 @@
+{
+  "name": "Nextcloud Talk",
+  "aliases": [],
+  "trap": false,
+  "desc": "Nextcloud Talk is an open-source chat and video-call app that integrates with Nextcloud.",
+  "wiki": null,
+  "url": "https://nextcloud.com/talk/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-30"
+}

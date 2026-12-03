@@ -1,0 +1,15 @@
+{
+  "name": "Yattee",
+  "aliases": [
+    "Yattee app"
+  ],
+  "trap": false,
+  "desc": "Yattee is a privacy-oriented video player for iOS, tvOS, and macOS.",
+  "wiki": null,
+  "url": "https://github.com/yattee/yattee",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-50"
+}

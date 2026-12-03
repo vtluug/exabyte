@@ -1,0 +1,15 @@
+{
+  "name": "GPT-3.5",
+  "aliases": [
+    "GPT3.5"
+  ],
+  "trap": false,
+  "desc": "GPT-3.5 is an earlier OpenAI language model used by ChatGPT.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-4"
+}

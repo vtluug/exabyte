@@ -1,0 +1,15 @@
+{
+  "name": "SolidWorks",
+  "aliases": [
+    "Solid Works"
+  ],
+  "trap": false,
+  "desc": "SolidWorks is a professional parametric CAD package.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-12"
+}

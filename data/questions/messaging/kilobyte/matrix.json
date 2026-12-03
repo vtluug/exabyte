@@ -1,0 +1,14 @@
+{
+  "name": "Matrix",
+  "aliases": [
+    "matrix protocol"
+  ],
+  "trap": true,
+  "desc": "Matrix is an open, decentralized communication protocol for real-time messaging and VoIP.",
+  "wiki": "Matrix (protocol)",
+  "url": "https://matrix.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-5"
+}

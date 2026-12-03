@@ -1,0 +1,15 @@
+{
+  "name": "NCSA Open Source License",
+  "aliases": [
+    "NCSA License"
+  ],
+  "trap": false,
+  "desc": "The NCSA Open Source License is a permissive license developed at the University of Illinois.",
+  "wiki": null,
+  "url": "https://opensource.org/license/ncsa",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-79"
+}

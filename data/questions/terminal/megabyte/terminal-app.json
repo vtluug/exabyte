@@ -1,0 +1,15 @@
+{
+  "name": "Terminal.app",
+  "aliases": [
+    "Terminal (macOS)",
+    "macOS Terminal"
+  ],
+  "trap": false,
+  "desc": "Terminal.app is the default terminal emulator bundled with macOS.",
+  "wiki": "Terminal (macOS)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-16"
+}

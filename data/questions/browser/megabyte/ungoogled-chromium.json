@@ -1,0 +1,11 @@
+{
+  "id": "browser-46",
+  "name": "Ungoogled-chromium",
+  "wiki": "Ungoogled-chromium",
+  "aliases": [],
+  "source": "List of web browsers",
+  "views": 5925,
+  "desc": "Ungoogled Chromium (stylized as ungoogled-chromium) is a free and open-source fork of the Chromium web browser that removes all Google-specific web services. It achieves this with a series of patches applied to the Chromium codebase during the compilation process. The result is functionally similar to regular Chromium.",
+  "page_title": "Ungoogled Chromium",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-128",
+  "name": "Fabric.js",
+  "aliases": [
+    "fabricjs",
+    "fabric"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Fabric.js is a powerful canvas library with an object model and SVG support.",
+  "wiki": "Fabric.js",
+  "url": "https://fabricjs.com",
+  "trap": false
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NCSA HTTPd",
+  "aliases": [],
+  "trap": false,
+  "desc": "NCSA HTTPd was an early Unix web server developed at the National Center for Supercomputing Applications in the 1990s.",
+  "wiki": "NCSA HTTPd",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-28"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-470",
+  "name": "C\u00e9u",
+  "wiki": "C\u00e9u (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 178,
+  "desc": "C\u00e9u is a synchronous reactive language intended for front-end applications that aims to be a safer alternative to C and C++. C\u00e9u supports synchronous concurrency with shared memory and deterministic execution and has a small memory footprint.",
+  "page_title": "C\u00e9u (programming language)",
+  "trap": false
+}

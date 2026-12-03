@@ -1,0 +1,21 @@
+{
+  "id": "messagequeue",
+  "prompt": "Name a message queue or event streaming platform",
+  "short": "Message queue or event streaming platform",
+  "invalid": [
+    {
+      "match": [
+        "message queue",
+        "queue",
+        "event",
+        "stream",
+        "broker",
+        "messaging",
+        "protocol",
+        "database",
+        "server"
+      ],
+      "message": "That is not a specific message queue or event streaming platform."
+    }
+  ]
+}

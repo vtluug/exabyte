@@ -1,0 +1,15 @@
+{
+  "name": "Move",
+  "aliases": [
+    "Move language"
+  ],
+  "trap": false,
+  "desc": "Move is a Rust-inspired programming language for safe smart contracts, originally developed for Meta's Diem project.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Move_(programming_language)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-326"
+}

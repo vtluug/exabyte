@@ -1,0 +1,14 @@
+{
+  "name": "Software Freedom Law Center",
+  "aliases": [
+    "SFLC"
+  ],
+  "trap": false,
+  "desc": "The Software Freedom Law Center provides pro bono legal services to free- and open-source software projects and organizations.",
+  "wiki": "Software Freedom Law Center",
+  "url": "https://www.softwarefreedom.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-52"
+}

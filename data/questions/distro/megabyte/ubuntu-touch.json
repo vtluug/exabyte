@@ -1,0 +1,15 @@
+{
+  "name": "Ubuntu Touch",
+  "aliases": [
+    "Ubuntu Phone"
+  ],
+  "trap": false,
+  "desc": "Ubuntu Touch is a mobile operating system maintained by UBports as a continuation of Canonical's Ubuntu for phones.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Ubuntu_Touch",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-85"
+}

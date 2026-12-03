@@ -1,0 +1,15 @@
+{
+  "name": "RIPEMD-160",
+  "aliases": [
+    "RIPEMD160"
+  ],
+  "trap": false,
+  "desc": "RIPEMD-160 is a cryptographic hash function used in Bitcoin addresses.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-57"
+}

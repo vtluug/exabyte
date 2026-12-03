@@ -1,0 +1,11 @@
+{
+  "id": "language-677",
+  "name": "SOPHAEROS",
+  "wiki": "SOPHAEROS",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 22,
+  "desc": "SOPHAEROS is a computer code, used by the AECL and French Nuclear program to simulate the transfer of fission products in the reactor chamber. It models fission product behaviour using a set of aerosol dynamic rules, and is used by AECL in fuel channel safety analyses.",
+  "page_title": "SOPHAEROS",
+  "trap": false
+}

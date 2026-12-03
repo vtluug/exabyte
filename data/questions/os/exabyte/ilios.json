@@ -1,0 +1,13 @@
+{
+  "id": "os-441",
+  "name": "ILIOS",
+  "wiki": "ILIOS",
+  "aliases": [
+    "interlink internet operating system"
+  ],
+  "source": "List of operating systems",
+  "views": 146,
+  "desc": "ILIOS is an acronym of InterLink Internet Operating System. It is an attempt to create a router-only operating system; one specifically oriented towards computer networking purposes, especially routing. It supports IPv4 routing and is a good educational OS,",
+  "page_title": "ILIOS",
+  "trap": false
+}

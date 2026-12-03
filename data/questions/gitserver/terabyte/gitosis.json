@@ -1,0 +1,12 @@
+{
+  "name": "Gitosis",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gitosis was an early SSH-based Git repository manager, later largely superseded by Gitolite.",
+  "wiki": "Gitosis",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-41"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "statichost-31",
+  "name": "Amazon S3",
+  "aliases": [
+    "aws s3",
+    "s3 static hosting"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Amazon S3 can host static websites directly from a bucket.",
+  "wiki": "Amazon S3",
+  "url": "https://aws.amazon.com/s3/",
+  "trap": false
+}

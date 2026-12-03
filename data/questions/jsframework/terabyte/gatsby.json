@@ -1,0 +1,15 @@
+{
+  "name": "Gatsby",
+  "aliases": [
+    "gatsbyjs",
+    "gatsby.js"
+  ],
+  "trap": false,
+  "desc": "Gatsby is a React-based open-source framework for building fast static websites and apps, with GraphQL data sourcing, routing and image optimization.",
+  "wiki": "Gatsby (software)",
+  "url": "https://www.gatsbyjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-47"
+}

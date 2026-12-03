@@ -1,0 +1,14 @@
+{
+  "name": "Grocy",
+  "aliases": [
+    "Grocy ERP"
+  ],
+  "trap": false,
+  "desc": "Grocy is a self-hosted household management app for groceries, recipes, chores, and stock tracking.",
+  "wiki": "Grocy",
+  "url": "https://grocy.info",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-16"
+}

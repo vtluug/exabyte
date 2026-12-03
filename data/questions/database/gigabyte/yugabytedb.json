@@ -1,0 +1,15 @@
+{
+  "name": "YugabyteDB",
+  "aliases": [
+    "Yugabyte"
+  ],
+  "trap": false,
+  "desc": "YugabyteDB is a distributed SQL database for cloud-native applications.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-68"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "wavesurfer.js",
+  "aliases": [
+    "wavesurfer",
+    "wave surfer"
+  ],
+  "trap": false,
+  "desc": "wavesurfer.js is a JavaScript library for rendering and interacting with audio waveforms in the browser using Web Audio and canvas.",
+  "wiki": null,
+  "url": "https://wavesurfer.xyz",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-158"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-153",
+  "name": "bridgeOS",
+  "wiki": "bridgeOS",
+  "aliases": [
+    "bridge os"
+  ],
+  "source": "List of operating systems",
+  "views": 2617,
+  "desc": "bridgeOS is an embedded operating system created and developed by Apple for use exclusively with its hardware. bridgeOS runs on the T series Apple silicon processors and operates devices such as the OLED touchscreen strip called the \"Touch Bar\", Touch ID fingerprint sensor, disk encryption, and cooling fans.",
+  "page_title": "BridgeOS",
+  "trap": false
+}

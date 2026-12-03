@@ -1,0 +1,13 @@
+{
+  "name": "ChaCha20-Poly1305",
+  "aliases": [],
+  "trap": false,
+  "desc": "ChaCha20-Poly1305 is an authenticated encryption scheme used in TLS and WireGuard.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-30"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Whoogle",
+  "aliases": [
+    "whoogle search",
+    "whoogle-search"
+  ],
+  "trap": true,
+  "desc": "Whoogle Search is a self-hosted, ad-free proxy frontend for Google Search that removes tracking and JavaScript.",
+  "wiki": null,
+  "url": "https://github.com/benbusby/whoogle-search",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-6"
+}

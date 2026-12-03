@@ -1,0 +1,14 @@
+{
+  "id": "protocol-44",
+  "name": "FTPmail",
+  "aliases": [
+    "ftp mail"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "FTPmail is an email-based file transfer method that retrieves files from FTP servers by mail.",
+  "wiki": "FTPmail",
+  "url": null,
+  "trap": false
+}

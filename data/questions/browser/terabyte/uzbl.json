@@ -1,0 +1,11 @@
+{
+  "id": "browser-153",
+  "name": "Uzbl",
+  "wiki": "Uzbl",
+  "aliases": [],
+  "source": "List of web browsers",
+  "views": 504,
+  "desc": "Uzbl is a discontinued free and open-source minimalist web browser designed for simplicity and adherence to the Unix philosophy. Development began in early 2009 and is still considered to be in an alpha state by the developers. The core component of Uzbl is written in C, but other languages are also used,",
+  "page_title": "Uzbl",
+  "trap": false
+}

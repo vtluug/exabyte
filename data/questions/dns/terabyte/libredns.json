@@ -1,0 +1,15 @@
+{
+  "name": "LibreDNS",
+  "aliases": [
+    "Libre DNS"
+  ],
+  "trap": false,
+  "desc": "LibreDNS is a privacy-focused public DNS resolver.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-64"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Ericsson",
+  "aliases": [
+    "Telefonaktiebolaget LM Ericsson"
+  ],
+  "trap": false,
+  "desc": "Ericsson is a Swedish networking and telecommunications equipment company.",
+  "wiki": null,
+  "url": "https://www.ericsson.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-24"
+}

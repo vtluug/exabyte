@@ -1,0 +1,14 @@
+{
+  "name": "Google File System",
+  "aliases": [
+    "GFS"
+  ],
+  "trap": false,
+  "desc": "Google File System was Google's distributed filesystem for large-scale data processing, predecessor to Colossus.",
+  "wiki": "Google File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-53"
+}

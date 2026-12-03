@@ -1,0 +1,15 @@
+{
+  "name": "wcwd",
+  "aliases": [
+    "wcwd compositor"
+  ],
+  "trap": false,
+  "desc": "wcwd is a minimal Wayland compositor that displays a single application fullscreen.",
+  "wiki": null,
+  "url": "https://github.com/Cloudef/wcwd",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "wayland-45"
+}

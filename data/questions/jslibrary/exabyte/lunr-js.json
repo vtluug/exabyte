@@ -1,0 +1,15 @@
+{
+  "name": "Lunr.js",
+  "aliases": [
+    "lunr",
+    "lunrjs"
+  ],
+  "trap": false,
+  "desc": "Lunr.js is a small full-text search library for the browser that builds an index and returns ranked results, used by static site generators.",
+  "wiki": null,
+  "url": "https://lunrjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-171"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Tippy.js",
+  "aliases": [
+    "tippy",
+    "tippyjs"
+  ],
+  "trap": false,
+  "desc": "Tippy.js is a lightweight tooltip and popover library built on Popper, offering many placements, themes and animations.",
+  "wiki": null,
+  "url": "https://atomiks.github.io/tippyjs",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-109"
+}

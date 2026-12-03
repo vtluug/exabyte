@@ -1,0 +1,16 @@
+{
+  "name": "Aux cable",
+  "aliases": [
+    "aux cord",
+    "3.5mm cable"
+  ],
+  "trap": false,
+  "desc": "Aux cable is a short analog audio cable with 3.5 mm connectors.",
+  "wiki": "Phone connector (audio)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-11"
+}

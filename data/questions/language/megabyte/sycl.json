@@ -1,0 +1,11 @@
+{
+  "id": "language-192",
+  "name": "SYCL",
+  "wiki": "SYCL",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 2168,
+  "desc": "SYCL (pronounced \"sickle\") is a higher-level programming model to improve programming productivity on various hardware accelerators. It is a single-source embedded domain-specific language (eDSL) based on pure C++17. It is a standard developed by Khronos Group, announced in March 2014.",
+  "page_title": "SYCL",
+  "trap": false
+}

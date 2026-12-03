@@ -1,0 +1,13 @@
+{
+  "id": "browser-1",
+  "name": "Chromium",
+  "wiki": "Chromium (web browser)",
+  "aliases": [
+    "chromium browser"
+  ],
+  "source": "List of web browsers",
+  "views": 164243,
+  "desc": "Chromium is a free and open-source web browser project, primarily developed and maintained by Google. It is a widely used codebase, providing the vast majority of code for Google Chrome and many other browsers, including Microsoft Edge, Samsung Browser, and Opera. The code is also used by several app frameworks.",
+  "page_title": "Chromium (web browser)",
+  "trap": false
+}

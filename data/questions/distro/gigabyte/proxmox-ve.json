@@ -1,0 +1,14 @@
+{
+  "id": "distro-158",
+  "name": "Proxmox VE",
+  "aliases": [
+    "proxmox"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Proxmox VE is a Debian-based virtualization platform with KVM and LXC.",
+  "wiki": "Proxmox Virtual Environment",
+  "url": "https://www.proxmox.com",
+  "trap": false
+}

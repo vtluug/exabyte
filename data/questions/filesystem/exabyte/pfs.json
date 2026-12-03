@@ -1,0 +1,15 @@
+{
+  "name": "PFS",
+  "aliases": [
+    "professional file system"
+  ],
+  "trap": false,
+  "desc": "PFS is a filesystem for Amiga systems, designed as a faster replacement for the original Amiga filesystem.",
+  "wiki": "Professional File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-83"
+}

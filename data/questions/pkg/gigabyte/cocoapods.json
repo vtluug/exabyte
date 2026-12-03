@@ -1,0 +1,15 @@
+{
+  "name": "CocoaPods",
+  "aliases": [
+    "CocoaPods dependency manager"
+  ],
+  "trap": false,
+  "desc": "CocoaPods is a dependency manager for Swift and Objective-C Xcode projects.",
+  "wiki": "CocoaPods",
+  "url": "https://cocoapods.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-33"
+}

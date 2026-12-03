@@ -1,0 +1,15 @@
+{
+  "name": "IBM Db2",
+  "aliases": [
+    "Db2"
+  ],
+  "trap": false,
+  "desc": "IBM Db2 is a family of relational database products from IBM.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-18"
+}

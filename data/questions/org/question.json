@@ -1,0 +1,44 @@
+{
+  "id": "org",
+  "prompt": "Name an open-source organization",
+  "short": "Open-source organization",
+  "invalid": [
+    {
+      "match": [
+        "linux"
+      ],
+      "message": "That is not an open-source organization."
+    },
+    {
+      "match": [
+        "kubernetes",
+        "k8s"
+      ],
+      "message": "That is not an open-source organization."
+    },
+    {
+      "match": [
+        "firefox"
+      ],
+      "message": "That is not an open-source organization."
+    },
+    {
+      "match": [
+        "wordpress"
+      ],
+      "message": "That is not an open-source organization."
+    },
+    {
+      "match": [
+        "vlc"
+      ],
+      "message": "That is not an open-source organization."
+    },
+    {
+      "match": [
+        "red hat"
+      ],
+      "message": "That is not an open-source organization."
+    }
+  ]
+}

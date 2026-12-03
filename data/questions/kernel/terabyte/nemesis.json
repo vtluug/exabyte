@@ -1,0 +1,16 @@
+{
+  "name": "Nemesis",
+  "aliases": [
+    "Nemesis kernel",
+    "Nemesis OS"
+  ],
+  "trap": false,
+  "desc": "Nemesis is a real-time operating system kernel designed for multimedia and quality-of-service support.",
+  "wiki": "Nemesis (operating system)",
+  "url": "https://en.wikipedia.org/wiki/Nemesis_(operating_system)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-71"
+}

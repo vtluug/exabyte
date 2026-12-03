@@ -1,0 +1,16 @@
+{
+  "name": "Graphviz",
+  "aliases": [
+    "DOT language",
+    "Graphviz dot"
+  ],
+  "trap": false,
+  "desc": "Graphviz is graph visualization software that originated at AT&T Bell Laboratories.",
+  "wiki": "Graphviz",
+  "url": "https://graphviz.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-25"
+}

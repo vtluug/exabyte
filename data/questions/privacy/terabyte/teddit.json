@@ -1,0 +1,15 @@
+{
+  "name": "Teddit",
+  "aliases": [
+    "teddit reddit"
+  ],
+  "trap": false,
+  "desc": "Teddit is a privacy-friendly Reddit frontend that strips tracking and JavaScript.",
+  "wiki": null,
+  "url": "https://codeberg.org/teddit/teddit",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "privacy-49"
+}

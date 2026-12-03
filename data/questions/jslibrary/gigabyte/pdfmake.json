@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-86",
+  "name": "pdfmake",
+  "aliases": [
+    "pdf make"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "pdfmake is a JavaScript library for generating PDF documents in the browser and Node.js.",
+  "wiki": null,
+  "url": "https://pdfmake.github.io",
+  "trap": false
+}

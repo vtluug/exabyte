@@ -1,0 +1,15 @@
+{
+  "name": "F5",
+  "aliases": [
+    "F5 Networks"
+  ],
+  "trap": false,
+  "desc": "F5 is an American company known for application delivery controllers and network security.",
+  "wiki": null,
+  "url": "https://www.f5.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-26"
+}

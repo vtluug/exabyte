@@ -1,0 +1,14 @@
+{
+  "name": "Guix",
+  "aliases": [
+    "gnu guix"
+  ],
+  "trap": false,
+  "desc": "GNU Guix is a functional package manager and distribution based on Nix ideas, with Guile Scheme configuration and reproducible builds.",
+  "wiki": "GNU Guix",
+  "url": "https://guix.gnu.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-36"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "RustRover",
+  "aliases": [
+    "Rust Rover"
+  ],
+  "trap": false,
+  "desc": "RustRover is JetBrains' IDE for Rust.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-61"
+}

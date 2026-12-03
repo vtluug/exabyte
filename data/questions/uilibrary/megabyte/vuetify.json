@@ -1,0 +1,15 @@
+{
+  "name": "Vuetify",
+  "aliases": [
+    "Vuetify.js"
+  ],
+  "trap": false,
+  "desc": "Vuetify is a Material Design component framework for Vue.js.",
+  "wiki": null,
+  "url": "https://vuetifyjs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-31"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Open Source Security Foundation",
+  "aliases": [
+    "OpenSSF"
+  ],
+  "trap": false,
+  "desc": "The Open Source Security Foundation, launched in 2020, works to improve the security of open-source software.",
+  "wiki": "Open Source Security Foundation",
+  "url": "https://openssf.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-46"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bandicam",
+  "aliases": [
+    "Bandicam Screen Recorder"
+  ],
+  "trap": false,
+  "desc": "Bandicam is a commercial screen recording tool for Windows.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-9"
+}

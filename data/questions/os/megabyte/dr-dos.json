@@ -1,0 +1,14 @@
+{
+  "id": "os-37",
+  "name": "DR-DOS",
+  "wiki": "DR-DOS",
+  "aliases": [
+    "drdos",
+    "digital research dos"
+  ],
+  "source": "List of operating systems",
+  "views": 3428,
+  "desc": "DR-DOS /\u02c8di\u02d0 \u02c8\u0251\u0279 d\u0251s/ is a disk operating system for IBM PC compatibles, originally developed by Gary A. Kildall's Digital Research and derived from Concurrent PC DOS 6.0, which was an advanced successor of CP/M-86. Upon its introduction in 1988,",
+  "page_title": "DR-DOS",
+  "trap": false
+}

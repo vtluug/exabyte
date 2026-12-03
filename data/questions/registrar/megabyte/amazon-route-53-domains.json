@@ -1,0 +1,15 @@
+{
+  "name": "Amazon Route 53 Domains",
+  "aliases": [
+    "Route 53 Domains"
+  ],
+  "trap": false,
+  "desc": "Amazon Route 53 Domains is AWS's domain registration service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-13"
+}

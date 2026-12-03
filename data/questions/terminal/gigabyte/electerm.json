@@ -1,0 +1,13 @@
+{
+  "name": "Electerm",
+  "aliases": [],
+  "trap": false,
+  "desc": "Electerm is an open-source terminal, SSH, and SFTP client built with Electron.",
+  "wiki": null,
+  "url": "https://electerm.html5beta.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "terminal-30"
+}

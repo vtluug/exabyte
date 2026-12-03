@@ -1,0 +1,15 @@
+{
+  "name": "Glide",
+  "aliases": [
+    "Glide Go"
+  ],
+  "trap": false,
+  "desc": "Glide was a package manager for Go before modules, using glide.yaml.",
+  "wiki": null,
+  "url": "https://github.com/Masterminds/glide",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-80"
+}

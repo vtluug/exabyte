@@ -1,0 +1,15 @@
+{
+  "name": "Perfect Dark",
+  "aliases": [
+    "Perfect Dark protocol"
+  ],
+  "trap": false,
+  "desc": "Perfect Dark is a Japanese peer-to-peer file sharing network with anonymous storage.",
+  "wiki": "Perfect Dark (P2P)",
+  "url": "https://en.wikipedia.org/wiki/Perfect_Dark_(P2P)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-63"
+}

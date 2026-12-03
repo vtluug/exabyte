@@ -1,0 +1,15 @@
+{
+  "name": "Railway",
+  "aliases": [
+    "railway.app",
+    "railway.com"
+  ],
+  "trap": false,
+  "desc": "Railway is a deployment platform that can serve static sites from a Git repo or CLI, alongside managed services.",
+  "wiki": null,
+  "url": "https://railway.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-10"
+}

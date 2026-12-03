@@ -1,0 +1,15 @@
+{
+  "name": "Ext JS",
+  "aliases": [
+    "Sencha Ext JS"
+  ],
+  "trap": false,
+  "desc": "Ext JS is a commercial JavaScript framework from Sencha for building data-intensive web applications.",
+  "wiki": null,
+  "url": "https://www.sencha.com/products/extjs/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-10"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "browser-122",
+  "name": "Edbrowse",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Edbrowse is a text-based browser and editor for Unix.",
+  "wiki": "Edbrowse",
+  "url": null,
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Eta",
+  "aliases": [],
+  "trap": false,
+  "desc": "Eta is a lightweight JavaScript templating engine with a familiar syntax.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-40"
+}

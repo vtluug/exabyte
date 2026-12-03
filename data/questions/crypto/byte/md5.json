@@ -1,0 +1,13 @@
+{
+  "name": "MD5",
+  "aliases": [],
+  "trap": false,
+  "desc": "MD5 is a widely used but cryptographically broken hash function.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-7"
+}

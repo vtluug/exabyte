@@ -1,0 +1,14 @@
+{
+  "name": "closh",
+  "aliases": [
+    "Clojure shell"
+  ],
+  "trap": false,
+  "desc": "Closh is a shell that uses Clojure for scripting, combining a REPL-like environment with traditional command execution.",
+  "wiki": null,
+  "url": "https://github.com/dundalek/closh",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-43"
+}

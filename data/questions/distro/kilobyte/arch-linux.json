@@ -1,0 +1,13 @@
+{
+  "id": "distro-13",
+  "name": "Arch Linux",
+  "wiki": "Arch Linux",
+  "aliases": [
+    "arch"
+  ],
+  "source": "List of Linux distributions",
+  "views": 32774,
+  "desc": "Arch Linux is an open source, rolling release Linux distribution. Arch Linux is kept up-to-date by regularly updating the individual pieces of software that it comprises. It provides monthly \"snapshots\" which are used as installation media. Arch Linux is intentionally minimal,",
+  "page_title": "Arch Linux",
+  "trap": true
+}

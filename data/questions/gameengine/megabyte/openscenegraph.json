@@ -1,0 +1,15 @@
+{
+  "name": "OpenSceneGraph",
+  "aliases": [
+    "OSG"
+  ],
+  "trap": false,
+  "desc": "OpenSceneGraph is a high-performance 3D graphics toolkit.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-48"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "isp",
+  "prompt": "Name an ISP",
+  "short": "ISP",
+  "invalid": [
+    {
+      "match": [
+        "internet",
+        "wifi",
+        "router",
+        "modem",
+        "fiber",
+        "5g",
+        "lte",
+        "dsl",
+        "cable",
+        "isp",
+        "network"
+      ],
+      "message": "That is not an ISP."
+    }
+  ]
+}

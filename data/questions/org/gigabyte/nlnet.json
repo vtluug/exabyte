@@ -1,0 +1,14 @@
+{
+  "name": "NLnet",
+  "aliases": [
+    "NLnet Foundation"
+  ],
+  "trap": false,
+  "desc": "NLnet is a Dutch foundation that funds open-source and open-internet projects through programs such as NGI Zero.",
+  "wiki": "NLnet",
+  "url": "https://nlnet.nl",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-35"
+}

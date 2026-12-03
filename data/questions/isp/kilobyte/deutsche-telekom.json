@@ -1,0 +1,15 @@
+{
+  "name": "Deutsche Telekom",
+  "aliases": [
+    "Telekom"
+  ],
+  "trap": false,
+  "desc": "Deutsche Telekom is a major German telecommunications and internet provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-12"
+}

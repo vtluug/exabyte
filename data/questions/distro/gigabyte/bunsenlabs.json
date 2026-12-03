@@ -1,0 +1,15 @@
+{
+  "name": "BunsenLabs",
+  "aliases": [
+    "BunsenLabs Linux"
+  ],
+  "trap": false,
+  "desc": "BunsenLabs Linux is a Debian-based distribution with Openbox that continues the style of CrunchBang Linux.",
+  "wiki": null,
+  "url": "https://www.bunsenlabs.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-107"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Filmora",
+  "aliases": [
+    "Wondershare Filmora"
+  ],
+  "trap": false,
+  "desc": "Filmora is a consumer video editor from Wondershare.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-16"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "nvi",
+  "aliases": [
+    "nvi editor"
+  ],
+  "trap": false,
+  "desc": "nvi is the BSD-licensed implementation of the vi editor, originally developed at UC Berkeley.",
+  "wiki": "Nvi",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-66"
+}

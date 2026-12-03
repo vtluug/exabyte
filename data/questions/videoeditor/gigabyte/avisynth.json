@@ -1,0 +1,13 @@
+{
+  "name": "AviSynth",
+  "aliases": [],
+  "trap": false,
+  "desc": "AviSynth is a script-based video processing tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-42"
+}

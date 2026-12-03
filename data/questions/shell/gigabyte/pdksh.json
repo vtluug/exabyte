@@ -1,0 +1,14 @@
+{
+  "name": "pdksh",
+  "aliases": [
+    "Public Domain Korn shell"
+  ],
+  "trap": false,
+  "desc": "pdksh is the Public Domain Korn Shell, a freely redistributable ksh clone that spawned mksh and other variants.",
+  "wiki": "KornShell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-18"
+}

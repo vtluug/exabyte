@@ -1,0 +1,14 @@
+{
+  "name": "Zerologon",
+  "aliases": [
+    "CVE-2020-1472"
+  ],
+  "trap": false,
+  "desc": "Zerologon was a Windows Netlogon flaw that let attackers bypass authentication and take over domain controllers.",
+  "wiki": "Zerologon",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-80"
+}

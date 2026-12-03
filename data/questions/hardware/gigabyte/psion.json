@@ -1,0 +1,16 @@
+{
+  "name": "Psion",
+  "aliases": [
+    "Psion PLC",
+    "Psion Teklogix"
+  ],
+  "trap": false,
+  "desc": "Psion was a British manufacturer of PDAs and handheld computers such as the Series 5.",
+  "wiki": "Psion (company)",
+  "url": "https://en.wikipedia.org/wiki/Psion_(company)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-216"
+}

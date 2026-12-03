@@ -1,0 +1,16 @@
+{
+  "name": "macOS",
+  "aliases": [
+    "Mac OS X",
+    "OS X"
+  ],
+  "trap": false,
+  "desc": "macOS is Apple's Unix-based desktop and laptop operating system, succeeding Classic Mac OS.",
+  "wiki": "MacOS",
+  "url": "https://www.apple.com/macos/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-5"
+}

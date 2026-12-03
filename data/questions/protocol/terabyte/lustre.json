@@ -1,0 +1,15 @@
+{
+  "name": "Lustre",
+  "aliases": [
+    "Lustre file system"
+  ],
+  "trap": false,
+  "desc": "Lustre is a parallel distributed file system protocol used in high-performance computing.",
+  "wiki": "Lustre (file system)",
+  "url": "https://www.lustre.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-49"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Miracle WM",
+  "aliases": [
+    "MiracleWM"
+  ],
+  "trap": false,
+  "desc": "Miracle WM is a tiling Wayland compositor built on Mir and aimed at traditional desktop workflows.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-16"
+}

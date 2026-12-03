@@ -1,0 +1,15 @@
+{
+  "name": "Mini-SAS cable",
+  "aliases": [
+    "Mini SAS"
+  ],
+  "trap": false,
+  "desc": "Mini-SAS cable connects high-density storage backplanes and controllers.",
+  "wiki": "Serial Attached SCSI",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-71"
+}

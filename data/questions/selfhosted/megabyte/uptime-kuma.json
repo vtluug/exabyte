@@ -1,0 +1,15 @@
+{
+  "name": "Uptime Kuma",
+  "aliases": [
+    "UptimeKuma"
+  ],
+  "trap": false,
+  "desc": "Uptime Kuma is a self-hosted uptime monitoring tool with status pages and notifications.",
+  "wiki": null,
+  "url": "https://github.com/louislam/uptime-kuma",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-35"
+}

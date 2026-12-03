@@ -1,0 +1,15 @@
+{
+  "name": "Version 8 Unix",
+  "aliases": [
+    "V8 Unix"
+  ],
+  "trap": false,
+  "desc": "Version 8 Unix was a Bell Labs research release that introduced stream I/O and other Plan 9 precursors.",
+  "wiki": "Version 8 Unix",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "belllabs-77"
+}

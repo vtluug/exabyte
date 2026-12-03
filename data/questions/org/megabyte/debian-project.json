@@ -1,0 +1,13 @@
+{
+  "name": "Debian Project",
+  "aliases": [],
+  "trap": false,
+  "desc": "The Debian Project is the volunteer organization that develops the Debian GNU/Linux distribution.",
+  "wiki": null,
+  "url": "https://www.debian.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-14"
+}

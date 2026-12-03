@@ -1,0 +1,57 @@
+{
+  "id": "jslibrary",
+  "prompt": "Name a JavaScript library",
+  "short": "JavaScript library",
+  "invalid": [
+    {
+      "match": [
+        "react",
+        "reactjs",
+        "react.js"
+      ],
+      "message": "That is not a JavaScript library."
+    },
+    {
+      "match": [
+        "vue",
+        "vuejs",
+        "vue.js"
+      ],
+      "message": "That is not a JavaScript library."
+    },
+    {
+      "match": [
+        "node",
+        "nodejs",
+        "node.js"
+      ],
+      "message": "That is not a JavaScript library."
+    },
+    {
+      "match": [
+        "bootstrap"
+      ],
+      "message": "That is not a JavaScript library."
+    },
+    {
+      "match": [
+        "typescript"
+      ],
+      "message": "That is not a JavaScript library."
+    },
+    {
+      "match": [
+        "webpack"
+      ],
+      "message": "That is not a JavaScript library."
+    },
+    {
+      "match": [
+        "express",
+        "expressjs",
+        "express.js"
+      ],
+      "message": "That is not a JavaScript library."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Lizard Squad",
+  "aliases": [
+    "Lizard Squad hacking group"
+  ],
+  "trap": false,
+  "desc": "A hacking group that gained attention in 2014 for DDoS attacks on gaming services and online retailers.",
+  "wiki": "Lizard Squad",
+  "url": "https://en.wikipedia.org/wiki/Lizard_Squad",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-36"
+}

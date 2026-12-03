@@ -1,0 +1,14 @@
+{
+  "name": "Papermerge",
+  "aliases": [
+    "Papermerge DMS"
+  ],
+  "trap": false,
+  "desc": "Papermerge is an open-source document management system for scanned documents with OCR and full-text search.",
+  "wiki": "Papermerge",
+  "url": "https://papermerge.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-85"
+}

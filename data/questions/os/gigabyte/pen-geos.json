@@ -1,0 +1,13 @@
+{
+  "id": "os-225",
+  "name": "PEN/GEOS",
+  "wiki": "PEN/GEOS",
+  "aliases": [
+    "pc/geos"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "GEOS (16-bit operating system)",
+  "trap": false
+}

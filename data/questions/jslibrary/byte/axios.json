@@ -1,0 +1,15 @@
+{
+  "name": "Axios",
+  "aliases": [
+    "axios.js",
+    "axiosjs"
+  ],
+  "trap": false,
+  "desc": "Axios is a promise-based HTTP client for browsers and Node.js, with interceptors, automatic JSON handling and request cancellation.",
+  "wiki": null,
+  "url": "https://axios-http.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-1"
+}

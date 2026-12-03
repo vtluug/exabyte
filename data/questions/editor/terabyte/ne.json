@@ -1,0 +1,14 @@
+{
+  "name": "ne",
+  "aliases": [
+    "nice editor"
+  ],
+  "trap": false,
+  "desc": "ne (the Nice Editor) is a full-screen terminal text editor with a menu interface and common keyboard shortcuts.",
+  "wiki": "Ne (text editor)",
+  "url": "https://ne.di.unimi.it/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-62"
+}

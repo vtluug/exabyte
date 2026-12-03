@@ -1,0 +1,15 @@
+{
+  "name": "Apache Derby",
+  "aliases": [
+    "Derby"
+  ],
+  "trap": false,
+  "desc": "Apache Derby is an embedded relational database written in Java.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-71"
+}

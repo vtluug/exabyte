@@ -1,0 +1,14 @@
+{
+  "name": "GitCode",
+  "aliases": [
+    "gitcode.com"
+  ],
+  "trap": false,
+  "desc": "GitCode is a Chinese Git hosting platform offering repositories, CI and collaboration, operated by CSDN.",
+  "wiki": null,
+  "url": "https://gitcode.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-36"
+}

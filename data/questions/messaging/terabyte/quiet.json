@@ -1,0 +1,16 @@
+{
+  "name": "Quiet",
+  "aliases": [
+    "Quiet chat",
+    "TryQuiet"
+  ],
+  "trap": false,
+  "desc": "Quiet is an open-source peer-to-peer team chat that uses Tor and requires no central server.",
+  "wiki": null,
+  "url": "https://tryquiet.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-50"
+}

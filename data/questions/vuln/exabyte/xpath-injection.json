@@ -1,0 +1,14 @@
+{
+  "name": "XPath injection",
+  "aliases": [
+    "XPath injection attack"
+  ],
+  "trap": false,
+  "desc": "XPath injection inserts malicious expressions into XPath queries, potentially bypassing checks or extracting XML data.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-118"
+}

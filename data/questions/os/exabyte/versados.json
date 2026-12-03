@@ -1,0 +1,11 @@
+{
+  "id": "os-463",
+  "name": "VERSAdos",
+  "wiki": "VERSAdos",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 95,
+  "desc": "VERSAdos is an operating system dating back to the early 1980s for use on the Motorola 68000 development system called the EXORmacs which featured the VERSAbus and an array of option cards. They were typically connected to CDC Phoenix disk drives running one to four 14-inch platters.",
+  "page_title": "VERSAdos",
+  "trap": false
+}

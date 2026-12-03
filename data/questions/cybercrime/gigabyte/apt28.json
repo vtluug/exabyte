@@ -1,0 +1,16 @@
+{
+  "name": "APT28",
+  "aliases": [
+    "Fancy Bear",
+    "Sofacy",
+    "Forest Blizzard"
+  ],
+  "trap": false,
+  "desc": "APT28, also known as Fancy Bear, is a Russian state-linked cyber espionage group.",
+  "wiki": "Fancy Bear",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-21"
+}

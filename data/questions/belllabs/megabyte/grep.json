@@ -1,0 +1,14 @@
+{
+  "name": "grep",
+  "aliases": [
+    "global regular expression print"
+  ],
+  "trap": false,
+  "desc": "grep, the global regular expression print tool, was written at Bell Labs by Ken Thompson and others in the early 1970s.",
+  "wiki": "Grep",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-10"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Free Software Movement of India",
+  "aliases": [
+    "FSMI"
+  ],
+  "trap": false,
+  "desc": "The Free Software Movement of India is a national coalition of organizations advocating free software.",
+  "wiki": null,
+  "url": "https://fsmi.in/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-62"
+}

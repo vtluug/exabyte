@@ -1,0 +1,15 @@
+{
+  "name": "VSDC Video Editor",
+  "aliases": [
+    "VSDC"
+  ],
+  "trap": false,
+  "desc": "VSDC is a free non-linear video editor for Windows.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-39"
+}

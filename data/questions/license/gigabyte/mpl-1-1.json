@@ -1,0 +1,13 @@
+{
+  "name": "MPL 1.1",
+  "aliases": [],
+  "trap": false,
+  "desc": "MPL 1.1 is an older version of the Mozilla Public License.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-60"
+}

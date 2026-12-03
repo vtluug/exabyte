@@ -1,0 +1,13 @@
+{
+  "name": "Snip & Sketch",
+  "aliases": [],
+  "trap": false,
+  "desc": "Snip & Sketch is Microsoft's screenshot and annotation app.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-20"
+}

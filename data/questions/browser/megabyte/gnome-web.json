@@ -1,0 +1,13 @@
+{
+  "id": "browser-24",
+  "name": "GNOME Web",
+  "wiki": "GNOME Web",
+  "aliases": [
+    "Epiphany"
+  ],
+  "source": "List of web browsers",
+  "views": 4489,
+  "desc": "GNOME Web, called Epiphany until 2012 and still known by that code name, is a free and open-source web browser based on the GTK port of Apple's WebKit rendering engine, called WebKitGTK. It is developed by the GNOME project for GNOME on Linux. It is the default and official web browser of GNOME,",
+  "page_title": "GNOME Web",
+  "trap": false
+}

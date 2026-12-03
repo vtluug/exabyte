@@ -1,0 +1,15 @@
+{
+  "name": "Netscape Public License",
+  "aliases": [
+    "NPL"
+  ],
+  "trap": false,
+  "desc": "The Netscape Public License was used for early Mozilla releases.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-80"
+}

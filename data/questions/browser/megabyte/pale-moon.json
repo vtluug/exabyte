@@ -1,0 +1,13 @@
+{
+  "id": "browser-40",
+  "name": "Pale Moon",
+  "wiki": "Pale Moon",
+  "aliases": [
+    "palemoon"
+  ],
+  "source": "List of web browsers",
+  "views": 7535,
+  "desc": "Pale Moon is a free and open-source web browser licensed under the MPL-2.0 with a stated emphasis on customization. There are official releases for Microsoft Windows, FreeBSD, macOS, and Linux. Pale Moon originated as a fork of Firefox, but has subsequently diverged. The main differences are its user interface,",
+  "page_title": "Pale Moon",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "DataTables",
+  "aliases": [
+    "data tables",
+    "datatables.net"
+  ],
+  "trap": false,
+  "desc": "DataTables is a jQuery plugin library that adds advanced table features such as sorting, filtering, paging and server-side processing.",
+  "wiki": null,
+  "url": "https://datatables.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-165"
+}

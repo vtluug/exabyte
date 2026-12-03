@@ -1,0 +1,16 @@
+{
+  "name": "crypt",
+  "aliases": [
+    "crypt command",
+    "Unix crypt"
+  ],
+  "trap": false,
+  "desc": "crypt is a Unix password hashing and file encryption utility written by Robert Morris at Bell Labs.",
+  "wiki": "crypt (Unix)",
+  "url": "https://en.wikipedia.org/wiki/Crypt_(Unix)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-70"
+}

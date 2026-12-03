@@ -1,0 +1,13 @@
+{
+  "name": "google-java-format",
+  "aliases": [],
+  "trap": false,
+  "desc": "google-java-format is a Java source formatter that enforces Google's Java style.",
+  "wiki": null,
+  "url": "https://github.com/google/google-java-format",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-74"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-60",
+  "name": "Clojure",
+  "wiki": "Clojure",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 9241,
+  "desc": "Clojure (, like closure) is a dynamic and functional dialect of the programming language Lisp on the Java platform. Like most other Lisps, Clojure's syntax is built on S-expressions that are first parsed into data structures by a Lisp reader before being compiled. Clojure's reader supports literal syntax for maps,",
+  "page_title": "Clojure",
+  "trap": false
+}

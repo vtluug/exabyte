@@ -1,0 +1,15 @@
+{
+  "name": "pass",
+  "aliases": [
+    "password-store"
+  ],
+  "trap": false,
+  "desc": "pass is a simple Unix password manager using GPG and Git.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-13"
+}

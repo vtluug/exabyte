@@ -1,0 +1,13 @@
+{
+  "name": "Fox Engine",
+  "aliases": [],
+  "trap": false,
+  "desc": "Konami game engine used for Metal Gear Solid V and Pro Evolution Soccer.",
+  "wiki": "Fox Engine",
+  "url": "https://en.wikipedia.org/wiki/Fox_Engine",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-61"
+}

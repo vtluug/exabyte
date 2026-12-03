@@ -1,0 +1,15 @@
+{
+  "name": "Stack buffer overflow",
+  "aliases": [
+    "stack-based buffer overflow",
+    "stack overflow vulnerability"
+  ],
+  "trap": false,
+  "desc": "A stack buffer overflow overwrites a fixed-size stack buffer, often corrupting saved return addresses and control flow.",
+  "wiki": "Stack buffer overflow",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-71"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Pico",
+  "aliases": [
+    "pico editor"
+  ],
+  "trap": false,
+  "desc": "Pico is a simple, modeless terminal text editor developed at the University of Washington, later succeeded by nano.",
+  "wiki": "Pico (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-38"
+}

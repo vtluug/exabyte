@@ -1,0 +1,13 @@
+{
+  "name": "PVS-Studio",
+  "aliases": [],
+  "trap": false,
+  "desc": "PVS-Studio is a commercial static analyzer for C, C++, C#, and Java code.",
+  "wiki": null,
+  "url": "https://pvs-studio.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-84"
+}

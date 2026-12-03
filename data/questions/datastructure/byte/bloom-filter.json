@@ -1,0 +1,13 @@
+{
+  "name": "Bloom filter",
+  "aliases": [],
+  "trap": false,
+  "desc": "A Bloom filter is a probabilistic set membership structure.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-4"
+}

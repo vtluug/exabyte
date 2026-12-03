@@ -1,0 +1,15 @@
+{
+  "name": "PPTP",
+  "aliases": [
+    "Point-to-Point Tunneling Protocol"
+  ],
+  "trap": false,
+  "desc": "PPTP is an obsolete VPN tunneling protocol with known weaknesses.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-7"
+}

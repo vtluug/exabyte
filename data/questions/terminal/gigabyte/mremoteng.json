@@ -1,0 +1,15 @@
+{
+  "name": "mRemoteNG",
+  "aliases": [
+    "mRemote NG"
+  ],
+  "trap": false,
+  "desc": "mRemoteNG is a Windows connection manager for RDP, SSH, VNC, and other protocols.",
+  "wiki": null,
+  "url": "https://mremoteng.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "terminal-38"
+}

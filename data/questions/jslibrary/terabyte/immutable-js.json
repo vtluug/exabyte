@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-142",
+  "name": "Immutable.js",
+  "aliases": [
+    "immutable"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Immutable.js provides persistent immutable collections for JavaScript.",
+  "wiki": "Immutable.js",
+  "url": "https://immutable-js.com",
+  "trap": false
+}

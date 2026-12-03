@@ -1,0 +1,14 @@
+{
+  "name": "Surge",
+  "aliases": [
+    "surge.sh"
+  ],
+  "trap": true,
+  "desc": "Surge is a CLI-first static publishing service that uploads a folder and serves it over HTTPS on a surge.sh subdomain or custom domain.",
+  "wiki": null,
+  "url": "https://surge.sh/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-6"
+}

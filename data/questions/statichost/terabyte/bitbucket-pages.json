@@ -1,0 +1,15 @@
+{
+  "name": "Bitbucket Pages",
+  "aliases": [
+    "bitbucket.io",
+    "bitbucket static websites"
+  ],
+  "trap": false,
+  "desc": "Bitbucket Pages publishes a static site from a repository named workspace.bitbucket.io on Bitbucket Cloud.",
+  "wiki": "Bitbucket",
+  "url": "https://support.atlassian.com/bitbucket-cloud/docs/publishing-a-website-on-bitbucket-cloud/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-33"
+}

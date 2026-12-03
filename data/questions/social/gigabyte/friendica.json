@@ -1,0 +1,12 @@
+{
+  "name": "Friendica",
+  "aliases": [],
+  "trap": false,
+  "desc": "Friendica is a free, open-source, federated social network that can bridge multiple protocols.",
+  "wiki": "Friendica",
+  "url": "https://friendi.ca",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-41"
+}

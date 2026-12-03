@@ -1,0 +1,15 @@
+{
+  "name": "APT38",
+  "aliases": [
+    "TraderTraitor"
+  ],
+  "trap": false,
+  "desc": "APT38 is a North Korean financial threat group linked to Lazarus and SWIFT bank heists.",
+  "wiki": "APT38",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cybercrime-47"
+}

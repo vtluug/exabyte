@@ -1,0 +1,15 @@
+{
+  "name": "Thin",
+  "aliases": [
+    "thin server"
+  ],
+  "trap": false,
+  "desc": "Thin is a Ruby web server that combines the Mongrel parser, EventMachine, and Rack.",
+  "wiki": null,
+  "url": "https://github.com/macournoyer/thin",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-36"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mbin",
+  "aliases": [],
+  "trap": false,
+  "desc": "Mbin is a free, open-source federated content aggregator formed from the merger of Kbin and Fedia.",
+  "wiki": null,
+  "url": "https://mbin.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-80"
+}

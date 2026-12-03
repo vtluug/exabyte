@@ -1,0 +1,16 @@
+{
+  "name": "CAT",
+  "aliases": [
+    "CAT phones",
+    "Caterpillar phones"
+  ],
+  "trap": false,
+  "desc": "CAT phones are rugged smartphones branded by Caterpillar and made under license.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-275"
+}

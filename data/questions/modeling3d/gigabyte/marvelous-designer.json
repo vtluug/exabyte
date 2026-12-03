@@ -1,0 +1,15 @@
+{
+  "name": "Marvelous Designer",
+  "aliases": [
+    "Marvelous"
+  ],
+  "trap": false,
+  "desc": "3D clothing design software used for virtual garments.",
+  "wiki": null,
+  "url": "https://www.marvelousdesigner.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "modeling3d-66"
+}

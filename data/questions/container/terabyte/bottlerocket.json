@@ -1,0 +1,13 @@
+{
+  "name": "Bottlerocket",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bottlerocket is AWS's minimal container-optimized Linux distribution.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-58"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lex",
+  "aliases": [
+    "lexical analyzer generator"
+  ],
+  "trap": false,
+  "desc": "Mike Lesk and Eric Schmidt wrote lex, a lexical analyzer generator, at Bell Labs.",
+  "wiki": "Lex (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-14"
+}

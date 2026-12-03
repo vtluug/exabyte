@@ -1,0 +1,13 @@
+{
+  "name": "CanJS",
+  "aliases": [],
+  "trap": false,
+  "desc": "CanJS is an open-source JavaScript framework for building web applications with observable data and live binding.",
+  "wiki": null,
+  "url": "https://canjs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-39"
+}

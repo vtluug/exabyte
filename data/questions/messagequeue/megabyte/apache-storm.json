@@ -1,0 +1,15 @@
+{
+  "name": "Apache Storm",
+  "aliases": [
+    "Storm"
+  ],
+  "trap": false,
+  "desc": "Apache Storm is a distributed real-time computation system.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-22"
+}

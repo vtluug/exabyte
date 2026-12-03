@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-53",
+  "name": "Zustand",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Zustand is a small, fast state-management library for React and vanilla JavaScript.",
+  "wiki": null,
+  "url": "https://zustand-demo.pmnd.rs",
+  "trap": false
+}

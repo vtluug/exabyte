@@ -1,0 +1,15 @@
+{
+  "name": "True Key",
+  "aliases": [
+    "Intel True Key"
+  ],
+  "trap": false,
+  "desc": "True Key is a password manager from Intel.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-63"
+}

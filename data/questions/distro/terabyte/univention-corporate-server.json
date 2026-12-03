@@ -1,0 +1,13 @@
+{
+  "id": "distro-265",
+  "name": "Univention Corporate Server",
+  "wiki": "Univention Corporate Server",
+  "aliases": [
+    "ucs"
+  ],
+  "source": "List of Linux distributions",
+  "views": 526,
+  "desc": "Univention Corporate Server (UCS) is a server operating system derived from Debian with an integrated management system for the central and cross-platform administration of servers, services, clients, desktops and users as well as virtualized computers operated in UCS. In addition to the operation of local,",
+  "page_title": "Univention Corporate Server",
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Gate One",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gate One is a browser-based terminal emulator and SSH client.",
+  "wiki": null,
+  "url": "https://github.com/liftoff/GateOne",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-85"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Open Source Robotics Foundation",
+  "aliases": [
+    "OSRF"
+  ],
+  "trap": false,
+  "desc": "The Open Source Robotics Foundation develops and supports open-source robotics software including ROS and Gazebo.",
+  "wiki": null,
+  "url": "https://www.osrfoundation.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-45"
+}

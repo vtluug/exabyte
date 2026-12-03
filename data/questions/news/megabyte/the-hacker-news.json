@@ -1,0 +1,14 @@
+{
+  "name": "The Hacker News",
+  "aliases": [
+    "THN"
+  ],
+  "trap": false,
+  "desc": "The Hacker News is a cybersecurity news site covering vulnerabilities, breaches, and threat intelligence.",
+  "wiki": "The Hacker News (website)",
+  "url": "https://thehackernews.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-26"
+}

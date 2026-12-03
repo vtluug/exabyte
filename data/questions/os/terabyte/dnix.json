@@ -1,0 +1,13 @@
+{
+  "id": "os-326",
+  "name": "DNIX",
+  "wiki": "DNIX",
+  "aliases": [
+    "d-nix"
+  ],
+  "source": "List of operating systems",
+  "views": 220,
+  "desc": "DNIX (original spelling: D-Nix) is a discontinued Unix-like real-time operating system from the Swedish company Dataindustrier AB (DIAB). A version named ABCenix was developed for the ABC 1600 computer from Luxor.",
+  "page_title": "DNIX",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Fairphone",
+  "aliases": [
+    "Fair Phone"
+  ],
+  "trap": false,
+  "desc": "Fairphone is a Dutch company making smartphones with ethically sourced and repairable designs.",
+  "wiki": null,
+  "url": "https://www.fairphone.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-283"
+}

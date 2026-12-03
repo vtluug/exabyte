@@ -1,0 +1,14 @@
+{
+  "name": "Codeberg",
+  "aliases": [
+    "codeberg.org"
+  ],
+  "trap": true,
+  "desc": "Codeberg is a nonprofit, community-run Git hosting service based on Forgejo, focused on free software.",
+  "wiki": "Codeberg",
+  "url": "https://codeberg.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-4"
+}

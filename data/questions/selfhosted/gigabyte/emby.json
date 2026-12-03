@@ -1,0 +1,14 @@
+{
+  "name": "Emby",
+  "aliases": [
+    "Emby Media Server"
+  ],
+  "trap": false,
+  "desc": "Emby is a media server for personal video, music, and photo libraries; its server is proprietary with some open components.",
+  "wiki": "Emby",
+  "url": "https://emby.media",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-45"
+}

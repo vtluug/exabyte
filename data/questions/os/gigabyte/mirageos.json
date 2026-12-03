@@ -1,0 +1,13 @@
+{
+  "name": "MirageOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "MirageOS is a library operating system that builds unikernels from OCaml code.",
+  "wiki": "MirageOS",
+  "url": "https://mirage.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-206"
+}

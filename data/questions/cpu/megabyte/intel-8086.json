@@ -1,0 +1,15 @@
+{
+  "name": "Intel 8086",
+  "aliases": [
+    "8086"
+  ],
+  "trap": false,
+  "desc": "The Intel 8086 is the 16-bit microprocessor that introduced the x86 architecture.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-14"
+}

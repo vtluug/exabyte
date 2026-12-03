@@ -1,0 +1,11 @@
+{
+  "id": "browser-47",
+  "name": "w3m",
+  "wiki": "w3m",
+  "aliases": [],
+  "source": "List of web browsers",
+  "views": 3063,
+  "desc": "w3m is a free and open source text-based web browser licensed under the MIT license. It differs from other early text-based browsers by supporting elements such as tables, frames, and, in some distributions, images.",
+  "page_title": "W3m",
+  "trap": false
+}

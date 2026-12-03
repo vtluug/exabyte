@@ -1,0 +1,15 @@
+{
+  "name": "Baserow",
+  "aliases": [
+    "Baserow database"
+  ],
+  "trap": false,
+  "desc": "Baserow is an open-source no-code database and Airtable alternative.",
+  "wiki": null,
+  "url": "https://baserow.io",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-40"
+}

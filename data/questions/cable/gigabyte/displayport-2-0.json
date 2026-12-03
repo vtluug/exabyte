@@ -1,0 +1,15 @@
+{
+  "name": "DisplayPort 2.0",
+  "aliases": [
+    "DP 2.0"
+  ],
+  "trap": false,
+  "desc": "DisplayPort 2.0 increases display bandwidth for high-resolution monitors.",
+  "wiki": "DisplayPort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-65"
+}

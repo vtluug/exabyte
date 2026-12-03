@@ -1,0 +1,12 @@
+{
+  "name": "mlterm",
+  "aliases": [],
+  "trap": false,
+  "desc": "mlterm is a multilingual terminal emulator for X11 supporting a wide range of encodings and complex scripts.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-64"
+}

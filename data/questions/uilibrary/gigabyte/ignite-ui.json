@@ -1,0 +1,13 @@
+{
+  "name": "Ignite UI",
+  "aliases": [],
+  "trap": false,
+  "desc": "Ignite UI is a commercial UI component library from Infragistics for Angular, React, and web apps.",
+  "wiki": null,
+  "url": "https://www.infragistics.com/products/ignite-ui",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-57"
+}

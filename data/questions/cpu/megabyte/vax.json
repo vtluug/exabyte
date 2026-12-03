@@ -1,0 +1,14 @@
+{
+  "name": "VAX",
+  "aliases": [
+    "vax-11"
+  ],
+  "trap": false,
+  "desc": "VAX is Digital Equipment Corporation's 32-bit CISC instruction set architecture from 1977, used in VMS minicomputers.",
+  "wiki": "VAX",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-19"
+}

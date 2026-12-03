@@ -1,0 +1,15 @@
+{
+  "name": "Scuttlebutt",
+  "aliases": [
+    "secure scuttlebutt",
+    "ssb"
+  ],
+  "trap": false,
+  "desc": "Secure Scuttlebutt is a decentralized social protocol based on peer-to-peer gossip between friends.",
+  "wiki": "Secure Scuttlebutt",
+  "url": "https://scuttlebutt.nz",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-74"
+}

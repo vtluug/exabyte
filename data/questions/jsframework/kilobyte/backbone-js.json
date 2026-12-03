@@ -1,0 +1,15 @@
+{
+  "name": "Backbone.js",
+  "aliases": [
+    "backbone",
+    "backbonejs"
+  ],
+  "trap": true,
+  "desc": "Backbone.js is a lightweight JavaScript framework providing models with key-value binding, collections, views and routing; it influenced early single-page apps.",
+  "wiki": "Backbone.js",
+  "url": "https://backbonejs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-7"
+}

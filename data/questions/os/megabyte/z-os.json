@@ -1,0 +1,13 @@
+{
+  "id": "os-143",
+  "name": "z/OS",
+  "wiki": "z/OS",
+  "aliases": [
+    "zos"
+  ],
+  "source": "List of operating systems",
+  "views": 11286,
+  "desc": "z/OS is a 64-bit operating system for IBM z/Architecture mainframes, introduced by IBM in October 2000. It derives from and is the successor to OS/390, which in turn was preceded by a string of MVS versions. Like OS/390, z/OS combines a number of formerly separate, related products, some of which are still optional.",
+  "page_title": "Z/OS",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Visual FoxPro",
+  "aliases": [
+    "FoxPro"
+  ],
+  "trap": false,
+  "desc": "Visual FoxPro was Microsoft's desktop database and programming environment.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-82"
+}

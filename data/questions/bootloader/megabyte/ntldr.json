@@ -1,0 +1,15 @@
+{
+  "name": "NTLDR",
+  "aliases": [
+    "nt loader",
+    "windows nt loader"
+  ],
+  "trap": false,
+  "desc": "NTLDR is the bootloader for Windows NT through Windows XP, infamous for the 'NTLDR is missing' boot error.",
+  "wiki": "NTLDR",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-7"
+}

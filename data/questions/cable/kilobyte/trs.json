@@ -1,0 +1,16 @@
+{
+  "name": "TRS",
+  "aliases": [
+    "TRS cable",
+    "1/4 inch TRS"
+  ],
+  "trap": false,
+  "desc": "TRS cable is a three-conductor audio cable used for balanced or stereo signals.",
+  "wiki": "Phone connector (audio)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-22"
+}

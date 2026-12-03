@@ -1,0 +1,15 @@
+{
+  "name": "OpenStreetMap Foundation",
+  "aliases": [
+    "OSMF"
+  ],
+  "trap": false,
+  "desc": "The OpenStreetMap Foundation supports the OpenStreetMap project and its geospatial data.",
+  "wiki": null,
+  "url": "https://osmfoundation.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "org-49"
+}

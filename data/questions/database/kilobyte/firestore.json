@@ -1,0 +1,15 @@
+{
+  "name": "Firestore",
+  "aliases": [
+    "Cloud Firestore"
+  ],
+  "trap": false,
+  "desc": "Firestore is Google's document database for mobile and web apps.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-17"
+}

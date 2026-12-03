@@ -1,0 +1,15 @@
+{
+  "name": "Kargo",
+  "aliases": [
+    "Kargo CD"
+  ],
+  "trap": false,
+  "desc": "Kargo is a Kubernetes application promotion and GitOps continuous delivery tool from Akuity.",
+  "wiki": null,
+  "url": "https://kargo.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-53"
+}

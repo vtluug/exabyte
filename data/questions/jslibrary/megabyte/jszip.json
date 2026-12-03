@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-24",
+  "name": "JSZip",
+  "aliases": [
+    "jszip"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "JSZip is a JavaScript library for creating, reading, and editing zip archives.",
+  "wiki": null,
+  "url": "https://stuk.github.io/jszip",
+  "trap": false
+}

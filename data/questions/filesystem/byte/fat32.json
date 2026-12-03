@@ -1,0 +1,15 @@
+{
+  "name": "FAT32",
+  "aliases": [
+    "FAT",
+    "VFAT"
+  ],
+  "trap": false,
+  "desc": "FAT32 is the 32-bit File Allocation Table filesystem, widely used on removable media despite its 4 GB file-size limit.",
+  "wiki": "File Allocation Table",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-3"
+}

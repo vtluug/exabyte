@@ -1,0 +1,22 @@
+{
+  "id": "container",
+  "prompt": "Name a container runtime or orchestrator",
+  "short": "Container runtime or orchestrator",
+  "invalid": [
+    {
+      "match": [
+        "container",
+        "orchestrator",
+        "virtual machine",
+        "vm",
+        "hypervisor",
+        "image",
+        "cluster",
+        "cloud",
+        "server",
+        "operating system"
+      ],
+      "message": "That is not a specific container runtime or orchestrator."
+    }
+  ]
+}

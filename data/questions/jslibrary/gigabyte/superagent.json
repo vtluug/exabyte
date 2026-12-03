@@ -1,0 +1,15 @@
+{
+  "name": "Superagent",
+  "aliases": [
+    "superagent.js"
+  ],
+  "trap": false,
+  "desc": "Superagent is a small progressive client-side HTTP request library and Node.js module.",
+  "wiki": null,
+  "url": "https://superagent.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-105"
+}

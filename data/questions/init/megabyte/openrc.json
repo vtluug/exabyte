@@ -1,0 +1,12 @@
+{
+  "name": "OpenRC",
+  "aliases": [],
+  "trap": false,
+  "desc": "OpenRC is a dependency-based init system for Unix-like systems, the default on Gentoo, Alpine Linux and some Artix installs.",
+  "wiki": "OpenRC",
+  "url": "https://github.com/OpenRC/openrc",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-5"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "NProgress",
+  "aliases": [
+    "nprogress.js"
+  ],
+  "trap": false,
+  "desc": "NProgress is a small library that adds a progress bar for page loads and AJAX navigation.",
+  "wiki": null,
+  "url": "https://ricostacruz.com/nprogress/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-80"
+}

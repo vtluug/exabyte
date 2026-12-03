@@ -1,0 +1,12 @@
+{
+  "name": "Linuxiac",
+  "aliases": [],
+  "trap": false,
+  "desc": "Linuxiac is an independent Linux news and tutorial site covering distributions and desktop software.",
+  "wiki": null,
+  "url": "https://linuxiac.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-72"
+}

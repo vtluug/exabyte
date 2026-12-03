@@ -1,0 +1,14 @@
+{
+  "name": "FOSS Force",
+  "aliases": [
+    "FOSSForce"
+  ],
+  "trap": false,
+  "desc": "FOSS Force is an independent news site covering free and open-source software.",
+  "wiki": null,
+  "url": "https://fossforce.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-68"
+}

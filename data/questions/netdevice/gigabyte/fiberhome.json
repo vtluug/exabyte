@@ -1,0 +1,13 @@
+{
+  "name": "Fiberhome",
+  "aliases": [],
+  "trap": false,
+  "desc": "Fiberhome is a Chinese telecommunications equipment manufacturer focused on optical networking.",
+  "wiki": null,
+  "url": "https://www.fiberhome.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-49"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Directnic",
+  "aliases": [
+    "Direct Nic"
+  ],
+  "trap": false,
+  "desc": "Directnic is a domain registrar and hosting provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-33"
+}

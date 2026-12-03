@@ -1,0 +1,15 @@
+{
+  "name": "Roc",
+  "aliases": [
+    "Roc language"
+  ],
+  "trap": false,
+  "desc": "Roc is a functional programming language focused on fast, friendly, and reliable code.",
+  "wiki": null,
+  "url": "https://www.roc-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-378"
+}

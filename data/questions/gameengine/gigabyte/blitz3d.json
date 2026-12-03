@@ -1,0 +1,15 @@
+{
+  "name": "Blitz3D",
+  "aliases": [
+    "Blitz 3D"
+  ],
+  "trap": false,
+  "desc": "Blitz3D is a BASIC-based 3D game programming language and engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-55"
+}

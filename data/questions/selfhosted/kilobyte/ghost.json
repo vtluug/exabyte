@@ -1,0 +1,15 @@
+{
+  "name": "Ghost",
+  "aliases": [
+    "Ghost CMS"
+  ],
+  "trap": false,
+  "desc": "Ghost is an open-source publishing platform for blogs and newsletters.",
+  "wiki": null,
+  "url": "https://ghost.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-6"
+}

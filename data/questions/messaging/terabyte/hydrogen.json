@@ -1,0 +1,15 @@
+{
+  "name": "Hydrogen",
+  "aliases": [
+    "Hydrogen Matrix"
+  ],
+  "trap": false,
+  "desc": "Hydrogen is a lightweight Matrix web client maintained by Element.",
+  "wiki": null,
+  "url": "https://github.com/element-hq/hydrogen-web",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-41"
+}

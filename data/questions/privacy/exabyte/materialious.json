@@ -1,0 +1,15 @@
+{
+  "name": "Materialious",
+  "aliases": [
+    "Materialious app"
+  ],
+  "trap": false,
+  "desc": "Materialious is an open-source Material Design client for YouTube and Invidious.",
+  "wiki": null,
+  "url": "https://github.com/Materialious/Materialious",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-56"
+}

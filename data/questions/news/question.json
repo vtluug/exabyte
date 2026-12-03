@@ -1,0 +1,59 @@
+{
+  "id": "news",
+  "prompt": "Name a tech news outlet",
+  "short": "Tech news outlet",
+  "invalid": [
+    {
+      "match": [
+        "hn"
+      ],
+      "message": "That is not a tech news outlet."
+    },
+    {
+      "match": [
+        "techmeme"
+      ],
+      "message": "That is not a tech news outlet."
+    },
+    {
+      "match": [
+        "reddit"
+      ],
+      "message": "That is not a tech news outlet."
+    },
+    {
+      "match": [
+        "twitter",
+        "x"
+      ],
+      "message": "That is not a tech news outlet."
+    },
+    {
+      "match": [
+        "youtube"
+      ],
+      "message": "That is not a tech news outlet."
+    },
+    {
+      "match": [
+        "wikipedia"
+      ],
+      "message": "That is not a tech news outlet."
+    },
+    {
+      "match": [
+        "medium"
+      ],
+      "message": "That is not a tech news outlet."
+    },
+    {
+      "match": [
+        "new york times",
+        "nyt",
+        "bbc",
+        "cnn"
+      ],
+      "message": "That is not a tech news outlet."
+    }
+  ]
+}

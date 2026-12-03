@@ -1,0 +1,15 @@
+{
+  "name": "Express.js",
+  "aliases": [
+    "express",
+    "expressjs"
+  ],
+  "trap": false,
+  "desc": "Express.js is a minimal, unopinionated web framework for Node.js, providing routing and middleware for APIs and web applications.",
+  "wiki": "Express.js",
+  "url": "https://expressjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-21"
+}

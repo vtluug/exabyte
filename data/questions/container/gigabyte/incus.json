@@ -1,0 +1,13 @@
+{
+  "name": "Incus",
+  "aliases": [],
+  "trap": false,
+  "desc": "Incus is a community fork of LXD for managing system containers and virtual machines.",
+  "wiki": null,
+  "url": "https://linuxcontainers.org/incus/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-39"
+}

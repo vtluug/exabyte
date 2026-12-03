@@ -1,0 +1,14 @@
+{
+  "name": "rsync",
+  "aliases": [
+    "remote sync"
+  ],
+  "trap": true,
+  "desc": "rsync is a file synchronization algorithm and protocol that transfers only changed blocks, commonly over SSH.",
+  "wiki": "Rsync",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-7"
+}

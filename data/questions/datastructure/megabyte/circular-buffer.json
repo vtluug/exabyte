@@ -1,0 +1,15 @@
+{
+  "name": "Circular buffer",
+  "aliases": [
+    "Ring buffer"
+  ],
+  "trap": false,
+  "desc": "A circular buffer reuses a fixed-size array as a queue.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-30"
+}

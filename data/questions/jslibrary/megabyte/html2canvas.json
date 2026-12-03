@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-22",
+  "name": "html2canvas",
+  "aliases": [
+    "html 2 canvas"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "html2canvas renders DOM elements to canvas screenshots in the browser.",
+  "wiki": null,
+  "url": "https://html2canvas.hertzen.com",
+  "trap": false
+}

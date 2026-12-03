@@ -1,0 +1,15 @@
+{
+  "name": "jsdom",
+  "aliases": [
+    "jsdom.js"
+  ],
+  "trap": false,
+  "desc": "jsdom is a pure-JavaScript implementation of the DOM and HTML standards for use in Node.js.",
+  "wiki": null,
+  "url": "https://github.com/jsdom/jsdom",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-65"
+}

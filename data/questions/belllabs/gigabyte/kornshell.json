@@ -1,0 +1,15 @@
+{
+  "name": "KornShell",
+  "aliases": [
+    "ksh",
+    "Korn shell"
+  ],
+  "trap": false,
+  "desc": "David Korn developed KornShell at Bell Labs in the early 1980s as a superset of the Bourne shell.",
+  "wiki": "KornShell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-26"
+}

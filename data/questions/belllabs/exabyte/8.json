@@ -1,0 +1,15 @@
+{
+  "name": "8\u00bd",
+  "aliases": [
+    "8 1/2",
+    "Plan 9 window system"
+  ],
+  "trap": false,
+  "desc": "8\u00bd is the window system for Plan 9 from Bell Labs, named after Federico Fellini's film.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-65"
+}

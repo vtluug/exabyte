@@ -1,0 +1,16 @@
+{
+  "id": "browser-65",
+  "name": "DuckDuckGo Private Browser",
+  "wiki": null,
+  "aliases": [
+    "duckduckgo browser",
+    "duckduckgo",
+    "DuckDuckGo Private"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "DuckDuckGo Private Browser is a privacy-focused browser from DuckDuckGo, available on desktop and mobile.",
+  "page_title": null,
+  "url": null,
+  "trap": false
+}

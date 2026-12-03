@@ -1,0 +1,15 @@
+{
+  "name": "Screencastify",
+  "aliases": [
+    "Screencastify Record"
+  ],
+  "trap": false,
+  "desc": "Browser-based screen recorder and screenshot extension for Chrome.",
+  "wiki": null,
+  "url": "https://www.screencastify.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-63"
+}

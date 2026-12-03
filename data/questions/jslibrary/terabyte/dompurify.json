@@ -1,0 +1,14 @@
+{
+  "name": "DOMPurify",
+  "aliases": [
+    "dom purify"
+  ],
+  "trap": false,
+  "desc": "DOMPurify is a DOM-only sanitization library for HTML, SVG and MathML, widely used to prevent cross-site scripting.",
+  "wiki": null,
+  "url": "https://github.com/cure53/DOMPurify",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-125"
+}

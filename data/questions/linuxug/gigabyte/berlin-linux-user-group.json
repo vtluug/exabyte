@@ -1,0 +1,15 @@
+{
+  "name": "Berlin Linux User Group",
+  "aliases": [
+    "BeLUG"
+  ],
+  "trap": false,
+  "desc": "BeLUG is a Berlin-based Linux user group that meets regularly and promotes free software.",
+  "wiki": null,
+  "url": "https://www.belug.de/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-4"
+}

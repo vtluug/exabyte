@@ -1,0 +1,14 @@
+{
+  "name": "Warzone 2100",
+  "aliases": [
+    "Warzone"
+  ],
+  "trap": false,
+  "desc": "Open-source real-time strategy and tactics game originally released in 1999, featuring a persistent campaign and modular unit design.",
+  "wiki": "Warzone 2100",
+  "url": "https://wz2100.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-30"
+}

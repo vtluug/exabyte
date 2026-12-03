@@ -1,0 +1,48 @@
+{
+  "id": "wayland",
+  "prompt": "Name a Wayland compositor",
+  "short": "Wayland compositor",
+  "invalid": [
+    {
+      "match": [
+        "wlroots"
+      ],
+      "message": "That is not a Wayland compositor."
+    },
+    {
+      "match": [
+        "wayland",
+        "wayland protocol"
+      ],
+      "message": "That is not a Wayland compositor."
+    },
+    {
+      "match": [
+        "x11",
+        "xorg",
+        "x server"
+      ],
+      "message": "That is not a Wayland compositor."
+    },
+    {
+      "match": [
+        "i3",
+        "i3wm"
+      ],
+      "message": "That is not a Wayland compositor."
+    },
+    {
+      "match": [
+        "picom",
+        "compton"
+      ],
+      "message": "That is not a Wayland compositor."
+    },
+    {
+      "match": [
+        "xwayland"
+      ],
+      "message": "That is not a Wayland compositor."
+    }
+  ]
+}

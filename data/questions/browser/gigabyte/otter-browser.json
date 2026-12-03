@@ -1,0 +1,13 @@
+{
+  "id": "browser-92",
+  "name": "Otter Browser",
+  "wiki": "Otter Browser",
+  "aliases": [
+    "otter"
+  ],
+  "source": "List of web browsers",
+  "views": 1746,
+  "desc": "Otter Browser is a cross-platform web browser that aims to recreate aspects of Opera 12.x using the Qt framework. It is free and open-source software licensed under the GNU General Public License (GPL) 3.0 or later. It works on Linux-based operating systems, FreeBSD, OpenBSD, macOS, Haiku, RISC OS, OS/2,",
+  "page_title": "Otter Browser",
+  "trap": false
+}

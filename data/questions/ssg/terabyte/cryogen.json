@@ -1,0 +1,13 @@
+{
+  "name": "Cryogen",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cryogen is a static site generator written in Clojure.",
+  "wiki": null,
+  "url": "https://cryogenweb.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-40"
+}

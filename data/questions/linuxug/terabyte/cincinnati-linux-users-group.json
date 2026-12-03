@@ -1,0 +1,15 @@
+{
+  "name": "Cincinnati Linux Users Group",
+  "aliases": [
+    "CINLUG"
+  ],
+  "trap": false,
+  "desc": "CINLUG is a Linux users group for the Cincinnati, Ohio area.",
+  "wiki": null,
+  "url": "https://www.cinlug.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-13"
+}

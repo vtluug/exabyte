@@ -1,0 +1,13 @@
+{
+  "name": "KasperskyOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "KasperskyOS is a secure microkernel-based operating system from Kaspersky for embedded and industrial systems.",
+  "wiki": "KasperskyOS",
+  "url": "https://os.kaspersky.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-193"
+}

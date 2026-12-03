@@ -1,0 +1,15 @@
+{
+  "name": "Glimmer",
+  "aliases": [
+    "Glimmer.js"
+  ],
+  "trap": false,
+  "desc": "Glimmer is the component-based rendering engine and framework that powers Ember.js.",
+  "wiki": null,
+  "url": "https://glimmerjs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-48"
+}

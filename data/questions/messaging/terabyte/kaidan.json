@@ -1,0 +1,15 @@
+{
+  "name": "Kaidan",
+  "aliases": [
+    "Kaidan XMPP"
+  ],
+  "trap": false,
+  "desc": "Kaidan is an open-source XMPP client built with Qt and Kirigami.",
+  "wiki": null,
+  "url": "https://kaidan.im/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-42"
+}

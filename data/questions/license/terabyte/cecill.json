@@ -1,0 +1,15 @@
+{
+  "name": "CeCILL",
+  "aliases": [
+    "CeCILL 2.1"
+  ],
+  "trap": false,
+  "desc": "CeCILL is a French free software license compatible with the GNU GPL.",
+  "wiki": null,
+  "url": "https://opensource.org/license/CeCILL-2.1",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-73"
+}

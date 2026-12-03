@@ -1,0 +1,15 @@
+{
+  "name": "Jinja",
+  "aliases": [
+    "Jinja2"
+  ],
+  "trap": false,
+  "desc": "Jinja is a Python templating engine used by Flask, Ansible, and many web frameworks.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-5"
+}

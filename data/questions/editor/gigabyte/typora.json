@@ -1,0 +1,13 @@
+{
+  "name": "Typora",
+  "aliases": [],
+  "trap": false,
+  "desc": "Typora is a Markdown editor that renders documents in place as they are written.",
+  "wiki": null,
+  "url": "https://typora.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-46"
+}

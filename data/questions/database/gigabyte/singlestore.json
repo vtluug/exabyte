@@ -1,0 +1,15 @@
+{
+  "name": "SingleStore",
+  "aliases": [
+    "MemSQL"
+  ],
+  "trap": false,
+  "desc": "SingleStore is a distributed SQL database designed for real-time analytics and transactional workloads, formerly known as MemSQL.",
+  "wiki": "SingleStore",
+  "url": "https://www.singlestore.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-62"
+}

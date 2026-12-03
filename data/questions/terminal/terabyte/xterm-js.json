@@ -1,0 +1,12 @@
+{
+  "name": "xterm.js",
+  "aliases": [],
+  "trap": false,
+  "desc": "xterm.js is a terminal emulator component for the web, used by VS Code's integrated terminal and many browser-based shells.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-82"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "MediaWiki",
+  "aliases": [
+    "MediaWiki software"
+  ],
+  "trap": false,
+  "desc": "MediaWiki is the open-source wiki software that powers Wikipedia and can be self-hosted for any knowledge base.",
+  "wiki": "MediaWiki",
+  "url": "https://www.mediawiki.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-53"
+}

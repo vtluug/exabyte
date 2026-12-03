@@ -1,0 +1,15 @@
+{
+  "name": "Deque",
+  "aliases": [
+    "Double-ended queue"
+  ],
+  "trap": false,
+  "desc": "A deque supports insertion and removal at both ends.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-16"
+}

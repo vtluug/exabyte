@@ -1,0 +1,41 @@
+{
+  "id": "filesystem",
+  "prompt": "Name a filesystem",
+  "short": "Filesystem",
+  "invalid": [
+    {
+      "match": [
+        "gpt",
+        "guid partition table"
+      ],
+      "message": "That is not a filesystem."
+    },
+    {
+      "match": [
+        "mbr",
+        "master boot record"
+      ],
+      "message": "That is not a filesystem."
+    },
+    {
+      "match": [
+        "lvm",
+        "logical volume manager"
+      ],
+      "message": "That is not a filesystem."
+    },
+    {
+      "match": [
+        "raid"
+      ],
+      "message": "That is not a filesystem."
+    },
+    {
+      "match": [
+        "vmdk",
+        "virtual machine disk"
+      ],
+      "message": "That is not a filesystem."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Huawei Browser",
+  "aliases": [],
+  "trap": false,
+  "desc": "Huawei Browser is a mobile web browser developed by Huawei and preinstalled on its devices.",
+  "wiki": null,
+  "url": "https://consumer.huawei.com/en/mobileservices/browser/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-72"
+}

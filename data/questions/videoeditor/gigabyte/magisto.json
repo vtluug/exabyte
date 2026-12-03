@@ -1,0 +1,15 @@
+{
+  "name": "Magisto",
+  "aliases": [
+    "Magisto Video"
+  ],
+  "trap": false,
+  "desc": "Magisto was an AI-assisted video creation service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-48"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kernel-7",
+  "name": "GNU Mach",
+  "wiki": "GNU Mach",
+  "aliases": [
+    "GNU Mach microkernel",
+    "GNU Mach kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 1493,
+  "desc": "GNU Mach is an implementation of the Mach microkernel. It is the default microkernel in the GNU Hurd. GNU Mach runs on IA-32 and x86-64 machines. GNU Mach is maintained by developers on the GNU project. It is distributed under the terms of the GNU General Public License (GPL).",
+  "page_title": "GNU Mach",
+  "trap": true
+}

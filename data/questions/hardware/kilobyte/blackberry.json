@@ -1,0 +1,16 @@
+{
+  "name": "BlackBerry",
+  "aliases": [
+    "RIM",
+    "Research In Motion"
+  ],
+  "trap": false,
+  "desc": "BlackBerry is a Canadian company known for keyboard smartphones and enterprise software.",
+  "wiki": null,
+  "url": "https://www.blackberry.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-27"
+}

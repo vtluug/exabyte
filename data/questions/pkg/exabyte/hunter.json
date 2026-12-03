@@ -1,0 +1,15 @@
+{
+  "name": "Hunter",
+  "aliases": [
+    "Hunter package manager"
+  ],
+  "trap": false,
+  "desc": "Hunter is a C++ package manager built on CMake.",
+  "wiki": null,
+  "url": "https://github.com/cpp-pm/hunter",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-81"
+}

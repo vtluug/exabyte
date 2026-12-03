@@ -1,0 +1,15 @@
+{
+  "name": "Tandoor Recipes",
+  "aliases": [
+    "Tandoor",
+    "Tandoor recipe manager"
+  ],
+  "trap": false,
+  "desc": "Tandoor Recipes is a self-hosted recipe manager with meal planning, shopping lists, and recipe import.",
+  "wiki": null,
+  "url": "https://tandoor.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-34"
+}

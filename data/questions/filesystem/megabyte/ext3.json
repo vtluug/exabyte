@@ -1,0 +1,14 @@
+{
+  "name": "ext3",
+  "aliases": [
+    "Third Extended Filesystem"
+  ],
+  "trap": false,
+  "desc": "ext3 added journaling to ext2 and was the default filesystem on many Linux distributions in the 2000s.",
+  "wiki": "Ext3",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-8"
+}

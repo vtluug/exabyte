@@ -1,0 +1,14 @@
+{
+  "name": "Wiki.js",
+  "aliases": [
+    "WikiJS"
+  ],
+  "trap": false,
+  "desc": "Wiki.js is a modern, self-hosted wiki engine with Markdown editing, access control, and multiple storage backends.",
+  "wiki": "Wiki.js",
+  "url": "https://js.wiki",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-66"
+}

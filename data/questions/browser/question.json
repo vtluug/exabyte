@@ -1,0 +1,65 @@
+{
+  "id": "browser",
+  "prompt": "Name a web browser",
+  "short": "Web browser",
+  "invalid": [
+    {
+      "match": [
+        "google",
+        "mozilla",
+        "microsoft",
+        "apple",
+        "opera software"
+      ],
+      "message": "That is not a web browser."
+    },
+    {
+      "match": [
+        "html",
+        "css",
+        "javascript",
+        "http",
+        "https",
+        "ftp",
+        "internet",
+        "world wide web"
+      ],
+      "message": "That is not a web browser."
+    },
+    {
+      "match": [
+        "linux",
+        "windows",
+        "macos",
+        "ubuntu",
+        "android",
+        "ios"
+      ],
+      "message": "That is not a web browser."
+    },
+    {
+      "match": [
+        "baidu"
+      ],
+      "message": "That is not a web browser."
+    },
+    {
+      "match": [
+        "bing"
+      ],
+      "message": "That is not a web browser."
+    },
+    {
+      "match": [
+        "webkit"
+      ],
+      "message": "That is not a web browser."
+    },
+    {
+      "match": [
+        "wordpress"
+      ],
+      "message": "That is not a web browser."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "RISC-V International",
+  "aliases": [
+    "RISC-V Foundation"
+  ],
+  "trap": false,
+  "desc": "RISC-V International is a nonprofit standards body that maintains the open RISC-V instruction set architecture.",
+  "wiki": "RISC-V International",
+  "url": "https://riscv.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-51"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "wayland-37",
+  "name": "Miriway",
+  "aliases": [
+    "miri way"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Miriway is a Wayland compositor built on the Mir server.",
+  "wiki": null,
+  "url": "https://github.com/MirServer/miriway",
+  "trap": false
+}

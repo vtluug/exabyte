@@ -1,0 +1,13 @@
+{
+  "name": "HyperACCESS",
+  "aliases": [],
+  "trap": false,
+  "desc": "HyperACCESS is a terminal emulator and communications program for Windows and DOS.",
+  "wiki": "HyperACCESS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-59"
+}

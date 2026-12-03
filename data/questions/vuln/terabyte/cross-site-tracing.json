@@ -1,0 +1,15 @@
+{
+  "name": "Cross-site tracing",
+  "aliases": [
+    "XST"
+  ],
+  "trap": false,
+  "desc": "Cross-site tracing abused the TRACE method and XST to read headers through cross-site requests.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-85"
+}

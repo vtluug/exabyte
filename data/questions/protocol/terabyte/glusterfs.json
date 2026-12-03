@@ -1,0 +1,13 @@
+{
+  "name": "GlusterFS",
+  "aliases": [],
+  "trap": false,
+  "desc": "GlusterFS is a scalable distributed file system protocol for network storage.",
+  "wiki": "GlusterFS",
+  "url": "https://www.gluster.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-45"
+}

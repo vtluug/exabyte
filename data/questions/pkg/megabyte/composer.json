@@ -1,0 +1,14 @@
+{
+  "name": "Composer",
+  "aliases": [
+    "php composer"
+  ],
+  "trap": false,
+  "desc": "Composer is the dependency manager for PHP, installing libraries from Packagist and generating autoload files.",
+  "wiki": "Composer (software)",
+  "url": "https://getcomposer.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-10"
+}

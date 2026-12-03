@@ -1,0 +1,15 @@
+{
+  "name": "Dust.js",
+  "aliases": [
+    "Dust"
+  ],
+  "trap": false,
+  "desc": "Dust is a JavaScript templating engine designed for asynchronous rendering.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-29"
+}

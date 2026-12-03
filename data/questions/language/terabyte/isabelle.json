@@ -1,0 +1,14 @@
+{
+  "id": "language-512",
+  "name": "Isabelle",
+  "wiki": null,
+  "aliases": [
+    "isabelle proof assistant"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "Isabelle is a generic proof assistant and interactive theorem prover with a functional programming language.",
+  "page_title": null,
+  "url": null,
+  "trap": false
+}

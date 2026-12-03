@@ -1,0 +1,13 @@
+{
+  "name": "StrongARM",
+  "aliases": [],
+  "trap": false,
+  "desc": "Low-power ARM microprocessor family developed by DEC and sold to Intel.",
+  "wiki": "StrongARM",
+  "url": "https://en.wikipedia.org/wiki/StrongARM",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-39"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Pancake.io",
+  "aliases": [
+    "pancake"
+  ],
+  "trap": false,
+  "desc": "Pancake.io was an early service that published static sites from a Dropbox folder or Git repository.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-46"
+}

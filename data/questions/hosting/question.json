@@ -1,0 +1,53 @@
+{
+  "id": "hosting",
+  "prompt": "Name a web hosting provider",
+  "short": "Web hosting provider",
+  "invalid": [
+    {
+      "match": [
+        "wordpress",
+        "linux",
+        "windows",
+        "ubuntu",
+        "apache",
+        "nginx",
+        "plesk",
+        "cpanel"
+      ],
+      "message": "That is not a web hosting provider."
+    },
+    {
+      "match": [
+        "google",
+        "microsoft",
+        "amazon",
+        "apple"
+      ],
+      "message": "That is not a web hosting provider."
+    },
+    {
+      "match": [
+        "github"
+      ],
+      "message": "That is not a web hosting provider."
+    },
+    {
+      "match": [
+        "blogger"
+      ],
+      "message": "That is not a web hosting provider."
+    },
+    {
+      "match": [
+        "backblaze"
+      ],
+      "message": "That is not a web hosting provider."
+    },
+    {
+      "match": [
+        "hashbang"
+      ],
+      "message": "That is not a web hosting provider."
+    }
+  ]
+}

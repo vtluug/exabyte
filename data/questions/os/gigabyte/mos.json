@@ -1,0 +1,13 @@
+{
+  "id": "os-207",
+  "name": "MOS",
+  "wiki": "Acorn MOS",
+  "aliases": [
+    "machine operating system"
+  ],
+  "source": "List of operating systems",
+  "views": 702,
+  "desc": "The Machine Operating System (MOS) or OS is a discontinued computer operating system (OS) used in Acorn Computers' BBC computer range. It included support for four-channel sound, graphics, file system abstraction, and digital and analogue input/output (I/O) including a daisy-chained expansion bus.",
+  "page_title": "Acorn MOS",
+  "trap": false
+}

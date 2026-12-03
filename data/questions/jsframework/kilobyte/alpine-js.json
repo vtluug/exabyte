@@ -1,0 +1,15 @@
+{
+  "name": "Alpine.js",
+  "aliases": [
+    "alpine",
+    "alpinejs"
+  ],
+  "trap": true,
+  "desc": "Alpine.js is a minimal JavaScript framework for adding reactive, declarative behavior to HTML markup, often used alongside server-rendered pages.",
+  "wiki": "Alpine.js",
+  "url": "https://alpinejs.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-6"
+}

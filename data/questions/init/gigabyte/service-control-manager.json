@@ -1,0 +1,17 @@
+{
+  "name": "Service Control Manager",
+  "aliases": [
+    "windows scm",
+    "scm",
+    "services.exe"
+  ],
+  "trap": false,
+  "desc": "Service Control Manager is the Windows service manager that starts, stops and controls system services.",
+  "wiki": null,
+  "url": "https://learn.microsoft.com/en-us/windows/win32/services/service-control-manager",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-21"
+}

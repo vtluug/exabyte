@@ -1,0 +1,15 @@
+{
+  "name": "OpenSSL License",
+  "aliases": [
+    "OpenSSL"
+  ],
+  "trap": false,
+  "desc": "The OpenSSL License is the historical license of OpenSSL.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-38"
+}

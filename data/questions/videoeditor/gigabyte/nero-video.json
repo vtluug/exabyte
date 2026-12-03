@@ -1,0 +1,15 @@
+{
+  "name": "Nero Video",
+  "aliases": [
+    "Nero Video Editor"
+  ],
+  "trap": false,
+  "desc": "Consumer video editing and disc authoring software from Nero.",
+  "wiki": null,
+  "url": "https://www.nero.com/enu/products/nero-video/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-51"
+}

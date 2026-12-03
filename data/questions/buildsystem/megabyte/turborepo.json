@@ -1,0 +1,13 @@
+{
+  "name": "Turborepo",
+  "aliases": [],
+  "trap": false,
+  "desc": "Turborepo is a high-performance build system for JavaScript and TypeScript monorepos.",
+  "wiki": null,
+  "url": "https://turbo.build/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-37"
+}

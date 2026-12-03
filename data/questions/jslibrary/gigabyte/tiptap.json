@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-110",
+  "name": "TipTap",
+  "aliases": [
+    "tiptap"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "TipTap is a headless rich-text editor framework built on ProseMirror.",
+  "wiki": null,
+  "url": "https://tiptap.dev",
+  "trap": false
+}

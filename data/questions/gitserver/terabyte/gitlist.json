@@ -1,0 +1,15 @@
+{
+  "name": "GitList",
+  "aliases": [
+    "gitlist.org"
+  ],
+  "trap": false,
+  "desc": "GitList is a web-based Git repository browser written in PHP.",
+  "wiki": null,
+  "url": "https://gitlist.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-39"
+}

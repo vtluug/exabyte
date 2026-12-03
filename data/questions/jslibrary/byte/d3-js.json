@@ -1,0 +1,15 @@
+{
+  "name": "D3.js",
+  "aliases": [
+    "d3",
+    "d3js"
+  ],
+  "trap": false,
+  "desc": "D3.js is a JavaScript library for producing dynamic, interactive data visualizations by binding data to the DOM and SVG.",
+  "wiki": "D3.js",
+  "url": "https://d3js.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-3"
+}

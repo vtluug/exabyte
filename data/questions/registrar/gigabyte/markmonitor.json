@@ -1,0 +1,13 @@
+{
+  "name": "MarkMonitor",
+  "aliases": [],
+  "trap": false,
+  "desc": "MarkMonitor is a corporate domain registrar and brand protection company.",
+  "wiki": null,
+  "url": "https://www.markmonitor.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "registrar-40"
+}

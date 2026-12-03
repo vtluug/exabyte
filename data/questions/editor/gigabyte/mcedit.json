@@ -1,0 +1,15 @@
+{
+  "name": "mcedit",
+  "aliases": [
+    "mc editor",
+    "midnight commander editor"
+  ],
+  "trap": false,
+  "desc": "mcedit is the built-in text editor of Midnight Commander, a visual file manager for Unix-like systems.",
+  "wiki": "Midnight Commander",
+  "url": "https://midnight-commander.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-34"
+}

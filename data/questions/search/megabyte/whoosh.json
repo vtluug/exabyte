@@ -1,0 +1,15 @@
+{
+  "name": "Whoosh",
+  "aliases": [
+    "Whoosh search"
+  ],
+  "trap": false,
+  "desc": "Whoosh is a pure-Python full-text search library.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-47"
+}

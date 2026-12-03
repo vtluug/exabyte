@@ -1,0 +1,15 @@
+{
+  "name": "Tone.js",
+  "aliases": [
+    "tone",
+    "tonejs"
+  ],
+  "trap": false,
+  "desc": "Tone.js is a Web Audio library for creating interactive music in the browser, with synthesizers, effects, transport and scheduling.",
+  "wiki": null,
+  "url": "https://tonejs.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-113"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Adventure Game Studio",
+  "aliases": [
+    "AGS"
+  ],
+  "trap": false,
+  "desc": "Adventure Game Studio is an engine for point-and-click adventure games.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-9"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-525",
+  "name": "KUKA Robot Language",
+  "wiki": "KUKA Robot Language",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 270,
+  "desc": "The KUKA Robot Language, also known as KRL, is a proprietary programming language similar to Pascal and used to control KUKA robots.",
+  "page_title": "KUKA Robot Language",
+  "trap": false
+}

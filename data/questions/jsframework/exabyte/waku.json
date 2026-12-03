@@ -1,0 +1,15 @@
+{
+  "name": "Waku",
+  "aliases": [
+    "waku react"
+  ],
+  "trap": false,
+  "desc": "Waku is a minimal React framework focused on server components and static rendering.",
+  "wiki": null,
+  "url": "https://waku.gg",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "jsframework-68"
+}

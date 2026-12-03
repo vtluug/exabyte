@@ -1,0 +1,14 @@
+{
+  "id": "browser-103",
+  "name": "ViolaWWW",
+  "aliases": [
+    "viola"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "ViolaWWW was an early graphical web browser for X11, influential in the early web.",
+  "wiki": "ViolaWWW",
+  "url": null,
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "OnePlus",
+  "aliases": [
+    "One Plus"
+  ],
+  "trap": false,
+  "desc": "OnePlus is a Chinese smartphone brand known for flagship-style phones at lower prices.",
+  "wiki": null,
+  "url": "https://www.oneplus.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-33"
+}

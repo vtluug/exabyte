@@ -1,0 +1,15 @@
+{
+  "name": "RPG Maker",
+  "aliases": [
+    "RPGMaker"
+  ],
+  "trap": false,
+  "desc": "RPG Maker is a series of engines for creating role-playing games.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-34"
+}

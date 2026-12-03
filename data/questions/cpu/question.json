@@ -1,0 +1,62 @@
+{
+  "id": "cpu",
+  "prompt": "Name a CPU architecture",
+  "short": "CPU architecture",
+  "invalid": [
+    {
+      "match": [
+        "intel core i9",
+        "core i9",
+        "intel core"
+      ],
+      "message": "That is not a CPU architecture."
+    },
+    {
+      "match": [
+        "amd ryzen",
+        "ryzen",
+        "ryzen 9"
+      ],
+      "message": "That is not a CPU architecture."
+    },
+    {
+      "match": [
+        "apple m1",
+        "apple m2",
+        "apple m3",
+        "apple silicon"
+      ],
+      "message": "That is not a CPU architecture."
+    },
+    {
+      "match": [
+        "zen 4",
+        "zen 3",
+        "zen"
+      ],
+      "message": "That is not a CPU architecture."
+    },
+    {
+      "match": [
+        "cortex-a78",
+        "arm cortex",
+        "cortex"
+      ],
+      "message": "That is not a CPU architecture."
+    },
+    {
+      "match": [
+        "gpu",
+        "graphics processing unit"
+      ],
+      "message": "That is not a CPU architecture."
+    },
+    {
+      "match": [
+        "webassembly",
+        "wasm"
+      ],
+      "message": "That is not a CPU architecture."
+    }
+  ]
+}

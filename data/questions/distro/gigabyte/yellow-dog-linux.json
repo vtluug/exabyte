@@ -1,0 +1,13 @@
+{
+  "id": "distro-189",
+  "name": "Yellow Dog Linux",
+  "wiki": "Yellow Dog Linux",
+  "aliases": [
+    "Yellow Dog"
+  ],
+  "source": "List of Linux distributions",
+  "views": 2048,
+  "desc": "Yellow Dog Linux (YDL) is a discontinued free and open-source operating system for high-performance computing on multi-core processor computer architectures, focusing on GPU systems and computers using the POWER7 processor. The original developer was Terra Soft Solutions,",
+  "page_title": "Yellow Dog Linux",
+  "trap": false
+}

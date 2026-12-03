@@ -1,0 +1,15 @@
+{
+  "name": "AMD Am29000",
+  "aliases": [
+    "am29000",
+    "amd 29000"
+  ],
+  "trap": false,
+  "desc": "The AMD Am29000 is a 32-bit RISC instruction set architecture from 1987, used in embedded systems and laser printers.",
+  "wiki": "AMD Am29000",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-72"
+}

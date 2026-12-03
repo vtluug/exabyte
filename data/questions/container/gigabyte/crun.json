@@ -1,0 +1,13 @@
+{
+  "name": "crun",
+  "aliases": [],
+  "trap": false,
+  "desc": "crun is a fast OCI container runtime written in C.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-35"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "golangci-lint",
+  "aliases": [],
+  "trap": false,
+  "desc": "golangci-lint is a fast Go linters runner.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-20"
+}

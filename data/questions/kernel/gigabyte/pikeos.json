@@ -1,0 +1,14 @@
+{
+  "id": "kernel-43",
+  "name": "PikeOS",
+  "aliases": [
+    "pike os"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "PikeOS is a real-time operating system and separation microkernel from SYSGO.",
+  "wiki": "PikeOS",
+  "url": "https://www.sysgo.com/pikeos",
+  "trap": false
+}

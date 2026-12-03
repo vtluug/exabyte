@@ -1,0 +1,15 @@
+{
+  "name": "Leftist heap",
+  "aliases": [
+    "Leftist tree"
+  ],
+  "trap": false,
+  "desc": "Mergeable heap implemented as a leftist tree.",
+  "wiki": "Leftist tree",
+  "url": "https://en.wikipedia.org/wiki/Leftist_tree",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-60"
+}

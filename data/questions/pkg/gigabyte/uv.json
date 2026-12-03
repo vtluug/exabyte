@@ -1,0 +1,15 @@
+{
+  "name": "uv",
+  "aliases": [
+    "astral uv",
+    "uv python"
+  ],
+  "trap": false,
+  "desc": "uv is a fast Python package and project manager written in Rust by Astral, handling virtual environments, dependencies and tools.",
+  "wiki": "Uv (software)",
+  "url": "https://docs.astral.sh/uv/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-54"
+}

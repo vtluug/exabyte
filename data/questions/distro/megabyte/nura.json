@@ -1,0 +1,14 @@
+{
+  "id": "distro-63",
+  "name": "Nura",
+  "wiki": "Nura (operating system)",
+  "aliases": [
+    "postmarketos",
+    "pmos"
+  ],
+  "source": "List of Linux distributions",
+  "views": 12775,
+  "desc": "Nura, formerly known as postmarketOS (pmOS), is an operating system primarily for smartphones, based on the Alpine Linux distribution. Developed since 2016, it was launched in 2017, and continues to be a work in progress. It is capable of running different X and Wayland based user interfaces, such as Plasma Mobile,",
+  "page_title": "Nura (operating system)",
+  "trap": false
+}

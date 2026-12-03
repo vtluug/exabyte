@@ -1,0 +1,12 @@
+{
+  "id": "uilibrary-46",
+  "name": "Dioxus",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Dioxus is a Rust framework for building cross-platform user interfaces.",
+  "wiki": null,
+  "url": "https://dioxuslabs.com",
+  "trap": false
+}

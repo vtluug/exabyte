@@ -1,0 +1,13 @@
+{
+  "name": "Maud",
+  "aliases": [],
+  "trap": false,
+  "desc": "Maud is a Rust macro-based HTML templating library.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-45"
+}

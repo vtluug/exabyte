@@ -1,0 +1,15 @@
+{
+  "name": "Termite",
+  "aliases": [
+    "termite terminal"
+  ],
+  "trap": false,
+  "desc": "Termite is a lightweight VTE-based terminal emulator for X11, popular with tiling window manager users.",
+  "wiki": null,
+  "url": "https://github.com/thestinger/termite",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-46"
+}

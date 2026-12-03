@@ -1,0 +1,14 @@
+{
+  "name": "Helix",
+  "aliases": [
+    "helix editor"
+  ],
+  "trap": false,
+  "desc": "Helix is a modal terminal text editor written in Rust, using a selection-first editing model inspired by Kakoune.",
+  "wiki": "Helix (text editor)",
+  "url": "https://helix-editor.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-11"
+}

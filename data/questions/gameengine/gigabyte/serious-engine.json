@@ -1,0 +1,15 @@
+{
+  "name": "Serious Engine",
+  "aliases": [
+    "Serious Engine 4"
+  ],
+  "trap": false,
+  "desc": "Croteam game engine used for the Serious Sam series.",
+  "wiki": "Serious Engine",
+  "url": "https://github.com/Croteam-official/Serious-Engine",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-72"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NetHack",
+  "aliases": [],
+  "trap": true,
+  "desc": "Classic free and open-source roguelike dungeon crawler, first released in 1987 and known for its depth, permadeath, and Yendor quest.",
+  "wiki": "NetHack",
+  "url": "https://www.nethack.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-9"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Yandex Cloud",
+  "aliases": [],
+  "trap": false,
+  "desc": "Yandex Cloud is a Russian public cloud and hosting platform from Yandex.",
+  "wiki": null,
+  "url": "https://cloud.yandex.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-71"
+}

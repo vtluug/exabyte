@@ -1,0 +1,15 @@
+{
+  "name": "FlashBack Express",
+  "aliases": [
+    "FlashBack Recorder"
+  ],
+  "trap": false,
+  "desc": "Free screen recorder from Blueberry Software.",
+  "wiki": null,
+  "url": "https://www.flashbackrecorder.com/express/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-51"
+}

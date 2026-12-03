@@ -1,0 +1,15 @@
+{
+  "name": "Wing IDE",
+  "aliases": [
+    "Wingware"
+  ],
+  "trap": false,
+  "desc": "Wing IDE is a commercial Python IDE.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-68"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "BlueKeep",
+  "aliases": [
+    "CVE-2019-0708"
+  ],
+  "trap": false,
+  "desc": "BlueKeep was a pre-authentication remote code execution flaw in Windows Remote Desktop Services affecting older Windows versions.",
+  "wiki": "BlueKeep",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-37"
+}

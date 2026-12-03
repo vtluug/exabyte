@@ -1,0 +1,15 @@
+{
+  "name": "dnscrypt-proxy",
+  "aliases": [
+    "DNSCrypt"
+  ],
+  "trap": false,
+  "desc": "dnscrypt-proxy is a flexible DNS proxy supporting DNSCrypt and DoH.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-25"
+}

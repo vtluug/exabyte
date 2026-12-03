@@ -1,0 +1,14 @@
+{
+  "name": "Black Box",
+  "aliases": [
+    "blackbox-terminal"
+  ],
+  "trap": false,
+  "desc": "Black Box is a GTK4 terminal emulator for GNOME with a focus on simplicity.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-26"
+}

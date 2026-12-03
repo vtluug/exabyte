@@ -1,0 +1,12 @@
+{
+  "name": "SafeTwitch",
+  "aliases": [],
+  "trap": false,
+  "desc": "SafeTwitch is an open-source frontend for Twitch that removes ads and trackers and works without an account.",
+  "wiki": null,
+  "url": "https://codeberg.org/dragongoose/safetwitch",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-31"
+}

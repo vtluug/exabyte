@@ -1,0 +1,43 @@
+{
+  "id": "language",
+  "prompt": "Name a programming language",
+  "short": "Programming language",
+  "invalid": [
+    {
+      "match": [
+        "html",
+        "css",
+        "xml",
+        "json",
+        "yaml",
+        "markdown",
+        "svg",
+        "http"
+      ],
+      "message": "That is not a programming language."
+    },
+    {
+      "match": [
+        "linux",
+        "windows",
+        "macos",
+        "ubuntu",
+        "debian",
+        "android"
+      ],
+      "message": "That is not a programming language."
+    },
+    {
+      "match": [
+        "latex"
+      ],
+      "message": "That is not a programming language."
+    },
+    {
+      "match": [
+        "git"
+      ],
+      "message": "That is not a programming language."
+    }
+  ]
+}

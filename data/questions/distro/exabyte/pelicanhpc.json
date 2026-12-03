@@ -1,0 +1,11 @@
+{
+  "id": "distro-290",
+  "name": "PelicanHPC",
+  "wiki": "PelicanHPC",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 188,
+  "desc": "PelicanHPC is an operating system based on Debian Live, which provides a rapid means of setting up a high performance computer cluster. PelicanHPC was formerly known as ParallelKNOPPIX. PelicanHPC transitioned to its current name to better reflect its capabilities and focus on high-performance computing.",
+  "page_title": "PelicanHPC",
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "distro-61",
+  "name": "MX Linux",
+  "wiki": "MX Linux",
+  "aliases": [
+    "mx"
+  ],
+  "source": "List of Linux distributions",
+  "views": 7724,
+  "desc": "MX Linux is a midweight, desktop-oriented Linux distribution based on Debian Stable 13 \"trixie\" that emphasizes stability, performance, and ease of use. MX Linux uses core antiX components, with additional software created or packaged by the MX community.",
+  "page_title": "MX Linux",
+  "trap": false
+}

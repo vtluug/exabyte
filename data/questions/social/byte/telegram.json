@@ -1,0 +1,15 @@
+{
+  "name": "Telegram",
+  "aliases": [
+    "Telegram Messenger"
+  ],
+  "trap": false,
+  "desc": "Telegram is a cloud-based messaging app known for channels, groups, and bots.",
+  "wiki": null,
+  "url": "https://telegram.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-5"
+}

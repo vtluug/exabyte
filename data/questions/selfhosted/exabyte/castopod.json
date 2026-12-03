@@ -1,0 +1,14 @@
+{
+  "name": "Castopod",
+  "aliases": [
+    "Castopod podcast host"
+  ],
+  "trap": false,
+  "desc": "Castopod is a self-hosted podcast hosting platform with analytics and ActivityPub federation.",
+  "wiki": "Castopod",
+  "url": "https://castopod.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-92"
+}

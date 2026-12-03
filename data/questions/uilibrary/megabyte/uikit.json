@@ -1,0 +1,12 @@
+{
+  "name": "UIKit",
+  "aliases": [],
+  "trap": false,
+  "desc": "UIKit is Apple's imperative UI framework for iOS and tvOS, providing windows, views, view controllers and touch handling.",
+  "wiki": "UIKit",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-28"
+}

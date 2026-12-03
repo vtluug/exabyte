@@ -1,0 +1,15 @@
+{
+  "name": "Pinnacle Compositor",
+  "aliases": [
+    "pinnacle-comp"
+  ],
+  "trap": false,
+  "desc": "Pinnacle is a Wayland compositor built on wlroots for creating custom desktop shells.",
+  "wiki": null,
+  "url": "https://github.com/pinnacle-comp/pinnacle",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-42"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Flowblade",
+  "aliases": [
+    "Flow Blade"
+  ],
+  "trap": false,
+  "desc": "Flowblade is a multitrack non-linear video editor for Linux.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-27"
+}

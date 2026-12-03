@@ -1,0 +1,13 @@
+{
+  "id": "distro-199",
+  "name": "BLAG Linux and GNU",
+  "wiki": "BLAG Linux and GNU",
+  "aliases": [
+    "blag"
+  ],
+  "source": "List of Linux distributions",
+  "views": 361,
+  "desc": "BLAG Linux and GNU is a discontinued Linux distribution that was made by the Brixton Linux Action Group. BLAG was a single-CD distro with a range of default desktop applications, including multimedia, graphics, desktop internet applications and more. BLAG also included a collection of server packages.",
+  "page_title": "BLAG Linux and GNU",
+  "trap": false
+}

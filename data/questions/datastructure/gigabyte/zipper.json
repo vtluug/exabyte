@@ -1,0 +1,15 @@
+{
+  "name": "Zipper",
+  "aliases": [
+    "Zipper data structure"
+  ],
+  "trap": false,
+  "desc": "A zipper tracks a position in a persistent data structure.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-70"
+}

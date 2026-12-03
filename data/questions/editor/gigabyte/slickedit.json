@@ -1,0 +1,12 @@
+{
+  "name": "SlickEdit",
+  "aliases": [],
+  "trap": false,
+  "desc": "SlickEdit is a commercial, cross-platform code editor known for emulating vi and Emacs keybindings.",
+  "wiki": "SlickEdit",
+  "url": "https://www.slickedit.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-42"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Unix",
+  "aliases": [
+    "Unix operating system"
+  ],
+  "trap": false,
+  "desc": "Unix is the influential operating system created at Bell Labs in 1969 by Ken Thompson, Dennis Ritchie, and colleagues.",
+  "wiki": "Unix",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-3"
+}

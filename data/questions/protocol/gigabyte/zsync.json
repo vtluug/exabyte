@@ -1,0 +1,14 @@
+{
+  "name": "zsync",
+  "aliases": [
+    "zsync protocol"
+  ],
+  "trap": false,
+  "desc": "zsync is a file-transfer protocol and tool that downloads only changed blocks using rsync-like checksums over HTTP.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-35"
+}

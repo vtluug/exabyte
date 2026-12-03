@@ -1,0 +1,15 @@
+{
+  "name": "PixiJS",
+  "aliases": [
+    "Pixi JS"
+  ],
+  "trap": false,
+  "desc": "PixiJS is a fast 2D rendering library for the web.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-29"
+}

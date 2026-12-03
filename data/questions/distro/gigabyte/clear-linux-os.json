@@ -1,0 +1,13 @@
+{
+  "id": "distro-112",
+  "name": "Clear Linux OS",
+  "wiki": "Clear Linux OS",
+  "aliases": [
+    "Clear Linux"
+  ],
+  "source": "List of Linux distributions",
+  "views": 1605,
+  "desc": "Clear Linux OS is a discontinued Linux distribution, once developed and maintained on Intel's 01.org open-source platform, and optimized for Intel's microprocessors with an emphasis on performance and security. Its optimizations were also effective on AMD systems. Clear Linux OS followed a rolling release model.",
+  "page_title": "Clear Linux OS",
+  "trap": false
+}

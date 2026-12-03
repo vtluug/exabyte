@@ -1,0 +1,11 @@
+{
+  "id": "language-431",
+  "name": "Agora",
+  "wiki": "Agora (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 264,
+  "desc": "Agora is a reflective, prototype-based, object-oriented programming language that is based exclusively on message passing and not delegation. Agora was intended to show that even subject to that limit, it is possible to build a full object-oriented language that features inheritance, cloning, and reflective operators.",
+  "page_title": "Agora (programming language)",
+  "trap": false
+}

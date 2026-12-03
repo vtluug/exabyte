@@ -1,0 +1,14 @@
+{
+  "name": "FTP",
+  "aliases": [
+    "File Transfer Protocol"
+  ],
+  "trap": false,
+  "desc": "FTP is the classic File Transfer Protocol for moving files between a client and server over a network, typically on port 21.",
+  "wiki": "File Transfer Protocol",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-1"
+}

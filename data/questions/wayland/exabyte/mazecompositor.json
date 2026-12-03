@@ -1,0 +1,13 @@
+{
+  "name": "Mazecompositor",
+  "aliases": [],
+  "trap": false,
+  "desc": "Mazecompositor is a Qt Wayland example compositor that presents applications inside a 3D maze.",
+  "wiki": "List of display servers",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-36"
+}

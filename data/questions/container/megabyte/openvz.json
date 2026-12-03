@@ -1,0 +1,13 @@
+{
+  "name": "OpenVZ",
+  "aliases": [],
+  "trap": false,
+  "desc": "OpenVZ is an OS-level virtualization technology for Linux that runs multiple isolated containers on a single kernel.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/OpenVZ",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-30"
+}

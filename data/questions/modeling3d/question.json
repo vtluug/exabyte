@@ -1,0 +1,21 @@
+{
+  "id": "modeling3d",
+  "prompt": "Name a 3D modeling or animation tool",
+  "short": "3D modeling or animation tool",
+  "invalid": [
+    {
+      "match": [
+        "3d",
+        "modeling",
+        "animation",
+        "render",
+        "cad",
+        "software",
+        "tool",
+        "graphics",
+        "game engine"
+      ],
+      "message": "That is not a specific 3D modeling or animation tool."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "sed",
+  "aliases": [
+    "stream editor"
+  ],
+  "trap": false,
+  "desc": "sed is a Unix stream editor developed at Bell Labs by Lee E. McMahon in the 1970s.",
+  "wiki": "Sed",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-17"
+}

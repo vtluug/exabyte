@@ -1,0 +1,16 @@
+{
+  "name": "SIL Open Font License",
+  "aliases": [
+    "OFL",
+    "Open Font License"
+  ],
+  "trap": false,
+  "desc": "The SIL Open Font License is a free license for fonts that permits use, modification, and redistribution.",
+  "wiki": null,
+  "url": "https://openfontlicense.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-41"
+}

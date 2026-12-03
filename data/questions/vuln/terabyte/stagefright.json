@@ -1,0 +1,14 @@
+{
+  "name": "Stagefright",
+  "aliases": [
+    "Stagefright bug"
+  ],
+  "trap": false,
+  "desc": "Stagefright was a set of Android media-library vulnerabilities that could be triggered by crafted multimedia messages.",
+  "wiki": "Stagefright (bug)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-104"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Hyprland",
+  "aliases": [],
+  "trap": true,
+  "desc": "Hyprland is a dynamic tiling Wayland compositor known for animations, rounded corners and extensive customization; it does not depend on wlroots.",
+  "wiki": "Hyprland",
+  "url": "https://hyprland.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-8"
+}

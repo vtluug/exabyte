@@ -1,0 +1,14 @@
+{
+  "name": "XDA Developers",
+  "aliases": [
+    "XDA"
+  ],
+  "trap": false,
+  "desc": "XDA Developers is a mobile development and Android enthusiast site with news and forums.",
+  "wiki": "XDA Developers",
+  "url": "https://www.xda-developers.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-32"
+}

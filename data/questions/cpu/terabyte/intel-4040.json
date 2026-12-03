@@ -1,0 +1,15 @@
+{
+  "name": "Intel 4040",
+  "aliases": [
+    "4040"
+  ],
+  "trap": false,
+  "desc": "Intel 4-bit microprocessor successor to the 4004.",
+  "wiki": "Intel 4040",
+  "url": "https://en.wikipedia.org/wiki/Intel_4040",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-45"
+}

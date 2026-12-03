@@ -1,0 +1,14 @@
+{
+  "id": "statichost-14",
+  "name": "Azure Blob Storage",
+  "aliases": [
+    "azure blob static hosting"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Azure Blob Storage can host static websites through its static website endpoint.",
+  "wiki": "Azure Blob Storage",
+  "url": "https://azure.microsoft.com/en-us/products/storage/blobs/",
+  "trap": false
+}

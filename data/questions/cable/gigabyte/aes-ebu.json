@@ -1,0 +1,15 @@
+{
+  "name": "AES/EBU",
+  "aliases": [
+    "AES3"
+  ],
+  "trap": false,
+  "desc": "AES/EBU is a professional digital audio cable and interface standard.",
+  "wiki": "AES3",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-61"
+}

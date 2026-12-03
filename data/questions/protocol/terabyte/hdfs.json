@@ -1,0 +1,15 @@
+{
+  "name": "HDFS",
+  "aliases": [
+    "Hadoop Distributed File System"
+  ],
+  "trap": false,
+  "desc": "HDFS is the distributed file system protocol used by Apache Hadoop.",
+  "wiki": "Apache Hadoop",
+  "url": "https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-47"
+}

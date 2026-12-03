@@ -1,0 +1,15 @@
+{
+  "name": "NaiveProxy",
+  "aliases": [
+    "Naive Proxy"
+  ],
+  "trap": false,
+  "desc": "NaiveProxy is a proxy that uses Chromium's network stack for camouflage.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-46"
+}

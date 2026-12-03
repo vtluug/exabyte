@@ -1,0 +1,14 @@
+{
+  "id": "protocol-59",
+  "name": "BiModem",
+  "aliases": [
+    "bi modem"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "BiModem is a bidirectional file transfer protocol for modems and BBSes.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/BiModem",
+  "trap": false
+}

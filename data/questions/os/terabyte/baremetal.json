@@ -1,0 +1,13 @@
+{
+  "id": "os-302",
+  "name": "BareMetal",
+  "wiki": "BareMetal",
+  "aliases": [
+    "bare metal os"
+  ],
+  "source": "List of operating systems",
+  "views": 760,
+  "desc": "BareMetal is an exokernel-based single address space operating system (OS) created by Return Infinity. It is written in assembly to achieve high-performance computing with minimal footprint with a \"just enough operating system\" (JeOS) approach.",
+  "page_title": "BareMetal",
+  "trap": false
+}

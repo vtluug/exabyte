@@ -1,0 +1,15 @@
+{
+  "name": "Mo.js",
+  "aliases": [
+    "Mo"
+  ],
+  "trap": false,
+  "desc": "Mo.js is a motion graphics library for creating animations and visual effects on the web.",
+  "wiki": null,
+  "url": "https://mojs.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-147"
+}

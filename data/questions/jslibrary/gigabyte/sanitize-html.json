@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-97",
+  "name": "sanitize-html",
+  "aliases": [
+    "sanitize html"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "sanitize-html is a library for cleaning untrusted HTML.",
+  "wiki": null,
+  "url": "https://github.com/apostrophecms/sanitize-html",
+  "trap": false
+}

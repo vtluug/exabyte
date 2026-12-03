@@ -1,0 +1,15 @@
+{
+  "name": "Astro",
+  "aliases": [
+    "astrojs",
+    "astro framework"
+  ],
+  "trap": false,
+  "desc": "Astro is an open-source web framework focused on content sites, shipping minimal JavaScript through its islands architecture and supporting multiple UI frameworks.",
+  "wiki": null,
+  "url": "https://astro.build",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-20"
+}

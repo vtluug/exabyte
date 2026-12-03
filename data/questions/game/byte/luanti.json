@@ -1,0 +1,14 @@
+{
+  "name": "Luanti",
+  "aliases": [
+    "Minetest"
+  ],
+  "trap": false,
+  "desc": "Free and open-source voxel game engine and sandbox formerly called Minetest, used to build blocky worlds and games.",
+  "wiki": "Luanti",
+  "url": "https://www.luanti.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-2"
+}

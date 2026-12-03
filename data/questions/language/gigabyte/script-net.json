@@ -1,0 +1,13 @@
+{
+  "id": "language-387",
+  "name": "Script.NET",
+  "wiki": "Script.NET",
+  "aliases": [
+    "scriptnet"
+  ],
+  "source": "List of programming languages",
+  "views": 457,
+  "desc": "Script.NET or S# is a metaprogramming language that provides scripting functionality in Microsoft .NET applications, allowing runtime execution of custom functionality, similar to VBA in Microsoft Office applications. The syntax of Script.NET is similar to JavaScript.",
+  "page_title": "Script.NET",
+  "trap": false
+}

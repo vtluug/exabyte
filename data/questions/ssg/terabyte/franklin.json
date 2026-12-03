@@ -1,0 +1,15 @@
+{
+  "name": "Franklin",
+  "aliases": [
+    "Franklin.jl"
+  ],
+  "trap": false,
+  "desc": "Franklin is a static site generator for Julia, aimed at technical blogs and documentation.",
+  "wiki": null,
+  "url": "https://franklinjl.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-41"
+}

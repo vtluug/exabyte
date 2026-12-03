@@ -1,0 +1,15 @@
+{
+  "name": "Open Library Foundation",
+  "aliases": [
+    "OLF"
+  ],
+  "trap": false,
+  "desc": "The Open Library Foundation supports open-source library technology projects such as FOLIO and VuFind.",
+  "wiki": null,
+  "url": "https://openlibraryfoundation.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-69"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "PrBoom+",
+  "aliases": [
+    "PrBoom Plus"
+  ],
+  "trap": false,
+  "desc": "PrBoom+ is a Doom source port focused on demo compatibility and speed.",
+  "wiki": null,
+  "url": "https://github.com/coelckers/prboom-plus",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "game-102"
+}

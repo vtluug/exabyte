@@ -1,0 +1,13 @@
+{
+  "name": "Camellia",
+  "aliases": [],
+  "trap": false,
+  "desc": "Camellia is a symmetric block cipher standardized in Japan and used in TLS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-29"
+}

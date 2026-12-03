@@ -1,0 +1,15 @@
+{
+  "name": "DCLUG",
+  "aliases": [
+    "Washington DC Linux Users Group"
+  ],
+  "trap": false,
+  "desc": "DCLUG is the Washington DC Linux Users Group.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-14"
+}

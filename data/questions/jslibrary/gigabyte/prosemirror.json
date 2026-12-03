@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-93",
+  "name": "ProseMirror",
+  "aliases": [
+    "prose mirror"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "ProseMirror is a toolkit for building rich-text editors.",
+  "wiki": null,
+  "url": "https://prosemirror.net",
+  "trap": false
+}

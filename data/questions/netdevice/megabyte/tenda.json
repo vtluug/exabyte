@@ -1,0 +1,15 @@
+{
+  "name": "Tenda",
+  "aliases": [
+    "Tenda Technology"
+  ],
+  "trap": false,
+  "desc": "Tenda is a Chinese networking equipment manufacturer known for home routers and Wi-Fi products.",
+  "wiki": null,
+  "url": "https://www.tenda.com.cn",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-36"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cpu-67",
+  "name": "UNIVAC I",
+  "aliases": [
+    "univac 1"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "UNIVAC I is the first commercial computer architecture in the United States.",
+  "wiki": "UNIVAC I",
+  "url": null,
+  "trap": false
+}

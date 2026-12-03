@@ -1,0 +1,15 @@
+{
+  "name": "Austin Linux Users Group",
+  "aliases": [
+    "AustinLUG"
+  ],
+  "trap": false,
+  "desc": "Austin Linux Users Group is a community group for Linux users in Austin, Texas.",
+  "wiki": null,
+  "url": "https://austinlug.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-1"
+}

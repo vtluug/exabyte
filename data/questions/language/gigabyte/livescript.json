@@ -1,0 +1,11 @@
+{
+  "id": "language-304",
+  "name": "LiveScript",
+  "wiki": "LiveScript (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 486,
+  "desc": "LiveScript is a functional programming language that transpiles to JavaScript. It was created by Jeremy Ashkenas, the creator of CoffeeScript, along with Satoshi Muramaki, George Zahariev, and many others. (The name may be a homage to the beta name of JavaScript; for a few months in 1995,",
+  "page_title": "LiveScript (programming language)",
+  "trap": false
+}

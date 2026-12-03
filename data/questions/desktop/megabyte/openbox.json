@@ -1,0 +1,12 @@
+{
+  "name": "Openbox",
+  "aliases": [],
+  "trap": false,
+  "desc": "Openbox is a lightweight, highly configurable stacking window manager for X11, often used as the WM inside LXDE or other minimal desktops.",
+  "wiki": "Openbox",
+  "url": "http://openbox.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-14"
+}

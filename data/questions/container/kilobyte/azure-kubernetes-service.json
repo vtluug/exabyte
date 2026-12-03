@@ -1,0 +1,15 @@
+{
+  "name": "Azure Kubernetes Service",
+  "aliases": [
+    "AKS"
+  ],
+  "trap": false,
+  "desc": "Azure Kubernetes Service is Microsoft's managed Kubernetes offering.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-7"
+}

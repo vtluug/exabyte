@@ -1,0 +1,15 @@
+{
+  "name": "Rowhammer",
+  "aliases": [
+    "rowhammer attack",
+    "row hammer"
+  ],
+  "trap": false,
+  "desc": "Rowhammer repeatedly accesses DRAM rows to flip bits in neighboring rows, potentially altering memory and privilege data.",
+  "wiki": "Rowhammer",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-98"
+}

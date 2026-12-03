@@ -1,0 +1,15 @@
+{
+  "name": "Mill",
+  "aliases": [
+    "Mill build tool"
+  ],
+  "trap": false,
+  "desc": "Mill is a fast JVM build tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-48"
+}

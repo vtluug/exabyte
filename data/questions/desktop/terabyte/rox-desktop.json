@@ -1,0 +1,15 @@
+{
+  "name": "ROX Desktop",
+  "aliases": [
+    "ROX"
+  ],
+  "trap": false,
+  "desc": "ROX Desktop is a lightweight desktop environment for Unix-like systems based on the ROX-Filer file manager.",
+  "wiki": null,
+  "url": "https://rox.sourceforge.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "desktop-62"
+}

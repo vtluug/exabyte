@@ -1,0 +1,14 @@
+{
+  "name": "Motif",
+  "aliases": [
+    "motif toolkit"
+  ],
+  "trap": false,
+  "desc": "Motif is a Unix GUI toolkit standardized by the Open Group, providing the widgets used by CDE and many 1990s workstation applications.",
+  "wiki": "Motif (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-97"
+}

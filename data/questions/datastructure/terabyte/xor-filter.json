@@ -1,0 +1,13 @@
+{
+  "name": "XOR filter",
+  "aliases": [],
+  "trap": false,
+  "desc": "Static probabilistic membership filter with compact fingerprints.",
+  "wiki": null,
+  "url": "https://arxiv.org/abs/1912.08258",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-83"
+}

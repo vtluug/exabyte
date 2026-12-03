@@ -1,0 +1,15 @@
+{
+  "name": "Apache Hive",
+  "aliases": [
+    "Hive"
+  ],
+  "trap": false,
+  "desc": "Apache Hive is a data warehouse system for querying large datasets with SQL.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-25"
+}

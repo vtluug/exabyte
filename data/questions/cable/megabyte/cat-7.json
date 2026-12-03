@@ -1,0 +1,16 @@
+{
+  "name": "Cat 7",
+  "aliases": [
+    "CAT7",
+    "Category 7"
+  ],
+  "trap": false,
+  "desc": "Cat 7 is a shielded twisted-pair cable category for high-speed Ethernet.",
+  "wiki": "Category 7 cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-29"
+}

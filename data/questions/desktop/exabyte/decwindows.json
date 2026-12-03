@@ -1,0 +1,13 @@
+{
+  "name": "DECwindows",
+  "aliases": [],
+  "trap": false,
+  "desc": "DECwindows was Digital's X11-based desktop environment for VMS and Ultrix.",
+  "wiki": "DECwindows",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-67"
+}

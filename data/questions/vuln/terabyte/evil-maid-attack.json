@@ -1,0 +1,14 @@
+{
+  "name": "Evil maid attack",
+  "aliases": [
+    "evil maid"
+  ],
+  "trap": false,
+  "desc": "An evil maid attack assumes physical access to a device to tamper with boot components or steal credentials.",
+  "wiki": "Evil maid attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-90"
+}

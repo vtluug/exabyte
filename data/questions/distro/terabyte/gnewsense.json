@@ -1,0 +1,11 @@
+{
+  "id": "distro-220",
+  "name": "gNewSense",
+  "wiki": "gNewSense",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 690,
+  "desc": "gNewSense is a Linux distribution that was actively developed from 2006 to 2016. It is based on Debian, and development was initially sponsored by the Free Software Foundation. It was created with the goal of providing user-friendliness while excluding any proprietary (e.g. binary blobs) and other non-free software.",
+  "page_title": "GNewSense",
+  "trap": false
+}

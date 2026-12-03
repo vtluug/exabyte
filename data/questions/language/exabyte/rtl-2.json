@@ -1,0 +1,13 @@
+{
+  "id": "language-673",
+  "name": "RTL/2",
+  "wiki": "RTL/2",
+  "aliases": [
+    "rtl2"
+  ],
+  "source": "List of programming languages",
+  "views": 95,
+  "desc": "RTL/2 (Real-Time Language) is a discontinued high-level programming language for use in real-time computing, developed at Imperial Chemical Industries, Ltd. (ICI), by J.G.P. Barnes. It was originally used internally in ICI but was distributed by SPL International in 1974. It was based on concepts from ALGOL 68,",
+  "page_title": "RTL/2",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "CloudBees",
+  "aliases": [
+    "CloudBees CI"
+  ],
+  "trap": false,
+  "desc": "CloudBees provides enterprise CI/CD built around Jenkins.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-32"
+}

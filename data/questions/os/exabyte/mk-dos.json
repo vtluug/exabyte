@@ -1,0 +1,13 @@
+{
+  "id": "os-443",
+  "name": "MK-DOS",
+  "wiki": "MK-DOS",
+  "aliases": [
+    "mkdos"
+  ],
+  "source": "List of operating systems",
+  "views": 103,
+  "desc": "MK-DOS was one of the most widespread operating systems for Elektronika BK personal computers, developed by Mikhail Korolev and Dmitriy Butyrskiy from 1993. Like ANDOS, the system provided full compatibility for all models, emulating the BK-0010 environments on the more modern BK-0011 and BK-0011M machines.",
+  "page_title": "MK-DOS",
+  "trap": false
+}

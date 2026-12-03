@@ -1,0 +1,15 @@
+{
+  "name": "PDP-10",
+  "aliases": [
+    "pdp10",
+    "decsystem-10"
+  ],
+  "trap": false,
+  "desc": "The PDP-10 is Digital Equipment Corporation's 36-bit mainframe instruction set architecture, used in DECsystem-10 and DECSYSTEM-20 machines.",
+  "wiki": "PDP-10",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-32"
+}

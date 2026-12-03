@@ -1,0 +1,12 @@
+{
+  "name": "Letterboxd",
+  "aliases": [],
+  "trap": false,
+  "desc": "Letterboxd is a social film-discovery platform for rating, reviewing, and listing movies.",
+  "wiki": "Letterboxd",
+  "url": "https://letterboxd.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-72"
+}

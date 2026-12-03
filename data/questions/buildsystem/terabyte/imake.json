@@ -1,0 +1,13 @@
+{
+  "name": "Imake",
+  "aliases": [],
+  "trap": false,
+  "desc": "imake is an X11 build system that generates Makefiles from Imakefiles using the C preprocessor.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Imake",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-64"
+}

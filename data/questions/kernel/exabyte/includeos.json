@@ -1,0 +1,14 @@
+{
+  "id": "kernel-88",
+  "name": "IncludeOS",
+  "wiki": "IncludeOS",
+  "aliases": [
+    "includeos unikernel",
+    "IncludeOS kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 279,
+  "desc": "IncludeOS is a minimal, open source, unikernel operating system for cloud services and IoT, developed by Alf Walla and Andreas \u00c5kesson. IncludeOS allows users to run C++ applications in the cloud without any operating system. IncludeOS runs on virtual machines like Linux KVM, and VMWare ESXi/Fusion.",
+  "page_title": "IncludeOS",
+  "trap": false
+}

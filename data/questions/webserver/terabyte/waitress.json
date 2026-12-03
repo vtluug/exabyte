@@ -1,0 +1,15 @@
+{
+  "name": "Waitress",
+  "aliases": [
+    "waitress wsgi"
+  ],
+  "trap": false,
+  "desc": "Waitress is a production-quality pure-Python WSGI server.",
+  "wiki": null,
+  "url": "https://docs.pylonsproject.org/projects/waitress/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "webserver-61"
+}

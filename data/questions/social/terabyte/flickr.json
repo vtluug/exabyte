@@ -1,0 +1,12 @@
+{
+  "name": "Flickr",
+  "aliases": [],
+  "trap": false,
+  "desc": "Flickr is a photo-sharing and social community site popular with photographers.",
+  "wiki": "Flickr",
+  "url": "https://flickr.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-65"
+}

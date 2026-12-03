@@ -1,0 +1,15 @@
+{
+  "name": "Virgin Media",
+  "aliases": [
+    "Virgin Media O2"
+  ],
+  "trap": false,
+  "desc": "Virgin Media is a UK cable broadband and media company.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-26"
+}

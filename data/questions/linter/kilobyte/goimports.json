@@ -1,0 +1,15 @@
+{
+  "name": "goimports",
+  "aliases": [
+    "Go imports"
+  ],
+  "trap": false,
+  "desc": "goimports formats Go code and fixes missing imports.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-19"
+}

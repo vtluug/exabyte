@@ -1,0 +1,14 @@
+{
+  "name": "MiniDLNA",
+  "aliases": [
+    "ReadyMedia"
+  ],
+  "trap": false,
+  "desc": "MiniDLNA, also known as ReadyMedia, is a lightweight DLNA and UPnP media server for sharing files on a LAN.",
+  "wiki": "MiniDLNA",
+  "url": "https://sourceforge.net/projects/minidlna/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-82"
+}

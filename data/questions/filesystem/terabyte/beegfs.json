@@ -1,0 +1,15 @@
+{
+  "name": "BeeGFS",
+  "aliases": [
+    "BeeGFS parallel file system",
+    "Fraunhofer BeeGFS"
+  ],
+  "trap": false,
+  "desc": "BeeGFS is a parallel cluster filesystem from Fraunhofer for HPC and AI workloads.",
+  "wiki": "BeeGFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-48"
+}

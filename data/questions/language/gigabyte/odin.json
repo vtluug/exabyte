@@ -1,0 +1,16 @@
+{
+  "name": "Odin",
+  "aliases": [
+    "Odin language",
+    "Odin programming language"
+  ],
+  "trap": false,
+  "desc": "Odin is a general-purpose programming language focused on simplicity, performance, and data-oriented design.",
+  "wiki": null,
+  "url": "https://odin-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-339"
+}

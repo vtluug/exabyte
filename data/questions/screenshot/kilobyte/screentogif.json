@@ -1,0 +1,15 @@
+{
+  "name": "ScreenToGif",
+  "aliases": [
+    "Screen To Gif"
+  ],
+  "trap": false,
+  "desc": "ScreenToGif records screen regions and edits GIFs on Windows.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-17"
+}

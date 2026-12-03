@@ -1,0 +1,16 @@
+{
+  "name": "Apache HTTP Server",
+  "aliases": [
+    "Apache",
+    "Apache2",
+    "Apache httpd"
+  ],
+  "trap": false,
+  "desc": "The Apache HTTP Server is a widely deployed open-source web server from the Apache Software Foundation, commonly called httpd.",
+  "wiki": "Apache HTTP Server",
+  "url": "https://httpd.apache.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-1"
+}

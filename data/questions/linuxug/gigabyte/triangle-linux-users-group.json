@@ -1,0 +1,15 @@
+{
+  "name": "Triangle Linux Users Group",
+  "aliases": [
+    "TriLUG"
+  ],
+  "trap": false,
+  "desc": "TriLUG is a Linux users group serving the Research Triangle region of North Carolina.",
+  "wiki": null,
+  "url": "https://www.trilug.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-10"
+}

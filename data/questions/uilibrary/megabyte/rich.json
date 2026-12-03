@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-18",
+  "name": "Rich",
+  "aliases": [
+    "rich python"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Rich is a Python library for rich text and beautiful formatting in the terminal.",
+  "wiki": null,
+  "url": "https://rich.readthedocs.io",
+  "trap": false
+}

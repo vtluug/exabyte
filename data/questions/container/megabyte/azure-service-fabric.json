@@ -1,0 +1,15 @@
+{
+  "name": "Azure Service Fabric",
+  "aliases": [
+    "Service Fabric"
+  ],
+  "trap": false,
+  "desc": "Azure Service Fabric is Microsoft's distributed systems platform for deploying and managing microservices and containers.",
+  "wiki": null,
+  "url": "https://learn.microsoft.com/en-us/azure/service-fabric/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-20"
+}

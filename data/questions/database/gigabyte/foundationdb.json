@@ -1,0 +1,13 @@
+{
+  "name": "FoundationDB",
+  "aliases": [],
+  "trap": false,
+  "desc": "FoundationDB is a distributed key-value store with ACID transactions.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-49"
+}

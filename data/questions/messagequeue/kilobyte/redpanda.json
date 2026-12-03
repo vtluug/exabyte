@@ -1,0 +1,15 @@
+{
+  "name": "Redpanda",
+  "aliases": [
+    "Redpanda Data"
+  ],
+  "trap": false,
+  "desc": "Redpanda is a Kafka-compatible event streaming platform written in C++.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-17"
+}

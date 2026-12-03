@@ -1,0 +1,15 @@
+{
+  "name": "MicroC/OS-II",
+  "aliases": [
+    "uC/OS-II"
+  ],
+  "trap": false,
+  "desc": "MicroC/OS-II is a small preemptive real-time kernel by Jean Labrosse, later developed by Micrium.",
+  "wiki": "Micro-Controller Operating Systems",
+  "url": "https://en.wikipedia.org/wiki/Micro-Controller_Operating_Systems",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-39"
+}

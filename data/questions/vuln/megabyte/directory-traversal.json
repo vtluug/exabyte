@@ -1,0 +1,15 @@
+{
+  "name": "Directory traversal",
+  "aliases": [
+    "path traversal",
+    "directory traversal attack"
+  ],
+  "trap": false,
+  "desc": "Directory traversal uses crafted paths such as ../ to access files outside the intended directory.",
+  "wiki": "Directory traversal attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-15"
+}

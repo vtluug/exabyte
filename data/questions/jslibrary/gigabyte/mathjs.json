@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-76",
+  "name": "mathjs",
+  "aliases": [
+    "math.js"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "mathjs is an extensive math library for JavaScript and Node.js.",
+  "wiki": "Math.js",
+  "url": "https://mathjs.org",
+  "trap": false
+}

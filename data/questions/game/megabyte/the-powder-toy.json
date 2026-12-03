@@ -1,0 +1,14 @@
+{
+  "id": "game-26",
+  "name": "The Powder Toy",
+  "aliases": [
+    "powder toy"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "The Powder Toy is an open-source falling-sand physics sandbox.",
+  "wiki": "The Powder Toy",
+  "url": "https://powdertoy.co.uk",
+  "trap": false
+}

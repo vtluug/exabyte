@@ -1,0 +1,15 @@
+{
+  "name": "Ivy",
+  "aliases": [
+    "Apache Ivy"
+  ],
+  "trap": false,
+  "desc": "Apache Ivy is a dependency manager for Java, often used with Ant.",
+  "wiki": null,
+  "url": "https://ant.apache.org/ivy/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-59"
+}

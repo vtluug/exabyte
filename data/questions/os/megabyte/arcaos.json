@@ -1,0 +1,13 @@
+{
+  "id": "os-24",
+  "name": "ArcaOS",
+  "wiki": "ArcaOS",
+  "aliases": [
+    "arca os"
+  ],
+  "source": "List of operating systems",
+  "views": 5470,
+  "desc": "ArcaOS is a proprietary operating system based on OS/2, developed and marketed by Arca Noae, LLC under license from IBM. It was first released in 2017 and builds on OS/2 Warp 4.52 by adding support for new hardware, fixing defects and limitations in the operating system, and by including new applications and tools,",
+  "page_title": "ArcaOS",
+  "trap": false
+}

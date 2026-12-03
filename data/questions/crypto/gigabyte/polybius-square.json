@@ -1,0 +1,16 @@
+{
+  "name": "Polybius square",
+  "aliases": [
+    "Polybius cipher",
+    "Polybius checkerboard"
+  ],
+  "trap": false,
+  "desc": "A classical substitution cipher that encodes letters as pairs of coordinates in a 5x5 grid.",
+  "wiki": "Polybius square",
+  "url": "https://en.wikipedia.org/wiki/Polybius_square",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-55"
+}

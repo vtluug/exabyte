@@ -1,0 +1,14 @@
+{
+  "name": "Scoop",
+  "aliases": [
+    "scoop package manager"
+  ],
+  "trap": false,
+  "desc": "Scoop is a command-line package manager for Windows focused on developer tools and per-user, no-admin installs.",
+  "wiki": "Scoop (software)",
+  "url": "https://scoop.sh/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-50"
+}

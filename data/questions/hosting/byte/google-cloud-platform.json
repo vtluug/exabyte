@@ -1,0 +1,14 @@
+{
+  "id": "hosting-3",
+  "name": "Google Cloud Platform",
+  "wiki": "Google Cloud Platform",
+  "aliases": [
+    "GCP",
+    "Google Cloud"
+  ],
+  "source": "curated web hosting provider list",
+  "views": 24989,
+  "desc": "Google Cloud is a suite of cloud computing services offered by Google that provides a series of modular cloud services including computing, data storage, data analytics, and machine learning, alongside a set of management tools. It runs on the same infrastructure that Google uses internally for its end-user products,",
+  "page_title": "Google Cloud Platform",
+  "trap": false
+}

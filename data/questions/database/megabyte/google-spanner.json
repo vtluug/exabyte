@@ -1,0 +1,15 @@
+{
+  "name": "Google Spanner",
+  "aliases": [
+    "Spanner"
+  ],
+  "trap": false,
+  "desc": "Google Spanner is a globally distributed, horizontally scalable relational database service.",
+  "wiki": "Spanner (database)",
+  "url": "https://cloud.google.com/spanner",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-31"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "sysfs",
+  "aliases": [
+    "sys file system"
+  ],
+  "trap": false,
+  "desc": "sysfs is a pseudo-filesystem that exports kernel device and driver information, usually mounted at /sys.",
+  "wiki": "Sysfs",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-18"
+}

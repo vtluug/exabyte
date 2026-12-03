@@ -1,0 +1,16 @@
+{
+  "name": "JPEG",
+  "aliases": [
+    "JPG",
+    "JFIF"
+  ],
+  "trap": false,
+  "desc": "JPEG is a widely used lossy image format for photographs.",
+  "wiki": "JPEG",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-3"
+}

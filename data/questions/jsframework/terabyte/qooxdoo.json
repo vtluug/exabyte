@@ -1,0 +1,15 @@
+{
+  "name": "qooxdoo",
+  "aliases": [
+    "qooxdoo framework"
+  ],
+  "trap": false,
+  "desc": "qooxdoo is an open-source JavaScript framework for building rich internet applications and mobile apps.",
+  "wiki": null,
+  "url": "https://qooxdoo.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-57"
+}

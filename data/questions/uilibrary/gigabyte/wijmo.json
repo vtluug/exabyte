@@ -1,0 +1,15 @@
+{
+  "name": "Wijmo",
+  "aliases": [
+    "Wijmo UI"
+  ],
+  "trap": false,
+  "desc": "Wijmo is a commercial JavaScript UI component library from GrapeCity focused on data grids and charts.",
+  "wiki": null,
+  "url": "https://www.grapecity.com/wijmo",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-77"
+}

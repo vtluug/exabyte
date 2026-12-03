@@ -1,0 +1,12 @@
+{
+  "name": "BreezeWiki",
+  "aliases": [],
+  "trap": false,
+  "desc": "BreezeWiki is an open-source frontend for Fandom wikis that strips ads, trackers, and excessive scripts.",
+  "wiki": null,
+  "url": "https://breezewiki.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-7"
+}

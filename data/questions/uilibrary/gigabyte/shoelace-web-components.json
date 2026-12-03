@@ -1,0 +1,15 @@
+{
+  "name": "Shoelace Web Components",
+  "aliases": [
+    "shoelace.style"
+  ],
+  "trap": false,
+  "desc": "Shoelace is a library of web components with a customizable design system and framework-agnostic API.",
+  "wiki": null,
+  "url": "https://shoelace.style/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-74"
+}

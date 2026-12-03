@@ -1,0 +1,15 @@
+{
+  "name": "Code injection",
+  "aliases": [
+    "code injection attack"
+  ],
+  "trap": false,
+  "desc": "Code injection inserts executable code into an application, often through unsanitized input.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-11"
+}

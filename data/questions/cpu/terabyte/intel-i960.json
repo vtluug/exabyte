@@ -1,0 +1,14 @@
+{
+  "name": "Intel i960",
+  "aliases": [
+    "i960"
+  ],
+  "trap": false,
+  "desc": "The Intel i960 is a 32-bit RISC instruction set architecture from 1984, used in embedded control and I/O processors.",
+  "wiki": "Intel i960",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-50"
+}

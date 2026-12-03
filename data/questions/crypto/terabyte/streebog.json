@@ -1,0 +1,16 @@
+{
+  "name": "Streebog",
+  "aliases": [
+    "GOST R 34.11-2012",
+    "GOST hash"
+  ],
+  "trap": false,
+  "desc": "A Russian cryptographic hash standard defined in GOST R 34.11-2012, producing 256-bit or 512-bit digests.",
+  "wiki": "Streebog",
+  "url": "https://datatracker.ietf.org/doc/rfc6986/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-79"
+}

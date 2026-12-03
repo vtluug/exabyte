@@ -1,0 +1,15 @@
+{
+  "name": "AWS CodeBuild",
+  "aliases": [
+    "CodeBuild"
+  ],
+  "trap": false,
+  "desc": "AWS CodeBuild is a managed build service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-18"
+}

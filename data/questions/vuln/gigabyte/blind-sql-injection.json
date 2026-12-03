@@ -1,0 +1,15 @@
+{
+  "name": "Blind SQL injection",
+  "aliases": [
+    "blind SQLi"
+  ],
+  "trap": false,
+  "desc": "Blind SQL injection infers database contents from true/false responses or timing delays rather than direct output.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-35"
+}

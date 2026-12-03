@@ -1,0 +1,15 @@
+{
+  "name": "Diffie-Hellman",
+  "aliases": [
+    "DH"
+  ],
+  "trap": false,
+  "desc": "Diffie-Hellman is a public-key key exchange protocol.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-4"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "wmii",
+  "aliases": [],
+  "trap": false,
+  "desc": "wmii is a dynamic window manager for X11 with tagging, keyboard control and a 9P interface, a predecessor of i3.",
+  "wiki": "Wmii",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-20"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Cat 6",
+  "aliases": [
+    "CAT6",
+    "Category 6"
+  ],
+  "trap": false,
+  "desc": "Cat 6 is a twisted-pair cable category for Gigabit and 10 Gigabit Ethernet.",
+  "wiki": "Category 6 cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-14"
+}

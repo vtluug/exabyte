@@ -1,0 +1,11 @@
+{
+  "id": "language-363",
+  "name": "POP-11",
+  "wiki": "POP-11",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 494,
+  "desc": "POP-11 is a reflective, incrementally compiled programming language with many of the features of an interpreted language. It is the core language of the Poplog programming environment developed originally by the University of Sussex, and recently in the School of Computer Science at the University of Birmingham,",
+  "page_title": "POP-11",
+  "trap": false
+}

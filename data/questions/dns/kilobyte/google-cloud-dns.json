@@ -1,0 +1,15 @@
+{
+  "name": "Google Cloud DNS",
+  "aliases": [
+    "Cloud DNS"
+  ],
+  "trap": false,
+  "desc": "Google Cloud DNS is Google's authoritative DNS service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-10"
+}

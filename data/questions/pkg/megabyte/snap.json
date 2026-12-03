@@ -1,0 +1,14 @@
+{
+  "name": "Snap",
+  "aliases": [
+    "snapd"
+  ],
+  "trap": false,
+  "desc": "Snap is Canonical's cross-distribution packaging system for sandboxed applications, managed by the snapd daemon.",
+  "wiki": "Snap (software)",
+  "url": "https://snapcraft.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-22"
+}

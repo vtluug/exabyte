@@ -1,0 +1,14 @@
+{
+  "name": "IPFS",
+  "aliases": [
+    "InterPlanetary File System"
+  ],
+  "trap": false,
+  "desc": "IPFS (InterPlanetary File System) is a content-addressed peer-to-peer protocol for storing and sharing files.",
+  "wiki": "InterPlanetary File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-10"
+}

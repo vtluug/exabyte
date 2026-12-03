@@ -1,0 +1,15 @@
+{
+  "name": "foreman",
+  "aliases": [
+    "foreman procfile"
+  ],
+  "trap": false,
+  "desc": "Foreman is a Procfile-based process manager that runs and supervises application processes during development.",
+  "wiki": null,
+  "url": "https://github.com/ddollar/foreman",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-27"
+}

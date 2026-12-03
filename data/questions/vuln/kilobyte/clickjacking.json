@@ -1,0 +1,15 @@
+{
+  "name": "Clickjacking",
+  "aliases": [
+    "UI redress attack",
+    "click jacking"
+  ],
+  "trap": true,
+  "desc": "Clickjacking overlays or disguises interface elements so users click something other than what they believe they are clicking.",
+  "wiki": "Clickjacking",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-7"
+}

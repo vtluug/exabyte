@@ -1,0 +1,13 @@
+{
+  "name": "Carthage",
+  "aliases": [],
+  "trap": false,
+  "desc": "Carthage is a decentralized dependency manager for Cocoa applications.",
+  "wiki": null,
+  "url": "https://github.com/Carthage/Carthage",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-31"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Gitea Actions",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gitea Actions is the GitHub Actions-compatible CI/CD system in Gitea.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-41"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Dafny",
+  "aliases": [
+    "Dafny language"
+  ],
+  "trap": false,
+  "desc": "Dafny is a verification-aware programming language that combines specification and implementation.",
+  "wiki": null,
+  "url": "https://dafny.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-471"
+}

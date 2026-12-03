@@ -1,0 +1,50 @@
+{
+  "id": "messaging",
+  "prompt": "Name a FOSS messaging app",
+  "short": "FOSS messaging app",
+  "invalid": [
+    {
+      "match": [
+        "telegram"
+      ],
+      "message": "That is not a FOSS messaging app."
+    },
+    {
+      "match": [
+        "whatsapp"
+      ],
+      "message": "That is not a FOSS messaging app."
+    },
+    {
+      "match": [
+        "discord"
+      ],
+      "message": "That is not a FOSS messaging app."
+    },
+    {
+      "match": [
+        "slack"
+      ],
+      "message": "That is not a FOSS messaging app."
+    },
+    {
+      "match": [
+        "threema"
+      ],
+      "message": "That is not a FOSS messaging app."
+    },
+    {
+      "match": [
+        "zoom"
+      ],
+      "message": "That is not a FOSS messaging app."
+    },
+    {
+      "match": [
+        "microsoft teams",
+        "teams"
+      ],
+      "message": "That is not a FOSS messaging app."
+    }
+  ]
+}

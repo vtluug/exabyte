@@ -1,0 +1,14 @@
+{
+  "name": "Cagebreak",
+  "aliases": [
+    "Cagebreak compositor"
+  ],
+  "trap": false,
+  "desc": "Cagebreak is a tiling kiosk compositor for Wayland, inspired by Ratpoison and built on wlroots.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-29"
+}

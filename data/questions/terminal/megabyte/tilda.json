@@ -1,0 +1,12 @@
+{
+  "name": "Tilda",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tilda is a GTK drop-down terminal emulator for Linux, typically summoned with a hotkey.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-20"
+}

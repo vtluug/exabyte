@@ -1,0 +1,16 @@
+{
+  "name": "Liri Shell",
+  "aliases": [
+    "liri",
+    "liri compositor"
+  ],
+  "trap": false,
+  "desc": "Liri Shell is a Wayland compositor and shell built with Qt for the Liri desktop.",
+  "wiki": null,
+  "url": "https://github.com/lirios/shell",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-34"
+}

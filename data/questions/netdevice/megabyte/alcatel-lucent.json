@@ -1,0 +1,13 @@
+{
+  "name": "Alcatel-Lucent",
+  "aliases": [],
+  "trap": false,
+  "desc": "Alcatel-Lucent was a French-American telecommunications equipment company, now part of Nokia.",
+  "wiki": null,
+  "url": "https://www.nokia.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-17"
+}

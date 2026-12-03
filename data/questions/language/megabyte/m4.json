@@ -1,0 +1,11 @@
+{
+  "id": "language-131",
+  "name": "M4",
+  "wiki": "M4 (computer language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 2454,
+  "desc": "m4 is a general-purpose macro processor included in most Unix-like operating systems, and is a component of the POSIX standard. The language was designed by Brian Kernighan and Dennis Ritchie for the original versions of UNIX. It is an extension of an earlier macro processor, m3,",
+  "page_title": "M4 (computer language)",
+  "trap": false
+}

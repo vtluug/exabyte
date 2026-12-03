@@ -1,0 +1,13 @@
+{
+  "name": "Inferno.js",
+  "aliases": [],
+  "trap": false,
+  "desc": "Inferno is a React-like JavaScript library for building high-performance user interfaces.",
+  "wiki": null,
+  "url": "https://infernojs.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-63"
+}

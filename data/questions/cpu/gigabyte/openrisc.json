@@ -1,0 +1,15 @@
+{
+  "name": "OpenRISC",
+  "aliases": [
+    "openrisc 1000",
+    "or1k"
+  ],
+  "trap": false,
+  "desc": "OpenRISC is a free and open-source RISC instruction set architecture and implementation family, used in embedded and academic designs.",
+  "wiki": "OpenRISC",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-30"
+}

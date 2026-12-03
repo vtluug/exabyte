@@ -1,0 +1,15 @@
+{
+  "name": "Off-by-one error",
+  "aliases": [
+    "off by one",
+    "off-by-one"
+  ],
+  "trap": false,
+  "desc": "An off-by-one error uses a boundary value one too high or low, often causing an out-of-bounds access.",
+  "wiki": "Off-by-one error",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-60"
+}

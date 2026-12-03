@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-126",
+  "name": "ECharts",
+  "aliases": [
+    "echarts",
+    "apache echarts"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Apache ECharts is a JavaScript charting and data-visualization library.",
+  "wiki": "Apache ECharts",
+  "url": "https://echarts.apache.org",
+  "trap": false
+}

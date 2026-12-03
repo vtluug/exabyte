@@ -1,0 +1,14 @@
+{
+  "name": "Homebrew",
+  "aliases": [
+    "brew"
+  ],
+  "trap": true,
+  "desc": "Homebrew is a popular package manager for macOS and Linux, installing software from formulae and casks.",
+  "wiki": "Homebrew (package manager)",
+  "url": "https://brew.sh/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-5"
+}

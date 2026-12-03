@@ -1,0 +1,15 @@
+{
+  "name": "DropPages",
+  "aliases": [
+    "droppages.com",
+    "drop pages"
+  ],
+  "trap": false,
+  "desc": "DropPages turns a Dropbox folder into a static website, syncing file changes without a separate deploy step.",
+  "wiki": null,
+  "url": "https://droppages.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-35"
+}

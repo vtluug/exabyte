@@ -1,0 +1,15 @@
+{
+  "name": "6to4",
+  "aliases": [
+    "6-to-4"
+  ],
+  "trap": false,
+  "desc": "6to4 is an IPv6 transition mechanism over IPv4.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-34"
+}

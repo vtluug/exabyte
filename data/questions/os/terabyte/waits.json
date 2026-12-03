@@ -1,0 +1,11 @@
+{
+  "id": "os-420",
+  "name": "WAITS",
+  "wiki": "WAITS",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 239,
+  "desc": "WAITS is a heavily modified variant of Digital Equipment Corporation's Monitor operating system (later renamed to, and better known as, \"TOPS-10\") for the PDP-6 and PDP-10 mainframe computers, used at the Stanford Artificial Intelligence Laboratory (SAIL) from the mid-1960s up until 1991;",
+  "page_title": "WAITS",
+  "trap": false
+}

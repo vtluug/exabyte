@@ -1,0 +1,14 @@
+{
+  "id": "kernel-32",
+  "name": "GNOSIS",
+  "aliases": [
+    "gnosis kernel"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "GNOSIS is a microkernel-based operating system developed at Stanford University.",
+  "wiki": "GNOSIS",
+  "url": null,
+  "trap": false
+}

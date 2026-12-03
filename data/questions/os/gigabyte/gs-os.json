@@ -1,0 +1,13 @@
+{
+  "id": "os-183",
+  "name": "GS/OS",
+  "wiki": "Apple GS/OS",
+  "aliases": [
+    "gsos"
+  ],
+  "source": "List of operating systems",
+  "views": 1135,
+  "desc": "GS/OS is an operating system developed by Apple Computer for its Apple IIGS personal computer. It provides facilities for accessing the file system, controlling input/output devices, loading and running program files, and a system allowing programs to handle interrupts and signals.",
+  "page_title": "Apple GS/OS",
+  "trap": false
+}

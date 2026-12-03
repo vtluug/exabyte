@@ -1,0 +1,13 @@
+{
+  "id": "os-133",
+  "name": "Windows Server 2012 R2",
+  "wiki": "Windows Server 2012 R2",
+  "aliases": [
+    "server 2012 r2"
+  ],
+  "source": "List of operating systems",
+  "views": 4487,
+  "desc": "Windows Server 2012 R2, codenamed \"Windows Server Blue\", is the tenth major version of the Windows NT operating system produced by Microsoft to be released under the Windows Server brand name. It was unveiled on June 3, 2013, at TechEd North America, and released on October 17 of the same year.",
+  "page_title": "Windows Server 2012 R2",
+  "trap": false
+}

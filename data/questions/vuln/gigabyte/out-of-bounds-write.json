@@ -1,0 +1,16 @@
+{
+  "name": "Out-of-bounds write",
+  "aliases": [
+    "OOB write",
+    "CWE-787"
+  ],
+  "trap": false,
+  "desc": "A memory corruption vulnerability where a program writes outside the bounds of an allocated buffer, often leading to code execution.",
+  "wiki": null,
+  "url": "https://cwe.mitre.org/data/definitions/787.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-62"
+}

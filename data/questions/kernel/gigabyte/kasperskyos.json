@@ -1,0 +1,14 @@
+{
+  "id": "kernel-36",
+  "name": "KasperskyOS",
+  "aliases": [
+    "kaspersky os"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "KasperskyOS is a microkernel-based secure operating system for embedded and enterprise systems.",
+  "wiki": "KasperskyOS",
+  "url": null,
+  "trap": false
+}

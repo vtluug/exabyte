@@ -1,0 +1,11 @@
+{
+  "id": "language-648",
+  "name": "JAL",
+  "wiki": "JAL (compiler)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 85,
+  "desc": "JAL (Just Another Language) is a Pascal-like programming language and compiler that generates executable code for PIC microcontrollers. It is a free-format language with a compiler that runs on Linux, MS-Windows and MS-DOS (OSX support).",
+  "page_title": "JAL (compiler)",
+  "trap": false
+}

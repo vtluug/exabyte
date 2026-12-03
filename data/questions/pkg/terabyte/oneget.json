@@ -1,0 +1,16 @@
+{
+  "name": "OneGet",
+  "aliases": [
+    "PackageManagement",
+    "Windows PackageManagement"
+  ],
+  "trap": false,
+  "desc": "OneGet, also known as PackageManagement, is a Windows package management framework.",
+  "wiki": "PackageManagement",
+  "url": "https://github.com/oneget/oneget",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-62"
+}

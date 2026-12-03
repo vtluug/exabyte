@@ -1,0 +1,15 @@
+{
+  "name": "U-Boot",
+  "aliases": [
+    "das u-boot",
+    "universal bootloader"
+  ],
+  "trap": false,
+  "desc": "Das U-Boot is the dominant bootloader for embedded Linux and Android devices, supporting ARM, MIPS, PowerPC, RISC-V and other architectures.",
+  "wiki": "Das U-Boot",
+  "url": "https://www.denx.de/wiki/U-Boot",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-12"
+}

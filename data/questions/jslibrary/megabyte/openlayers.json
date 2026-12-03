@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-31",
+  "name": "OpenLayers",
+  "aliases": [
+    "open layers"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "OpenLayers is a high-performance mapping library for interactive maps.",
+  "wiki": "OpenLayers",
+  "url": "https://openlayers.org",
+  "trap": false
+}

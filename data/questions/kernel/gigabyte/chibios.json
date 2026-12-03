@@ -1,0 +1,16 @@
+{
+  "name": "ChibiOS",
+  "aliases": [
+    "ChibiOS/RT",
+    "ChibiOS kernel"
+  ],
+  "trap": false,
+  "desc": "ChibiOS/RT is a compact real-time kernel for microcontrollers developed by Giovanni Di Sirio.",
+  "wiki": "ChibiOS/RT",
+  "url": "https://www.chibios.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-27"
+}

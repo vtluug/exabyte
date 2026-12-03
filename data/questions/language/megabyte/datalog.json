@@ -1,0 +1,11 @@
+{
+  "id": "language-74",
+  "name": "Datalog",
+  "wiki": "Datalog",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 6454,
+  "desc": "Datalog is a declarative logic programming language. While it is syntactically a subset of Prolog, Datalog generally uses a bottom-up rather than top-down evaluation model. This difference yields significantly different behavior and properties from Prolog. It is often used as a query language for deductive databases.",
+  "page_title": "Datalog",
+  "trap": false
+}

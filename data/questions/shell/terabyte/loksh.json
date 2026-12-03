@@ -1,0 +1,14 @@
+{
+  "name": "loksh",
+  "aliases": [
+    "Linux port of OpenBSD ksh"
+  ],
+  "trap": false,
+  "desc": "loksh is a Linux port of OpenBSD's ksh, packaged as a lightweight alternative to bash for interactive and script use.",
+  "wiki": null,
+  "url": "https://github.com/dimkr/loksh",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-32"
+}

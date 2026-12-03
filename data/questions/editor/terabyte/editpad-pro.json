@@ -1,0 +1,15 @@
+{
+  "name": "EditPad Pro",
+  "aliases": [
+    "EditPad"
+  ],
+  "trap": false,
+  "desc": "EditPad Pro is a commercial text editor for Windows by Just Great Software.",
+  "wiki": null,
+  "url": "https://www.editpadpro.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "editor-52"
+}

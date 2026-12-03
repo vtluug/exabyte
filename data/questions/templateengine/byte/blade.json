@@ -1,0 +1,15 @@
+{
+  "name": "Blade",
+  "aliases": [
+    "Laravel Blade"
+  ],
+  "trap": false,
+  "desc": "Blade is the templating engine bundled with the Laravel PHP framework.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-1"
+}

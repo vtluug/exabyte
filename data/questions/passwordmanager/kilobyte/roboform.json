@@ -1,0 +1,15 @@
+{
+  "name": "RoboForm",
+  "aliases": [
+    "Robo Form"
+  ],
+  "trap": false,
+  "desc": "RoboForm is a password manager and form filler.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-16"
+}

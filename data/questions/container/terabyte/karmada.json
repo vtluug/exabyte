@@ -1,0 +1,13 @@
+{
+  "name": "Karmada",
+  "aliases": [],
+  "trap": false,
+  "desc": "Karmada is a CNCF project for running Kubernetes workloads across multiple clusters and clouds.",
+  "wiki": null,
+  "url": "https://karmada.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-64"
+}

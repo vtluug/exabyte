@@ -1,0 +1,13 @@
+{
+  "id": "language-274",
+  "name": "General Algebraic Modeling System",
+  "wiki": "General Algebraic Modeling System",
+  "aliases": [
+    "gams"
+  ],
+  "source": "List of programming languages",
+  "views": 2073,
+  "desc": "The general algebraic modeling system (GAMS) is a high-level modeling system for mathematical optimization. GAMS is designed for modeling and solving linear, nonlinear, and mixed-integer optimization problems. The system is tailored for complex,",
+  "page_title": "General algebraic modeling system",
+  "trap": false
+}

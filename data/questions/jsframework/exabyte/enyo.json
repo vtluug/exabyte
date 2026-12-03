@@ -1,0 +1,15 @@
+{
+  "name": "Enyo",
+  "aliases": [
+    "enyojs",
+    "enyo.js"
+  ],
+  "trap": false,
+  "desc": "Enyo is a JavaScript application framework created by HP for webOS, designed for cross-platform mobile and TV apps with reusable components.",
+  "wiki": "Enyo",
+  "url": "https://enyojs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-67"
+}

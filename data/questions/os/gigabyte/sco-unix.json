@@ -1,0 +1,13 @@
+{
+  "id": "os-240",
+  "name": "SCO Unix",
+  "wiki": "SCO OpenServer",
+  "aliases": [
+    "SCO OpenServer"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "OpenServer",
+  "trap": false
+}

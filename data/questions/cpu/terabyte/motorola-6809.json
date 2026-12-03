@@ -1,0 +1,15 @@
+{
+  "name": "Motorola 6809",
+  "aliases": [
+    "6809"
+  ],
+  "trap": false,
+  "desc": "The Motorola 6809 is an 8-bit microprocessor with a orthogonal instruction set, used in the TRS-80 Color Computer.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-55"
+}

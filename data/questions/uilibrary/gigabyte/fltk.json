@@ -1,0 +1,14 @@
+{
+  "name": "FLTK",
+  "aliases": [
+    "fast light toolkit"
+  ],
+  "trap": false,
+  "desc": "FLTK (Fast Light Toolkit) is a small, cross-platform C++ GUI toolkit known for lightweight static builds and use in simple desktop apps.",
+  "wiki": "FLTK",
+  "url": "https://www.fltk.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-50"
+}

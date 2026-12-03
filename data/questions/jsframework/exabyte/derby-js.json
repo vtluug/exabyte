@@ -1,0 +1,15 @@
+{
+  "name": "Derby.js",
+  "aliases": [
+    "derby",
+    "derbyjs"
+  ],
+  "trap": false,
+  "desc": "Derby.js is a full-stack JavaScript framework for real-time collaborative web apps, combining server rendering with client-side data synchronization.",
+  "wiki": "Derby.js",
+  "url": "https://derbyjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-65"
+}

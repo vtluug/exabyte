@@ -1,0 +1,13 @@
+{
+  "name": "The Guardian",
+  "aliases": [],
+  "trap": false,
+  "desc": "The Guardian is a British news outlet with technology and digital-rights coverage.",
+  "wiki": null,
+  "url": "https://www.theguardian.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-16"
+}

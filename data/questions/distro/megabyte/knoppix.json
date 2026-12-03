@@ -1,0 +1,11 @@
+{
+  "id": "distro-50",
+  "name": "Knoppix",
+  "wiki": "Knoppix",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 3351,
+  "desc": "Knoppix, stylized KNOPPIX ( KNOP-iks), is an operating system based on Debian designed to be run directly from a CD or DVD (Live CD) or a USB flash drive (Live USB). It was first released in 2000 by German Linux consultant Klaus Knopper, and was one of the first popular live distributions.",
+  "page_title": "Knoppix",
+  "trap": false
+}

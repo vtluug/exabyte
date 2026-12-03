@@ -1,0 +1,15 @@
+{
+  "name": "MediaTek",
+  "aliases": [
+    "MediaTek Inc"
+  ],
+  "trap": false,
+  "desc": "MediaTek is a Taiwanese semiconductor company known for Wi-Fi, broadband, and mobile chips.",
+  "wiki": null,
+  "url": "https://www.mediatek.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-11"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Rhysida ransomware group",
+  "aliases": [
+    "Rhysida",
+    "Rhysida ransomware"
+  ],
+  "trap": false,
+  "desc": "A ransomware group that emerged in 2023 and targets healthcare, education, and government organizations.",
+  "wiki": null,
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-319a",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-40"
+}

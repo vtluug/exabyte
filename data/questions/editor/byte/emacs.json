@@ -1,0 +1,14 @@
+{
+  "name": "Emacs",
+  "aliases": [
+    "gnu emacs"
+  ],
+  "trap": false,
+  "desc": "GNU Emacs is a free, extensible, self-documenting text editor, famous for its Lisp environment and wide range of packages.",
+  "wiki": "Emacs",
+  "url": "https://www.gnu.org/software/emacs/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-1"
+}

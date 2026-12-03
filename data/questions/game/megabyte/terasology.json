@@ -1,0 +1,12 @@
+{
+  "id": "game-24",
+  "name": "Terasology",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Terasology is an open-source voxel world game with a modular Java engine.",
+  "wiki": "Terasology",
+  "url": "https://terasology.org",
+  "trap": false
+}

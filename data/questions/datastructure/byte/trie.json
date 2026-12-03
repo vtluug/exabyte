@@ -1,0 +1,15 @@
+{
+  "name": "Trie",
+  "aliases": [
+    "Prefix tree"
+  ],
+  "trap": false,
+  "desc": "A trie stores strings by their prefixes for fast lookup.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-13"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "DoneJS",
+  "aliases": [],
+  "trap": false,
+  "desc": "DoneJS is a full-stack JavaScript framework built on CanJS for creating real-time web and mobile apps.",
+  "wiki": null,
+  "url": "https://donejs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-66"
+}

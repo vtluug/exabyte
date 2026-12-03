@@ -1,0 +1,11 @@
+{
+  "id": "language-558",
+  "name": "NewtonScript",
+  "wiki": "NewtonScript",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 362,
+  "desc": "NewtonScript is a prototype-based programming language created to write programs for the Newton platform. It is heavily influenced by the Self programming language, but modified to be more suited to needs of mobile and embedded devices.",
+  "page_title": "NewtonScript",
+  "trap": false
+}

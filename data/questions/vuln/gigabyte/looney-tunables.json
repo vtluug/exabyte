@@ -1,0 +1,16 @@
+{
+  "name": "Looney Tunables",
+  "aliases": [
+    "CVE-2023-4911",
+    "Looney Tunables vulnerability"
+  ],
+  "trap": false,
+  "desc": "A buffer overflow in the GNU C Library dynamic loader, tracked as CVE-2023-4911, that can yield root privileges via crafted GLIBC_TUNABLES.",
+  "wiki": null,
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4911",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-57"
+}

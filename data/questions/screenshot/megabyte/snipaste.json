@@ -1,0 +1,15 @@
+{
+  "name": "Snipaste",
+  "aliases": [
+    "Snip Paste"
+  ],
+  "trap": false,
+  "desc": "Screenshot tool with built-in annotation and pin-to-screen features.",
+  "wiki": null,
+  "url": "https://www.snipaste.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-39"
+}

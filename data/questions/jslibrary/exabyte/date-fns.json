@@ -1,0 +1,14 @@
+{
+  "name": "date-fns",
+  "aliases": [
+    "datefns"
+  ],
+  "trap": false,
+  "desc": "date-fns is a modular JavaScript date utility library offering immutable functions for formatting, parsing and date arithmetic.",
+  "wiki": null,
+  "url": "https://date-fns.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-166"
+}

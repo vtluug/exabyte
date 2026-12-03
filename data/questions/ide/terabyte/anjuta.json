@@ -1,0 +1,13 @@
+{
+  "name": "Anjuta",
+  "aliases": [],
+  "trap": false,
+  "desc": "Anjuta was an IDE for GNOME focused on C and C++.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-72"
+}

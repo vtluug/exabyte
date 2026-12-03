@@ -1,0 +1,15 @@
+{
+  "name": "Apache Beam",
+  "aliases": [
+    "Beam"
+  ],
+  "trap": false,
+  "desc": "Apache Beam is a unified programming model for batch and stream processing.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-19"
+}

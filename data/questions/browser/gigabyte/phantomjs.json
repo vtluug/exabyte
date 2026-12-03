@@ -1,0 +1,13 @@
+{
+  "id": "browser-93",
+  "name": "PhantomJS",
+  "wiki": "PhantomJS",
+  "aliases": [
+    "phantom js"
+  ],
+  "source": "List of web browsers",
+  "views": 664,
+  "desc": "PhantomJS is a discontinued headless browser used for automating web page interaction. PhantomJS provides a JavaScript API enabling automated navigation, screenshots,",
+  "page_title": "PhantomJS",
+  "trap": false
+}

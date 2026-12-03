@@ -1,0 +1,17 @@
+{
+  "name": "oils",
+  "aliases": [
+    "Oil shell",
+    "Oil",
+    "OSH",
+    "YSH"
+  ],
+  "trap": false,
+  "desc": "Oils (formerly Oil shell) pairs OSH, a Bash-compatible shell, with YSH, its newer structured shell language.",
+  "wiki": null,
+  "url": "https://oils.pub/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-17"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "distro-17",
+  "name": "NixOS",
+  "wiki": "NixOS",
+  "aliases": [
+    "nix os"
+  ],
+  "source": "List of Linux distributions",
+  "views": 32106,
+  "desc": "NixOS is a Linux distribution built around the Nix package manager. Unlike traditional Linux distributions, NixOS is configured using Nix's functional programming language or one of Nix's forks. The operating system builds itself according to declarations written by the user within its config files,",
+  "page_title": "NixOS",
+  "trap": true
+}

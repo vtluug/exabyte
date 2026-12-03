@@ -1,0 +1,14 @@
+{
+  "id": "distro-72",
+  "name": "Raspberry Pi OS",
+  "wiki": "Raspberry Pi OS",
+  "aliases": [
+    "raspbian",
+    "raspberry pi"
+  ],
+  "source": "List of Linux distributions",
+  "views": 12340,
+  "desc": "Raspberry Pi OS is a Unix-like operating system developed for the Raspberry Pi line of single-board computers. Based on Debian, a Linux distribution, it is maintained by Raspberry Pi Holdings and optimized for the Pi's hardware, with low memory requirements and support for both 32-bit and 64-bit architectures.",
+  "page_title": "Raspberry Pi OS",
+  "trap": false
+}

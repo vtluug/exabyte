@@ -1,0 +1,12 @@
+{
+  "name": "UKUI",
+  "aliases": [],
+  "trap": false,
+  "desc": "UKUI is a GTK- and Qt-based desktop environment developed for Kylin Linux, offering a Windows-like layout aimed at Chinese users.",
+  "wiki": "UKUI",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-41"
+}

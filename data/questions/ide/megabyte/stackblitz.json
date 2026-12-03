@@ -1,0 +1,13 @@
+{
+  "name": "StackBlitz",
+  "aliases": [],
+  "trap": false,
+  "desc": "StackBlitz is a browser-based IDE for building and running web applications.",
+  "wiki": null,
+  "url": "https://stackblitz.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-36"
+}

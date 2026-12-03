@@ -1,0 +1,12 @@
+{
+  "name": "Rimgo",
+  "aliases": [],
+  "trap": false,
+  "desc": "Rimgo is an open-source frontend for Imgur that serves images without ads or tracking.",
+  "wiki": null,
+  "url": "https://codeberg.org/video-prize-ranch/rimgo",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-12"
+}

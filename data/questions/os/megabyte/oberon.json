@@ -1,0 +1,14 @@
+{
+  "id": "os-62",
+  "name": "Oberon",
+  "wiki": "Oberon (operating system)",
+  "aliases": [
+    "Oberon (operating system)",
+    "oberon system"
+  ],
+  "source": "List of operating systems",
+  "views": 2640,
+  "desc": "The Oberon System is a modular, single-user, single-process, multitasking operating system written in the programming language Oberon. It was originally developed in the late 1980s at ETH Zurich.",
+  "page_title": "Oberon (operating system)",
+  "trap": false
+}

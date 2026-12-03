@@ -1,0 +1,13 @@
+{
+  "name": "tflint",
+  "aliases": [],
+  "trap": false,
+  "desc": "TFLint is a pluggable linter for Terraform configuration.",
+  "wiki": null,
+  "url": "https://github.com/terraform-linters/tflint",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-93"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Flutter",
+  "aliases": [],
+  "trap": false,
+  "desc": "Flutter is Google's open-source UI toolkit for building natively compiled apps across mobile, desktop and web from a single Dart codebase.",
+  "wiki": "Flutter (software)",
+  "url": "https://flutter.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-1"
+}

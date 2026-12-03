@@ -1,0 +1,13 @@
+{
+  "name": "Soong",
+  "aliases": [],
+  "trap": false,
+  "desc": "Soong is the build system used by the Android Open Source Project, replacing make-based builds.",
+  "wiki": null,
+  "url": "https://source.android.com/docs/setup/build",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-52"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Amazon EventBridge",
+  "aliases": [
+    "EventBridge",
+    "AWS EventBridge"
+  ],
+  "trap": false,
+  "desc": "A serverless event bus from AWS that routes events between applications, SaaS services, and AWS resources.",
+  "wiki": null,
+  "url": "https://aws.amazon.com/eventbridge/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-38"
+}

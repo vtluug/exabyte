@@ -1,0 +1,14 @@
+{
+  "name": "pkg_add",
+  "aliases": [
+    "openbsd pkg_add"
+  ],
+  "trap": false,
+  "desc": "pkg_add is the binary package installer used by OpenBSD and other BSD systems.",
+  "wiki": "Pkg add",
+  "url": "https://man.openbsd.org/pkg_add",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-85"
+}

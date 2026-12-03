@@ -1,0 +1,16 @@
+{
+  "name": "Radix tree",
+  "aliases": [
+    "Patricia trie",
+    "Compact prefix tree"
+  ],
+  "trap": false,
+  "desc": "A radix tree compresses chains of single-child nodes in a trie.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-44"
+}

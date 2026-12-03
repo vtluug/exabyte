@@ -1,0 +1,15 @@
+{
+  "name": "Amazon Aurora",
+  "aliases": [
+    "Aurora"
+  ],
+  "trap": false,
+  "desc": "Amazon Aurora is a MySQL- and PostgreSQL-compatible relational database service from AWS.",
+  "wiki": "Amazon Aurora",
+  "url": "https://aws.amazon.com/rds/aurora/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-23"
+}

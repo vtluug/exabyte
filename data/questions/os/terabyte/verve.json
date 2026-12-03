@@ -1,0 +1,13 @@
+{
+  "id": "os-418",
+  "name": "Verve",
+  "wiki": "Verve (operating system)",
+  "aliases": [
+    "verve os"
+  ],
+  "source": "List of operating systems",
+  "views": 216,
+  "desc": "Verve is a research operating system developed by Microsoft Research. Verve is verified end-to-end for type safety and memory safety. Because of their complexity, a holy grail of software verification has been to verify properties of operating systems. Operating systems are usually written in low-level languages,",
+  "page_title": "Verve (operating system)",
+  "trap": false
+}

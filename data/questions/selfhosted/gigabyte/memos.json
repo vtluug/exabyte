@@ -1,0 +1,15 @@
+{
+  "name": "Memos",
+  "aliases": [
+    "Memos app"
+  ],
+  "trap": false,
+  "desc": "Memos is a self-hosted note-taking app that presents notes as a personal timeline.",
+  "wiki": null,
+  "url": "https://usememos.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-54"
+}

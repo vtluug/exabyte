@@ -1,0 +1,12 @@
+{
+  "name": "RetroShare",
+  "aliases": [],
+  "trap": false,
+  "desc": "RetroShare is an open-source friend-to-friend network for encrypted chat, file sharing, and forums.",
+  "wiki": "RetroShare",
+  "url": "https://retroshare.cc",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-51"
+}

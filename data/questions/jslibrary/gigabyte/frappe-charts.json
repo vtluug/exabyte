@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-58",
+  "name": "Frappe Charts",
+  "aliases": [
+    "frappe-charts"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Frappe Charts is a lightweight charting library for simple, responsive charts.",
+  "wiki": null,
+  "url": "https://frappe.io/charts",
+  "trap": false
+}

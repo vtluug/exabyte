@@ -1,0 +1,13 @@
+{
+  "name": "HedgeDoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "HedgeDoc is a self-hosted collaborative Markdown editor with real-time editing.",
+  "wiki": null,
+  "url": "https://hedgedoc.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-49"
+}

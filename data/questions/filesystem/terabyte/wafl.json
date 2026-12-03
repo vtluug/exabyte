@@ -1,0 +1,14 @@
+{
+  "name": "WAFL",
+  "aliases": [
+    "Write Anywhere File Layout"
+  ],
+  "trap": false,
+  "desc": "WAFL is NetApp's write-anywhere filesystem underlying ONTAP, known for snapshots and cloning.",
+  "wiki": "Write Anywhere File Layout",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-72"
+}

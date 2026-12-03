@@ -1,0 +1,15 @@
+{
+  "name": "Slim",
+  "aliases": [
+    "Slim templates"
+  ],
+  "trap": false,
+  "desc": "Slim is a fast, lightweight Ruby template language.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-23"
+}

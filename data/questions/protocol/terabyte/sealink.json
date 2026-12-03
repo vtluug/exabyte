@@ -1,0 +1,14 @@
+{
+  "id": "protocol-53",
+  "name": "SEAlink",
+  "aliases": [
+    "sea link"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "SEAlink is a file transfer protocol for BBS and serial connections with batch and resume support.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/SEAlink",
+  "trap": false
+}

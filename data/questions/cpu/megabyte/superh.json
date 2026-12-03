@@ -1,0 +1,15 @@
+{
+  "name": "SuperH",
+  "aliases": [
+    "superh risc",
+    "sh-4"
+  ],
+  "trap": false,
+  "desc": "SuperH is a 32-bit RISC instruction set architecture developed by Hitachi, used in embedded systems and Sega consoles.",
+  "wiki": "SuperH",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-16"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MiniTool MovieMaker",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free video editing software for Windows from MiniTool.",
+  "wiki": null,
+  "url": "https://moviemaker.minitool.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-64"
+}

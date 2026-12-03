@@ -1,0 +1,14 @@
+{
+  "id": "hosting-64",
+  "name": "SourceHut Pages",
+  "aliases": [
+    "srht pages"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "SourceHut Pages is a static site hosting service for SourceHut projects.",
+  "wiki": null,
+  "url": "https://sr.ht",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Mylar3",
+  "aliases": [
+    "Mylar"
+  ],
+  "trap": false,
+  "desc": "Mylar3 is a self-hosted comic book downloader and organizer for CBZ and CBR files.",
+  "wiki": null,
+  "url": "https://github.com/mylar3/mylar3",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-84"
+}

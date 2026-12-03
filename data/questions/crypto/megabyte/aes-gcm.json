@@ -1,0 +1,15 @@
+{
+  "name": "AES-GCM",
+  "aliases": [
+    "GCM"
+  ],
+  "trap": false,
+  "desc": "AES-GCM is an authenticated encryption mode combining AES with Galois field authentication.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-26"
+}

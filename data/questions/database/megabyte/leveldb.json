@@ -1,0 +1,13 @@
+{
+  "name": "LevelDB",
+  "aliases": [],
+  "trap": false,
+  "desc": "LevelDB is a fast embedded key-value store from Google.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-33"
+}

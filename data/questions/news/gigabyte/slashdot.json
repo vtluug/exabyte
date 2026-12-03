@@ -1,0 +1,12 @@
+{
+  "name": "Slashdot",
+  "aliases": [],
+  "trap": false,
+  "desc": "Slashdot is a long-running technology news and discussion site with user-submitted stories.",
+  "wiki": "Slashdot",
+  "url": "https://slashdot.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-59"
+}

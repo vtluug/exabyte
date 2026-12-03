@@ -1,0 +1,13 @@
+{
+  "name": "Count-min sketch",
+  "aliases": [],
+  "trap": false,
+  "desc": "A count-min sketch estimates frequencies in a stream.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-32"
+}

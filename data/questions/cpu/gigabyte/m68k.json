@@ -1,0 +1,16 @@
+{
+  "name": "m68k",
+  "aliases": [
+    "motorola 68000",
+    "68000",
+    "68k"
+  ],
+  "trap": false,
+  "desc": "Motorola 68000, or m68k, is a 16/32-bit CISC instruction set family used in early Macs, Amiga, Atari ST and Unix workstations.",
+  "wiki": "Motorola 68000",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-29"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Cargo",
+  "aliases": [
+    "Rust Cargo"
+  ],
+  "trap": false,
+  "desc": "Cargo is Rust's build system and package manager.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-2"
+}

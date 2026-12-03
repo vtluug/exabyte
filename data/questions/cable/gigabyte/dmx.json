@@ -1,0 +1,15 @@
+{
+  "name": "DMX",
+  "aliases": [
+    "DMX512"
+  ],
+  "trap": false,
+  "desc": "DMX cable carries lighting-control data over a shielded twisted pair.",
+  "wiki": "DMX512",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-66"
+}

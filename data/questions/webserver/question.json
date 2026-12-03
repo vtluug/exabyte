@@ -1,0 +1,40 @@
+{
+  "id": "webserver",
+  "prompt": "Name a web server",
+  "short": "Web server",
+  "invalid": [
+    {
+      "match": [
+        "kafka",
+        "apache kafka"
+      ],
+      "message": "That is not a web server."
+    },
+    {
+      "match": [
+        "node",
+        "node.js",
+        "nodejs"
+      ],
+      "message": "That is not a web server."
+    },
+    {
+      "match": [
+        "docker"
+      ],
+      "message": "That is not a web server."
+    },
+    {
+      "match": [
+        "cloudflare"
+      ],
+      "message": "That is not a web server."
+    },
+    {
+      "match": [
+        "redis"
+      ],
+      "message": "That is not a web server."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "CATIA",
+  "aliases": [
+    "Dassault CATIA"
+  ],
+  "trap": false,
+  "desc": "Dassault Systemes 3D CAD suite used in aerospace and automotive design.",
+  "wiki": "CATIA",
+  "url": "https://www.3ds.com/products/catia",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "modeling3d-29"
+}

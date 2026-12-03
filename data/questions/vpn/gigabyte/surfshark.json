@@ -1,0 +1,13 @@
+{
+  "name": "Surfshark",
+  "aliases": [],
+  "trap": false,
+  "desc": "A commercial VPN service known for unlimited device connections and a budget-focused offering.",
+  "wiki": "Surfshark",
+  "url": "https://surfshark.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-54"
+}

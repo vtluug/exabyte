@@ -1,0 +1,12 @@
+{
+  "name": "Funkwhale",
+  "aliases": [],
+  "trap": false,
+  "desc": "Funkwhale is a free, open-source, federated platform for sharing and streaming music.",
+  "wiki": null,
+  "url": "https://funkwhale.audio",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-66"
+}

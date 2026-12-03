@@ -1,0 +1,15 @@
+{
+  "name": "Matrix.org Foundation",
+  "aliases": [
+    "Matrix Foundation",
+    "Matrix.org"
+  ],
+  "trap": false,
+  "desc": "The Matrix.org Foundation is a UK nonprofit that stewards the Matrix open communications protocol and its ecosystem.",
+  "wiki": null,
+  "url": "https://matrix.org/foundation/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-34"
+}

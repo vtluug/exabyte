@@ -1,0 +1,11 @@
+{
+  "id": "language-450",
+  "name": "Bosque",
+  "wiki": "Bosque (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 383,
+  "desc": "Bosque is a free and open-source programming language designed and developed by Microsoft that was inspired by the syntax and data types of TypeScript and the semantics of ML and Node/JavaScript. Design goals for the language include better software quality and improved developer productivity.",
+  "page_title": "Bosque (programming language)",
+  "trap": false
+}

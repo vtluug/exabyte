@@ -1,0 +1,15 @@
+{
+  "name": "MoonScript",
+  "aliases": [
+    "MoonScript language"
+  ],
+  "trap": false,
+  "desc": "MoonScript is a dynamic scripting language that compiles to Lua.",
+  "wiki": null,
+  "url": "https://moonscript.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-546"
+}

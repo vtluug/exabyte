@@ -1,0 +1,15 @@
+{
+  "name": "Kiro",
+  "aliases": [
+    "Kiro IDE"
+  ],
+  "trap": false,
+  "desc": "Kiro is an agentic AI IDE from AWS that emphasizes spec-driven development.",
+  "wiki": null,
+  "url": "https://kiro.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-54"
+}

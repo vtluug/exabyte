@@ -1,0 +1,15 @@
+{
+  "name": "Financial Times",
+  "aliases": [
+    "FT"
+  ],
+  "trap": false,
+  "desc": "The Financial Times is a business publication covering technology and markets.",
+  "wiki": null,
+  "url": "https://www.ft.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-20"
+}

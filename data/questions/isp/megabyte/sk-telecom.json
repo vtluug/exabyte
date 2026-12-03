@@ -1,0 +1,15 @@
+{
+  "name": "SK Telecom",
+  "aliases": [
+    "SKT"
+  ],
+  "trap": false,
+  "desc": "SK Telecom is a South Korean telecommunications and internet provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-40"
+}

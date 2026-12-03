@@ -1,0 +1,14 @@
+{
+  "name": "Lite XL",
+  "aliases": [
+    "lite xl editor"
+  ],
+  "trap": false,
+  "desc": "Lite XL is a lightweight, Lua-extensible text editor, a fork of the lite editor aimed at low-resource systems.",
+  "wiki": "Lite XL",
+  "url": "https://lite-xl.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-60"
+}

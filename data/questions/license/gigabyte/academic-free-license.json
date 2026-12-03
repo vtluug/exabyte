@@ -1,0 +1,15 @@
+{
+  "name": "Academic Free License",
+  "aliases": [
+    "AFL"
+  ],
+  "trap": false,
+  "desc": "The Academic Free License is a permissive license from the Open Source Initiative.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-44"
+}

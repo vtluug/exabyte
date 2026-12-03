@@ -1,0 +1,15 @@
+{
+  "name": "Itanium",
+  "aliases": [
+    "ia-64",
+    "ia64"
+  ],
+  "trap": true,
+  "desc": "Itanium is Intel's 64-bit instruction set architecture (IA-64) for high-end servers, jointly developed with HP and commercially unsuccessful.",
+  "wiki": "Itanium",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-6"
+}

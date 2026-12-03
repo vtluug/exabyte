@@ -1,0 +1,14 @@
+{
+  "name": "CERN httpd",
+  "aliases": [
+    "W3C httpd"
+  ],
+  "trap": false,
+  "desc": "CERN httpd was the first web server, written at CERN in 1990 by Tim Berners-Lee and later maintained by the W3C.",
+  "wiki": "CERN httpd",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-20"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-26",
+  "name": "Lottie",
+  "aliases": [
+    "lottie-web",
+    "bodymovin"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Lottie is a library for rendering Bodymovin JSON animations in the browser.",
+  "wiki": null,
+  "url": "https://airbnb.io/lottie",
+  "trap": false
+}

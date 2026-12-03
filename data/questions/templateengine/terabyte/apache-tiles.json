@@ -1,0 +1,15 @@
+{
+  "name": "Apache Tiles",
+  "aliases": [
+    "Tiles"
+  ],
+  "trap": false,
+  "desc": "Apache Tiles is a templating framework for composing web pages from reusable fragments.",
+  "wiki": "Apache Tiles",
+  "url": "https://tiles.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-36"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kernel-56",
+  "name": "ChorusOS",
+  "aliases": [
+    "chorus"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "ChorusOS is a microkernel-based distributed real-time operating system developed by Chorus Syst\u00e8mes.",
+  "wiki": "ChorusOS",
+  "url": null,
+  "trap": false
+}

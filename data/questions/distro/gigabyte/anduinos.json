@@ -1,0 +1,14 @@
+{
+  "id": "distro-96",
+  "name": "AnduinOS",
+  "aliases": [
+    "anduin os"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "AnduinOS is an Ubuntu-based Linux distribution focused on a simple desktop experience.",
+  "wiki": "AnduinOS",
+  "url": null,
+  "trap": false
+}

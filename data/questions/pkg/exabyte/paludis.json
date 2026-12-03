@@ -1,0 +1,12 @@
+{
+  "name": "Paludis",
+  "aliases": [],
+  "trap": false,
+  "desc": "Paludis is an alternative package manager for Gentoo and Exherbo, known for its strict dependency handling and Ruby bindings.",
+  "wiki": "Paludis",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-84"
+}

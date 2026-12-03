@@ -1,0 +1,11 @@
+{
+  "id": "os-414",
+  "name": "Trusted Solaris",
+  "wiki": "Trusted Solaris",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 189,
+  "desc": "Trusted Solaris is a discontinued security-evaluated operating system based on Solaris by Sun Microsystems, featuring a mandatory access control model. The features were migrated into the base Solaris system.",
+  "page_title": "Trusted Solaris",
+  "trap": false
+}

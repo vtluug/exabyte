@@ -1,0 +1,15 @@
+{
+  "id": "distro-37",
+  "name": "Deepin",
+  "wiki": "Deepin",
+  "aliases": [
+    "deepin linux",
+    "linux deepin",
+    "hiweed linux"
+  ],
+  "source": "List of Linux distributions",
+  "views": 3906,
+  "desc": "deepin (Chinese: \u6df1\u5ea6\u64cd\u4f5c\u7cfb\u7edf; pinyin: Sh\u0113nd\u00f9 C\u0101ozu\u00f2-x\u00ect\u01d2ng; formerly known as Linux Deepin and Hiweed Linux) is a Linux distribution, formerly based on Ubuntu and Debian, that features the Deepin Desktop Environment (DDE), a desktop environment built on Qt and available for a variety of distributions.",
+  "page_title": "Deepin",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Apache Software Foundation",
+  "aliases": [
+    "ASF",
+    "Apache Foundation"
+  ],
+  "trap": false,
+  "desc": "The Apache Software Foundation, incorporated in 1999, is a nonprofit umbrella for Apache open-source projects such as the HTTP Server and Hadoop.",
+  "wiki": "Apache Software Foundation",
+  "url": "https://www.apache.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-1"
+}

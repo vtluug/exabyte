@@ -1,0 +1,15 @@
+{
+  "name": "SFP cable",
+  "aliases": [
+    "SFP"
+  ],
+  "trap": false,
+  "desc": "SFP cable is a compact network cable assembly for gigabit links.",
+  "wiki": "Small Form-factor Pluggable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-85"
+}

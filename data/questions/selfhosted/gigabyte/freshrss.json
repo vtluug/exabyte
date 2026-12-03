@@ -1,0 +1,14 @@
+{
+  "name": "FreshRSS",
+  "aliases": [
+    "FreshRSS reader"
+  ],
+  "trap": false,
+  "desc": "FreshRSS is a self-hosted RSS feed aggregator with a web interface, mobile support, and multi-user access.",
+  "wiki": "FreshRSS",
+  "url": "https://freshrss.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-46"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-266",
+  "name": "V",
+  "wiki": "V (operating system)",
+  "aliases": [
+    "v system"
+  ],
+  "source": "List of operating systems",
+  "views": 708,
+  "desc": "The V operating system is a discontinued microkernel distributed operating system that was developed by faculty and students in the Distributed Systems Group at Stanford University from 1981 to 1988, led by Professors David Cheriton and Keith A. Lantz.",
+  "page_title": "V (operating system)",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Dojo Toolkit",
+  "aliases": [
+    "dojo"
+  ],
+  "trap": false,
+  "desc": "Dojo Toolkit is a modular JavaScript framework from the 2000s providing widgets, AMD modules, AJAX utilities and build tools for rich web apps.",
+  "wiki": "Dojo Toolkit",
+  "url": "https://dojotoolkit.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-42"
+}

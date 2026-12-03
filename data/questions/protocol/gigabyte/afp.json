@@ -1,0 +1,14 @@
+{
+  "name": "AFP",
+  "aliases": [
+    "Apple Filing Protocol"
+  ],
+  "trap": false,
+  "desc": "AFP (Apple Filing Protocol) was Apple's network file-sharing protocol for macOS and classic Mac OS.",
+  "wiki": "Apple Filing Protocol",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-17"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "NordLynx",
+  "aliases": [
+    "NordLynx protocol"
+  ],
+  "trap": false,
+  "desc": "A WireGuard-based VPN protocol developed by NordVPN for faster and lighter connections.",
+  "wiki": "NordVPN",
+  "url": "https://en.wikipedia.org/wiki/NordVPN",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-64"
+}

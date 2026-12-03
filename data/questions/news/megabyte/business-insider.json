@@ -1,0 +1,15 @@
+{
+  "name": "Business Insider",
+  "aliases": [
+    "Insider"
+  ],
+  "trap": false,
+  "desc": "Business Insider is a business and technology news site.",
+  "wiki": null,
+  "url": "https://www.businessinsider.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-19"
+}

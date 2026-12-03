@@ -1,0 +1,16 @@
+{
+  "name": "Acorn Computers",
+  "aliases": [
+    "Acorn",
+    "Acorn Computer"
+  ],
+  "trap": false,
+  "desc": "Acorn Computers was a British maker of the BBC Micro and Archimedes computer systems.",
+  "wiki": "Acorn Computers",
+  "url": "https://en.wikipedia.org/wiki/Acorn_Computers",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-132"
+}

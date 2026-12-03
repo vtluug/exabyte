@@ -1,0 +1,15 @@
+{
+  "name": "Concourse",
+  "aliases": [
+    "Concourse CI"
+  ],
+  "trap": false,
+  "desc": "Concourse is a continuous integration and delivery system based on pipelines.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-21"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "rc shell",
+  "aliases": [
+    "rc",
+    "Plan 9 shell"
+  ],
+  "trap": false,
+  "desc": "rc is the command shell of Plan 9 from Bell Labs, designed by Tom Duff with a simpler syntax than Bourne shell.",
+  "wiki": "Rc (Unix shell)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-56"
+}

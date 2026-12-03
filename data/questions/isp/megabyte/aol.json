@@ -1,0 +1,15 @@
+{
+  "name": "AOL",
+  "aliases": [
+    "America Online"
+  ],
+  "trap": false,
+  "desc": "AOL is an American web portal and former internet service provider originally known as America Online.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/AOL",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-28"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "AnyConnect",
+  "aliases": [
+    "Cisco AnyConnect"
+  ],
+  "trap": false,
+  "desc": "Cisco AnyConnect is a VPN client and protocol suite.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-13"
+}

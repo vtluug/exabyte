@@ -1,0 +1,16 @@
+{
+  "name": "Swift Package Manager",
+  "aliases": [
+    "SwiftPM",
+    "SPM"
+  ],
+  "trap": false,
+  "desc": "Swift Package Manager is the official package manager for the Swift programming language.",
+  "wiki": null,
+  "url": "https://www.swift.org/package-manager/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-52"
+}

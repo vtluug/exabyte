@@ -1,0 +1,14 @@
+{
+  "name": "Pluma",
+  "aliases": [
+    "pluma editor"
+  ],
+  "trap": false,
+  "desc": "Pluma is the fork of gedit used as the default text editor in the MATE desktop environment.",
+  "wiki": "Pluma (software)",
+  "url": "https://github.com/mate-desktop/pluma",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-39"
+}

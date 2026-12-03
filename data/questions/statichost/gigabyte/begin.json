@@ -1,0 +1,15 @@
+{
+  "name": "Begin",
+  "aliases": [
+    "begin.com"
+  ],
+  "trap": false,
+  "desc": "Begin is a serverless platform for deploying static sites and JavaScript applications built with Architect.",
+  "wiki": null,
+  "url": "https://begin.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-16"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Unity",
+  "aliases": [
+    "Unity Engine"
+  ],
+  "trap": false,
+  "desc": "Unity is a widely used cross-platform game engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-7"
+}

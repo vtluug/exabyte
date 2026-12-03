@@ -1,0 +1,15 @@
+{
+  "name": "NameJet",
+  "aliases": [
+    "Name Jet"
+  ],
+  "trap": false,
+  "desc": "NameJet is a domain auction and backorder platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-61"
+}

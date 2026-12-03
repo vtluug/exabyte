@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-100",
+  "name": "Shiki",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Shiki is a syntax highlighter powered by TextMate grammars and themes.",
+  "wiki": null,
+  "url": "https://shiki.style",
+  "trap": false
+}

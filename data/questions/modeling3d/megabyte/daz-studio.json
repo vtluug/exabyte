@@ -1,0 +1,13 @@
+{
+  "name": "Daz Studio",
+  "aliases": [],
+  "trap": false,
+  "desc": "Daz Studio is a free 3D figure posing and rendering application.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-30"
+}

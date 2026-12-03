@@ -1,0 +1,12 @@
+{
+  "name": "dinit",
+  "aliases": [],
+  "trap": false,
+  "desc": "dinit is a portable, dependency-based init and service manager, the default on Chimera Linux and available on Artix.",
+  "wiki": null,
+  "url": "https://davmac.org/projects/dinit/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-24"
+}

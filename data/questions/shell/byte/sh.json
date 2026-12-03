@@ -1,0 +1,16 @@
+{
+  "name": "sh",
+  "aliases": [
+    "Bourne shell",
+    "Bourne",
+    "bsh"
+  ],
+  "trap": false,
+  "desc": "sh is the original Bourne shell and the name of the POSIX shell standard; on Linux, /bin/sh is usually dash or bash.",
+  "wiki": "Bourne shell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-2"
+}

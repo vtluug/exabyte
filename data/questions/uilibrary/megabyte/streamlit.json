@@ -1,0 +1,12 @@
+{
+  "id": "uilibrary-21",
+  "name": "Streamlit",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Streamlit is a Python framework for turning data scripts into interactive web apps.",
+  "wiki": "Streamlit",
+  "url": "https://streamlit.io",
+  "trap": false
+}

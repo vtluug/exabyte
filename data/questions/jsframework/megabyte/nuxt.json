@@ -1,0 +1,16 @@
+{
+  "name": "Nuxt",
+  "aliases": [
+    "nuxtjs",
+    "nuxt.js",
+    "nuxt 3"
+  ],
+  "trap": false,
+  "desc": "Nuxt is a free and open-source framework built on Vue.js that provides server-side rendering, file-based routing, auto-imports and static generation.",
+  "wiki": "Nuxt",
+  "url": "https://nuxt.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-14"
+}

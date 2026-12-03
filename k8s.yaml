@@ -1,0 +1,61 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: exabyte
+  labels:
+    app: exabyte
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: exabyte
+  template:
+    metadata:
+      labels:
+        app: exabyte
+    spec:
+      containers:
+        - name: exabyte
+          image: exabyte:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8080
+          env:
+            - name: PORT
+              value: "8080"
+          readinessProbe:
+            httpGet:
+              path: /index.html
+              port: http
+          livenessProbe:
+            httpGet:
+              path: /index.html
+              port: http
+            initialDelaySeconds: 10
+          resources:
+            requests:
+              cpu: 50m
+              memory: 128Mi
+            limits:
+              cpu: "1"
+              memory: 512Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            runAsNonRoot: true
+            runAsUser: 1000
+            capabilities:
+              drop: ["ALL"]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: exabyte
+spec:
+  selector:
+    app: exabyte
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

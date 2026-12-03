@@ -1,0 +1,15 @@
+{
+  "name": "Motorola 6800",
+  "aliases": [
+    "6800"
+  ],
+  "trap": false,
+  "desc": "The Motorola 6800 is an 8-bit microprocessor from 1974 and the ancestor of the 6809.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-54"
+}

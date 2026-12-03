@@ -1,0 +1,15 @@
+{
+  "name": "DrJava",
+  "aliases": [
+    "Dr Java"
+  ],
+  "trap": false,
+  "desc": "DrJava is a lightweight Java IDE for students.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-74"
+}

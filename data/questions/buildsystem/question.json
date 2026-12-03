@@ -1,0 +1,21 @@
+{
+  "id": "buildsystem",
+  "prompt": "Name a build system",
+  "short": "Build system",
+  "invalid": [
+    {
+      "match": [
+        "build",
+        "build system",
+        "compiler",
+        "makefile",
+        "package manager",
+        "ci",
+        "task runner",
+        "bundler",
+        "operating system"
+      ],
+      "message": "That is not a specific build system."
+    }
+  ]
+}

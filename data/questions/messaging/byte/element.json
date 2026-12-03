@@ -1,0 +1,15 @@
+{
+  "name": "Element",
+  "aliases": [
+    "element matrix",
+    "riot.im"
+  ],
+  "trap": false,
+  "desc": "Element is an open-source Matrix client with encrypted chats, calls, and bridges to other networks.",
+  "wiki": "Element (software)",
+  "url": "https://element.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-1"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "webserver-54",
+  "name": "libmicrohttpd",
+  "aliases": [
+    "gnu libmicrohttpd"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "GNU libmicrohttpd is a small embeddable HTTP server library.",
+  "wiki": "GNU libmicrohttpd",
+  "url": null,
+  "trap": false
+}

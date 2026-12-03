@@ -1,0 +1,15 @@
+{
+  "name": "Frogatto & Friends",
+  "aliases": [
+    "Frogatto"
+  ],
+  "trap": false,
+  "desc": "Open-source 2D platformer starring a frog adventurer.",
+  "wiki": "Frogatto & Friends",
+  "url": "https://frogatto.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-84"
+}

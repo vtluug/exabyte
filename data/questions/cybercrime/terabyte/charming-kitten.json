@@ -1,0 +1,16 @@
+{
+  "name": "Charming Kitten",
+  "aliases": [
+    "APT35",
+    "Phosphorus",
+    "Mint Sandstorm"
+  ],
+  "trap": false,
+  "desc": "Charming Kitten is an Iranian state-linked cyber espionage group also tracked as APT35.",
+  "wiki": "Charming Kitten",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-50"
+}

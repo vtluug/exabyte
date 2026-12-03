@@ -1,0 +1,15 @@
+{
+  "name": "6502",
+  "aliases": [
+    "mos 6502",
+    "mos technology 6502"
+  ],
+  "trap": false,
+  "desc": "The MOS Technology 6502 is an 8-bit microprocessor architecture from 1975 used in the Apple II, Commodore 64, NES and many retro systems.",
+  "wiki": "MOS Technology 6502",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-11"
+}

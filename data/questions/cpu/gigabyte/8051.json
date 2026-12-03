@@ -1,0 +1,15 @@
+{
+  "name": "8051",
+  "aliases": [
+    "mcs-51",
+    "intel 8051"
+  ],
+  "trap": false,
+  "desc": "The 8051, or MCS-51, is an 8-bit microcontroller architecture introduced by Intel in 1980 and widely cloned for embedded systems.",
+  "wiki": "Intel MCS-51",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-21"
+}

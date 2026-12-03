@@ -1,0 +1,44 @@
+{
+  "id": "selfhosted",
+  "prompt": "Name a self-hosted media or document app",
+  "short": "Self-hosted media or document app",
+  "invalid": [
+    {
+      "match": [
+        "docker"
+      ],
+      "message": "That is not a self-hosted content app."
+    },
+    {
+      "match": [
+        "pi-hole",
+        "pihole"
+      ],
+      "message": "That is not a self-hosted content app."
+    },
+    {
+      "match": [
+        "grafana"
+      ],
+      "message": "That is not a self-hosted content app."
+    },
+    {
+      "match": [
+        "gitlab"
+      ],
+      "message": "That is not a self-hosted content app."
+    },
+    {
+      "match": [
+        "kodi"
+      ],
+      "message": "That is not a self-hosted content app."
+    },
+    {
+      "match": [
+        "portainer"
+      ],
+      "message": "That is not a self-hosted content app."
+    }
+  ]
+}

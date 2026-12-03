@@ -1,0 +1,15 @@
+{
+  "name": "Siemens",
+  "aliases": [
+    "Siemens Mobile"
+  ],
+  "trap": false,
+  "desc": "Siemens is a German industrial and electronics company that once made mobile phones.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-226"
+}

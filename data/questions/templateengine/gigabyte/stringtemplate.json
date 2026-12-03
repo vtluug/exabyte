@@ -1,0 +1,13 @@
+{
+  "name": "StringTemplate",
+  "aliases": [],
+  "trap": false,
+  "desc": "StringTemplate is a Java template engine by Terence Parr designed for generating source code and structured text.",
+  "wiki": null,
+  "url": "https://www.stringtemplate.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-32"
+}

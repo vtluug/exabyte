@@ -1,0 +1,15 @@
+{
+  "name": "Solar2D",
+  "aliases": [
+    "Corona SDK"
+  ],
+  "trap": false,
+  "desc": "Solar2D is a Lua-based 2D game engine formerly known as Corona SDK.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-49"
+}

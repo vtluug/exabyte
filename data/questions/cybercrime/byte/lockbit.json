@@ -1,0 +1,15 @@
+{
+  "name": "LockBit",
+  "aliases": [
+    "LockBit ransomware",
+    "Lock Bit"
+  ],
+  "trap": false,
+  "desc": "LockBit is a ransomware group that ran a large ransomware-as-a-service operation and a data leak site.",
+  "wiki": "LockBit",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-3"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "QSFP-DD cable",
+  "aliases": [
+    "QSFP DD"
+  ],
+  "trap": false,
+  "desc": "QSFP-DD cable supports 200G and 400G network links.",
+  "wiki": "QSFP-DD",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-101"
+}

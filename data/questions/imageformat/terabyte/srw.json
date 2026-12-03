@@ -1,0 +1,15 @@
+{
+  "name": "SRW",
+  "aliases": [
+    "Samsung Raw"
+  ],
+  "trap": false,
+  "desc": "SRW is Samsung's raw image format.",
+  "wiki": "Raw image format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-85"
+}

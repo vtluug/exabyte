@@ -1,0 +1,11 @@
+{
+  "id": "os-353",
+  "name": "KeyKOS",
+  "wiki": "KeyKOS",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 341,
+  "desc": "KeyKOS is a persistent, pure capability-based operating system for the IBM S/370 mainframe computers. It allows emulating the environments of VM, MVS, and Portable Operating System Interface (POSIX). It is a predecessor of the Extremely Reliable Operating System (EROS), and its successor operating systems, CapROS,",
+  "page_title": "KeyKOS",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Pulsar",
+  "aliases": [
+    "pulsar editor"
+  ],
+  "trap": false,
+  "desc": "Pulsar is a community-maintained fork of the Atom editor, continued after Atom's discontinuation in 2022.",
+  "wiki": "Pulsar (text editor)",
+  "url": "https://pulsar-edit.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-68"
+}

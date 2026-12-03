@@ -1,0 +1,15 @@
+{
+  "name": "Aptana Studio",
+  "aliases": [
+    "Aptana"
+  ],
+  "trap": false,
+  "desc": "Aptana Studio is an Eclipse-based web development IDE.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-38"
+}

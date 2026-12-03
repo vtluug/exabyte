@@ -1,0 +1,15 @@
+{
+  "id": "editor-35",
+  "name": "MicroEMACS",
+  "aliases": [
+    "Micro Emacs",
+    "uemacs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "MicroEMACS is a small, portable Emacs-like text editor.",
+  "wiki": "MicroEMACS",
+  "url": "https://en.wikipedia.org/wiki/MicroEMACS",
+  "trap": false
+}

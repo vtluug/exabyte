@@ -1,0 +1,15 @@
+{
+  "name": "Meteor",
+  "aliases": [
+    "meteorjs",
+    "meteor.js"
+  ],
+  "trap": false,
+  "desc": "Meteor is a full-stack JavaScript framework for building real-time web and mobile apps, bundling a data layer, build tool and client-server reactivity.",
+  "wiki": "Meteor (web framework)",
+  "url": "https://www.meteor.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-12"
+}

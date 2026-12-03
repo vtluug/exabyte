@@ -1,0 +1,14 @@
+{
+  "name": "GNU social",
+  "aliases": [
+    "gnusocial"
+  ],
+  "trap": false,
+  "desc": "GNU social is a free, open-source federated microblogging server and a precursor to Mastodon.",
+  "wiki": "GNU social",
+  "url": "https://gnusocial.network",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-67"
+}

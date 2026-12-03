@@ -1,0 +1,15 @@
+{
+  "name": "Notepad++",
+  "aliases": [
+    "notepad plus plus",
+    "npp"
+  ],
+  "trap": false,
+  "desc": "Notepad++ is a free, open-source text and source-code editor for Windows, written in C++ and known for its plugin ecosystem.",
+  "wiki": "Notepad++",
+  "url": "https://notepad-plus-plus.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-15"
+}

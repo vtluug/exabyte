@@ -1,0 +1,15 @@
+{
+  "name": "Premiere Rush",
+  "aliases": [
+    "Adobe Premiere Rush"
+  ],
+  "trap": false,
+  "desc": "Premiere Rush is Adobe's mobile and desktop video editor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-35"
+}

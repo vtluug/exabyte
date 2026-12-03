@@ -1,0 +1,15 @@
+{
+  "name": "klish",
+  "aliases": [
+    "klish shell"
+  ],
+  "trap": false,
+  "desc": "Klish is a framework for building Cisco-like command-line shells on Unix systems.",
+  "wiki": null,
+  "url": "https://github.com/pkun/klish",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-46"
+}

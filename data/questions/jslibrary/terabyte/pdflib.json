@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-150",
+  "name": "PDFLib",
+  "aliases": [
+    "pdf-lib"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "PDFLib is a JavaScript library for creating and modifying PDF documents.",
+  "wiki": null,
+  "url": "https://pdf-lib.js.org",
+  "trap": false
+}

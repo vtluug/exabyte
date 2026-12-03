@@ -1,0 +1,15 @@
+{
+  "name": "Vega",
+  "aliases": [
+    "Vega visualization grammar"
+  ],
+  "trap": false,
+  "desc": "Vega is a visualization grammar and library for creating interactive charts declaratively.",
+  "wiki": null,
+  "url": "https://vega.github.io/vega/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-115"
+}

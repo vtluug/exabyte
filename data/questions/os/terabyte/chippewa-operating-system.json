@@ -1,0 +1,14 @@
+{
+  "id": "os-313",
+  "name": "Chippewa Operating System",
+  "wiki": "Chippewa Operating System",
+  "aliases": [
+    "chippewa os",
+    "Chippewa"
+  ],
+  "source": "List of operating systems",
+  "views": 213,
+  "desc": "The Chippewa Operating System (COS) is a discontinued operating system developed by Control Data Corporation in 1964 for the CDC 6600, generally considered the first supercomputer in the world. The Chippewa was initially developed as an experimental system, but was then also deployed on other CDC 6000 machines.",
+  "page_title": "Chippewa Operating System",
+  "trap": false
+}

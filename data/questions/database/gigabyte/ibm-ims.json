@@ -1,0 +1,16 @@
+{
+  "name": "IBM IMS",
+  "aliases": [
+    "IMS",
+    "Information Management System"
+  ],
+  "trap": false,
+  "desc": "IBM IMS is a hierarchical database and transaction management system for mainframes.",
+  "wiki": "IBM Information Management System",
+  "url": "https://www.ibm.com/products/ims",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-53"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Prow",
+  "aliases": [
+    "Prow CI"
+  ],
+  "trap": false,
+  "desc": "Prow is a Kubernetes-based CI/CD system for GitHub repositories.",
+  "wiki": null,
+  "url": "https://prow.k8s.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-55"
+}

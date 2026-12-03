@@ -1,0 +1,15 @@
+{
+  "name": "Ziply Fiber",
+  "aliases": [
+    "Ziply"
+  ],
+  "trap": false,
+  "desc": "Ziply Fiber is a Pacific Northwest fiber internet provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-58"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Aseprite",
+  "aliases": [
+    "ASE"
+  ],
+  "trap": false,
+  "desc": "Aseprite is a layered sprite and pixel-art image format.",
+  "wiki": "Aseprite",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-36"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Convos",
+  "aliases": [
+    "Convos IRC"
+  ],
+  "trap": false,
+  "desc": "Convos is a web-based IRC client that keeps connections alive.",
+  "wiki": null,
+  "url": "https://convos.chat/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-38"
+}

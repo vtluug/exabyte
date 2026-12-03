@@ -1,0 +1,14 @@
+{
+  "name": "Cloudflare Workers Sites",
+  "aliases": [
+    "workers sites"
+  ],
+  "trap": false,
+  "desc": "Workers Sites was Cloudflare's pre-Pages way to deploy static sites to Workers, built on Workers KV and now deprecated.",
+  "wiki": null,
+  "url": "https://developers.cloudflare.com/workers/configuration/sites/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-45"
+}

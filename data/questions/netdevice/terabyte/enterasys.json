@@ -1,0 +1,15 @@
+{
+  "name": "Enterasys",
+  "aliases": [
+    "Enterasys Networks"
+  ],
+  "trap": false,
+  "desc": "Enterasys Networks was an enterprise networking company, later acquired by Extreme Networks.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-67"
+}

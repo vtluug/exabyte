@@ -1,0 +1,13 @@
+{
+  "name": "EmEditor",
+  "aliases": [],
+  "trap": false,
+  "desc": "EmEditor is a commercial text editor for Windows known for handling large files.",
+  "wiki": null,
+  "url": "https://www.emeditor.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-27"
+}

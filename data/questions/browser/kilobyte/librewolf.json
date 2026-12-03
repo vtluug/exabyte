@@ -1,0 +1,13 @@
+{
+  "id": "browser-10",
+  "name": "LibreWolf",
+  "wiki": "LibreWolf",
+  "aliases": [
+    "Libre Wolf"
+  ],
+  "source": "List of web browsers",
+  "views": 17087,
+  "desc": "LibreWolf is a free and open-source fork of Firefox, with an emphasis on privacy and security. It is licensed under the MPL 2.0.",
+  "page_title": "LibreWolf",
+  "trap": true
+}

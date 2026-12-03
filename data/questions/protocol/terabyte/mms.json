@@ -1,0 +1,15 @@
+{
+  "name": "MMS",
+  "aliases": [
+    "Microsoft Media Server"
+  ],
+  "trap": false,
+  "desc": "MMS is Microsoft Media Server, a streaming protocol used by Windows Media Services.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "protocol-50"
+}

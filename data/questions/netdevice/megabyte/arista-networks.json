@@ -1,0 +1,15 @@
+{
+  "name": "Arista Networks",
+  "aliases": [
+    "Arista"
+  ],
+  "trap": false,
+  "desc": "Arista Networks is an American company known for high-speed data center switches and network operating systems.",
+  "wiki": null,
+  "url": "https://www.arista.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-18"
+}

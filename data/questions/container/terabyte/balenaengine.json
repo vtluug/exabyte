@@ -1,0 +1,13 @@
+{
+  "name": "balenaEngine",
+  "aliases": [],
+  "trap": false,
+  "desc": "balenaEngine is a lightweight Docker-compatible container engine designed for embedded and IoT devices.",
+  "wiki": null,
+  "url": "https://balena.io/engine/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-57"
+}

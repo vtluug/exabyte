@@ -1,0 +1,15 @@
+{
+  "name": "OS2",
+  "aliases": [
+    "OS2 fiber"
+  ],
+  "trap": false,
+  "desc": "OS2 is a single-mode fiber grade for long-distance and outdoor links.",
+  "wiki": "Single-mode optical fiber",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-99"
+}

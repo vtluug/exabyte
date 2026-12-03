@@ -1,0 +1,15 @@
+{
+  "name": "TLA+",
+  "aliases": [
+    "TLA Plus"
+  ],
+  "trap": false,
+  "desc": "TLA+ is a formal specification language for modeling and verifying concurrent and distributed systems.",
+  "wiki": null,
+  "url": "https://lamport.azurewebsites.net/tla/tla.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-608"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "os-391",
+  "name": "SCOPE",
+  "wiki": "CDC SCOPE",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 253,
+  "desc": "SCOPE (Supervisory Control of Program Execution) is a series of Control Data Corporation batch operating systems developed in the 1960s.",
+  "page_title": "CDC SCOPE",
+  "trap": false
+}

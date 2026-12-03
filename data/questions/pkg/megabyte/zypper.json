@@ -1,0 +1,15 @@
+{
+  "name": "zypper",
+  "aliases": [
+    "zypp",
+    "opensuse zypper"
+  ],
+  "trap": false,
+  "desc": "zypper is the command-line package manager for openSUSE and SUSE Linux Enterprise, built on the libzypp library.",
+  "wiki": "ZYpp",
+  "url": "https://en.opensuse.org/Portal:Zypper",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-25"
+}

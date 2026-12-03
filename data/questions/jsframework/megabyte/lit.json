@@ -1,0 +1,15 @@
+{
+  "name": "Lit",
+  "aliases": [
+    "litjs",
+    "lit.js"
+  ],
+  "trap": false,
+  "desc": "Lit is a lightweight framework for building fast, encapsulated web components with reactive properties and declarative templates.",
+  "wiki": null,
+  "url": "https://lit.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-11"
+}

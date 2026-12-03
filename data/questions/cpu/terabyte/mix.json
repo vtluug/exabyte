@@ -1,0 +1,14 @@
+{
+  "id": "cpu-53",
+  "name": "MIX",
+  "aliases": [
+    "mix architecture"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "MIX is Donald Knuth's hypothetical computer architecture used in The Art of Computer Programming.",
+  "wiki": "MIX",
+  "url": null,
+  "trap": false
+}

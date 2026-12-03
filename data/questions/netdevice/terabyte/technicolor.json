@@ -1,0 +1,15 @@
+{
+  "name": "Technicolor",
+  "aliases": [
+    "Technicolor SA"
+  ],
+  "trap": false,
+  "desc": "Technicolor was a French company that made broadband gateways and set-top boxes.",
+  "wiki": null,
+  "url": "https://www.technicolor.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-75"
+}

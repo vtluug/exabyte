@@ -1,0 +1,13 @@
+{
+  "name": "X-Ray Engine",
+  "aliases": [],
+  "trap": false,
+  "desc": "GSC Game World engine used for the S.T.A.L.K.E.R. series.",
+  "wiki": "X-Ray Engine",
+  "url": "https://en.wikipedia.org/wiki/X-Ray_Engine",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-76"
+}

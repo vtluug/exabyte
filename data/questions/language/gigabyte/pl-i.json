@@ -1,0 +1,15 @@
+{
+  "id": "language-358",
+  "name": "PL/I",
+  "wiki": null,
+  "aliases": [
+    "pli",
+    "pl 1"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "PL/I is a procedural, imperative programming language developed by IBM in the 1960s for scientific and business applications.",
+  "page_title": null,
+  "url": null,
+  "trap": false
+}

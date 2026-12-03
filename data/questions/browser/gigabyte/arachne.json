@@ -1,0 +1,13 @@
+{
+  "id": "browser-54",
+  "name": "Arachne",
+  "wiki": "Arachne (web browser)",
+  "aliases": [
+    "arachne browser"
+  ],
+  "source": "List of web browsers",
+  "views": 989,
+  "desc": "Arachne is an Internet suite containing a graphical web browser, email client, and dialer. Originally, Arachne was developed by Michal Pol\u00e1k under his xChaos label, a name he later changed into Arachne Labs. It was written in C and compiled using Borland C++ 3.1.",
+  "page_title": "Arachne (web browser)",
+  "trap": false
+}

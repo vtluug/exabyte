@@ -1,0 +1,15 @@
+{
+  "name": "S",
+  "aliases": [
+    "S language",
+    "S programming language"
+  ],
+  "trap": false,
+  "desc": "S is a statistical programming language created at Bell Labs in 1976 by John Chambers and colleagues; R was inspired by it.",
+  "wiki": "S (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-34"
+}

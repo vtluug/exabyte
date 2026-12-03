@@ -1,0 +1,12 @@
+{
+  "name": "OpenTTD",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source remake and expansion of Transport Tycoon Deluxe, focused on building transport networks for passengers, goods, and cargo.",
+  "wiki": "OpenTTD",
+  "url": "https://www.openttd.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-3"
+}

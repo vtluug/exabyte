@@ -1,0 +1,15 @@
+{
+  "name": "Clover",
+  "aliases": [
+    "clover bootloader",
+    "clover efi"
+  ],
+  "trap": false,
+  "desc": "Clover is a Hackintosh bootloader that emulates Mac firmware and applies kext and ACPI patches to boot macOS on generic PCs.",
+  "wiki": null,
+  "url": "https://github.com/CloverHackyColor/CloverBootloader",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-15"
+}

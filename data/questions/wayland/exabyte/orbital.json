@@ -1,0 +1,15 @@
+{
+  "name": "Orbital",
+  "aliases": [
+    "orbital compositor"
+  ],
+  "trap": false,
+  "desc": "Orbital is a Wayland compositor and shell built on wlroots, used by the Orbital desktop.",
+  "wiki": null,
+  "url": "https://github.com/giucam/orbital",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "wayland-39"
+}

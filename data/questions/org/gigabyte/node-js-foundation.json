@@ -1,0 +1,15 @@
+{
+  "name": "Node.js Foundation",
+  "aliases": [
+    "Node Foundation"
+  ],
+  "trap": false,
+  "desc": "The Node.js Foundation was a nonprofit that stewarded Node.js before merging into the OpenJS Foundation in 2019.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Node.js_Foundation",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-36"
+}

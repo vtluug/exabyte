@@ -1,0 +1,13 @@
+{
+  "name": "core-js",
+  "aliases": [],
+  "trap": false,
+  "desc": "core-js is a modular polyfill library for JavaScript features missing from older engines.",
+  "wiki": null,
+  "url": "https://github.com/zloirock/core-js",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-16"
+}

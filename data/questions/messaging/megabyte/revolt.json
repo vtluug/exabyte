@@ -1,0 +1,15 @@
+{
+  "name": "Revolt",
+  "aliases": [
+    "revolt chat",
+    "stoat"
+  ],
+  "trap": false,
+  "desc": "Revolt, now Stoat, is an open-source chat platform with servers, channels, and voice, modeled on Discord.",
+  "wiki": "Stoat (software)",
+  "url": "https://revolt.chat",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-11"
+}

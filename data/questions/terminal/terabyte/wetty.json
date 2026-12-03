@@ -1,0 +1,15 @@
+{
+  "name": "Wetty",
+  "aliases": [
+    "wetty terminal"
+  ],
+  "trap": false,
+  "desc": "Wetty is a web-based terminal that exposes a shell over HTTP using websockets.",
+  "wiki": null,
+  "url": "https://github.com/butlerx/wetty",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-78"
+}

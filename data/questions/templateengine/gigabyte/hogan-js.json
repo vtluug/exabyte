@@ -1,0 +1,15 @@
+{
+  "name": "Hogan.js",
+  "aliases": [
+    "Hogan"
+  ],
+  "trap": false,
+  "desc": "Hogan.js is Twitter's Mustache template compiler for JavaScript.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-30"
+}

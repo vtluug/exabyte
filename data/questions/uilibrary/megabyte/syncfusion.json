@@ -1,0 +1,15 @@
+{
+  "name": "Syncfusion",
+  "aliases": [
+    "Syncfusion Essential Studio"
+  ],
+  "trap": false,
+  "desc": "Syncfusion Essential Studio is a commercial suite of UI components for web, desktop, and mobile development.",
+  "wiki": null,
+  "url": "https://www.syncfusion.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-24"
+}

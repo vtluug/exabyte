@@ -1,0 +1,13 @@
+{
+  "name": "Gemini Ultra",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gemini Ultra is Google's highest-capability Gemini tier.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-20"
+}

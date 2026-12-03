@@ -1,0 +1,15 @@
+{
+  "name": "Reality",
+  "aliases": [
+    "XTLS Reality"
+  ],
+  "trap": false,
+  "desc": "Reality is an Xray transport that borrows TLS certificates from real sites.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-52"
+}

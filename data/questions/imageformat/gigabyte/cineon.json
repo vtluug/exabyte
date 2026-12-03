@@ -1,0 +1,15 @@
+{
+  "name": "Cineon",
+  "aliases": [
+    "Cineon image"
+  ],
+  "trap": false,
+  "desc": "Cineon is a film scanning image format from Kodak.",
+  "wiki": "Cineon",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-40"
+}

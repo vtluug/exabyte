@@ -1,0 +1,15 @@
+{
+  "name": "Grok",
+  "aliases": [
+    "xAI Grok"
+  ],
+  "trap": false,
+  "desc": "Grok is a language model family from xAI.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-13"
+}

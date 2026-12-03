@@ -1,0 +1,24 @@
+{
+  "id": "dns",
+  "prompt": "Name a DNS resolver, provider or authority",
+  "short": "DNS resolver, provider or authority",
+  "invalid": [
+    {
+      "match": [
+        "dns",
+        "resolver",
+        "provider",
+        "authority",
+        "server",
+        "domain",
+        "ip",
+        "nameserver",
+        "protocol",
+        "doh",
+        "dot",
+        "dnssec"
+      ],
+      "message": "That is not a specific DNS resolver, provider or authority."
+    }
+  ]
+}

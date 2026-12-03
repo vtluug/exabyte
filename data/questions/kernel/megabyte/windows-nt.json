@@ -1,0 +1,15 @@
+{
+  "id": "kernel-23",
+  "name": "Windows NT",
+  "wiki": "Architecture of Windows NT",
+  "aliases": [
+    "Windows NT kernel",
+    "NT kernel",
+    "NT"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 6004,
+  "desc": "The architecture of Windows NT, a line of operating systems produced and sold by Microsoft, is a layered design that consists of two main components, user mode and kernel mode. It is a preemptive, reentrant multitasking operating system,",
+  "page_title": "Architecture of Windows NT",
+  "trap": false
+}

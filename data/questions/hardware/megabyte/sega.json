@@ -1,0 +1,15 @@
+{
+  "name": "Sega",
+  "aliases": [
+    "Sega Corporation"
+  ],
+  "trap": false,
+  "desc": "Sega is a Japanese company that produced consoles including the Genesis and Dreamcast.",
+  "wiki": "Sega",
+  "url": "https://www.sega.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-112"
+}

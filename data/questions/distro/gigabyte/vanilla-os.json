@@ -1,0 +1,12 @@
+{
+  "id": "distro-186",
+  "name": "Vanilla OS",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Vanilla OS is an Ubuntu-based Linux distribution focused on transactional updates and a clean GNOME experience.",
+  "wiki": "Vanilla OS",
+  "url": "https://vanillaos.org",
+  "trap": false
+}

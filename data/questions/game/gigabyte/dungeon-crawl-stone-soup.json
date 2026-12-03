@@ -1,0 +1,15 @@
+{
+  "name": "Dungeon Crawl Stone Soup",
+  "aliases": [
+    "DCSS",
+    "Stone Soup"
+  ],
+  "trap": false,
+  "desc": "Free and open-source roguelike dungeon crawler and successor to Linley's Dungeon Crawl, known for its races, backgrounds, and gods.",
+  "wiki": "Dungeon Crawl Stone Soup",
+  "url": "https://crawl.develz.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-40"
+}

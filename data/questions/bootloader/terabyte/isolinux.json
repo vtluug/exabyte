@@ -1,0 +1,15 @@
+{
+  "name": "ISOLINUX",
+  "aliases": [
+    "isolinux bootloader"
+  ],
+  "trap": false,
+  "desc": "ISOLINUX is the SYSLINUX variant for booting from CD-ROM and ISO images.",
+  "wiki": "SYSLINUX",
+  "url": "https://wiki.syslinux.org/wiki/index.php?title=ISOLINUX",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-35"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "statichost-19",
+  "name": "DigitalOcean App Platform",
+  "aliases": [
+    "do app platform"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "DigitalOcean App Platform can deploy static sites alongside apps and APIs.",
+  "wiki": "DigitalOcean",
+  "url": "https://www.digitalocean.com/products/app-platform",
+  "trap": false
+}

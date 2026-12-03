@@ -1,0 +1,14 @@
+{
+  "name": "Session",
+  "aliases": [
+    "session messenger"
+  ],
+  "trap": false,
+  "desc": "Session is an open-source, decentralized messenger built on a fork of the Signal Protocol and onion routing.",
+  "wiki": "Session (software)",
+  "url": "https://getsession.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-13"
+}

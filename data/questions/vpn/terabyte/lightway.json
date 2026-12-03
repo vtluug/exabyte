@@ -1,0 +1,15 @@
+{
+  "name": "Lightway",
+  "aliases": [
+    "Lightway protocol"
+  ],
+  "trap": false,
+  "desc": "A lightweight VPN protocol developed by ExpressVPN using a reduced codebase and wolfSSL.",
+  "wiki": null,
+  "url": "https://www.expressvpn.com/lightway",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-60"
+}

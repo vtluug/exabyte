@@ -1,0 +1,15 @@
+{
+  "name": "Cisco Meraki",
+  "aliases": [
+    "Meraki"
+  ],
+  "trap": false,
+  "desc": "Cisco Meraki is a cloud-managed networking brand from Cisco.",
+  "wiki": null,
+  "url": "https://meraki.cisco.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-22"
+}

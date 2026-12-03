@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-75",
+  "name": "MathJax",
+  "aliases": [
+    "mathjax"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "MathJax is a JavaScript display engine for LaTeX, MathML, and AsciiMath.",
+  "wiki": "MathJax",
+  "url": "https://www.mathjax.org",
+  "trap": false
+}

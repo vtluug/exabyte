@@ -1,0 +1,15 @@
+{
+  "name": "Unison",
+  "aliases": [
+    "Unison language"
+  ],
+  "trap": false,
+  "desc": "Unison is a functional programming language with content-addressed code and built-in distributed computing support.",
+  "wiki": null,
+  "url": "https://www.unison-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-617"
+}

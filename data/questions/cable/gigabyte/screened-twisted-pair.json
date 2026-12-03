@@ -1,0 +1,15 @@
+{
+  "name": "Screened twisted pair",
+  "aliases": [
+    "S/FTP"
+  ],
+  "trap": false,
+  "desc": "Screened twisted pair combines braided and foil shielding for high-speed links.",
+  "wiki": "Twisted pair",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-84"
+}

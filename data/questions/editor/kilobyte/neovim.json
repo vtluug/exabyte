@@ -1,0 +1,14 @@
+{
+  "name": "Neovim",
+  "aliases": [
+    "nvim"
+  ],
+  "trap": true,
+  "desc": "Neovim is a refactor of Vim focused on extensibility, asynchronous plugins and embedded Lua scripting.",
+  "wiki": "Neovim",
+  "url": "https://neovim.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-6"
+}

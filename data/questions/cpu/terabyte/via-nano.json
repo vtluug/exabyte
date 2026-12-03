@@ -1,0 +1,15 @@
+{
+  "name": "VIA Nano",
+  "aliases": [
+    "VIA Nano processor"
+  ],
+  "trap": false,
+  "desc": "x86-64 processor family from VIA Technologies.",
+  "wiki": "VIA Nano",
+  "url": "https://en.wikipedia.org/wiki/VIA_Nano",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-68"
+}

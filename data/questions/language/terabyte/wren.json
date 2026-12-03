@@ -1,0 +1,15 @@
+{
+  "name": "Wren",
+  "aliases": [
+    "Wren language"
+  ],
+  "trap": false,
+  "desc": "Wren is a small, class-based scripting language designed for embedding in applications.",
+  "wiki": null,
+  "url": "https://wren.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-620"
+}

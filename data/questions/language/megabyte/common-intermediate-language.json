@@ -1,0 +1,14 @@
+{
+  "id": "language-64",
+  "name": "Common Intermediate Language",
+  "wiki": "Common Intermediate Language",
+  "aliases": [
+    "cil",
+    "msil"
+  ],
+  "source": "List of programming languages",
+  "views": 2900,
+  "desc": "Common Intermediate Language (CIL), formerly called Microsoft Intermediate Language (MSIL) or Intermediate Language (IL), is the intermediate language binary instruction set defined within the Common Language Infrastructure (CLI) specification.",
+  "page_title": "Common Intermediate Language",
+  "trap": false
+}

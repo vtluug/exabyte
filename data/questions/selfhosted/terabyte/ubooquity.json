@@ -1,0 +1,15 @@
+{
+  "name": "Ubooquity",
+  "aliases": [
+    "Ubooquity server"
+  ],
+  "trap": false,
+  "desc": "Ubooquity is a self-hosted comic book and ebook server with a web reader.",
+  "wiki": null,
+  "url": "https://vaemendis.net/ubooquity/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-90"
+}

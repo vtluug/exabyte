@@ -1,0 +1,14 @@
+{
+  "name": "SvelteKit",
+  "aliases": [
+    "svelte kit"
+  ],
+  "trap": false,
+  "desc": "SvelteKit is the official application framework for Svelte, adding routing, server-side rendering, data loading and adapters for deployment.",
+  "wiki": "SvelteKit",
+  "url": "https://kit.svelte.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-17"
+}

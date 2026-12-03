@@ -1,0 +1,12 @@
+{
+  "name": "Mattermost",
+  "aliases": [],
+  "trap": false,
+  "desc": "Mattermost is an open-source, self-hostable team messaging platform positioned as a Slack alternative.",
+  "wiki": "Mattermost",
+  "url": "https://mattermost.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-9"
+}

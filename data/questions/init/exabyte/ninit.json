@@ -1,0 +1,15 @@
+{
+  "name": "ninit",
+  "aliases": [
+    "ninit init"
+  ],
+  "trap": false,
+  "desc": "ninit is a small init and service supervisor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "init-41"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "FreeBSD Foundation",
+  "aliases": [],
+  "trap": false,
+  "desc": "The FreeBSD Foundation is a nonprofit that funds development and advocacy for the FreeBSD operating system.",
+  "wiki": "FreeBSD Foundation",
+  "url": "https://freebsdfoundation.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-17"
+}

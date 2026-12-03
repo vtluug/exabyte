@@ -1,0 +1,13 @@
+{
+  "name": "Sidekiq",
+  "aliases": [],
+  "trap": false,
+  "desc": "Sidekiq is a background job framework for Ruby.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-36"
+}

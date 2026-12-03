@@ -1,0 +1,11 @@
+{
+  "id": "os-383",
+  "name": "PWB/UNIX",
+  "wiki": "PWB/UNIX",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 492,
+  "desc": "The Programmer's Workbench (PWB/UNIX) was an early, now discontinued, version of the Unix operating system that had been created in the Bell Labs Computer Science Research Group of AT&T. Its stated goal was to provide a time-sharing working environment for large groups of programmers,",
+  "page_title": "PWB/UNIX",
+  "trap": false
+}

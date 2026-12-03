@@ -1,0 +1,13 @@
+{
+  "name": "runc",
+  "aliases": [],
+  "trap": false,
+  "desc": "runc is the reference implementation of the Open Container Initiative runtime.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-32"
+}

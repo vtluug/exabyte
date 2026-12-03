@@ -1,0 +1,14 @@
+{
+  "name": "MWM",
+  "aliases": [
+    "motif window manager"
+  ],
+  "trap": false,
+  "desc": "The Motif Window Manager (MWM) is a stacking window manager shipped with the Motif toolkit and standard on many 1990s Unix workstations.",
+  "wiki": "Motif Window Manager",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-55"
+}

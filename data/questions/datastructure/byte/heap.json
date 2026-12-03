@@ -1,0 +1,15 @@
+{
+  "name": "Heap",
+  "aliases": [
+    "Binary heap"
+  ],
+  "trap": false,
+  "desc": "A heap is a tree-based structure that maintains a partial order.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-6"
+}

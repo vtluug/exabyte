@@ -1,0 +1,15 @@
+{
+  "name": "SQL injection",
+  "aliases": [
+    "SQLi",
+    "SQL injection attack"
+  ],
+  "trap": false,
+  "desc": "SQL injection inserts malicious SQL into input fields so an application executes unintended database queries.",
+  "wiki": "SQL injection",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-6"
+}

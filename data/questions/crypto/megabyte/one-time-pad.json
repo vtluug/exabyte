@@ -1,0 +1,15 @@
+{
+  "name": "One-time pad",
+  "aliases": [
+    "OTP"
+  ],
+  "trap": false,
+  "desc": "The one-time pad is an information-theoretically secure encryption scheme when used correctly.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-38"
+}

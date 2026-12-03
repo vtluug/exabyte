@@ -1,0 +1,15 @@
+{
+  "name": "OS1",
+  "aliases": [
+    "OS1 fiber"
+  ],
+  "trap": false,
+  "desc": "OS1 is a single-mode fiber grade for indoor and short campus links.",
+  "wiki": "Single-mode optical fiber",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-98"
+}

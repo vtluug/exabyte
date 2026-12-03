@@ -1,0 +1,14 @@
+{
+  "name": "Zero Install",
+  "aliases": [
+    "0install"
+  ],
+  "trap": false,
+  "desc": "Zero Install is a decentralized, cross-platform package manager that runs software directly from signed feeds.",
+  "wiki": "Zero Install",
+  "url": "https://0install.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-76"
+}

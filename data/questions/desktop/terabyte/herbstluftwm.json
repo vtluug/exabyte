@@ -1,0 +1,12 @@
+{
+  "name": "herbstluftwm",
+  "aliases": [],
+  "trap": false,
+  "desc": "herbstluftwm is a manual tiling window manager for X11, where layouts are built from split frames and controlled via herbstclient.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-45"
+}

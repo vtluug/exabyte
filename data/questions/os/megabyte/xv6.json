@@ -1,0 +1,11 @@
+{
+  "id": "os-142",
+  "name": "Xv6",
+  "wiki": "Xv6",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 2742,
+  "desc": "xv6 is a modern reimplementation of Sixth Edition Unix in ANSI C for multiprocessor x86 and RISC-V systems. It was created for educational purposes in MIT's Operating System Engineering course in 2006.",
+  "page_title": "Xv6",
+  "trap": false
+}

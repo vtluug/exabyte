@@ -1,0 +1,15 @@
+{
+  "name": "Maven",
+  "aliases": [
+    "apache maven",
+    "mvn"
+  ],
+  "trap": false,
+  "desc": "Apache Maven is a Java build and dependency management tool that resolves artifacts from Maven Central.",
+  "wiki": "Apache Maven",
+  "url": "https://maven.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-42"
+}

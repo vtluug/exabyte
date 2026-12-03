@@ -1,0 +1,14 @@
+{
+  "id": "shell-28",
+  "name": "esh",
+  "aliases": [
+    "easy shell"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "esh is a small, embeddable Unix shell with a simple scripting language.",
+  "wiki": null,
+  "url": "https://github.com/esh-org/esh",
+  "trap": false
+}

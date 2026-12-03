@@ -1,0 +1,13 @@
+{
+  "id": "os-434",
+  "name": "DPPX",
+  "wiki": "IBM 8100 DPPX",
+  "aliases": [
+    "distributed processing programming executive"
+  ],
+  "source": "List of operating systems",
+  "views": 64,
+  "desc": "Distributed Processing Programming Executive is a discontinued operating system introduced by IBM, pre-installed on the IBM 8100 and later ported to the ES/9370.",
+  "page_title": "IBM DPPX",
+  "trap": false
+}

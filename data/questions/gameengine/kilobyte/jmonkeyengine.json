@@ -1,0 +1,15 @@
+{
+  "name": "jMonkeyEngine",
+  "aliases": [
+    "jMonkey Engine"
+  ],
+  "trap": false,
+  "desc": "jMonkeyEngine is a 3D game engine for Java.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-23"
+}

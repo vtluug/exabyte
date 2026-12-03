@@ -1,0 +1,12 @@
+{
+  "id": "hosting-40",
+  "name": "Deno Deploy",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Deno Deploy is a serverless edge hosting platform for JavaScript and TypeScript.",
+  "wiki": null,
+  "url": "https://deno.com/deploy",
+  "trap": false
+}

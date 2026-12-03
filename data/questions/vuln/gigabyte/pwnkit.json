@@ -1,0 +1,15 @@
+{
+  "name": "PwnKit",
+  "aliases": [
+    "CVE-2021-4034",
+    "pkexec vulnerability"
+  ],
+  "trap": false,
+  "desc": "PwnKit was a local privilege-escalation flaw in polkit's pkexec that let any user gain root on many Linux distributions.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-67"
+}

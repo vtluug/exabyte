@@ -1,0 +1,14 @@
+{
+  "name": "Ricochet",
+  "aliases": [
+    "ricochet im"
+  ],
+  "trap": false,
+  "desc": "Ricochet was an open-source peer-to-peer messenger that used Tor hidden services; it was discontinued.",
+  "wiki": "Ricochet (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-66"
+}

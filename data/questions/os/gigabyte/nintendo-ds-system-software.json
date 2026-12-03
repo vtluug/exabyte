@@ -1,0 +1,16 @@
+{
+  "name": "Nintendo DS system software",
+  "aliases": [
+    "DS system software",
+    "Nintendo DS firmware"
+  ],
+  "trap": false,
+  "desc": "Nintendo DS system software is the embedded operating system and firmware of the Nintendo DS handheld.",
+  "wiki": "Nintendo DS",
+  "url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-215"
+}

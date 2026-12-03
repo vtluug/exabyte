@@ -1,0 +1,15 @@
+{
+  "name": "Version 7 Unix",
+  "aliases": [
+    "V7 Unix",
+    "Seventh Edition Unix"
+  ],
+  "trap": false,
+  "desc": "Version 7 Unix, released by Bell Labs in 1979, was the influential version that spread to universities and inspired BSD.",
+  "wiki": "Version 7 Unix",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-63"
+}

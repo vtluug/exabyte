@@ -1,0 +1,15 @@
+{
+  "name": "Watering hole attack",
+  "aliases": [
+    "watering hole"
+  ],
+  "trap": false,
+  "desc": "A watering hole attack compromises a site frequented by a target group to infect visitors.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-76"
+}

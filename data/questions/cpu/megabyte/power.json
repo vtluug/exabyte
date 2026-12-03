@@ -1,0 +1,15 @@
+{
+  "name": "POWER",
+  "aliases": [
+    "ibm power",
+    "power isa"
+  ],
+  "trap": false,
+  "desc": "POWER is IBM's RISC instruction set architecture family used in its servers and supercomputers, including the POWER9 and POWER10 processors.",
+  "wiki": "Power ISA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-15"
+}

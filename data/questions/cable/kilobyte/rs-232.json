@@ -1,0 +1,15 @@
+{
+  "name": "RS-232",
+  "aliases": [
+    "RS232"
+  ],
+  "trap": false,
+  "desc": "RS-232 is a classic serial communication standard and cable type.",
+  "wiki": "RS-232",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-17"
+}

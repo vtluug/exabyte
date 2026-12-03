@@ -1,0 +1,17 @@
+{
+  "name": "Fiber",
+  "aliases": [
+    "Fibre",
+    "fiber optic cable",
+    "optical fiber"
+  ],
+  "trap": false,
+  "desc": "Fiber-optic cable carries data as pulses of light through glass or plastic strands.",
+  "wiki": "Fiber-optic cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-4"
+}

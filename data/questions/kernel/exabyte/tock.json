@@ -1,0 +1,13 @@
+{
+  "id": "kernel-98",
+  "name": "Tock",
+  "wiki": "Tock (operating system)",
+  "aliases": [
+    "tock kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 300,
+  "desc": "Tock is a free and open source embedded operating system for microcontrollers written in Rust. The operating system's goal is to isolate components so untrusted third-party applications can run on Cortex-M, RISC-V, and x86 processors in a protected environment.",
+  "page_title": "Tock (operating system)",
+  "trap": false
+}

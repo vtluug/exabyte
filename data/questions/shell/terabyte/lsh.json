@@ -1,0 +1,12 @@
+{
+  "id": "shell-33",
+  "name": "lsh",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "lsh is a Unix shell written by Juliusz Chroboczek with advanced job control.",
+  "wiki": "Lsh (Unix shell)",
+  "url": null,
+  "trap": false
+}

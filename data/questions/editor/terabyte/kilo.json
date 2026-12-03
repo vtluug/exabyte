@@ -1,0 +1,15 @@
+{
+  "name": "Kilo",
+  "aliases": [
+    "kilo editor"
+  ],
+  "trap": false,
+  "desc": "Kilo is a small text editor in less than 1,000 lines of C, written as a tutorial by Salvatore Sanfilippo.",
+  "wiki": null,
+  "url": "https://github.com/antirez/kilo",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "editor-58"
+}

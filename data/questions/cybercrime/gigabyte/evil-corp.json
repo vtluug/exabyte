@@ -1,0 +1,15 @@
+{
+  "name": "Evil Corp",
+  "aliases": [
+    "EvilCorp",
+    "Indrik Spider"
+  ],
+  "trap": false,
+  "desc": "Evil Corp is a Russian cybercrime group known for banking trojans and ransomware, sanctioned by several governments.",
+  "wiki": "Evil Corp",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-33"
+}

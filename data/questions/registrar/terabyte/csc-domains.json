@@ -1,0 +1,15 @@
+{
+  "name": "CSC Domains",
+  "aliases": [
+    "CSC Corporate Domains"
+  ],
+  "trap": false,
+  "desc": "CSC Domains is a corporate domain name management and brand protection service.",
+  "wiki": null,
+  "url": "https://www.cscdbs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "registrar-52"
+}

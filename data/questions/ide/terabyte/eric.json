@@ -1,0 +1,15 @@
+{
+  "name": "Eric",
+  "aliases": [
+    "Eric IDE"
+  ],
+  "trap": false,
+  "desc": "Eric is an open-source Python IDE built on Qt.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-76"
+}

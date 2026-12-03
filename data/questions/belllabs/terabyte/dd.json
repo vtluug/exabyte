@@ -1,0 +1,15 @@
+{
+  "name": "dd",
+  "aliases": [
+    "dd command"
+  ],
+  "trap": false,
+  "desc": "dd is a Unix command for converting and copying raw data, written by Ken Thompson at Bell Labs.",
+  "wiki": "dd (Unix)",
+  "url": "https://en.wikipedia.org/wiki/Dd_(Unix)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-48"
+}

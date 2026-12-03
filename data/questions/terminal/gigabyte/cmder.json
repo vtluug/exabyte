@@ -1,0 +1,12 @@
+{
+  "name": "Cmder",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cmder is a portable Windows console emulator package built around ConEmu, with a bundled Unix-like toolset.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-27"
+}

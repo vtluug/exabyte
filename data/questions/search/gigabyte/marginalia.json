@@ -1,0 +1,15 @@
+{
+  "name": "Marginalia",
+  "aliases": [
+    "Marginalia Search"
+  ],
+  "trap": false,
+  "desc": "Marginalia is a search engine focused on non-commercial and independent web content.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-60"
+}

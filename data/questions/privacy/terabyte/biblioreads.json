@@ -1,0 +1,14 @@
+{
+  "name": "BiblioReads",
+  "aliases": [
+    "biblio reads"
+  ],
+  "trap": false,
+  "desc": "BiblioReads is an open-source, privacy-friendly frontend for Goodreads book pages.",
+  "wiki": null,
+  "url": "https://github.com/nesaku/BiblioReads",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-37"
+}

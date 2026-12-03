@@ -1,0 +1,15 @@
+{
+  "name": "ASTC",
+  "aliases": [
+    "Adaptive Scalable Texture Compression"
+  ],
+  "trap": false,
+  "desc": "ASTC is a block-based texture compression format for mobile GPUs.",
+  "wiki": "Adaptive Scalable Texture Compression",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-37"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "QSFP28 cable",
+  "aliases": [
+    "QSFP 28"
+  ],
+  "trap": false,
+  "desc": "QSFP28 cable supports 100 Gigabit Ethernet links.",
+  "wiki": "QSFP",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-102"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Kdenlive",
+  "aliases": [
+    "KDE Live"
+  ],
+  "trap": false,
+  "desc": "Kdenlive is a free and open-source video editor for Linux.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-7"
+}

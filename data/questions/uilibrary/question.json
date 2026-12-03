@@ -1,0 +1,66 @@
+{
+  "id": "uilibrary",
+  "prompt": "Name a UI library",
+  "short": "UI library",
+  "invalid": [
+    {
+      "match": [
+        "bootstrap",
+        "tailwind",
+        "tailwind css",
+        "foundation"
+      ],
+      "message": "That is not a UI library."
+    },
+    {
+      "match": [
+        "html",
+        "css"
+      ],
+      "message": "That is not a UI library."
+    },
+    {
+      "match": [
+        "figma",
+        "sketch",
+        "adobe xd"
+      ],
+      "message": "That is not a UI library."
+    },
+    {
+      "match": [
+        "unity",
+        "unreal engine",
+        "godot"
+      ],
+      "message": "That is not a UI library."
+    },
+    {
+      "match": [
+        "opengl",
+        "vulkan",
+        "directx"
+      ],
+      "message": "That is not a UI library."
+    },
+    {
+      "match": [
+        "jquery"
+      ],
+      "message": "That is not a UI library."
+    },
+    {
+      "match": [
+        "tcl"
+      ],
+      "message": "That is not a UI library."
+    },
+    {
+      "match": [
+        "sdl",
+        "sfml"
+      ],
+      "message": "That is not a UI library."
+    }
+  ]
+}

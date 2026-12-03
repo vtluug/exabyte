@@ -1,0 +1,11 @@
+{
+  "id": "os-442",
+  "name": "K42",
+  "wiki": "K42",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 156,
+  "desc": "K42 is a discontinued open-source research operating system (OS) for cache-coherent 64-bit multiprocessor systems. It was developed primarily at IBM Thomas J. Watson Research Center in collaboration with the University of Toronto and University of New Mexico.",
+  "page_title": "K42",
+  "trap": false
+}

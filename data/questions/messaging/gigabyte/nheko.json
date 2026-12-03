@@ -1,0 +1,12 @@
+{
+  "name": "Nheko",
+  "aliases": [],
+  "trap": false,
+  "desc": "Nheko is a lightweight, open-source Matrix desktop client built with Qt.",
+  "wiki": null,
+  "url": "https://github.com/Nheko-Reborn/nheko",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-31"
+}

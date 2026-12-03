@@ -1,0 +1,11 @@
+{
+  "id": "distro-293",
+  "name": "Sentry Firewall",
+  "wiki": "Sentry Firewall",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 87,
+  "desc": "Sentry Firewall is a free open-source network firewall Linux distribution that was first published in 2001 and has been the subject of multiple magazine reviews. The distribution is particularly notable because it consists solely of a bootable CD-ROM that is designed to be used in a computer with no hard disk.",
+  "page_title": "Sentry Firewall",
+  "trap": false
+}

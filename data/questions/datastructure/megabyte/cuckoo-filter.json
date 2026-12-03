@@ -1,0 +1,13 @@
+{
+  "name": "Cuckoo filter",
+  "aliases": [],
+  "trap": false,
+  "desc": "A cuckoo filter is a probabilistic set with deletion support.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-33"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Sortix",
+  "aliases": [
+    "sortix os"
+  ],
+  "trap": false,
+  "desc": "Sortix is a small Unix-like operating system and kernel developed by Jonas Termansen.",
+  "wiki": "Sortix",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-96"
+}

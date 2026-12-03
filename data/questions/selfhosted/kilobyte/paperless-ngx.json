@@ -1,0 +1,14 @@
+{
+  "name": "Paperless-ngx",
+  "aliases": [
+    "Paperless"
+  ],
+  "trap": true,
+  "desc": "Paperless-ngx is a document management system that scans, indexes, and archives paper documents with OCR and full-text search.",
+  "wiki": "Paperless-ngx",
+  "url": "https://docs.paperless-ngx.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-11"
+}

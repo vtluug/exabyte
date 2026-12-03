@@ -1,0 +1,12 @@
+{
+  "name": "Soft Serve",
+  "aliases": [],
+  "trap": false,
+  "desc": "Soft Serve is Charm's self-hostable Git server that serves repositories over SSH with a TUI and access control.",
+  "wiki": null,
+  "url": "https://github.com/charmbracelet/soft-serve",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-30"
+}

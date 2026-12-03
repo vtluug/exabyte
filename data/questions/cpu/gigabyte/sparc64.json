@@ -1,0 +1,13 @@
+{
+  "name": "SPARC64",
+  "aliases": [],
+  "trap": false,
+  "desc": "SPARC64 is the 64-bit implementation of Sun's SPARC architecture, used in later Sun and Fujitsu servers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-38"
+}

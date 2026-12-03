@@ -1,0 +1,13 @@
+{
+  "name": "Giphy Capture",
+  "aliases": [],
+  "trap": false,
+  "desc": "macOS app for capturing screen recordings as GIFs.",
+  "wiki": null,
+  "url": "https://giphy.com/apps/giphycapture",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-73"
+}

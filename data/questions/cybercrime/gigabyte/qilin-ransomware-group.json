@@ -1,0 +1,17 @@
+{
+  "name": "Qilin ransomware group",
+  "aliases": [
+    "Qilin",
+    "Agenda ransomware",
+    "Qilin ransomware"
+  ],
+  "trap": false,
+  "desc": "A ransomware group also known as Agenda that has targeted healthcare and other critical sectors since 2022.",
+  "wiki": "Qilin (cybercrime group)",
+  "url": "https://en.wikipedia.org/wiki/Qilin_(cybercrime_group)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-39"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ssg",
+  "prompt": "Name a static site generator",
+  "short": "Static site generator",
+  "invalid": [
+    {
+      "match": [
+        "static site",
+        "website",
+        "web host",
+        "hosting",
+        "html",
+        "css",
+        "markdown",
+        "blog"
+      ],
+      "message": "That is not a specific static site generator."
+    }
+  ]
+}

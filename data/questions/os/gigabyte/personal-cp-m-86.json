@@ -1,0 +1,14 @@
+{
+  "id": "os-226",
+  "name": "Personal CP/M-86",
+  "wiki": "Personal CP/M-86",
+  "aliases": [
+    "personal cpm 86",
+    "personal cpm-86"
+  ],
+  "source": "List of operating systems",
+  "views": 1557,
+  "desc": "CP/M-86 is a discontinued version of the CP/M operating system that Digital Research (DR) made for the Intel 8086 and Intel 8088. The system commands are the same as in CP/M-80. Executable files used the relocatable .CMD file format.",
+  "page_title": "CP/M-86",
+  "trap": false
+}

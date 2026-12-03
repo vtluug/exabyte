@@ -1,0 +1,15 @@
+{
+  "name": "System Commander",
+  "aliases": [
+    "system commander boot manager"
+  ],
+  "trap": false,
+  "desc": "System Commander was a commercial boot manager for running multiple operating systems on one PC.",
+  "wiki": "System Commander",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-44"
+}

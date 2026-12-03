@@ -1,0 +1,13 @@
+{
+  "id": "hosting-14",
+  "name": "Cloudflare Pages",
+  "wiki": "Cloudflare Pages",
+  "aliases": [
+    "cf pages"
+  ],
+  "source": "curated web hosting provider list",
+  "views": 79582,
+  "desc": "Cloudflare, Inc., is an American technology company headquartered in San Francisco, California, that provides a range of internet services, including content delivery network (CDN) services, cloud cybersecurity, DDoS mitigation, and ICANN-accredited domain registration.",
+  "page_title": "Cloudflare",
+  "trap": false
+}

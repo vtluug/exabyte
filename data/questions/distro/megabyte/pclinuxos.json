@@ -1,0 +1,13 @@
+{
+  "id": "distro-67",
+  "name": "PCLinuxOS",
+  "wiki": "PCLinuxOS",
+  "aliases": [
+    "pclos"
+  ],
+  "source": "List of Linux distributions",
+  "views": 2991,
+  "desc": "PCLinuxOS, often shortened to PCLOS, is a rolling-release Linux distribution for x86-64 computers, with KDE Plasma, MATE, and Xfce as its default user interfaces. It is a primarily FOSS operating system for personal computers aimed at ease of use.",
+  "page_title": "PCLinuxOS",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "pkg",
+  "aliases": [
+    "pkgng",
+    "freebsd pkg"
+  ],
+  "trap": false,
+  "desc": "pkg is the binary package manager for FreeBSD, installing prebuilt packages and resolving dependencies from repositories.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-66"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Anime.js",
+  "aliases": [
+    "anime",
+    "animejs"
+  ],
+  "trap": false,
+  "desc": "Anime.js is a lightweight JavaScript animation library for DOM elements, CSS properties, SVG and JavaScript objects.",
+  "wiki": null,
+  "url": "https://animejs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-162"
+}

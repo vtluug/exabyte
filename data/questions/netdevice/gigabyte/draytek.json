@@ -1,0 +1,13 @@
+{
+  "name": "DrayTek",
+  "aliases": [],
+  "trap": false,
+  "desc": "DrayTek is a Taiwanese networking equipment manufacturer known for routers and VPN gear.",
+  "wiki": null,
+  "url": "https://www.draytek.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-48"
+}

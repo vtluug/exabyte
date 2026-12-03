@@ -1,0 +1,15 @@
+{
+  "name": "Icecream Screen Recorder",
+  "aliases": [
+    "Icecream Recorder"
+  ],
+  "trap": false,
+  "desc": "Screen recorder and screenshot tool from Icecream Apps.",
+  "wiki": null,
+  "url": "https://icecreamapps.com/Screen-Recorder/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-55"
+}

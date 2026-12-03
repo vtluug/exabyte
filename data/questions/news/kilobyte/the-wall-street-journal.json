@@ -1,0 +1,15 @@
+{
+  "name": "The Wall Street Journal",
+  "aliases": [
+    "WSJ"
+  ],
+  "trap": false,
+  "desc": "The Wall Street Journal is a business newspaper with technology and enterprise coverage.",
+  "wiki": null,
+  "url": "https://www.wsj.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-17"
+}

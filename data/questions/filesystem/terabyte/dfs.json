@@ -1,0 +1,15 @@
+{
+  "name": "DFS",
+  "aliases": [
+    "disc filing system"
+  ],
+  "trap": false,
+  "desc": "DFS is Acorn's original flat filesystem for the BBC Micro and early Acorn computers.",
+  "wiki": "Disc Filing System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-51"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Mediacom",
+  "aliases": [
+    "Mediacom Communications"
+  ],
+  "trap": false,
+  "desc": "Mediacom is a US cable and internet service provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-35"
+}

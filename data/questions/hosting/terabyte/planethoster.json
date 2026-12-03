@@ -1,0 +1,13 @@
+{
+  "name": "PlanetHoster",
+  "aliases": [],
+  "trap": false,
+  "desc": "PlanetHoster is a Canadian web hosting provider known for its N0C control panel.",
+  "wiki": null,
+  "url": "https://www.planethoster.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-99"
+}

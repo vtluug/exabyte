@@ -1,0 +1,15 @@
+{
+  "name": "ALE",
+  "aliases": [
+    "Atlanta Linux Enthusiasts"
+  ],
+  "trap": false,
+  "desc": "ALE is Atlanta Linux Enthusiasts.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-11"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Cat 6a",
+  "aliases": [
+    "CAT6a",
+    "Category 6a"
+  ],
+  "trap": false,
+  "desc": "Cat 6a is a shielded twisted-pair cable rated for 10 Gigabit Ethernet.",
+  "wiki": "Category 6 cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-28"
+}

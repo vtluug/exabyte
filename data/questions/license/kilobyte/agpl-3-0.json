@@ -1,0 +1,15 @@
+{
+  "name": "AGPL-3.0",
+  "aliases": [
+    "AGPLv3"
+  ],
+  "trap": false,
+  "desc": "AGPL-3.0 is the third version of the GNU Affero General Public License.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-10"
+}

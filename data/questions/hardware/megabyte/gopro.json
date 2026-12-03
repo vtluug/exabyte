@@ -1,0 +1,15 @@
+{
+  "name": "GoPro",
+  "aliases": [
+    "GoPro Inc."
+  ],
+  "trap": false,
+  "desc": "GoPro is an American manufacturer of action cameras and accessories.",
+  "wiki": "GoPro",
+  "url": "https://gopro.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-63"
+}

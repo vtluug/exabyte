@@ -1,0 +1,15 @@
+{
+  "name": "GYP",
+  "aliases": [
+    "Generate Your Projects"
+  ],
+  "trap": false,
+  "desc": "GYP is a meta-build system that generates platform-specific build files and was used by Chromium before GN.",
+  "wiki": null,
+  "url": "https://chromium.googlesource.com/external/gyp/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-63"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "murex",
+  "aliases": [
+    "Murex shell"
+  ],
+  "trap": false,
+  "desc": "Murex is a modern, typed shell with smart pipelines, structured data and built-in support for many file formats.",
+  "wiki": null,
+  "url": "https://murex.rocks/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-35"
+}

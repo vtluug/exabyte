@@ -1,0 +1,15 @@
+{
+  "name": "Open Infrastructure Foundation",
+  "aliases": [
+    "OpenInfra Foundation",
+    "OpenStack Foundation"
+  ],
+  "trap": false,
+  "desc": "The Open Infrastructure Foundation, formerly the OpenStack Foundation, supports OpenStack and other open infrastructure projects.",
+  "wiki": "Open Infrastructure Foundation",
+  "url": "https://openinfra.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-41"
+}

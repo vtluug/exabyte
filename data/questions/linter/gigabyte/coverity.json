@@ -1,0 +1,15 @@
+{
+  "name": "Coverity",
+  "aliases": [
+    "Coverity Scan"
+  ],
+  "trap": false,
+  "desc": "Coverity is a commercial static analysis platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-69"
+}

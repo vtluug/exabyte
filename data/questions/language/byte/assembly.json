@@ -1,0 +1,14 @@
+{
+  "id": "language-1",
+  "name": "Assembly",
+  "wiki": "Assembly language",
+  "aliases": [
+    "ASM",
+    "assembly language"
+  ],
+  "source": "curated language list",
+  "views": 61977,
+  "desc": "In computing, assembly language (alternatively assembler language or symbolic machine code), often referred to simply as assembly and commonly abbreviated as ASM or asm,",
+  "page_title": "Assembly language",
+  "trap": false
+}

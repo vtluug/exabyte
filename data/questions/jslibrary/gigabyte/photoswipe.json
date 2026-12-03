@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-88",
+  "name": "PhotoSwipe",
+  "aliases": [
+    "photo swipe"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "PhotoSwipe is a modular image gallery and lightbox library for touch and desktop.",
+  "wiki": null,
+  "url": "https://photoswipe.com",
+  "trap": false
+}

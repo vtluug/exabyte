@@ -1,0 +1,12 @@
+{
+  "id": "uilibrary-32",
+  "name": "Wails",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Wails is a Go framework for building desktop applications with web front ends.",
+  "wiki": null,
+  "url": "https://wails.io",
+  "trap": false
+}

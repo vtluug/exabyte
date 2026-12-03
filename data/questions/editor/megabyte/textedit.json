@@ -1,0 +1,14 @@
+{
+  "name": "TextEdit",
+  "aliases": [
+    "macos textedit"
+  ],
+  "trap": false,
+  "desc": "TextEdit is the basic text and rich-text editor bundled with macOS, supporting plain text and RTF.",
+  "wiki": "TextEdit",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-17"
+}

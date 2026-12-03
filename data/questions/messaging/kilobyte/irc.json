@@ -1,0 +1,14 @@
+{
+  "name": "IRC",
+  "aliases": [
+    "internet relay chat"
+  ],
+  "trap": true,
+  "desc": "IRC is a long-running open text-chat protocol built on networks of servers and channels.",
+  "wiki": "IRC",
+  "url": "https://ircv3.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-4"
+}

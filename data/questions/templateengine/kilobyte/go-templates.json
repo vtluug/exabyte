@@ -1,0 +1,16 @@
+{
+  "name": "Go templates",
+  "aliases": [
+    "text/template",
+    "html/template"
+  ],
+  "trap": false,
+  "desc": "Go templates are the standard templating system in the Go standard library.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-12"
+}

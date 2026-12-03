@@ -1,0 +1,13 @@
+{
+  "name": "YunoHost",
+  "aliases": [],
+  "trap": false,
+  "desc": "YunoHost is a Debian-based server distribution designed to simplify self-hosting web applications.",
+  "wiki": null,
+  "url": "https://yunohost.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-191"
+}

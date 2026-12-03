@@ -1,0 +1,14 @@
+{
+  "name": "ZOC",
+  "aliases": [
+    "ZOC Terminal"
+  ],
+  "trap": false,
+  "desc": "ZOC is a commercial terminal emulator and SSH/Telnet client for Windows and macOS.",
+  "wiki": "ZOC (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-49"
+}

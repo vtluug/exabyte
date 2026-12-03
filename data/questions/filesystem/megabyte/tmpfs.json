@@ -1,0 +1,14 @@
+{
+  "name": "tmpfs",
+  "aliases": [
+    "Temporary File System"
+  ],
+  "trap": false,
+  "desc": "tmpfs is a RAM-backed Linux filesystem used for /tmp, /run, and other volatile data.",
+  "wiki": "Tmpfs",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-19"
+}

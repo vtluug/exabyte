@@ -1,0 +1,15 @@
+{
+  "name": "LastPass",
+  "aliases": [
+    "Last Pass"
+  ],
+  "trap": false,
+  "desc": "LastPass is a cloud-based password manager.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-6"
+}

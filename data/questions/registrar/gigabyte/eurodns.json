@@ -1,0 +1,13 @@
+{
+  "name": "EuroDNS",
+  "aliases": [],
+  "trap": false,
+  "desc": "EuroDNS is a European domain registrar based in Luxembourg.",
+  "wiki": null,
+  "url": "https://www.eurodns.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "registrar-35"
+}

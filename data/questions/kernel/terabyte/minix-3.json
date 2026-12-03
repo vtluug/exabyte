@@ -1,0 +1,14 @@
+{
+  "id": "kernel-70",
+  "name": "MINIX 3",
+  "wiki": "MINIX 3",
+  "aliases": [
+    "MINIX 3 kernel",
+    "MINIX"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 1719,
+  "desc": "Minix 3 is a small, Unix-like operating system published under a BSD-3-Clause license, and is a successor project to the earlier versions, Minix 1.x and 2.0. The project's main goal is for the system to be fault-tolerant by detecting and repairing its faults on the fly, with no user intervention.",
+  "page_title": "Minix 3",
+  "trap": false
+}

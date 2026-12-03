@@ -1,0 +1,15 @@
+{
+  "name": "Infisical",
+  "aliases": [
+    "Infisical Secrets"
+  ],
+  "trap": false,
+  "desc": "Infisical is an open-source secrets management platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-37"
+}

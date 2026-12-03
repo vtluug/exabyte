@@ -1,0 +1,14 @@
+{
+  "name": "Python Software Foundation",
+  "aliases": [
+    "PSF"
+  ],
+  "trap": false,
+  "desc": "The Python Software Foundation is a nonprofit founded in 2001 that holds Python's intellectual property and supports its community.",
+  "wiki": "Python Software Foundation",
+  "url": "https://www.python.org/psf/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-20"
+}

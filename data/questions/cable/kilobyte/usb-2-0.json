@@ -1,0 +1,15 @@
+{
+  "name": "USB 2.0",
+  "aliases": [
+    "USB2"
+  ],
+  "trap": false,
+  "desc": "USB 2.0 is the 480 Mbit/s USB generation still common for peripherals.",
+  "wiki": "USB 2.0",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-23"
+}

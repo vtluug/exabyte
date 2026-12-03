@@ -1,0 +1,15 @@
+{
+  "name": "Exoscale",
+  "aliases": [
+    "Exoscale SA"
+  ],
+  "trap": false,
+  "desc": "Exoscale is a Swiss cloud hosting provider focused on European data centers.",
+  "wiki": null,
+  "url": "https://www.exoscale.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-80"
+}

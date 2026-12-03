@@ -1,0 +1,15 @@
+{
+  "name": "Spring Tool Suite",
+  "aliases": [
+    "STS"
+  ],
+  "trap": false,
+  "desc": "Spring Tool Suite is an Eclipse-based IDE tailored for developing Spring applications.",
+  "wiki": null,
+  "url": "https://spring.io/tools",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-63"
+}

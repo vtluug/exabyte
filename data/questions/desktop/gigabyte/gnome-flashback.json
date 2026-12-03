@@ -1,0 +1,16 @@
+{
+  "name": "GNOME Flashback",
+  "aliases": [
+    "gnome fallback",
+    "flashback"
+  ],
+  "trap": false,
+  "desc": "GNOME Flashback is a GNOME session that keeps the traditional GNOME 2 panel and Metacity layout.",
+  "wiki": null,
+  "url": "https://wiki.gnome.org/Projects/GnomeFlashback",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-29"
+}

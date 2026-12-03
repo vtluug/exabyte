@@ -1,0 +1,16 @@
+{
+  "name": "LMAX Disruptor",
+  "aliases": [
+    "Disruptor",
+    "LMAX Disruptor pattern"
+  ],
+  "trap": false,
+  "desc": "A high-performance in-memory inter-thread messaging library based on a lock-free ring buffer.",
+  "wiki": "Disruptor (software)",
+  "url": "https://lmax-exchange.github.io/disruptor/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-68"
+}

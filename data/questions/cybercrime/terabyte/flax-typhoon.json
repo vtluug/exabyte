@@ -1,0 +1,15 @@
+{
+  "name": "Flax Typhoon",
+  "aliases": [
+    "Ethereal Panda"
+  ],
+  "trap": false,
+  "desc": "Flax Typhoon is a Chinese state-linked group targeting Taiwan and other organizations.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cybercrime-53"
+}

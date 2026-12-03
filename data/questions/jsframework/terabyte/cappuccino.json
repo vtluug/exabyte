@@ -1,0 +1,15 @@
+{
+  "name": "Cappuccino",
+  "aliases": [
+    "Cappuccino framework"
+  ],
+  "trap": false,
+  "desc": "Cappuccino is an open-source framework that lets developers build desktop-style web applications in Objective-J.",
+  "wiki": null,
+  "url": "https://www.cappuccino.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-40"
+}

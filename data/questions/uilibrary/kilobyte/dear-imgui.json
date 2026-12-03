@@ -1,0 +1,14 @@
+{
+  "name": "Dear ImGui",
+  "aliases": [
+    "imgui"
+  ],
+  "trap": true,
+  "desc": "Dear ImGui is an immediate-mode GUI library for C++ aimed at tools and game engines; it renders through backends such as OpenGL, Vulkan or DirectX.",
+  "wiki": "Dear ImGui",
+  "url": "https://github.com/ocornut/imgui",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-7"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ARM",
+  "aliases": [
+    "arm32",
+    "aarch32",
+    "armv7"
+  ],
+  "trap": false,
+  "desc": "ARM is a family of reduced instruction set architectures for CPUs, originally Acorn RISC Machine, dominant in mobile and embedded devices.",
+  "wiki": "ARM architecture",
+  "url": "https://www.arm.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-1"
+}

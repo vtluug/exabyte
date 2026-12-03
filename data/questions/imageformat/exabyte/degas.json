@@ -1,0 +1,15 @@
+{
+  "name": "DEGAS",
+  "aliases": [
+    "DEGAS PI1"
+  ],
+  "trap": false,
+  "desc": "DEGAS is an Atari ST image format.",
+  "wiki": "DEGAS (computer graphics)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-91"
+}

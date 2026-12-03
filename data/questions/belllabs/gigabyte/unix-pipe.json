@@ -1,0 +1,15 @@
+{
+  "name": "Unix pipe",
+  "aliases": [
+    "pipeline",
+    "pipes"
+  ],
+  "trap": false,
+  "desc": "Douglas McIlroy proposed and implemented the Unix pipe at Bell Labs in 1973, enabling small tools to be composed.",
+  "wiki": "Pipeline (Unix)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-40"
+}

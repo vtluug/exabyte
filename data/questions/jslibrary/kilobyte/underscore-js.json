@@ -1,0 +1,15 @@
+{
+  "name": "Underscore.js",
+  "aliases": [
+    "underscore",
+    "underscorejs"
+  ],
+  "trap": true,
+  "desc": "Underscore.js is a JavaScript utility library supplying functional helpers for collections, arrays, objects and functions; it inspired Lodash.",
+  "wiki": "Underscore.js",
+  "url": "https://underscorejs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-13"
+}

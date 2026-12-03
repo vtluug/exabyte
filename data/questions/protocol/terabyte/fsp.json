@@ -1,0 +1,14 @@
+{
+  "id": "protocol-43",
+  "name": "FSP",
+  "aliases": [
+    "file service protocol"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "FSP is a lightweight UDP-based file transfer protocol designed for anonymous archives.",
+  "wiki": "File Service Protocol",
+  "url": null,
+  "trap": false
+}

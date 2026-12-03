@@ -1,0 +1,15 @@
+{
+  "name": "MrSID",
+  "aliases": [
+    "Mr SID"
+  ],
+  "trap": false,
+  "desc": "MrSID is a wavelet-based geospatial image format.",
+  "wiki": "MrSID",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-76"
+}

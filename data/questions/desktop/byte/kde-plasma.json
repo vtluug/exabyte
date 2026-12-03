@@ -1,0 +1,16 @@
+{
+  "name": "KDE Plasma",
+  "aliases": [
+    "kde",
+    "plasma",
+    "plasma desktop"
+  ],
+  "trap": false,
+  "desc": "KDE Plasma is a free and open-source desktop environment built on Qt, known for its high configurability and used by Kubuntu, KDE Neon and SteamOS.",
+  "wiki": "KDE Plasma",
+  "url": "https://kde.org/plasma-desktop/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-3"
+}

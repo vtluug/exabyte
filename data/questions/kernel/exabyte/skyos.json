@@ -1,0 +1,15 @@
+{
+  "name": "SkyOS",
+  "aliases": [
+    "sky os"
+  ],
+  "trap": false,
+  "desc": "SkyOS was a hobby operating system with a GUI, later released as open source.",
+  "wiki": "SkyOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-95"
+}

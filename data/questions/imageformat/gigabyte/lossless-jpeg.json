@@ -1,0 +1,15 @@
+{
+  "name": "Lossless JPEG",
+  "aliases": [
+    "Lossless JPG"
+  ],
+  "trap": false,
+  "desc": "Lossless JPEG is an older lossless mode of the JPEG standard.",
+  "wiki": "Lossless JPEG",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-52"
+}

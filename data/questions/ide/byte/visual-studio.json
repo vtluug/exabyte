@@ -1,0 +1,15 @@
+{
+  "name": "Visual Studio",
+  "aliases": [
+    "Microsoft Visual Studio"
+  ],
+  "trap": false,
+  "desc": "Visual Studio is Microsoft's full-featured IDE for .NET, C++, and other platforms.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-5"
+}

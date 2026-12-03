@@ -1,0 +1,15 @@
+{
+  "name": "HP VUE",
+  "aliases": [
+    "visual user environment"
+  ],
+  "trap": false,
+  "desc": "HP VUE was Hewlett-Packard's Motif-based desktop environment for HP-UX workstations.",
+  "wiki": "Visual User Environment",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-73"
+}

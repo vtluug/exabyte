@@ -1,0 +1,15 @@
+{
+  "name": "Caddy",
+  "aliases": [
+    "Caddy Server",
+    "Caddy 2"
+  ],
+  "trap": true,
+  "desc": "Caddy is a Go-based open-source web server known for automatic HTTPS via ACME and a simple, compact configuration format.",
+  "wiki": "Caddy (web server)",
+  "url": "https://caddyserver.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-3"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "HEIF",
+  "aliases": [
+    "High Efficiency Image File Format"
+  ],
+  "trap": false,
+  "desc": "HEIF is a container format for HEVC-encoded still images and image sequences.",
+  "wiki": "High Efficiency Image File Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-11"
+}

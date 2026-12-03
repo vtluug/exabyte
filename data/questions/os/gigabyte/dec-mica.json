@@ -1,0 +1,13 @@
+{
+  "id": "os-165",
+  "name": "DEC MICA",
+  "wiki": "DEC MICA",
+  "aliases": [
+    "mica"
+  ],
+  "source": "List of operating systems",
+  "views": 592,
+  "desc": "MICA is the codename of the operating system developed for the DEC PRISM architecture. MICA was designed by a team at Digital Equipment Corporation led by Dave Cutler. MICA's design was driven by Digital's need to provide a migration path to PRISM for Digital's VAX/VMS customers,",
+  "page_title": "DEC MICA",
+  "trap": false
+}

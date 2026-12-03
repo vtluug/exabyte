@@ -1,0 +1,13 @@
+{
+  "name": "Riot.js",
+  "aliases": [],
+  "trap": false,
+  "desc": "Riot.js is a lightweight component-based UI library with a syntax close to HTML and JavaScript.",
+  "wiki": null,
+  "url": "https://riot.js.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-96"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "TA505",
+  "aliases": [
+    "TA-505"
+  ],
+  "trap": false,
+  "desc": "TA505 is a cybercrime group known for large-scale phishing and malware distribution campaigns.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-66"
+}

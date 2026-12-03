@@ -1,0 +1,12 @@
+{
+  "id": "shell-40",
+  "name": "akanga",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "akanga is an rc-derived Unix shell with richer scripting features.",
+  "wiki": null,
+  "url": "https://github.com/rakitzis/akanga",
+  "trap": false
+}

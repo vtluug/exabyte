@@ -1,0 +1,14 @@
+{
+  "name": "Ampache",
+  "aliases": [
+    "Ampache music"
+  ],
+  "trap": false,
+  "desc": "Ampache is a web-based audio and video streaming application for managing and playing personal media libraries.",
+  "wiki": "Ampache",
+  "url": "https://ampache.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-69"
+}

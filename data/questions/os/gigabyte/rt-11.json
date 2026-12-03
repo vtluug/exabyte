@@ -1,0 +1,13 @@
+{
+  "id": "os-237",
+  "name": "RT-11",
+  "wiki": "RT-11",
+  "aliases": [
+    "rt11"
+  ],
+  "source": "List of operating systems",
+  "views": 1372,
+  "desc": "RT-11 (Real-time 11) is a discontinued small, low-end, single-user real-time operating system for the full line of Digital Equipment Corporation PDP-11 16-bit computers. First released in June 1973, it was widely used for real-time computing systems, process control, and data acquisition across all PDP-11s,",
+  "page_title": "RT-11",
+  "trap": false
+}

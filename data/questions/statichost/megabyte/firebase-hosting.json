@@ -1,0 +1,14 @@
+{
+  "name": "Firebase Hosting",
+  "aliases": [
+    "firebase"
+  ],
+  "trap": false,
+  "desc": "Firebase Hosting is Google's static hosting service with a global CDN, SSL, URL rewrites and Cloud Functions integration.",
+  "wiki": "Firebase",
+  "url": "https://firebase.google.com/products/hosting",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-8"
+}

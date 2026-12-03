@@ -1,0 +1,12 @@
+{
+  "name": "Tor Messenger",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tor Messenger was a discontinued open-source XMPP client that routed traffic over Tor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-59"
+}

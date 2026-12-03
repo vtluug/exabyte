@@ -1,0 +1,16 @@
+{
+  "name": "MS-DOS Editor",
+  "aliases": [
+    "edit.com",
+    "DOS Editor"
+  ],
+  "trap": false,
+  "desc": "MS-DOS Editor is the text editor shipped with MS-DOS 5 and later, invoked as edit.com.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/MS-DOS_Editor",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-37"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cpu-59",
+  "name": "PDP-1",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "PDP-1 is an early 18-bit minicomputer architecture from Digital Equipment Corporation.",
+  "wiki": "PDP-1",
+  "url": null,
+  "trap": false
+}

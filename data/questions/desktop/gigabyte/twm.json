@@ -1,0 +1,15 @@
+{
+  "name": "twm",
+  "aliases": [
+    "tom's window manager",
+    "tab window manager"
+  ],
+  "trap": false,
+  "desc": "twm is a small window manager for the X Window System, originally written by Tom LaStrange and shipped with X11 for decades.",
+  "wiki": "Twm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-40"
+}

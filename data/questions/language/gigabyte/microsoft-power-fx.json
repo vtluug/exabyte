@@ -1,0 +1,14 @@
+{
+  "id": "language-321",
+  "name": "Microsoft Power Fx",
+  "wiki": "Microsoft Power Fx",
+  "aliases": [
+    "power fx",
+    "powerfx"
+  ],
+  "source": "List of programming languages",
+  "views": 1036,
+  "desc": "Microsoft Power Fx is a free and open source low-code, general-purpose programming language for expressing logic across the Microsoft Power Platform. It was first announced at Ignite 2021 and the specification was released in March 2021.",
+  "page_title": "Microsoft Power Fx",
+  "trap": false
+}

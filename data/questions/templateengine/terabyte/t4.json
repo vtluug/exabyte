@@ -1,0 +1,16 @@
+{
+  "name": "T4",
+  "aliases": [
+    "T4 templates",
+    "Text Template Transformation Toolkit"
+  ],
+  "trap": false,
+  "desc": "T4 is Microsoft's text template transformation toolkit for generating code and other text in .NET.",
+  "wiki": "Text Template Transformation Toolkit",
+  "url": "https://learn.microsoft.com/en-us/visualstudio/modeling/code-generation-and-t4-text-templates",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-52"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Nextdoor",
+  "aliases": [
+    "Next Door"
+  ],
+  "trap": false,
+  "desc": "Nextdoor is a neighborhood-based social network.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "social-26"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-124",
+  "name": "deck.gl",
+  "aliases": [
+    "deckgl"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "deck.gl is a WebGL-powered framework for large-scale data visualization.",
+  "wiki": "Deck.gl",
+  "url": "https://deck.gl",
+  "trap": false
+}

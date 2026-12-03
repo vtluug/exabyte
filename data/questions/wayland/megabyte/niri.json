@@ -1,0 +1,14 @@
+{
+  "name": "Niri",
+  "aliases": [
+    "niri compositor"
+  ],
+  "trap": false,
+  "desc": "Niri is a scrollable-tiling Wayland compositor written in Rust, where windows flow along an infinite horizontal strip.",
+  "wiki": "Niri",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-8"
+}

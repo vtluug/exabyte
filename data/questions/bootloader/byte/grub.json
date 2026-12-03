@@ -1,0 +1,17 @@
+{
+  "name": "GRUB",
+  "aliases": [
+    "grub2",
+    "grub legacy",
+    "gnu grub",
+    "grand unified bootloader"
+  ],
+  "trap": false,
+  "desc": "GRUB (the GRand Unified Bootloader) is the default bootloader on most Linux distributions, able to load Linux, other Unix-like systems and Windows from many filesystems.",
+  "wiki": "GNU GRUB",
+  "url": "https://www.gnu.org/software/grub/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-1"
+}

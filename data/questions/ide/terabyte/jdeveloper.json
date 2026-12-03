@@ -1,0 +1,15 @@
+{
+  "name": "JDeveloper",
+  "aliases": [
+    "Oracle JDeveloper"
+  ],
+  "trap": false,
+  "desc": "JDeveloper is Oracle's IDE for Java and Oracle applications.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-78"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Lustre",
+  "aliases": [
+    "Lustre file system"
+  ],
+  "trap": false,
+  "desc": "Lustre is a high-performance parallel distributed filesystem used in many supercomputers.",
+  "wiki": "Lustre",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-35"
+}

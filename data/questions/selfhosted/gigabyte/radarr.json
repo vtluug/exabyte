@@ -1,0 +1,14 @@
+{
+  "name": "Radarr",
+  "aliases": [
+    "Radarr movies"
+  ],
+  "trap": false,
+  "desc": "Radarr is a self-hosted movie collection manager and PVR, a fork of Sonarr adapted for films.",
+  "wiki": "Radarr",
+  "url": "https://radarr.video",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-61"
+}

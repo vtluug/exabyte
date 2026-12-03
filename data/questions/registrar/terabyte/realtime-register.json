@@ -1,0 +1,13 @@
+{
+  "name": "Realtime Register",
+  "aliases": [],
+  "trap": false,
+  "desc": "Realtime Register is a wholesale domain registrar based in the Netherlands.",
+  "wiki": null,
+  "url": "https://www.realtimeregister.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "registrar-64"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tresorit",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tresorit is a Swiss end-to-end encrypted cloud storage and collaboration service.",
+  "wiki": null,
+  "url": "https://tresorit.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-35"
+}

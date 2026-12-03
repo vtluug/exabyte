@@ -1,0 +1,15 @@
+{
+  "name": "NetBird",
+  "aliases": [
+    "NetBird VPN"
+  ],
+  "trap": false,
+  "desc": "An open-source WireGuard-based mesh VPN platform for connecting devices and private networks.",
+  "wiki": null,
+  "url": "https://netbird.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-63"
+}

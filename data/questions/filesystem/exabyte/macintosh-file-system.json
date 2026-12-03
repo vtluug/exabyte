@@ -1,0 +1,14 @@
+{
+  "name": "Macintosh File System",
+  "aliases": [
+    "MFS"
+  ],
+  "trap": false,
+  "desc": "Macintosh File System was the flat, single-directory filesystem of the original Macintosh.",
+  "wiki": "Macintosh File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-80"
+}

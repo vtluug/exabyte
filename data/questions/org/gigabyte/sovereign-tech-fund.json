@@ -1,0 +1,14 @@
+{
+  "name": "Sovereign Tech Fund",
+  "aliases": [
+    "STF"
+  ],
+  "trap": false,
+  "desc": "The Sovereign Tech Fund is a German government-backed fund that finances maintenance of critical open-source infrastructure.",
+  "wiki": "Sovereign Tech Fund",
+  "url": "https://www.sovereigntechfund.de",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-54"
+}

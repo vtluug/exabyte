@@ -1,0 +1,13 @@
+{
+  "name": "Smarty",
+  "aliases": [],
+  "trap": false,
+  "desc": "Smarty is a long-running PHP template engine that separates presentation from logic.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-17"
+}

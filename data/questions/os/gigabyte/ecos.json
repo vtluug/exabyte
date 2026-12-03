@@ -1,0 +1,11 @@
+{
+  "id": "os-173",
+  "name": "eCos",
+  "wiki": "eCos",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 986,
+  "desc": "The Embedded Configurable Operating System (eCos) is a free and open-source real-time operating system intended for embedded systems and applications which need only one process with multiple threads. It is designed to be customizable to precise application requirements of run-time performance and hardware needs.",
+  "page_title": "ECos",
+  "trap": false
+}

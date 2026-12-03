@@ -1,0 +1,15 @@
+{
+  "name": "Facebook",
+  "aliases": [
+    "fb",
+    "meta facebook"
+  ],
+  "trap": false,
+  "desc": "Facebook is Meta's mainstream social networking platform for profiles, groups, and feeds.",
+  "wiki": "Facebook",
+  "url": "https://facebook.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-1"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "PCIe cable",
+  "aliases": [
+    "PCI Express cable"
+  ],
+  "trap": false,
+  "desc": "PCIe cable extends PCI Express links outside a motherboard.",
+  "wiki": "PCI Express",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-77"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-64",
+  "name": "notcurses",
+  "aliases": [
+    "not curses"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "notcurses is a modern C library for terminal user interfaces and graphics.",
+  "wiki": "Notcurses",
+  "url": "https://notcurses.com",
+  "trap": false
+}

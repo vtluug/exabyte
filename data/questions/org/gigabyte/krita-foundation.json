@@ -1,0 +1,15 @@
+{
+  "name": "Krita Foundation",
+  "aliases": [
+    "Krita"
+  ],
+  "trap": false,
+  "desc": "The Krita Foundation supports the development of the Krita digital painting application.",
+  "wiki": null,
+  "url": "https://krita.org/en/foundation/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "org-33"
+}

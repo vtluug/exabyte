@@ -1,0 +1,16 @@
+{
+  "name": "APT37",
+  "aliases": [
+    "ScarCruft",
+    "Ricochet Chollima"
+  ],
+  "trap": false,
+  "desc": "APT37, or ScarCruft, is a North Korean group targeting journalists and defectors.",
+  "wiki": "APT37",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cybercrime-25"
+}

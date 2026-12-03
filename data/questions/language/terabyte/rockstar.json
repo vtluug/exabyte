@@ -1,0 +1,12 @@
+{
+  "id": "language-586",
+  "name": "Rockstar",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Rockstar is an esoteric language designed so programs look like power ballad lyrics.",
+  "wiki": null,
+  "url": "https://github.com/RockstarLang/rockstar",
+  "trap": false
+}

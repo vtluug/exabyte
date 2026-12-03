@@ -1,0 +1,15 @@
+{
+  "name": "Juniper Networks",
+  "aliases": [
+    "Juniper"
+  ],
+  "trap": false,
+  "desc": "Juniper Networks is an American networking company known for routers, switches, and security products.",
+  "wiki": null,
+  "url": "https://www.juniper.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-10"
+}

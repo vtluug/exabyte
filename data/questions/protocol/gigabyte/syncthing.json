@@ -1,0 +1,15 @@
+{
+  "name": "Syncthing",
+  "aliases": [
+    "Syncthing protocol"
+  ],
+  "trap": false,
+  "desc": "Syncthing is an open-source peer-to-peer file synchronization protocol and application.",
+  "wiki": "Syncthing",
+  "url": "https://syncthing.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-33"
+}

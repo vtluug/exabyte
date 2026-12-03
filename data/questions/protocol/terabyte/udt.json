@@ -1,0 +1,14 @@
+{
+  "id": "protocol-56",
+  "name": "UDT",
+  "aliases": [
+    "udt protocol"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "UDT is a UDP-based data transfer protocol designed for high-speed wide-area networks.",
+  "wiki": "UDT (protocol)",
+  "url": null,
+  "trap": false
+}

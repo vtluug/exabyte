@@ -1,0 +1,15 @@
+{
+  "name": "Host header injection",
+  "aliases": [
+    "Host header attack"
+  ],
+  "trap": false,
+  "desc": "Host header injection manipulates the HTTP Host header to poison caches, reset links, or bypass access controls.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-49"
+}

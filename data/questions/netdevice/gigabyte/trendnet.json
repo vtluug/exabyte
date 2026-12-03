@@ -1,0 +1,13 @@
+{
+  "name": "TRENDnet",
+  "aliases": [],
+  "trap": false,
+  "desc": "TRENDnet is an American networking equipment manufacturer.",
+  "wiki": null,
+  "url": "https://www.trendnet.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-60"
+}

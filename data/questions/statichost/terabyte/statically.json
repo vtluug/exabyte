@@ -1,0 +1,12 @@
+{
+  "id": "statichost-41",
+  "name": "Statically",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Statically is a free static asset hosting and CDN service for developers.",
+  "wiki": null,
+  "url": "https://statically.io",
+  "trap": false
+}

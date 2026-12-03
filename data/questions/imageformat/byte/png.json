@@ -1,0 +1,15 @@
+{
+  "name": "PNG",
+  "aliases": [
+    "Portable Network Graphics"
+  ],
+  "trap": false,
+  "desc": "PNG is a lossless raster format with alpha transparency.",
+  "wiki": "PNG",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-4"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Gio",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gio is an open-source Go library for immediate-mode GUI programming, supporting desktop, mobile and WebAssembly targets.",
+  "wiki": null,
+  "url": "https://gioui.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-89"
+}

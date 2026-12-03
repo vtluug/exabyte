@@ -1,0 +1,13 @@
+{
+  "id": "os-45",
+  "name": "HP-UX",
+  "wiki": "HP-UX",
+  "aliases": [
+    "hpux"
+  ],
+  "source": "List of operating systems",
+  "views": 5491,
+  "desc": "HP-UX (from \"Hewlett Packard Unix\") is a discontinued proprietary implementation of the Unix operating system developed by Hewlett Packard Enterprise, now out of standard support (Mature Support on HPE Integrity without Sustaining Engineering through at least 2028); the final versions support HPE Integrity Servers,",
+  "page_title": "HP-UX",
+  "trap": false
+}

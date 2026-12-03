@@ -1,0 +1,15 @@
+{
+  "name": "Tekton",
+  "aliases": [
+    "Tekton Pipelines"
+  ],
+  "trap": false,
+  "desc": "Tekton is a Kubernetes-native framework for CI/CD pipelines.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-15"
+}

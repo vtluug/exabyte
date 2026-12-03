@@ -1,0 +1,16 @@
+{
+  "name": "PIC",
+  "aliases": [
+    "pic microcontroller",
+    "pic16",
+    "pic18"
+  ],
+  "trap": false,
+  "desc": "PIC is a family of 8-bit microcontroller architectures from Microchip Technology, widely used in embedded control and hobby electronics.",
+  "wiki": "PIC microcontrollers",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-35"
+}

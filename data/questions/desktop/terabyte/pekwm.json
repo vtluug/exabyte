@@ -1,0 +1,15 @@
+{
+  "name": "PekWM",
+  "aliases": [
+    "pekwm wm"
+  ],
+  "trap": false,
+  "desc": "PekWM is a lightweight X11 window manager with window grouping and keybindings.",
+  "wiki": null,
+  "url": "https://www.pekwm.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "desktop-58"
+}

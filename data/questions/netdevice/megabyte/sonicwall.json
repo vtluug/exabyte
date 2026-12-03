@@ -1,0 +1,13 @@
+{
+  "name": "SonicWall",
+  "aliases": [],
+  "trap": false,
+  "desc": "SonicWall is an American cybersecurity company known for firewalls and network security appliances.",
+  "wiki": null,
+  "url": "https://www.sonicwall.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-34"
+}

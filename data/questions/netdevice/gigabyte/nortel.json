@@ -1,0 +1,15 @@
+{
+  "name": "Nortel",
+  "aliases": [
+    "Nortel Networks"
+  ],
+  "trap": false,
+  "desc": "Nortel was a Canadian telecommunications and networking equipment company.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-56"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "AWK",
+  "aliases": [
+    "awk language"
+  ],
+  "trap": false,
+  "desc": "AWK is a pattern-scanning language created at Bell Labs in 1977 by Alfred Aho, Peter Weinberger, and Brian Kernighan.",
+  "wiki": "AWK",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-8"
+}

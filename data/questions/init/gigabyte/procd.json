@@ -1,0 +1,14 @@
+{
+  "name": "procd",
+  "aliases": [
+    "openwrt procd"
+  ],
+  "trap": false,
+  "desc": "procd is the init and process management daemon used by OpenWrt on embedded routers and other devices.",
+  "wiki": null,
+  "url": "https://github.com/openwrt/procd",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-20"
+}

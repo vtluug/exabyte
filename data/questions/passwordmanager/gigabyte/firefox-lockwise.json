@@ -1,0 +1,15 @@
+{
+  "name": "Firefox Lockwise",
+  "aliases": [
+    "Lockwise"
+  ],
+  "trap": false,
+  "desc": "A discontinued Mozilla password manager that synced Firefox credentials across devices.",
+  "wiki": "Firefox Lockwise",
+  "url": "https://support.mozilla.org/en-US/kb/firefox-lockwise",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "passwordmanager-36"
+}

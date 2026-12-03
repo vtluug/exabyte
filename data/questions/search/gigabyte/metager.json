@@ -1,0 +1,15 @@
+{
+  "name": "MetaGer",
+  "aliases": [
+    "Meta Ger"
+  ],
+  "trap": false,
+  "desc": "MetaGer is a German privacy-focused metasearch engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-61"
+}

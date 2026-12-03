@@ -1,0 +1,15 @@
+{
+  "name": "LINE",
+  "aliases": [
+    "Line app"
+  ],
+  "trap": false,
+  "desc": "LINE is a messaging app popular in Japan, Taiwan, and Thailand.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "social-11"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mailfence",
+  "aliases": [],
+  "trap": false,
+  "desc": "Mailfence is a Belgian encrypted email and collaboration service.",
+  "wiki": null,
+  "url": "https://mailfence.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-22"
+}

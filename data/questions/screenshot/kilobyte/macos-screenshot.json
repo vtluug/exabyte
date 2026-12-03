@@ -1,0 +1,15 @@
+{
+  "name": "macOS Screenshot",
+  "aliases": [
+    "Screenshot.app"
+  ],
+  "trap": false,
+  "desc": "Screenshot is the built-in screenshot and screen recording app on macOS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-15"
+}

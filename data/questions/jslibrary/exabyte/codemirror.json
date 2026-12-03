@@ -1,0 +1,14 @@
+{
+  "name": "CodeMirror",
+  "aliases": [
+    "codemirror.js"
+  ],
+  "trap": false,
+  "desc": "CodeMirror is a versatile JavaScript code editor library for the browser, with syntax highlighting, keymaps and extensible modes.",
+  "wiki": "CodeMirror",
+  "url": "https://codemirror.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-164"
+}

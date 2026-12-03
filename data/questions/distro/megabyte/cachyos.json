@@ -1,0 +1,13 @@
+{
+  "id": "distro-27",
+  "name": "CachyOS",
+  "wiki": "CachyOS",
+  "aliases": [
+    "cachy os"
+  ],
+  "source": "List of Linux distributions",
+  "views": 21883,
+  "desc": "CachyOS is a Linux distribution based on Arch Linux. It incorporates a graphical user interface and a set of performance modifications by default in an effort to create a more user friendly and responsive experience. It shares the rolling release schedule and repositories of Arch Linux,",
+  "page_title": "CachyOS",
+  "trap": false
+}

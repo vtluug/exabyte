@@ -1,0 +1,15 @@
+{
+  "name": "illumos",
+  "aliases": [
+    "illumos OS"
+  ],
+  "trap": false,
+  "desc": "illumos is an open-source Unix operating system derived from OpenSolaris.",
+  "wiki": "Illumos",
+  "url": "https://illumos.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-48"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "2048",
+  "aliases": [],
+  "trap": true,
+  "desc": "Open-source sliding-tile puzzle game by Gabriele Cirulli in which players combine numbered tiles to reach 2048; released on GitHub in 2014.",
+  "wiki": "2048 (video game)",
+  "url": "https://play2048.co",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-6"
+}

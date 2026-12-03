@@ -1,0 +1,15 @@
+{
+  "name": "pash",
+  "aliases": [
+    "pash shell"
+  ],
+  "trap": false,
+  "desc": "Pash is an open-source PowerShell implementation for Mono and .NET.",
+  "wiki": null,
+  "url": "https://github.com/Pash-Project/Pash",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-48"
+}

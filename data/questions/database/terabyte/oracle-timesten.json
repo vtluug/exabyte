@@ -1,0 +1,15 @@
+{
+  "name": "Oracle TimesTen",
+  "aliases": [
+    "TimesTen"
+  ],
+  "trap": false,
+  "desc": "Oracle TimesTen is an in-memory relational database designed for low-latency applications.",
+  "wiki": "TimesTen",
+  "url": "https://en.wikipedia.org/wiki/TimesTen",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-78"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SweetAlert2",
+  "aliases": [
+    "sweetalert",
+    "sweetalert 2"
+  ],
+  "trap": false,
+  "desc": "SweetAlert2 is a customizable JavaScript popup and modal library for alerts, confirmations and prompts, with accessible dialogs.",
+  "wiki": null,
+  "url": "https://sweetalert2.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-106"
+}

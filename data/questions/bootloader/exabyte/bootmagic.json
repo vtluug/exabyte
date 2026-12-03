@@ -1,0 +1,15 @@
+{
+  "name": "BootMagic",
+  "aliases": [
+    "powerquest bootmagic"
+  ],
+  "trap": false,
+  "desc": "BootMagic was PowerQuest's graphical boot manager for switching between installed operating systems.",
+  "wiki": "PowerQuest",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-49"
+}

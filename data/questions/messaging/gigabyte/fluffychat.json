@@ -1,0 +1,12 @@
+{
+  "name": "FluffyChat",
+  "aliases": [],
+  "trap": false,
+  "desc": "FluffyChat is an open-source Matrix client with a friendly, mobile-first interface.",
+  "wiki": null,
+  "url": "https://fluffychat.im",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-21"
+}

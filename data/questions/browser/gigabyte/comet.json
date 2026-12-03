@@ -1,0 +1,16 @@
+{
+  "name": "Comet",
+  "aliases": [
+    "Perplexity Comet",
+    "Comet browser"
+  ],
+  "trap": false,
+  "desc": "Comet is an AI-focused Chromium browser released by Perplexity AI in 2025.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Comet_(browser)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-59"
+}

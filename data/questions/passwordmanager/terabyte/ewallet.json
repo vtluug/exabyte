@@ -1,0 +1,15 @@
+{
+  "name": "eWallet",
+  "aliases": [
+    "eWallet Password Manager"
+  ],
+  "trap": false,
+  "desc": "eWallet is a password and wallet app.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-54"
+}

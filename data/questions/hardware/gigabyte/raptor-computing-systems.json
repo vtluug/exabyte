@@ -1,0 +1,15 @@
+{
+  "id": "hardware-220",
+  "name": "Raptor Computing Systems",
+  "aliases": [
+    "raptor",
+    "talos"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Raptor Computing Systems makes POWER9-based open-firmware workstations and servers under the Talos brand.",
+  "wiki": "Raptor Computing Systems",
+  "url": "https://raptorcs.com",
+  "trap": false
+}

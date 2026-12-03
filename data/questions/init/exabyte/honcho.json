@@ -1,0 +1,15 @@
+{
+  "name": "honcho",
+  "aliases": [
+    "honcho procfile"
+  ],
+  "trap": false,
+  "desc": "Honcho is a Python clone of Foreman that manages Procfile-based processes.",
+  "wiki": null,
+  "url": "https://github.com/nickstenning/honcho",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-39"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "NSS",
+  "aliases": [
+    "novell storage services"
+  ],
+  "trap": false,
+  "desc": "NSS is Novell's storage services filesystem for NetWare and Open Enterprise Server.",
+  "wiki": "Novell Storage Services",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-64"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Soupault",
+  "aliases": [],
+  "trap": false,
+  "desc": "Soupault is an HTML-focused static site generator with Lua-based plugins.",
+  "wiki": null,
+  "url": "https://soupault.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-55"
+}

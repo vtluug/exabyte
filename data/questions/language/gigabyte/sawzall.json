@@ -1,0 +1,11 @@
+{
+  "id": "language-385",
+  "name": "Sawzall",
+  "wiki": "Sawzall (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 638,
+  "desc": "Sawzall is a procedural domain-specific programming language, used by Google to process large numbers of individual log records. Sawzall was first described in 2003, and the szl runtime was open-sourced in August 2010. However, since the MapReduce table aggregators have not been released,",
+  "page_title": "Sawzall (programming language)",
+  "trap": false
+}

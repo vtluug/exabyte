@@ -1,0 +1,14 @@
+{
+  "name": "Simon Tatham's Portable Puzzle Collection",
+  "aliases": [
+    "Simon Tatham's Puzzles"
+  ],
+  "trap": false,
+  "desc": "Collection of small open-source logic puzzles by Simon Tatham, including Minesweeper, Sudoku, and Slant, available on many platforms.",
+  "wiki": null,
+  "url": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-21"
+}

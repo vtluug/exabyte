@@ -1,0 +1,14 @@
+{
+  "name": "SourceHut",
+  "aliases": [
+    "sr.ht"
+  ],
+  "trap": true,
+  "desc": "SourceHut is a minimalist Git hosting and collaboration platform built around mailing-list workflows, run by Drew DeVault.",
+  "wiki": "SourceHut",
+  "url": "https://sr.ht",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-6"
+}

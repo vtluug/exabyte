@@ -1,0 +1,15 @@
+{
+  "name": "Signal",
+  "aliases": [
+    "signal messenger",
+    "signal app"
+  ],
+  "trap": false,
+  "desc": "Signal is a free, open-source, end-to-end encrypted messaging app run by a nonprofit foundation.",
+  "wiki": "Signal (software)",
+  "url": "https://signal.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-2"
+}

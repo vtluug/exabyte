@@ -1,0 +1,13 @@
+{
+  "name": "commitlint",
+  "aliases": [],
+  "trap": false,
+  "desc": "commitlint checks commit messages against a configured convention such as Conventional Commits.",
+  "wiki": null,
+  "url": "https://commitlint.js.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-68"
+}

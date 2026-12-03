@@ -1,0 +1,14 @@
+{
+  "id": "os-20",
+  "name": "86-DOS",
+  "wiki": "86-DOS",
+  "aliases": [
+    "qdos",
+    "quick and dirty operating system"
+  ],
+  "source": "List of operating systems",
+  "views": 4741,
+  "desc": "86-DOS (known internally as QDOS, for Quick and Dirty Operating System) is a discontinued operating system developed and marketed by Seattle Computer Products (SCP) for its Intel 8086-based computer kit. 86-DOS shared a few of its commands with other operating systems such as OS/8 and CP/M,",
+  "page_title": "86-DOS",
+  "trap": false
+}

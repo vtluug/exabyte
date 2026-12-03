@@ -1,0 +1,14 @@
+{
+  "id": "kernel-13",
+  "name": "Plan 9",
+  "wiki": "Plan 9 kernel",
+  "aliases": [
+    "Plan 9 kernel",
+    "plan9"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 20654,
+  "desc": "Plan 9 from Bell Labs is an operating system designed by the Computing Science Research Center (CSRC) at Bell Labs in the mid-1980s, built on the UNIX concepts first developed there in the late 1960s. Since 2000, Plan 9 has been free and open-source.",
+  "page_title": "Plan 9 from Bell Labs",
+  "trap": false
+}

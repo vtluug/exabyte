@@ -1,0 +1,15 @@
+{
+  "name": "IPsec",
+  "aliases": [
+    "IP Security"
+  ],
+  "trap": false,
+  "desc": "IPsec is a suite of protocols for securing IP communications.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-1"
+}

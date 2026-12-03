@@ -1,0 +1,12 @@
+{
+  "name": "Tom's Hardware",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tom's Hardware is a PC hardware news and reviews site covering CPUs, GPUs, and building.",
+  "wiki": "Tom's Hardware",
+  "url": "https://www.tomshardware.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-29"
+}

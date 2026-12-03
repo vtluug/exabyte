@@ -1,0 +1,15 @@
+{
+  "name": "OpenID Foundation",
+  "aliases": [
+    "OpenID"
+  ],
+  "trap": false,
+  "desc": "The OpenID Foundation is a nonprofit standards organization that promotes and develops OpenID identity specifications.",
+  "wiki": null,
+  "url": "https://openid.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-47"
+}

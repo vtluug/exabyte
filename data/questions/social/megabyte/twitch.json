@@ -1,0 +1,12 @@
+{
+  "name": "Twitch",
+  "aliases": [],
+  "trap": false,
+  "desc": "Twitch is Amazon's live-streaming social platform focused on gaming, creators, and chat.",
+  "wiki": "Twitch (service)",
+  "url": "https://twitch.tv",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-33"
+}

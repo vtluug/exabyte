@@ -1,0 +1,13 @@
+{
+  "name": "Vigenere cipher",
+  "aliases": [],
+  "trap": false,
+  "desc": "The Vigenere cipher uses a repeating keyword to shift letters.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-63"
+}

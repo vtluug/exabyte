@@ -1,0 +1,15 @@
+{
+  "name": "rxvt",
+  "aliases": [
+    "rxvt terminal"
+  ],
+  "trap": false,
+  "desc": "rxvt is a lightweight terminal emulator for X11 and a common base for forks such as urxvt and mrxvt.",
+  "wiki": "Rxvt",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-14"
+}

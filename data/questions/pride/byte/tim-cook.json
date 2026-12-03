@@ -1,0 +1,15 @@
+{
+  "name": "Tim Cook",
+  "aliases": [
+    "Timothy Cook"
+  ],
+  "trap": false,
+  "desc": "Tim Cook is the CEO of Apple and the first openly gay CEO of a Fortune 500 company.",
+  "wiki": "Tim Cook",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "pride-2"
+}

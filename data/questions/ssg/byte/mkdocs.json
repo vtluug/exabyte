@@ -1,0 +1,13 @@
+{
+  "name": "MkDocs",
+  "aliases": [],
+  "trap": false,
+  "desc": "MkDocs is a fast static site generator for project documentation written in Markdown.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-6"
+}

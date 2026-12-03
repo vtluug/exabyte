@@ -1,0 +1,15 @@
+{
+  "name": "PWB shell",
+  "aliases": [
+    "Mashey shell",
+    "PWB/UNIX shell"
+  ],
+  "trap": false,
+  "desc": "The PWB shell, or Mashey shell, was an early Unix shell from PWB/UNIX that added shell variables and control flow before the Bourne shell.",
+  "wiki": "PWB shell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-20"
+}

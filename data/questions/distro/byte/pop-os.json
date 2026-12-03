@@ -1,0 +1,13 @@
+{
+  "id": "distro-8",
+  "name": "Pop!_OS",
+  "wiki": "Pop!_OS",
+  "aliases": [
+    "popos"
+  ],
+  "source": "List of Linux distributions",
+  "views": 12813,
+  "desc": "Pop OS (stylized as Pop!_OS) is a free and open-source Linux distribution based on Ubuntu and developed by the American Linux computer manufacturer System76. It features the COSMIC desktop environment, a Rust-based and Wayland-only desktop created and maintained by System76.",
+  "page_title": "Pop! OS",
+  "trap": false
+}

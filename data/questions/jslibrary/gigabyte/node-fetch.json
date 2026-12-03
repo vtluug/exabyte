@@ -1,0 +1,13 @@
+{
+  "name": "node-fetch",
+  "aliases": [],
+  "trap": false,
+  "desc": "node-fetch is a lightweight module that brings the Fetch API to Node.js.",
+  "wiki": null,
+  "url": "https://github.com/node-fetch/node-fetch",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-79"
+}

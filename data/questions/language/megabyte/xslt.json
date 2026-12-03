@@ -1,0 +1,11 @@
+{
+  "id": "language-208",
+  "name": "XSLT",
+  "wiki": "XSLT",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 6584,
+  "desc": "Extensible Stylesheet Language Transformations (XSLT, also XSL(T) or XSL-T), is a domain-specific declarative programming language that transforms text into text. It was originally designed for transforming XML documents into other XML documents, or other formats such as HTML for web pages, plain text,",
+  "page_title": "XSLT",
+  "trap": false
+}

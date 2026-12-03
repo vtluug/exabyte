@@ -1,0 +1,13 @@
+{
+  "id": "distro-289",
+  "name": "Parrot OS",
+  "wiki": "Parrot OS",
+  "aliases": [
+    "Parrot"
+  ],
+  "source": "List of Linux distributions",
+  "views": 16,
+  "desc": "ParrotOS is a Linux distribution based on Debian with a focus on security, privacy, and development.",
+  "page_title": "ParrotOS",
+  "trap": false
+}

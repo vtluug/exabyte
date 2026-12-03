@@ -1,0 +1,14 @@
+{
+  "name": "EFL",
+  "aliases": [
+    "enlightenment foundation libraries"
+  ],
+  "trap": false,
+  "desc": "EFL (Enlightenment Foundation Libraries) is a set of C libraries for building GUIs, used by the Enlightenment desktop and Tizen.",
+  "wiki": "Enlightenment Foundation Libraries",
+  "url": "https://www.enlightenment.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-86"
+}

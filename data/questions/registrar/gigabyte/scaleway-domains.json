@@ -1,0 +1,15 @@
+{
+  "name": "Scaleway Domains",
+  "aliases": [
+    "Scaleway"
+  ],
+  "trap": false,
+  "desc": "Scaleway Domains is a domain registration service from Scaleway.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-44"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "JFFS2",
+  "aliases": [
+    "Journaling Flash File System 2"
+  ],
+  "trap": false,
+  "desc": "JFFS2 is a journaling flash filesystem for raw NAND and NOR flash in embedded Linux.",
+  "wiki": "JFFS2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-60"
+}

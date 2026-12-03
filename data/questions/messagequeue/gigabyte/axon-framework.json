@@ -1,0 +1,15 @@
+{
+  "name": "Axon Framework",
+  "aliases": [
+    "Axon"
+  ],
+  "trap": false,
+  "desc": "Axon Framework is a Java framework for event-driven microservices.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-43"
+}

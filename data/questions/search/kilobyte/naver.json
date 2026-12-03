@@ -1,0 +1,15 @@
+{
+  "name": "Naver",
+  "aliases": [
+    "Naver Search"
+  ],
+  "trap": false,
+  "desc": "Naver is a South Korean search engine and portal.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-13"
+}

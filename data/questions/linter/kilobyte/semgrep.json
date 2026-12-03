@@ -1,0 +1,15 @@
+{
+  "name": "Semgrep",
+  "aliases": [
+    "Semgrep CLI"
+  ],
+  "trap": false,
+  "desc": "Semgrep is a fast, pattern-based static analysis tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-27"
+}

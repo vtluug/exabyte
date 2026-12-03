@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-23",
+  "name": "jQuery UI",
+  "aliases": [
+    "jqueryui"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "jQuery UI is a curated set of user-interface interactions, effects, widgets, and themes for jQuery.",
+  "wiki": "jQuery UI",
+  "url": "https://jqueryui.com",
+  "trap": false
+}

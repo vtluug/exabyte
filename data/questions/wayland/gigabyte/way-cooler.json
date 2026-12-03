@@ -1,0 +1,14 @@
+{
+  "name": "Way Cooler",
+  "aliases": [
+    "Way Cooler compositor"
+  ],
+  "trap": false,
+  "desc": "Way Cooler was an early Rust-based Wayland compositor with a configurable tiling layout, later abandoned.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-19"
+}

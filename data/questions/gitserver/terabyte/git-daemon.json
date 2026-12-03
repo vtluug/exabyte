@@ -1,0 +1,12 @@
+{
+  "name": "git-daemon",
+  "aliases": [],
+  "trap": false,
+  "desc": "git-daemon is Git's built-in server for the unauthenticated git:// protocol, mainly for read-only public repositories.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-33"
+}

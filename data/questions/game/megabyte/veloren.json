@@ -1,0 +1,12 @@
+{
+  "name": "Veloren",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free and open-source multiplayer voxel RPG written in Rust, featuring procedural terrain, crafting, combat, and exploration.",
+  "wiki": null,
+  "url": "https://veloren.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-29"
+}

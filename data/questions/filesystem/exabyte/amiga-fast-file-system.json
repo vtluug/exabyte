@@ -1,0 +1,15 @@
+{
+  "name": "Amiga Fast File System",
+  "aliases": [
+    "Amiga FFS",
+    "AFFS"
+  ],
+  "trap": false,
+  "desc": "Amiga Fast File System is the improved Amiga filesystem introduced with Kickstart 2.0.",
+  "wiki": "Amiga Fast File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-74"
+}

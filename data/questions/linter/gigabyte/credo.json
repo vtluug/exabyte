@@ -1,0 +1,15 @@
+{
+  "name": "Credo",
+  "aliases": [
+    "Credo Elixir"
+  ],
+  "trap": false,
+  "desc": "Credo is a static analysis and linting tool for the Elixir programming language.",
+  "wiki": null,
+  "url": "https://hexdocs.pm/credo",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-70"
+}

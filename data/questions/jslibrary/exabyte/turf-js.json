@@ -1,0 +1,15 @@
+{
+  "name": "Turf.js",
+  "aliases": [
+    "turf",
+    "turfjs"
+  ],
+  "trap": false,
+  "desc": "Turf.js is a geospatial analysis library for JavaScript, providing spatial operations on GeoJSON such as buffers, intersections and measurements.",
+  "wiki": null,
+  "url": "https://turfjs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-173"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "QFS",
+  "aliases": [
+    "quick file system",
+    "sam-qfs"
+  ],
+  "trap": false,
+  "desc": "QFS is Sun's Quick File System, a high-performance filesystem for Solaris and SAM-QFS storage.",
+  "wiki": "QFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-67"
+}

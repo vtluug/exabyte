@@ -1,0 +1,13 @@
+{
+  "id": "language-187",
+  "name": "SPARK",
+  "wiki": "SPARK (programming language)",
+  "aliases": [
+    "spark ada"
+  ],
+  "source": "List of programming languages",
+  "views": 5927,
+  "desc": "SPARK is a formally defined computer programming language based on the Ada programming language, intended for developing high-integrity software used in systems where predictable and highly reliable operation is essential. It facilitates developing applications that demand safety, security, or business integrity.",
+  "page_title": "SPARK (programming language)",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "COSMIC",
+  "aliases": [
+    "COSMIC DE",
+    "cosmic-comp"
+  ],
+  "trap": false,
+  "desc": "COSMIC is System76's Rust-based desktop environment whose cosmic-comp compositor provides its Wayland session.",
+  "wiki": "COSMIC desktop",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-11"
+}

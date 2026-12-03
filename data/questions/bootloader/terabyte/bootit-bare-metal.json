@@ -1,0 +1,16 @@
+{
+  "name": "BootIt Bare Metal",
+  "aliases": [
+    "bootit bm",
+    "bootit"
+  ],
+  "trap": false,
+  "desc": "BootIt Bare Metal is a partition manager and boot manager for BIOS and UEFI systems.",
+  "wiki": null,
+  "url": "https://www.terabyteunlimited.com/bootit-bare-metal/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-28"
+}

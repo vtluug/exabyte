@@ -1,0 +1,13 @@
+{
+  "name": "NordVPN",
+  "aliases": [],
+  "trap": false,
+  "desc": "A commercial VPN service from Nord Security that offers meshnet and threat protection features.",
+  "wiki": "NordVPN",
+  "url": "https://en.wikipedia.org/wiki/NordVPN",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-20"
+}

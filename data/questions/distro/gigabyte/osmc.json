@@ -1,0 +1,15 @@
+{
+  "name": "OSMC",
+  "aliases": [
+    "Open Source Media Center"
+  ],
+  "trap": false,
+  "desc": "OSMC is a Debian-based media center distribution built around Kodi.",
+  "wiki": null,
+  "url": "https://osmc.tv/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-152"
+}

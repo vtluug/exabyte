@@ -1,0 +1,15 @@
+{
+  "name": "TGA",
+  "aliases": [
+    "Targa"
+  ],
+  "trap": false,
+  "desc": "TGA is a raster format widely used in games and image editing.",
+  "wiki": "Truevision TGA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-32"
+}

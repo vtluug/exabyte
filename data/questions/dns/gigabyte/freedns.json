@@ -1,0 +1,15 @@
+{
+  "name": "FreeDNS",
+  "aliases": [
+    "afraid.org"
+  ],
+  "trap": false,
+  "desc": "FreeDNS is a free dynamic and static DNS hosting service run by afraid.org.",
+  "wiki": null,
+  "url": "https://freedns.afraid.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-46"
+}

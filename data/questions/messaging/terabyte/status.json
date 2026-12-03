@@ -1,0 +1,14 @@
+{
+  "name": "Status",
+  "aliases": [
+    "status im"
+  ],
+  "trap": false,
+  "desc": "Status is an open-source, Ethereum-based messenger and crypto wallet.",
+  "wiki": null,
+  "url": "https://status.app",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-58"
+}

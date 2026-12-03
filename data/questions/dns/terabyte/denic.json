@@ -1,0 +1,15 @@
+{
+  "name": "DENIC",
+  "aliases": [
+    "DENIC eG"
+  ],
+  "trap": false,
+  "desc": "DENIC is the registry operator for .de domain names.",
+  "wiki": null,
+  "url": "https://www.denic.de/en/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-60"
+}

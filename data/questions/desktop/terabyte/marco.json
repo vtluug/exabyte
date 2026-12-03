@@ -1,0 +1,15 @@
+{
+  "name": "Marco",
+  "aliases": [
+    "marco wm"
+  ],
+  "trap": false,
+  "desc": "Marco is the MATE desktop's window manager, forked from GNOME's Metacity.",
+  "wiki": null,
+  "url": "https://github.com/mate-desktop/marco",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-53"
+}

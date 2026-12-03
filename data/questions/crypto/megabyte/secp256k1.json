@@ -1,0 +1,13 @@
+{
+  "name": "secp256k1",
+  "aliases": [],
+  "trap": false,
+  "desc": "secp256k1 is the elliptic curve used by Bitcoin and Ethereum.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-43"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Gatsby Cloud",
+  "aliases": [
+    "Gatsby Cloud Hosting"
+  ],
+  "trap": false,
+  "desc": "Gatsby Cloud was a hosted build and deployment service for Gatsby sites that Netlify shut down after acquiring Gatsby.",
+  "wiki": null,
+  "url": "https://www.gatsbyjs.com/products/cloud/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-21"
+}

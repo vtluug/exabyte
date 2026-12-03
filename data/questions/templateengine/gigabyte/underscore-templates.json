@@ -1,0 +1,15 @@
+{
+  "name": "Underscore templates",
+  "aliases": [
+    "Underscore.js templates"
+  ],
+  "trap": false,
+  "desc": "Underscore templates are the simple templating function bundled with Underscore.js.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-35"
+}

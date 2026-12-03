@@ -1,0 +1,15 @@
+{
+  "name": "Chameleon",
+  "aliases": [
+    "chameleon bootloader",
+    "chameleon boot"
+  ],
+  "trap": false,
+  "desc": "Chameleon is an older Hackintosh bootloader derived from Apple's boot.efi, used before Clover and OpenCore became common.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-30"
+}

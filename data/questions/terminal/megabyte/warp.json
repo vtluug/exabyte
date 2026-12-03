@@ -1,0 +1,14 @@
+{
+  "name": "Warp",
+  "aliases": [
+    "Warp Terminal"
+  ],
+  "trap": false,
+  "desc": "Warp is a Rust-based terminal emulator with AI command suggestions and a block-based interface.",
+  "wiki": "Warp (terminal)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-23"
+}

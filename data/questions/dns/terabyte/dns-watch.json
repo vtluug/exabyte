@@ -1,0 +1,13 @@
+{
+  "name": "DNS.WATCH",
+  "aliases": [],
+  "trap": false,
+  "desc": "DNS.WATCH is a free public recursive DNS resolver based in Germany.",
+  "wiki": null,
+  "url": "https://dns.watch/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-62"
+}

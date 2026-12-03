@@ -1,0 +1,15 @@
+{
+  "name": "LFU cache",
+  "aliases": [
+    "Least Frequently Used cache"
+  ],
+  "trap": false,
+  "desc": "An LFU cache evicts the least frequently used entry.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-37"
+}

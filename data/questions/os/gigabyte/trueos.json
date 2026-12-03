@@ -1,0 +1,14 @@
+{
+  "id": "os-253",
+  "name": "TrueOS",
+  "wiki": "TrueOS",
+  "aliases": [
+    "true os",
+    "pc-bsd"
+  ],
+  "source": "List of operating systems",
+  "views": 1894,
+  "desc": "TrueOS (formerly PC-BSD or PCBSD) is a discontinued Unix-like, server-oriented operating system built upon the most recent releases of FreeBSD-CURRENT. Up to 2018, it aimed to be easy to install by using a graphical installation program, and easy and ready-to-use immediately by providing KDE SC, Lumina, LXDE, MATE,",
+  "page_title": "TrueOS",
+  "trap": false
+}

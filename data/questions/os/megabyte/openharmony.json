@@ -1,0 +1,13 @@
+{
+  "id": "os-63",
+  "name": "OpenHarmony",
+  "wiki": "OpenHarmony",
+  "aliases": [
+    "Uniproton"
+  ],
+  "source": "List of operating systems",
+  "views": 8134,
+  "desc": "OpenHarmony is an family of open-source, distributed operating system framework incubated and operated by the OpenAtom Foundation under the Apache license. Designed for smart devices, it uses a component-based architecture with kernel, system service, framework and application layers.",
+  "page_title": "OpenHarmony",
+  "trap": false
+}

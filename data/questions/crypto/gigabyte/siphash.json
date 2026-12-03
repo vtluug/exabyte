@@ -1,0 +1,15 @@
+{
+  "name": "SipHash",
+  "aliases": [
+    "SipHash-2-4"
+  ],
+  "trap": false,
+  "desc": "A keyed hash function designed for fast hash table protection against collision attacks.",
+  "wiki": "SipHash",
+  "url": "https://131002.net/siphash/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-60"
+}

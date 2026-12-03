@@ -1,0 +1,15 @@
+{
+  "name": "Prodigy",
+  "aliases": [
+    "Prodigy Communications"
+  ],
+  "trap": false,
+  "desc": "Prodigy was an American online service and internet service provider that operated from 1984 to 2001.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Prodigy_(online_service)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-60"
+}

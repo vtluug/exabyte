@@ -1,0 +1,14 @@
+{
+  "name": "Azure Static Web Apps",
+  "aliases": [
+    "azure static apps"
+  ],
+  "trap": false,
+  "desc": "Azure Static Web Apps hosts static front ends from GitHub or Azure DevOps and adds serverless API functions and authentication.",
+  "wiki": null,
+  "url": "https://azure.microsoft.com/en-us/products/app-service/static",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-15"
+}

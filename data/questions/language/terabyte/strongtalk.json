@@ -1,0 +1,11 @@
+{
+  "id": "language-603",
+  "name": "Strongtalk",
+  "wiki": "Strongtalk",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 480,
+  "desc": "In computing, Strongtalk is a Smalltalk environment with optional static typing support. Strongtalk can make some compile time checks, and offer stronger type safety guarantees; this is the source of its name. It is non-commercial,",
+  "page_title": "Strongtalk",
+  "trap": false
+}

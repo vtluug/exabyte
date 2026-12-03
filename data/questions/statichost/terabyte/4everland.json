@@ -1,0 +1,15 @@
+{
+  "name": "4EVERLAND",
+  "aliases": [
+    "4everland.org"
+  ],
+  "trap": false,
+  "desc": "4EVERLAND is a Web3 cloud platform that hosts static sites on decentralized storage such as IPFS and Arweave.",
+  "wiki": null,
+  "url": "https://www.4everland.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-30"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-55",
+  "name": "Carbon",
+  "wiki": "Carbon (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 7429,
+  "desc": "Carbon is an experimental programming language intended to be a successor to C++. Carbon seeks to provide modern language features and reformed syntax while being compatible with existing C++ code. The project is from Google, and is open-source.",
+  "page_title": "Carbon (programming language)",
+  "trap": false
+}

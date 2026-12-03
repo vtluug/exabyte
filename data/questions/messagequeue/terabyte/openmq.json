@@ -1,0 +1,16 @@
+{
+  "name": "OpenMQ",
+  "aliases": [
+    "GlassFish Message Queue",
+    "Eclipse OpenMQ"
+  ],
+  "trap": false,
+  "desc": "An open-source Java Message Service implementation from Eclipse, also known as GlassFish Message Queue.",
+  "wiki": null,
+  "url": "https://eclipse-ee4j.github.io/openmq/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-70"
+}

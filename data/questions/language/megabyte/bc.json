@@ -1,0 +1,13 @@
+{
+  "id": "language-50",
+  "name": "bc",
+  "wiki": "bc (programming language)",
+  "aliases": [
+    "bc (basic calculator)"
+  ],
+  "source": "List of programming languages",
+  "views": 1782,
+  "desc": "bc is an arbitrary-precision mathematical calculator program with an input language similar to C. It supports both interactive, command-line user-interface and script processing.",
+  "page_title": "Bc (programming language)",
+  "trap": false
+}

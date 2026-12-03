@@ -1,0 +1,15 @@
+{
+  "name": "nsh",
+  "aliases": [
+    "nsh shell"
+  ],
+  "trap": false,
+  "desc": "nsh is a fish-like interactive shell written in Rust that remains POSIX compatible.",
+  "wiki": null,
+  "url": "https://github.com/nuta/nsh",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-47"
+}

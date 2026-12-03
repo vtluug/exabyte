@@ -1,0 +1,15 @@
+{
+  "name": "Gonic",
+  "aliases": [
+    "Gonic music server"
+  ],
+  "trap": false,
+  "desc": "Gonic is a self-hosted music streaming server that implements the Subsonic API.",
+  "wiki": null,
+  "url": "https://github.com/sentriz/gonic",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-96"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "A10 Networks",
+  "aliases": [
+    "A10"
+  ],
+  "trap": false,
+  "desc": "A10 Networks is an American company known for application delivery controllers and DDoS protection.",
+  "wiki": null,
+  "url": "https://www.a10networks.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-41"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Project Looking Glass",
+  "aliases": [
+    "looking glass"
+  ],
+  "trap": false,
+  "desc": "Project Looking Glass was Sun's experimental 3D desktop environment for Java.",
+  "wiki": "Project Looking Glass",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-78"
+}

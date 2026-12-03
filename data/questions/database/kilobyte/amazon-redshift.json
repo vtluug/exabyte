@@ -1,0 +1,15 @@
+{
+  "name": "Amazon Redshift",
+  "aliases": [
+    "Redshift"
+  ],
+  "trap": false,
+  "desc": "Amazon Redshift is a cloud data warehouse from AWS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-12"
+}

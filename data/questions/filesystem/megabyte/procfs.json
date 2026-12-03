@@ -1,0 +1,14 @@
+{
+  "name": "procfs",
+  "aliases": [
+    "proc file system"
+  ],
+  "trap": false,
+  "desc": "procfs is a pseudo-filesystem that exposes kernel and process information, usually mounted at /proc.",
+  "wiki": "Procfs",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-14"
+}

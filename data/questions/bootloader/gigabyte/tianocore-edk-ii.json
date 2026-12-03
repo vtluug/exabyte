@@ -1,0 +1,17 @@
+{
+  "name": "TianoCore EDK II",
+  "aliases": [
+    "TianoCore",
+    "EDK II",
+    "edk2"
+  ],
+  "trap": false,
+  "desc": "TianoCore EDK II is the open-source reference implementation of UEFI firmware.",
+  "wiki": null,
+  "url": "https://www.tianocore.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "bootloader-26"
+}

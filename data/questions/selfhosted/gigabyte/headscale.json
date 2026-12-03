@@ -1,0 +1,15 @@
+{
+  "name": "Headscale",
+  "aliases": [
+    "Headscale server"
+  ],
+  "trap": false,
+  "desc": "Headscale is an open-source self-hosted control server for Tailscale clients.",
+  "wiki": null,
+  "url": "https://headscale.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-48"
+}

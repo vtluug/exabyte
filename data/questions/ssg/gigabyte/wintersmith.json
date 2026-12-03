@@ -1,0 +1,13 @@
+{
+  "name": "Wintersmith",
+  "aliases": [],
+  "trap": false,
+  "desc": "Wintersmith is a flexible static site generator for Node.js.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-36"
+}

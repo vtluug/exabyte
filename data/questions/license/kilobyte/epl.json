@@ -1,0 +1,15 @@
+{
+  "name": "EPL",
+  "aliases": [
+    "Eclipse Public License"
+  ],
+  "trap": false,
+  "desc": "The EPL is a weak copyleft license from the Eclipse Foundation.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-15"
+}

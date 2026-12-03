@@ -1,0 +1,14 @@
+{
+  "name": "Profanity",
+  "aliases": [
+    "profanity xmpp"
+  ],
+  "trap": false,
+  "desc": "Profanity is a console-based, open-source XMPP client written in C.",
+  "wiki": "Profanity (instant messaging client)",
+  "url": "https://profanity-im.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-46"
+}

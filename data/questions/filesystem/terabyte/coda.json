@@ -1,0 +1,14 @@
+{
+  "name": "Coda",
+  "aliases": [
+    "Coda file system"
+  ],
+  "trap": false,
+  "desc": "Coda is a distributed filesystem descended from AFS, designed for disconnected operation.",
+  "wiki": "Coda (file system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-49"
+}

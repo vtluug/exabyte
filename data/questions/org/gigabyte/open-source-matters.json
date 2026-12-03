@@ -1,0 +1,14 @@
+{
+  "name": "Open Source Matters",
+  "aliases": [
+    "OSM"
+  ],
+  "trap": false,
+  "desc": "Open Source Matters is the nonprofit that provides legal and financial support to the Joomla project.",
+  "wiki": "Open Source Matters",
+  "url": "https://www.opensourcematters.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-44"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "social",
+  "prompt": "Name a social media app",
+  "short": "Social media app",
+  "invalid": [
+    {
+      "match": [
+        "signal"
+      ],
+      "message": "That is not a social media app."
+    },
+    {
+      "match": [
+        "slack"
+      ],
+      "message": "That is not a social media app."
+    },
+    {
+      "match": [
+        "zoom"
+      ],
+      "message": "That is not a social media app."
+    },
+    {
+      "match": [
+        "email"
+      ],
+      "message": "That is not a social media app."
+    }
+  ]
+}

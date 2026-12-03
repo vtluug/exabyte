@@ -1,0 +1,13 @@
+{
+  "id": "os-325",
+  "name": "DG/UX",
+  "wiki": "DG/UX",
+  "aliases": [
+    "dgux"
+  ],
+  "source": "List of operating systems",
+  "views": 373,
+  "desc": "DG/UX is a discontinued Unix operating system developed by Data General for its Eclipse MV minicomputer line, and later the AViiON workstation and server line (both Motorola 88000 and Intel IA-32-based variants).",
+  "page_title": "DG/UX",
+  "trap": false
+}

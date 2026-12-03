@@ -1,0 +1,16 @@
+{
+  "name": "Web cache poisoning",
+  "aliases": [
+    "HTTP cache poisoning",
+    "web cache poisoning attack"
+  ],
+  "trap": false,
+  "desc": "A vulnerability where an attacker causes a shared cache to store malicious content that is then served to other users.",
+  "wiki": null,
+  "url": "https://portswigger.net/web-security/web-cache-poisoning",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-77"
+}

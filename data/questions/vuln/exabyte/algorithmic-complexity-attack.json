@@ -1,0 +1,15 @@
+{
+  "name": "Algorithmic complexity attack",
+  "aliases": [
+    "algorithmic complexity DoS",
+    "complexity attack"
+  ],
+  "trap": false,
+  "desc": "An algorithmic complexity attack submits inputs that drive an algorithm into worst-case behavior, exhausting CPU or memory.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-112"
+}

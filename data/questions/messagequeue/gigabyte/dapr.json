@@ -1,0 +1,15 @@
+{
+  "name": "Dapr",
+  "aliases": [
+    "Dapr.io"
+  ],
+  "trap": false,
+  "desc": "Dapr is a portable runtime with pub/sub and state management building blocks.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-48"
+}

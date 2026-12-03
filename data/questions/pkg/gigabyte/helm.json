@@ -1,0 +1,15 @@
+{
+  "name": "Helm",
+  "aliases": [
+    "Helm package manager"
+  ],
+  "trap": false,
+  "desc": "Helm is the package manager for Kubernetes applications.",
+  "wiki": "Helm (software)",
+  "url": "https://helm.sh/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-37"
+}

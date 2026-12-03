@@ -1,0 +1,15 @@
+{
+  "name": "Apache Samza",
+  "aliases": [
+    "Samza"
+  ],
+  "trap": false,
+  "desc": "Apache Samza is a stream processing framework built on Kafka.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-42"
+}

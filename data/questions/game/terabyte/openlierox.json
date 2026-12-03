@@ -1,0 +1,14 @@
+{
+  "id": "game-96",
+  "name": "OpenLieroX",
+  "aliases": [
+    "open liero x"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "OpenLieroX is an open-source 2D shooter inspired by Liero, with network play and mods.",
+  "wiki": "OpenLieroX",
+  "url": "https://www.openlierox.net",
+  "trap": false
+}

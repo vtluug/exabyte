@@ -1,0 +1,13 @@
+{
+  "id": "browser-49",
+  "name": "Yandex Browser",
+  "wiki": "Yandex Browser",
+  "aliases": [
+    "yandex"
+  ],
+  "source": "List of web browsers",
+  "views": 9255,
+  "desc": "Yandex Browser (Russian: \u042f\u043d\u0434\u0435\u043a\u0441 \u0411\u0440\u0430\u0443\u0437\u0435\u0440) is a freeware web browser developed by the Russian technology corporation Yandex, that uses the Blink web browser engine and is based on the Chromium open source project.",
+  "page_title": "Yandex Browser",
+  "trap": false
+}

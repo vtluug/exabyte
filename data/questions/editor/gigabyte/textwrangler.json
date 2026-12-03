@@ -1,0 +1,13 @@
+{
+  "name": "TextWrangler",
+  "aliases": [],
+  "trap": false,
+  "desc": "TextWrangler was Bare Bones Software's free text editor for macOS, discontinued in favor of BBEdit.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/TextWrangler",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-45"
+}

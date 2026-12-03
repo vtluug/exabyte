@@ -1,0 +1,14 @@
+{
+  "name": "Ars Technica",
+  "aliases": [
+    "Ars"
+  ],
+  "trap": false,
+  "desc": "Ars Technica is a technology news site known for in-depth reporting on hardware, software, science, and policy.",
+  "wiki": "Ars Technica",
+  "url": "https://arstechnica.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-1"
+}

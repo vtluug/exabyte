@@ -1,0 +1,14 @@
+{
+  "name": "Rocket.Chat",
+  "aliases": [
+    "rocketchat"
+  ],
+  "trap": false,
+  "desc": "Rocket.Chat is an open-source team communication platform with channels, direct messages, and video calls.",
+  "wiki": "Rocket.Chat",
+  "url": "https://rocket.chat",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-12"
+}

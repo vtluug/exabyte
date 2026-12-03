@@ -1,0 +1,14 @@
+{
+  "name": "Bun",
+  "aliases": [
+    "bun package manager"
+  ],
+  "trap": false,
+  "desc": "Bun is a JavaScript runtime that includes a fast npm-compatible package manager and bundler.",
+  "wiki": "Bun (software)",
+  "url": "https://bun.sh/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-28"
+}

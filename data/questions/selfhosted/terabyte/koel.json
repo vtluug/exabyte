@@ -1,0 +1,14 @@
+{
+  "name": "Koel",
+  "aliases": [
+    "Koel music"
+  ],
+  "trap": false,
+  "desc": "Koel is a personal music streaming server with a web player and support for large music collections.",
+  "wiki": "Koel (software)",
+  "url": "https://koel.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-78"
+}

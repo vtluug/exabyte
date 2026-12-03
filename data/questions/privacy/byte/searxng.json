@@ -1,0 +1,14 @@
+{
+  "name": "SearXNG",
+  "aliases": [
+    "searx-ng"
+  ],
+  "trap": false,
+  "desc": "SearXNG is a self-hostable metasearch engine that aggregates results from many sources without profiling users.",
+  "wiki": "SearXNG",
+  "url": "https://docs.searxng.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-3"
+}

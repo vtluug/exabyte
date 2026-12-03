@@ -1,0 +1,15 @@
+{
+  "name": "Comment Crew",
+  "aliases": [
+    "APT1",
+    "Comment Panda"
+  ],
+  "trap": false,
+  "desc": "Comment Crew is a Chinese cyber espionage group also tracked as APT1 and exposed in a 2013 report.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-69"
+}

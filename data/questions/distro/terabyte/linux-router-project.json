@@ -1,0 +1,13 @@
+{
+  "id": "distro-232",
+  "name": "Linux Router Project",
+  "wiki": "Linux Router Project",
+  "aliases": [
+    "lrp"
+  ],
+  "source": "List of Linux distributions",
+  "views": 242,
+  "desc": "The Linux Router Project (LRP) is a now defunct networking-centric micro Linux distribution. The released versions of LRP were small enough to fit on a single 1.44MB floppy disk, and made building and maintaining routers, access servers, thin servers, thin clients, network appliances,",
+  "page_title": "Linux Router Project",
+  "trap": false
+}

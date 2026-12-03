@@ -1,0 +1,13 @@
+{
+  "name": "Vivo",
+  "aliases": [],
+  "trap": false,
+  "desc": "Vivo is a Chinese smartphone brand owned by BBK Electronics.",
+  "wiki": null,
+  "url": "https://www.vivo.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-35"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-96",
+  "name": "VMS",
+  "wiki": "OpenVMS",
+  "aliases": [
+    "openvms"
+  ],
+  "source": "List of operating systems",
+  "views": 11494,
+  "desc": "OpenVMS, often referred to as just VMS, is a multi-user, multiprocessing and virtual memory-based operating system. It is designed to support time-sharing, batch processing, transaction processing and workstation applications. Customers using OpenVMS include banks and financial service providers,",
+  "page_title": "OpenVMS",
+  "trap": false
+}

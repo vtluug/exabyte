@@ -1,0 +1,11 @@
+{
+  "id": "os-407",
+  "name": "Thoth",
+  "wiki": "Thoth (operating system)",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 299,
+  "desc": "Thoth is a real-time, message passing operating system (OS) developed at the University of Waterloo in Waterloo, Ontario Canada.",
+  "page_title": "Thoth (operating system)",
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Publii",
+  "aliases": [],
+  "trap": false,
+  "desc": "Publii is a desktop static site generator with a visual editor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-32"
+}

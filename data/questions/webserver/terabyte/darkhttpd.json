@@ -1,0 +1,12 @@
+{
+  "name": "darkhttpd",
+  "aliases": [],
+  "trap": false,
+  "desc": "darkhttpd is a minimal single-threaded static web server for Unix, often used for quick file serving on small systems.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-49"
+}

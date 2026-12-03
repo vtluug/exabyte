@@ -1,0 +1,16 @@
+{
+  "name": "Mulan Permissive Software License",
+  "aliases": [
+    "MulanPSL",
+    "Mulan PSL 2.0"
+  ],
+  "trap": false,
+  "desc": "The Mulan Permissive Software License is a permissive license developed in China and approved by OSI.",
+  "wiki": null,
+  "url": "https://opensource.org/license/MulanPSL-2.0",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-78"
+}

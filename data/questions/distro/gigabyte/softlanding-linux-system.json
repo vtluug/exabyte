@@ -1,0 +1,13 @@
+{
+  "id": "distro-171",
+  "name": "Softlanding Linux System",
+  "wiki": "Softlanding Linux System",
+  "aliases": [
+    "sls"
+  ],
+  "source": "List of Linux distributions",
+  "views": 2036,
+  "desc": "Softlanding Linux System (SLS) was one of the first Linux distributions. The first release was by Peter MacDonald in May 1992. Their slogan at the time was \"Gentle touchdowns for DOS bailouts.\" SLS was the first release to offer a comprehensive Linux distribution containing more than the Linux kernel, GNU,",
+  "page_title": "Softlanding Linux System",
+  "trap": false
+}

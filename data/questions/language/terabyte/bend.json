@@ -1,0 +1,11 @@
+{
+  "id": "language-447",
+  "name": "Bend",
+  "wiki": "Bend (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 294,
+  "desc": "Bend is a pure functional programming language with support for autoparallelisation and (since version 2) secure program synthesis, with the intention of permitting bug-free vibe coding. As all variables in Bend are immutable,",
+  "page_title": "Bend (programming language)",
+  "trap": false
+}

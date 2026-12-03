@@ -1,0 +1,16 @@
+{
+  "name": "Psiphon",
+  "aliases": [
+    "Psiphon VPN",
+    "Psiphon Pro"
+  ],
+  "trap": false,
+  "desc": "A censorship circumvention tool that routes traffic through a network of proxy servers using multiple protocols.",
+  "wiki": "Psiphon",
+  "url": "https://psiphon.ca/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-49"
+}

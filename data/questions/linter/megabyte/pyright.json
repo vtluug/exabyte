@@ -1,0 +1,13 @@
+{
+  "name": "pyright",
+  "aliases": [],
+  "trap": false,
+  "desc": "pyright is a fast Python type checker from Microsoft.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-50"
+}

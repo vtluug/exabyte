@@ -1,0 +1,11 @@
+{
+  "id": "language-362",
+  "name": "Pony",
+  "wiki": "Pony (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 955,
+  "desc": "Pony (also known as ponylang) is a object-oriented, actor model, capabilities-secure, high performance programming language. Pony's reference capabilities allow even mutable data to be safely passed by reference between actors. Garbage collection is performed concurrently, per-actor,",
+  "page_title": "Pony (programming language)",
+  "trap": false
+}

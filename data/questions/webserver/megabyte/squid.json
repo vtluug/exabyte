@@ -1,0 +1,15 @@
+{
+  "name": "Squid",
+  "aliases": [
+    "squid proxy"
+  ],
+  "trap": false,
+  "desc": "Squid is a widely used caching proxy server for HTTP, FTP, and other protocols.",
+  "wiki": null,
+  "url": "http://www.squid-cache.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "webserver-14"
+}

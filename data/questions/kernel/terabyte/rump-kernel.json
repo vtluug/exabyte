@@ -1,0 +1,13 @@
+{
+  "id": "kernel-78",
+  "name": "Rump kernel",
+  "wiki": "Rump kernel",
+  "aliases": [
+    "rump"
+  ],
+  "source": "curated kernel list",
+  "views": 1206,
+  "desc": "The NetBSD rump kernel is the first implementation of the \"anykernel\" concept where drivers either can be compiled into or run in the monolithic kernel or in user space on top of a light-weight kernel. The NetBSD drivers can be used on top of the rump kernel on a wide range of POSIX operating systems,",
+  "page_title": "Rump kernel",
+  "trap": false
+}

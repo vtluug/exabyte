@@ -1,0 +1,15 @@
+{
+  "name": "Winny",
+  "aliases": [
+    "Winny protocol"
+  ],
+  "trap": false,
+  "desc": "Winny is a Japanese peer-to-peer file sharing application and network protocol.",
+  "wiki": "Winny",
+  "url": "https://en.wikipedia.org/wiki/Winny",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-64"
+}

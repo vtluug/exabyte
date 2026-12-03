@@ -1,0 +1,15 @@
+{
+  "name": "PSB",
+  "aliases": [
+    "Photoshop Big"
+  ],
+  "trap": false,
+  "desc": "PSB is Photoshop's large-document image format.",
+  "wiki": "Adobe Photoshop file format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-31"
+}

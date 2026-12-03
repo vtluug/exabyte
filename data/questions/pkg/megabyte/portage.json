@@ -1,0 +1,15 @@
+{
+  "name": "Portage",
+  "aliases": [
+    "emerge",
+    "gentoo portage"
+  ],
+  "trap": false,
+  "desc": "Portage is Gentoo's source-based package management system, built around ebuilds and the emerge command.",
+  "wiki": "Portage (software)",
+  "url": "https://wiki.gentoo.org/wiki/Project:Portage",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-18"
+}

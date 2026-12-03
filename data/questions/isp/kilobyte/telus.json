@@ -1,0 +1,13 @@
+{
+  "name": "Telus",
+  "aliases": [],
+  "trap": false,
+  "desc": "Telus is a Canadian telecommunications and internet provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-25"
+}

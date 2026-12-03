@@ -1,0 +1,15 @@
+{
+  "name": "Swisscows",
+  "aliases": [
+    "Swisscows search"
+  ],
+  "trap": false,
+  "desc": "A Swiss privacy-focused search engine operated by Hulbee that uses semantic search technology.",
+  "wiki": "Swisscows",
+  "url": "https://en.wikipedia.org/wiki/Swisscows",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-72"
+}

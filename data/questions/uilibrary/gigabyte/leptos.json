@@ -1,0 +1,12 @@
+{
+  "id": "uilibrary-60",
+  "name": "Leptos",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Leptos is a Rust web framework with fine-grained reactivity and server-side rendering.",
+  "wiki": null,
+  "url": "https://leptos.dev",
+  "trap": false
+}

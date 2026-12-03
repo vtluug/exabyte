@@ -1,0 +1,14 @@
+{
+  "name": "AFS",
+  "aliases": [
+    "Andrew File System"
+  ],
+  "trap": false,
+  "desc": "AFS is the Andrew File System, a distributed filesystem known for caching and Kerberos authentication.",
+  "wiki": "Andrew File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-22"
+}

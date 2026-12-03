@@ -1,0 +1,15 @@
+{
+  "name": "Intel",
+  "aliases": [
+    "Intel Corporation"
+  ],
+  "trap": false,
+  "desc": "Intel is a semiconductor company that also produces Ethernet controllers and network adapters.",
+  "wiki": "Intel",
+  "url": "https://www.intel.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-28"
+}

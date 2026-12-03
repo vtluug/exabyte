@@ -1,0 +1,15 @@
+{
+  "name": "Tailscale",
+  "aliases": [
+    "Tailscale VPN"
+  ],
+  "trap": false,
+  "desc": "Tailscale is a mesh VPN built on WireGuard.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-11"
+}

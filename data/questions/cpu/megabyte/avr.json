@@ -1,0 +1,15 @@
+{
+  "name": "AVR",
+  "aliases": [
+    "atmel avr",
+    "avr8"
+  ],
+  "trap": false,
+  "desc": "AVR is an 8-bit RISC microcontroller architecture from Atmel, widely used in Arduino boards and embedded projects.",
+  "wiki": "AVR microcontrollers",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-12"
+}

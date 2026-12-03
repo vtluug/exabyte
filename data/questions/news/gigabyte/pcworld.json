@@ -1,0 +1,14 @@
+{
+  "name": "PCWorld",
+  "aliases": [
+    "PC World"
+  ],
+  "trap": false,
+  "desc": "PCWorld is a consumer PC and technology news and reviews publication.",
+  "wiki": "PCWorld",
+  "url": "https://www.pcworld.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-55"
+}

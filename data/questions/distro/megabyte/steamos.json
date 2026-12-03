@@ -1,0 +1,13 @@
+{
+  "id": "distro-77",
+  "name": "SteamOS",
+  "wiki": "SteamOS",
+  "aliases": [
+    "steam os"
+  ],
+  "source": "List of Linux distributions",
+  "views": 26207,
+  "desc": "SteamOS is a gaming-focused operating system released by Valve that incorporates the company's video game storefront, Steam. Based on Arch Linux and built specifically to support Steam, it is the default Linux distribution for Valve's line of gaming hardware, including the Steam Deck, Steam Machine, and Steam Frame.",
+  "page_title": "SteamOS",
+  "trap": false
+}

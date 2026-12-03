@@ -1,0 +1,12 @@
+{
+  "name": "Gothub",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gothub is an open-source frontend for GitHub that aims to provide a lighter, tracker-free browsing experience.",
+  "wiki": null,
+  "url": "https://codeberg.org/gothub/gothub",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-41"
+}

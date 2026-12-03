@@ -1,0 +1,15 @@
+{
+  "name": "Strongbox",
+  "aliases": [
+    "Strongbox Password"
+  ],
+  "trap": false,
+  "desc": "Strongbox is a KeePass-compatible password manager for Apple devices.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-51"
+}

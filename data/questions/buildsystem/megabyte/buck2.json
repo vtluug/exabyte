@@ -1,0 +1,15 @@
+{
+  "name": "Buck2",
+  "aliases": [
+    "Buck 2"
+  ],
+  "trap": false,
+  "desc": "Buck2 is the Rust rewrite of Meta's Buck build system.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-24"
+}

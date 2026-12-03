@@ -1,0 +1,15 @@
+{
+  "name": "Traefik",
+  "aliases": [
+    "traefik proxy"
+  ],
+  "trap": false,
+  "desc": "Traefik is a modern reverse proxy and load balancer with automatic service discovery.",
+  "wiki": null,
+  "url": "https://traefik.io",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "webserver-16"
+}

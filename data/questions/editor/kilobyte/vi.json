@@ -1,0 +1,14 @@
+{
+  "name": "vi",
+  "aliases": [
+    "vi editor"
+  ],
+  "trap": true,
+  "desc": "vi is a modal screen editor created by Bill Joy in 1976 and standardized by POSIX; it remains available on nearly every Unix system.",
+  "wiki": "Vi (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-7"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Resilio Sync",
+  "aliases": [
+    "BitTorrent Sync",
+    "Resilio"
+  ],
+  "trap": false,
+  "desc": "Resilio Sync is a peer-to-peer file synchronization protocol formerly known as BitTorrent Sync.",
+  "wiki": "Resilio Sync",
+  "url": "https://www.resilio.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-52"
+}

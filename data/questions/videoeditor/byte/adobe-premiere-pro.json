@@ -1,0 +1,16 @@
+{
+  "name": "Adobe Premiere Pro",
+  "aliases": [
+    "Premiere Pro",
+    "Premiere"
+  ],
+  "trap": false,
+  "desc": "Premiere Pro is Adobe's professional non-linear video editor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-1"
+}

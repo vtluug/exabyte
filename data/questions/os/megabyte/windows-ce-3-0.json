@@ -1,0 +1,13 @@
+{
+  "id": "os-114",
+  "name": "Windows CE 3.0",
+  "wiki": "Windows CE 3.0",
+  "aliases": [
+    "wince 3.0"
+  ],
+  "source": "List of operating systems",
+  "views": 10535,
+  "desc": "Windows CE, later known as Windows Embedded CE and Windows Embedded Compact, is a discontinued operating system developed by Microsoft for mobile and embedded devices. Originally targeted solely at handheld computers, Windows CE evolved into a component-based, embedded, real-time operating system.",
+  "page_title": "Windows CE",
+  "trap": false
+}

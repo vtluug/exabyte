@@ -1,0 +1,15 @@
+{
+  "name": "WebP",
+  "aliases": [
+    "Web P"
+  ],
+  "trap": false,
+  "desc": "WebP is a modern image format with lossy and lossless modes from Google.",
+  "wiki": "WebP",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-7"
+}

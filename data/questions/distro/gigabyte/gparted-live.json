@@ -1,0 +1,15 @@
+{
+  "name": "GParted Live",
+  "aliases": [
+    "GParted Live CD"
+  ],
+  "trap": false,
+  "desc": "GParted Live is a small Debian-based live distribution for partitioning disks with GParted.",
+  "wiki": null,
+  "url": "https://gparted.org/livecd.php",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-128"
+}

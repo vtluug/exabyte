@@ -1,0 +1,15 @@
+{
+  "name": "Lodash",
+  "aliases": [
+    "lodash.js",
+    "lo dash"
+  ],
+  "trap": false,
+  "desc": "Lodash is a JavaScript utility library providing modular functions for arrays, objects, strings, numbers and function composition.",
+  "wiki": "Lodash",
+  "url": "https://lodash.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-5"
+}

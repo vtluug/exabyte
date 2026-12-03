@@ -1,0 +1,11 @@
+{
+  "id": "distro-297",
+  "name": "Topologilinux",
+  "wiki": "Topologilinux",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 128,
+  "desc": "TopologiLinux is a free Linux distribution to be run on an existing Microsoft Windows system. The main feature of TopologiLinux is that it does not require any partitioning. It is based on Slackware and Cooperative Linux (coLinux).",
+  "page_title": "TopologiLinux",
+  "trap": false
+}

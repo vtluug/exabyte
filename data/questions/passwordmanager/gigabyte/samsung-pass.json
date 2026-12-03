@@ -1,0 +1,15 @@
+{
+  "name": "Samsung Pass",
+  "aliases": [
+    "Samsung Pass app"
+  ],
+  "trap": false,
+  "desc": "Samsung's biometric password manager for Galaxy devices, supporting passwords and passkeys.",
+  "wiki": null,
+  "url": "https://www.samsung.com/us/apps/samsung-pass/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "passwordmanager-50"
+}

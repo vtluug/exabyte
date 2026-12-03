@@ -1,0 +1,15 @@
+{
+  "name": "ext4",
+  "aliases": [
+    "ext4 filesystem",
+    "Fourth Extended Filesystem"
+  ],
+  "trap": false,
+  "desc": "ext4 is the default journaling filesystem for many Linux distributions and the successor to ext3.",
+  "wiki": "Ext4",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-2"
+}

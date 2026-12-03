@@ -1,0 +1,15 @@
+{
+  "name": "OpenSearch",
+  "aliases": [
+    "Open Search"
+  ],
+  "trap": false,
+  "desc": "OpenSearch is an open-source search and analytics suite forked from Elasticsearch.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-10"
+}

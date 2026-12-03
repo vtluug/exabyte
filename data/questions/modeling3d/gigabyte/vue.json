@@ -1,0 +1,15 @@
+{
+  "name": "Vue",
+  "aliases": [
+    "Vue 3D"
+  ],
+  "trap": false,
+  "desc": "Vue is a 3D landscape and environment creation tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-76"
+}

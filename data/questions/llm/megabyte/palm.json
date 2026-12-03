@@ -1,0 +1,15 @@
+{
+  "name": "PaLM",
+  "aliases": [
+    "Pathways Language Model"
+  ],
+  "trap": false,
+  "desc": "PaLM is a 540-billion-parameter large language model developed by Google and announced in 2022.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/PaLM",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-27"
+}

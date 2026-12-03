@@ -1,0 +1,13 @@
+{
+  "name": "Lycos",
+  "aliases": [],
+  "trap": false,
+  "desc": "Lycos is one of the earliest web search engines and portals.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-59"
+}

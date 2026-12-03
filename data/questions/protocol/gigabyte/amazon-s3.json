@@ -1,0 +1,16 @@
+{
+  "name": "Amazon S3",
+  "aliases": [
+    "S3",
+    "AWS S3"
+  ],
+  "trap": false,
+  "desc": "Amazon S3 is an object storage service accessed through a REST API for file upload and retrieval.",
+  "wiki": "Amazon S3",
+  "url": "https://aws.amazon.com/s3/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "protocol-18"
+}

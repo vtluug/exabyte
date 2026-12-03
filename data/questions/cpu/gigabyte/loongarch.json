@@ -1,0 +1,14 @@
+{
+  "name": "LoongArch",
+  "aliases": [
+    "loongarch64"
+  ],
+  "trap": false,
+  "desc": "LoongArch is a Chinese reduced instruction set architecture developed by Loongson, used in its processors as an alternative to MIPS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-28"
+}

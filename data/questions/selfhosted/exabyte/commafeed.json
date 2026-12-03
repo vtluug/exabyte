@@ -1,0 +1,14 @@
+{
+  "name": "CommaFeed",
+  "aliases": [
+    "CommaFeed reader"
+  ],
+  "trap": false,
+  "desc": "CommaFeed is a self-hosted RSS and Atom feed reader with a Google Reader-style interface.",
+  "wiki": "CommaFeed",
+  "url": "https://www.commafeed.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-93"
+}

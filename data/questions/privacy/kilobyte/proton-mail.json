@@ -1,0 +1,15 @@
+{
+  "name": "Proton Mail",
+  "aliases": [
+    "ProtonMail"
+  ],
+  "trap": false,
+  "desc": "Proton Mail is an end-to-end encrypted email service based in Switzerland.",
+  "wiki": null,
+  "url": "https://proton.me/mail",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-4"
+}

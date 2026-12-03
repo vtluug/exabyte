@@ -1,0 +1,15 @@
+{
+  "name": "Coyotos",
+  "aliases": [
+    "coyotos os"
+  ],
+  "trap": false,
+  "desc": "Coyotos is a secure microkernel research OS descended from EROS.",
+  "wiki": "Coyotos",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-87"
+}

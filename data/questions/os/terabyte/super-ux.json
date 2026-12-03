@@ -1,0 +1,13 @@
+{
+  "id": "os-404",
+  "name": "SUPER-UX",
+  "wiki": "SUPER-UX",
+  "aliases": [
+    "superux"
+  ],
+  "source": "List of operating systems",
+  "views": 243,
+  "desc": "SUPER-UX was a version of the Unix operating system from NEC that is used on its SX series of supercomputers.",
+  "page_title": "SUPER-UX",
+  "trap": false
+}

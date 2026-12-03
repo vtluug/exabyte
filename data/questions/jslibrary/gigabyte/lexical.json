@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-69",
+  "name": "Lexical",
+  "aliases": [
+    "lexical editor"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Lexical is an extensible text editor framework from Meta.",
+  "wiki": null,
+  "url": "https://lexical.dev",
+  "trap": false
+}

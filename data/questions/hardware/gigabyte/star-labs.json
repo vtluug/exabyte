@@ -1,0 +1,14 @@
+{
+  "id": "hardware-233",
+  "name": "Star Labs",
+  "aliases": [
+    "starlabs"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Star Labs is a UK-based manufacturer of Linux laptops and mini PCs.",
+  "wiki": "Star Labs",
+  "url": "https://starlabs.systems",
+  "trap": false
+}

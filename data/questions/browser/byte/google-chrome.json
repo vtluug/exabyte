@@ -1,0 +1,13 @@
+{
+  "id": "browser-3",
+  "name": "Google Chrome",
+  "wiki": "Google Chrome",
+  "aliases": [
+    "Chrome"
+  ],
+  "source": "List of web browsers",
+  "views": 632394,
+  "desc": "Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source (FOSS) components from Apple WebKit and Mozilla Firefox. Versions for Linux, macOS, iOS, iPadOS, and Android were later released,",
+  "page_title": "Google Chrome",
+  "trap": false
+}

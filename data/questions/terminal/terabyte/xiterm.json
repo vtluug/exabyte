@@ -1,0 +1,12 @@
+{
+  "name": "xiterm",
+  "aliases": [],
+  "trap": false,
+  "desc": "xiterm is an X11 terminal emulator with CJK input and encoding support.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-81"
+}

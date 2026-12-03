@@ -1,0 +1,15 @@
+{
+  "name": "Semantic Scholar",
+  "aliases": [
+    "SemanticScholar"
+  ],
+  "trap": false,
+  "desc": "Semantic Scholar is an AI-powered academic search engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-40"
+}

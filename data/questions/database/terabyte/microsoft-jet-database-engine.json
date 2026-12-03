@@ -1,0 +1,16 @@
+{
+  "name": "Microsoft Jet Database Engine",
+  "aliases": [
+    "Microsoft Jet",
+    "Jet Database Engine"
+  ],
+  "trap": false,
+  "desc": "The Microsoft Jet Database Engine is the database engine behind Microsoft Access and several legacy Windows applications.",
+  "wiki": "Microsoft Jet Database Engine",
+  "url": "https://en.wikipedia.org/wiki/Microsoft_Jet_Database_Engine",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-77"
+}

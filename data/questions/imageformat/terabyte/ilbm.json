@@ -1,0 +1,15 @@
+{
+  "name": "ILBM",
+  "aliases": [
+    "IFF ILBM"
+  ],
+  "trap": false,
+  "desc": "ILBM is the Amiga IFF interleaved bitmap image format.",
+  "wiki": "ILBM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-73"
+}

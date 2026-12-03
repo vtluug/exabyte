@@ -1,0 +1,11 @@
+{
+  "id": "language-555",
+  "name": "NESL",
+  "wiki": "NESL",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 157,
+  "desc": "NESL is a parallel programming language developed at Carnegie Mellon by the SCandAL project and released in 1993. It integrates various ideas from parallel algorithms, functional programming, and array programming languages.",
+  "page_title": "NESL",
+  "trap": false
+}

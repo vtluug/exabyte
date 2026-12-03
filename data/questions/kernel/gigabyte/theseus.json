@@ -1,0 +1,14 @@
+{
+  "id": "kernel-48",
+  "name": "Theseus",
+  "wiki": "Theseus (operating system)",
+  "aliases": [
+    "theseus os",
+    "Theseus kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 0,
+  "desc": "",
+  "page_title": null,
+  "trap": false
+}

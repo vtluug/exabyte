@@ -1,0 +1,12 @@
+{
+  "name": "catatonit",
+  "aliases": [],
+  "trap": false,
+  "desc": "catatonit is a minimal container init used by Podman, focused on signal forwarding and reaping orphaned processes.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-37"
+}

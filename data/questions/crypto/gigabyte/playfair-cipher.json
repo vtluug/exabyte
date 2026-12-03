@@ -1,0 +1,15 @@
+{
+  "name": "Playfair cipher",
+  "aliases": [
+    "Playfair"
+  ],
+  "trap": false,
+  "desc": "The Playfair cipher encrypts pairs of letters using a 5x5 grid.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-54"
+}

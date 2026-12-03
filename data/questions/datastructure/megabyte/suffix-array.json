@@ -1,0 +1,13 @@
+{
+  "name": "Suffix array",
+  "aliases": [],
+  "trap": false,
+  "desc": "A suffix array lists all suffixes of a string in sorted order.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-48"
+}

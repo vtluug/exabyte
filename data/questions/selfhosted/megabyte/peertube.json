@@ -1,0 +1,14 @@
+{
+  "name": "PeerTube",
+  "aliases": [
+    "PeerTube instance"
+  ],
+  "trap": false,
+  "desc": "PeerTube is a free, federated video hosting platform that can be self-hosted and uses peer-to-peer delivery.",
+  "wiki": "PeerTube",
+  "url": "https://joinpeertube.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-28"
+}

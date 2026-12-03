@@ -1,0 +1,15 @@
+{
+  "name": "Velocity",
+  "aliases": [
+    "Apache Velocity"
+  ],
+  "trap": false,
+  "desc": "Apache Velocity is a Java template engine and scripting framework.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-18"
+}

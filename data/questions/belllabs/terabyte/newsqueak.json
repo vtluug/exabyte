@@ -1,0 +1,14 @@
+{
+  "name": "Newsqueak",
+  "aliases": [
+    "Newsqueak language"
+  ],
+  "trap": false,
+  "desc": "Newsqueak is a concurrent programming language developed by Rob Pike at Bell Labs; it influenced Go.",
+  "wiki": "Newsqueak",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-53"
+}

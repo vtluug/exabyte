@@ -1,0 +1,15 @@
+{
+  "name": "Cadence",
+  "aliases": [
+    "Cadence language"
+  ],
+  "trap": false,
+  "desc": "Cadence is a resource-oriented programming language for smart contracts on the Flow blockchain.",
+  "wiki": null,
+  "url": "https://cadence-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-451"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kernel-37",
+  "name": "L4",
+  "wiki": "L4 microkernel family",
+  "aliases": [
+    "l4 microkernel",
+    "L4 kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 4435,
+  "desc": "L4 is a family of second-generation microkernels, used to implement a variety of types of operating systems (OS), though mostly for Unix-like, Portable Operating System Interface (POSIX) compliant types. L4, like its predecessor microkernel L3,",
+  "page_title": "L4 microkernel family",
+  "trap": false
+}

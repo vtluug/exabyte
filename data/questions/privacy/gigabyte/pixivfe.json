@@ -1,0 +1,12 @@
+{
+  "name": "PixivFE",
+  "aliases": [],
+  "trap": false,
+  "desc": "PixivFE is an open-source frontend for Pixiv that provides a cleaner, privacy-respecting browsing experience.",
+  "wiki": null,
+  "url": "https://gitlab.com/pixivfe/PixivFE",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-27"
+}

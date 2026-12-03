@@ -1,0 +1,15 @@
+{
+  "name": "Rope",
+  "aliases": [
+    "Rope data structure"
+  ],
+  "trap": false,
+  "desc": "A rope is a tree-based structure for efficient string manipulation.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-45"
+}

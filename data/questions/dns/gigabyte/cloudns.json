@@ -1,0 +1,13 @@
+{
+  "name": "ClouDNS",
+  "aliases": [],
+  "trap": false,
+  "desc": "ClouDNS is a managed DNS and dynamic DNS provider based in Bulgaria.",
+  "wiki": null,
+  "url": "https://www.cloudns.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-39"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "gitserver-45",
+  "name": "Gitiles",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Gitiles is a simple Git repository browser from Google.",
+  "wiki": null,
+  "url": "https://github.com/google/gitiles",
+  "trap": false
+}

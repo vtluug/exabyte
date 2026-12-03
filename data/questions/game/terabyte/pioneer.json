@@ -1,0 +1,14 @@
+{
+  "name": "Pioneer",
+  "aliases": [
+    "Pioneer Space Sim"
+  ],
+  "trap": false,
+  "desc": "Free and open-source space trading and combat simulator inspired by Frontier: Elite II, with procedural planets and missions.",
+  "wiki": "Pioneer (video game)",
+  "url": "https://pioneerspacesim.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-101"
+}

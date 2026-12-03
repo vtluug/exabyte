@@ -1,0 +1,13 @@
+{
+  "id": "language-173",
+  "name": "Rocq",
+  "wiki": "Rocq",
+  "aliases": [
+    "coq"
+  ],
+  "source": "List of programming languages",
+  "views": 20024,
+  "desc": "The Rocq Prover (formerly named Coq) is an interactive theorem prover first released in 1989. It allows the expression of mathematical assertions, mechanical checking of proofs of these assertions,",
+  "page_title": "Rocq",
+  "trap": false
+}

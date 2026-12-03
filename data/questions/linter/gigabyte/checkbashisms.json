@@ -1,0 +1,15 @@
+{
+  "name": "checkbashisms",
+  "aliases": [
+    "Check bashisms"
+  ],
+  "trap": false,
+  "desc": "checkbashisms checks shell scripts for Bash-specific syntax.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-67"
+}

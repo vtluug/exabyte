@@ -1,0 +1,14 @@
+{
+  "name": "MacRumors",
+  "aliases": [
+    "Mac Rumors"
+  ],
+  "trap": false,
+  "desc": "MacRumors is an Apple-focused news site covering Macs, iPhones, and Apple software.",
+  "wiki": "MacRumors",
+  "url": "https://www.macrumors.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-50"
+}

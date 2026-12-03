@@ -1,0 +1,14 @@
+{
+  "name": "Kakoune",
+  "aliases": [
+    "kak"
+  ],
+  "trap": false,
+  "desc": "Kakoune is a modal text editor whose selection-first model and client-server design influenced Helix.",
+  "wiki": "Kakoune",
+  "url": "https://kakoune.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-29"
+}

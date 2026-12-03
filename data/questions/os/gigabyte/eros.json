@@ -1,0 +1,13 @@
+{
+  "id": "os-176",
+  "name": "EROS",
+  "wiki": "Extremely Reliable Operating System",
+  "aliases": [
+    "extremely reliable operating system"
+  ],
+  "source": "List of operating systems",
+  "views": 844,
+  "desc": "Extremely Reliable Operating System (EROS) is an operating system developed starting in 1991 at the University of Pennsylvania, and then Johns Hopkins University, and The EROS Group, LLC. Features include automatic data and process persistence, some preliminary real-time support, and capability-based security.",
+  "page_title": "EROS (microkernel)",
+  "trap": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "os-150",
+  "name": "Atari DOS",
+  "wiki": "Atari DOS",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 949,
+  "desc": "Atari DOS is the disk operating system used with the Atari 8-bit computers. Operating system extensions loaded into memory were required in order for an Atari computer to manage files stored on a disk drive. These extensions to the operating system added the disk handler and other file management features.",
+  "page_title": "Atari DOS",
+  "trap": false
+}

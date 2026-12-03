@@ -1,0 +1,13 @@
+{
+  "id": "distro-204",
+  "name": "Cub Linux",
+  "wiki": "Cub Linux",
+  "aliases": [
+    "Cub"
+  ],
+  "source": "List of Linux distributions",
+  "views": 344,
+  "desc": "Cub Linux was a computer operating system designed to mimic the desktop appearance and functionality of ChromeOS. It was based on Ubuntu Linux LTS 14.04 \"Trusty Tahr\". It used Openbox as the window manager and tools taken from LXDE, Gnome, XFCE as well as a number of other utilities.",
+  "page_title": "Cub Linux",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "PhotoPrism",
+  "aliases": [
+    "PhotoPrism AI"
+  ],
+  "trap": false,
+  "desc": "PhotoPrism is a self-hosted photo manager with AI tagging, face detection, and a map-based browse interface.",
+  "wiki": "PhotoPrism",
+  "url": "https://photoprism.app",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-29"
+}

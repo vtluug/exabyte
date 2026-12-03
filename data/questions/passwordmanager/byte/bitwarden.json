@@ -1,0 +1,13 @@
+{
+  "name": "Bitwarden",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bitwarden is an open-source password manager with cloud and self-hosted options.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-2"
+}

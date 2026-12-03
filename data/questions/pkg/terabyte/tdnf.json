@@ -1,0 +1,14 @@
+{
+  "name": "Tdnf",
+  "aliases": [
+    "tiny dnf"
+  ],
+  "trap": false,
+  "desc": "tdnf is a lightweight DNF-compatible package manager developed for VMware's Photon OS and Azure Linux.",
+  "wiki": "Tdnf",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-71"
+}

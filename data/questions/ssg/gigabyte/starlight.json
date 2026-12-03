@@ -1,0 +1,15 @@
+{
+  "name": "Starlight",
+  "aliases": [
+    "Astro Starlight"
+  ],
+  "trap": false,
+  "desc": "Starlight is a documentation theme and static site generator built on Astro.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-35"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "CC BY-ND",
+  "aliases": [
+    "Creative Commons Attribution NoDerivatives"
+  ],
+  "trap": false,
+  "desc": "CC BY-ND is a Creative Commons license that forbids derivatives.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-49"
+}

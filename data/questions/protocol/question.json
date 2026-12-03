@@ -1,0 +1,43 @@
+{
+  "id": "protocol",
+  "prompt": "Name a file transfer protocol",
+  "short": "File transfer protocol",
+  "invalid": [
+    {
+      "match": [
+        "ssh"
+      ],
+      "message": "That is not a file transfer protocol."
+    },
+    {
+      "match": [
+        "tcp"
+      ],
+      "message": "That is not a file transfer protocol."
+    },
+    {
+      "match": [
+        "smtp"
+      ],
+      "message": "That is not a file transfer protocol."
+    },
+    {
+      "match": [
+        "dns"
+      ],
+      "message": "That is not a file transfer protocol."
+    },
+    {
+      "match": [
+        "samba"
+      ],
+      "message": "That is not a file transfer protocol."
+    },
+    {
+      "match": [
+        "vpn"
+      ],
+      "message": "That is not a file transfer protocol."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "JFS",
+  "aliases": [
+    "IBM Journaled File System"
+  ],
+  "trap": false,
+  "desc": "JFS is IBM's journaling filesystem, originally from OS/2 and later ported to Linux and AIX.",
+  "wiki": "JFS (file system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-34"
+}

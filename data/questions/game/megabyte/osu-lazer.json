@@ -1,0 +1,16 @@
+{
+  "id": "game-18",
+  "name": "osu!lazer",
+  "aliases": [
+    "osu",
+    "osu!",
+    "osu lazer"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "osu!lazer is the open-source (MIT) client for the osu! rhythm game; the older osu!stable client is proprietary.",
+  "wiki": "Osu!",
+  "url": "https://github.com/ppy/osu",
+  "trap": false
+}

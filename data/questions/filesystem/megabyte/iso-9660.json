@@ -1,0 +1,14 @@
+{
+  "name": "ISO 9660",
+  "aliases": [
+    "ISO9660"
+  ],
+  "trap": false,
+  "desc": "ISO 9660 is the standard filesystem for CD-ROM media, with Joliet and Rock Ridge extensions.",
+  "wiki": "ISO 9660",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-12"
+}

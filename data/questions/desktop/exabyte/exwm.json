@@ -1,0 +1,14 @@
+{
+  "name": "EXWM",
+  "aliases": [
+    "emacs x window manager"
+  ],
+  "trap": false,
+  "desc": "EXWM (Emacs X Window Manager) is a tiling window manager for X11 that runs inside Emacs, letting Emacs manage X windows.",
+  "wiki": "EXWM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-69"
+}

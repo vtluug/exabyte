@@ -1,0 +1,15 @@
+{
+  "name": "AutoCAD",
+  "aliases": [
+    "Auto CAD"
+  ],
+  "trap": false,
+  "desc": "AutoCAD is Autodesk's professional CAD software.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-3"
+}

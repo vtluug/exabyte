@@ -1,0 +1,15 @@
+{
+  "name": "9P",
+  "aliases": [
+    "Plan 9 File Protocol",
+    "9P2000"
+  ],
+  "trap": false,
+  "desc": "9P is the Plan 9 file protocol, also used to share files with Linux, QEMU, and WSL.",
+  "wiki": "9P (protocol)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-44"
+}

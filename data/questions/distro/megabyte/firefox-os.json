@@ -1,0 +1,15 @@
+{
+  "id": "distro-43",
+  "name": "Firefox OS",
+  "wiki": "Firefox OS",
+  "aliases": [
+    "b2g",
+    "boot to gecko",
+    "Firefox"
+  ],
+  "source": "List of Linux distributions",
+  "views": 6047,
+  "desc": "Firefox OS (project name: Boot to Gecko, also known as B2G) is a discontinued open-source operating system made for smartphones, tablet computers, smart TVs, and dongles designed by Mozilla and external contributors. It is based on the rendering engine of the Firefox web browser, Gecko, and on the Linux kernel.",
+  "page_title": "Firefox OS",
+  "trap": false
+}

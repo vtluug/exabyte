@@ -1,0 +1,12 @@
+{
+  "name": "Snikket",
+  "aliases": [],
+  "trap": false,
+  "desc": "Snikket is an open-source XMPP-based messaging platform designed for small groups and families.",
+  "wiki": null,
+  "url": "https://snikket.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-55"
+}

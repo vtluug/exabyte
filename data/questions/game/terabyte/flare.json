@@ -1,0 +1,14 @@
+{
+  "id": "game-82",
+  "name": "Flare",
+  "aliases": [
+    "flare rpg"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Flare is an open-source action RPG engine with a full campaign and modding tools.",
+  "wiki": "Flare (video game)",
+  "url": "https://flarerpg.org",
+  "trap": false
+}

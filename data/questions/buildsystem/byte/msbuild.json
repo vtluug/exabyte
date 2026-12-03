@@ -1,0 +1,15 @@
+{
+  "name": "MSBuild",
+  "aliases": [
+    "Microsoft Build Engine"
+  ],
+  "trap": false,
+  "desc": "MSBuild is Microsoft's build platform for .NET and Visual Studio.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-8"
+}

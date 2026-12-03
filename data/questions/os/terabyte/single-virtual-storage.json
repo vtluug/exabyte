@@ -1,0 +1,13 @@
+{
+  "id": "os-397",
+  "name": "Single Virtual Storage",
+  "wiki": "OS/VS2 (SVS)",
+  "aliases": [
+    "svs"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "OS/VS2 (SVS)",
+  "trap": false
+}

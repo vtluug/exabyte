@@ -1,0 +1,14 @@
+{
+  "name": "Open Invention Network",
+  "aliases": [
+    "OIN"
+  ],
+  "trap": false,
+  "desc": "The Open Invention Network is a patent-sharing consortium that protects Linux and open-source software from patent aggression.",
+  "wiki": "Open Invention Network",
+  "url": "https://openinventionnetwork.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-68"
+}

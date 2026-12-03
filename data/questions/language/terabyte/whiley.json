@@ -1,0 +1,11 @@
+{
+  "id": "language-619",
+  "name": "Whiley",
+  "wiki": "Whiley (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 201,
+  "desc": "Whiley is an experimental programming language that combines features from the functional and imperative programming paradigms, and supports formal specification through function preconditions, postconditions and loop invariants. The language uses flow-sensitive typing also termed flow typing.",
+  "page_title": "Whiley (programming language)",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Qwik",
+  "aliases": [
+    "qwikjs",
+    "qwik.js"
+  ],
+  "trap": false,
+  "desc": "Qwik is a resumable JavaScript framework that serializes application state into HTML for instant loading without a traditional hydration step.",
+  "wiki": null,
+  "url": "https://qwik.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-28"
+}

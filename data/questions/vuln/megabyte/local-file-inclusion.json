@@ -1,0 +1,16 @@
+{
+  "name": "Local file inclusion",
+  "aliases": [
+    "LFI",
+    "local file inclusion vulnerability"
+  ],
+  "trap": false,
+  "desc": "A vulnerability where an application includes a local file based on user input, potentially exposing files or enabling code execution.",
+  "wiki": null,
+  "url": "https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/11.1-Testing_for_Local_File_Inclusion",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-19"
+}

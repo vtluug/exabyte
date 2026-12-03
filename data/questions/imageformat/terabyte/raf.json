@@ -1,0 +1,15 @@
+{
+  "name": "RAF",
+  "aliases": [
+    "Fujifilm Raw"
+  ],
+  "trap": false,
+  "desc": "RAF is Fujifilm's raw image format.",
+  "wiki": "Raw image format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-81"
+}

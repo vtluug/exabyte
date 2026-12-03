@@ -1,0 +1,16 @@
+{
+  "name": "RCA 1802",
+  "aliases": [
+    "COSMAC",
+    "1802"
+  ],
+  "trap": false,
+  "desc": "The RCA 1802, or COSMAC, is an early 8-bit microprocessor used in spacecraft and hobby computers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-62"
+}

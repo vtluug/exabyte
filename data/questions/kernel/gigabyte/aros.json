@@ -1,0 +1,15 @@
+{
+  "name": "AROS",
+  "aliases": [
+    "AROS Research Operating System"
+  ],
+  "trap": false,
+  "desc": "AROS is an open-source AmigaOS-compatible operating system.",
+  "wiki": "AROS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-26"
+}

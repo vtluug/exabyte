@@ -1,0 +1,14 @@
+{
+  "name": "Free Software Foundation Europe",
+  "aliases": [
+    "FSFE"
+  ],
+  "trap": false,
+  "desc": "The Free Software Foundation Europe, founded in 2001, advocates for software freedom and supports free-software communities across Europe.",
+  "wiki": "Free Software Foundation Europe",
+  "url": "https://fsfe.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-30"
+}

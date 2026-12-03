@@ -1,0 +1,14 @@
+{
+  "name": "Sugar",
+  "aliases": [
+    "sugar desktop"
+  ],
+  "trap": false,
+  "desc": "Sugar is the desktop environment developed for the One Laptop per Child project, designed around activities rather than traditional windows.",
+  "wiki": "Sugar (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-38"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "raygui",
+  "aliases": [],
+  "trap": false,
+  "desc": "raygui is an immediate-mode GUI library that provides controls for the raylib game framework, distributed as a single header.",
+  "wiki": null,
+  "url": "https://github.com/raysan5/raygui",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-72"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Buffer overflow",
+  "aliases": [
+    "buffer overrun",
+    "buffer overrun vulnerability"
+  ],
+  "trap": false,
+  "desc": "A buffer overflow writes more data into a fixed-size memory buffer than it can hold, corrupting adjacent memory.",
+  "wiki": "Buffer overflow",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-1"
+}

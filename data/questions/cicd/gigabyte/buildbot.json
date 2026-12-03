@@ -1,0 +1,13 @@
+{
+  "name": "Buildbot",
+  "aliases": [],
+  "trap": false,
+  "desc": "Buildbot is an open-source continuous integration framework.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-31"
+}

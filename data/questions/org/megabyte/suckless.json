@@ -1,0 +1,14 @@
+{
+  "id": "org-24",
+  "name": "suckless",
+  "aliases": [
+    "suckless.org"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "suckless is a community of programmers focused on simple, minimalist software such as dwm, dmenu, and st.",
+  "wiki": null,
+  "url": "https://suckless.org",
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "language-2",
+  "name": "Bash",
+  "wiki": "Bash (Unix shell)",
+  "aliases": [
+    "bourne again shell"
+  ],
+  "source": "List of programming languages",
+  "views": 30469,
+  "desc": "Bash (short for \"Bourne Again SHell\") is an interactive command interpreter and command language developed for Unix-like operating systems. Supported by the Free Software Foundation and created in 1989 by Brian Fox for the GNU Project, it is designed as a completely free software alternative for the Bourne shell, sh,",
+  "page_title": "Bash (Unix shell)",
+  "trap": false
+}

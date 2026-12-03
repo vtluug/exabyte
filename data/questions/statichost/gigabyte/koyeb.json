@@ -1,0 +1,14 @@
+{
+  "name": "Koyeb",
+  "aliases": [
+    "koyeb.com"
+  ],
+  "trap": false,
+  "desc": "Koyeb is a developer-focused PaaS that can deploy static sites and containerized apps across its global edge.",
+  "wiki": null,
+  "url": "https://www.koyeb.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-26"
+}

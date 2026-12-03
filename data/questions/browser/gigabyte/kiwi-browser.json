@@ -1,0 +1,15 @@
+{
+  "name": "Kiwi Browser",
+  "aliases": [
+    "Kiwi"
+  ],
+  "trap": false,
+  "desc": "Kiwi Browser is a Chromium-based Android web browser that supports desktop Chrome extensions.",
+  "wiki": null,
+  "url": "https://github.com/kiwibrowser/src.next",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-79"
+}

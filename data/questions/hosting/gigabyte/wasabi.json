@@ -1,0 +1,15 @@
+{
+  "name": "Wasabi",
+  "aliases": [
+    "Wasabi Cloud"
+  ],
+  "trap": false,
+  "desc": "Wasabi is a cloud storage provider focused on affordable hot storage.",
+  "wiki": null,
+  "url": "https://wasabi.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hosting-68"
+}

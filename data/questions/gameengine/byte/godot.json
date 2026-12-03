@@ -1,0 +1,15 @@
+{
+  "name": "Godot",
+  "aliases": [
+    "Godot Engine"
+  ],
+  "trap": false,
+  "desc": "Godot is a free and open-source game engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-2"
+}

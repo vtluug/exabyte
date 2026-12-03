@@ -1,0 +1,14 @@
+{
+  "name": "TechRadar",
+  "aliases": [
+    "Tech Radar"
+  ],
+  "trap": false,
+  "desc": "TechRadar is a consumer technology news and reviews site covering devices and services.",
+  "wiki": "TechRadar",
+  "url": "https://www.techradar.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-24"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "UUCP",
+  "aliases": [
+    "Unix-to-Unix Copy"
+  ],
+  "trap": false,
+  "desc": "UUCP, Unix-to-Unix Copy, was developed at Bell Labs in 1976 to transfer files and mail between Unix systems.",
+  "wiki": "UUCP",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-41"
+}

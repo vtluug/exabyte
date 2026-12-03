@@ -1,0 +1,15 @@
+{
+  "name": "Turla",
+  "aliases": [
+    "Turla Group",
+    "Venomous Bear"
+  ],
+  "trap": false,
+  "desc": "Turla is a Russian state-linked cyber espionage group known for long-running espionage campaigns.",
+  "wiki": "Turla",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-44"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "distro-205",
+  "name": "Damn Vulnerable Linux",
+  "wiki": "Damn Vulnerable Linux",
+  "aliases": [
+    "Damn Vulnerable"
+  ],
+  "source": "List of Linux distributions",
+  "views": 499,
+  "desc": "Damn Vulnerable Linux (DVL) is a discontinued SLAX-based Linux distribution geared towards computer security students. It functioned as a tool for observing and studying vulnerabilities in the Linux kernel and popular user space software. It is available as a live CD,",
+  "page_title": "Damn Vulnerable Linux",
+  "trap": false
+}

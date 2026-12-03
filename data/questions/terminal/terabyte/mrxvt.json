@@ -1,0 +1,12 @@
+{
+  "name": "mrxvt",
+  "aliases": [],
+  "trap": false,
+  "desc": "mrxvt is a multi-tabbed fork of rxvt for the X Window System.",
+  "wiki": "Mrxvt",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-65"
+}

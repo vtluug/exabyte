@@ -1,0 +1,15 @@
+{
+  "name": "Vespa",
+  "aliases": [
+    "Vespa.ai"
+  ],
+  "trap": false,
+  "desc": "Vespa is a search and recommendation platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-44"
+}

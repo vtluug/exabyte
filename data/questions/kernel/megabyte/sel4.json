@@ -1,0 +1,13 @@
+{
+  "id": "kernel-18",
+  "name": "seL4",
+  "wiki": "SeL4",
+  "aliases": [
+    "seL4 kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 7031,
+  "desc": "seL4 (security enhanced L4) is an open-source, high-assurance, capability-based microkernel. It inherits the performance and design characteristics of the L4 microkernel lineage but is implemented using high-assurance methods. seL4 uses formal mathematical verification to prove the system's confidentiality, integrity,",
+  "page_title": "SeL4",
+  "trap": false
+}

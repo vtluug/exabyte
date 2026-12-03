@@ -1,0 +1,14 @@
+{
+  "name": "EasyBuild",
+  "aliases": [
+    "easybuild hpc"
+  ],
+  "trap": false,
+  "desc": "EasyBuild is a software build and installation framework for HPC systems, managing scientific software stacks.",
+  "wiki": "EasyBuild",
+  "url": "https://easybuild.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-77"
+}

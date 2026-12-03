@@ -1,0 +1,12 @@
+{
+  "id": "uilibrary-25",
+  "name": "Tauri",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Tauri is a Rust framework for building desktop apps with web front ends.",
+  "wiki": "Tauri (software framework)",
+  "url": "https://tauri.app",
+  "trap": false
+}

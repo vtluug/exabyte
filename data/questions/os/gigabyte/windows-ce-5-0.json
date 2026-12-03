@@ -1,0 +1,13 @@
+{
+  "id": "os-275",
+  "name": "Windows CE 5.0",
+  "wiki": "Windows CE 5.0",
+  "aliases": [
+    "wince 5.0"
+  ],
+  "source": "List of operating systems",
+  "views": 1282,
+  "desc": "Windows CE 5.0 (codenamed \"Macallan\") is a successor to Windows CE 4.2, the third release in the Windows CE .NET family. It was first released on July 9, 2004. Like its predecessors, Windows CE 5.0 is marketed towards the embedded device market and independent device vendors. Windows CE 5.0 is billed as a low-cost,",
+  "page_title": "Windows CE 5.0",
+  "trap": false
+}

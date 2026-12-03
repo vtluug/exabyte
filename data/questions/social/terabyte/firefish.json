@@ -1,0 +1,15 @@
+{
+  "name": "Firefish",
+  "aliases": [
+    "Calckey"
+  ],
+  "trap": false,
+  "desc": "Firefish is an open-source federated social network, formerly known as Calckey.",
+  "wiki": null,
+  "url": "https://joinfirefish.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-64"
+}

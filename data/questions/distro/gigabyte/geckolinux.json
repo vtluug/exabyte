@@ -1,0 +1,11 @@
+{
+  "id": "distro-124",
+  "name": "GeckoLinux",
+  "wiki": "GeckoLinux",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 852,
+  "desc": "GeckoLinux is a dormant Linux distribution based on openSUSE. It is available in two editions: Static, which is based on openSUSE Leap, and Rolling, which is based on openSUSE Tumbleweed.",
+  "page_title": "GeckoLinux",
+  "trap": false
+}

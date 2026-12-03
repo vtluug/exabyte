@@ -1,0 +1,12 @@
+{
+  "name": "xonsh",
+  "aliases": [],
+  "trap": false,
+  "desc": "Xonsh is a Python-powered shell that mixes Python expressions with shell syntax on Linux, macOS and Windows.",
+  "wiki": null,
+  "url": "https://xon.sh/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-12"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "PlayStation Portable system software",
+  "aliases": [
+    "PSP system software",
+    "PSP firmware"
+  ],
+  "trap": false,
+  "desc": "PlayStation Portable system software is the embedded operating system of Sony's PSP handheld.",
+  "wiki": "PlayStation Portable system software",
+  "url": "https://en.wikipedia.org/wiki/PlayStation_Portable_system_software",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-229"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Insecure deserialization",
+  "aliases": [
+    "unsafe deserialization",
+    "deserialization of untrusted data"
+  ],
+  "trap": false,
+  "desc": "Insecure deserialization turns untrusted serialized data into objects, potentially enabling code execution or tampering.",
+  "wiki": "Insecure deserialization",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-53"
+}

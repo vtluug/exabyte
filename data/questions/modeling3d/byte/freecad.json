@@ -1,0 +1,15 @@
+{
+  "name": "FreeCAD",
+  "aliases": [
+    "Free CAD"
+  ],
+  "trap": false,
+  "desc": "FreeCAD is an open-source parametric 3D CAD modeler.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-7"
+}

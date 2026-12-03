@@ -1,0 +1,14 @@
+{
+  "name": "systemd-boot",
+  "aliases": [
+    "gummiboot"
+  ],
+  "trap": true,
+  "desc": "systemd-boot is a minimalist UEFI boot manager from the systemd project, formerly known as gummiboot, that boots EFI executables such as Linux kernels and UKIs.",
+  "wiki": "Systemd-boot",
+  "url": "https://www.freedesktop.org/wiki/Software/systemd/systemd-boot/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-3"
+}

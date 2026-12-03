@@ -1,0 +1,15 @@
+{
+  "name": "Flight",
+  "aliases": [
+    "FlightJS"
+  ],
+  "trap": false,
+  "desc": "Flight is a lightweight, event-driven JavaScript framework originally developed by Twitter.",
+  "wiki": null,
+  "url": "https://flightjs.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-45"
+}

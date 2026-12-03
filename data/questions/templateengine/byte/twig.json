@@ -1,0 +1,13 @@
+{
+  "name": "Twig",
+  "aliases": [],
+  "trap": false,
+  "desc": "Twig is a flexible PHP templating engine used by Symfony and Drupal.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-9"
+}

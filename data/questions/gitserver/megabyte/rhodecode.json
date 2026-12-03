@@ -1,0 +1,14 @@
+{
+  "name": "RhodeCode",
+  "aliases": [
+    "RhodeCode Enterprise"
+  ],
+  "trap": false,
+  "desc": "RhodeCode is a commercial self-hosted source-code management platform for Git and Mercurial with enterprise controls.",
+  "wiki": null,
+  "url": "https://rhodecode.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-12"
+}

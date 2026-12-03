@@ -1,0 +1,13 @@
+{
+  "name": "Bitbucket Pipelines",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bitbucket Pipelines is the CI/CD service built into Bitbucket.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-10"
+}

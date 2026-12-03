@@ -1,0 +1,12 @@
+{
+  "name": "Akkoma",
+  "aliases": [],
+  "trap": false,
+  "desc": "Akkoma is a fork of Pleroma, offering a lightweight, open-source federated microblogging server.",
+  "wiki": null,
+  "url": "https://akkoma.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-59"
+}

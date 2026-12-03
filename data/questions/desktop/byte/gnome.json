@@ -1,0 +1,14 @@
+{
+  "name": "GNOME",
+  "aliases": [
+    "gnome desktop"
+  ],
+  "trap": false,
+  "desc": "GNOME is a free and open-source desktop environment for Unix-like systems, known for its GNOME Shell overview and used by Ubuntu, Fedora Workstation and Debian.",
+  "wiki": "GNOME",
+  "url": "https://www.gnome.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-1"
+}

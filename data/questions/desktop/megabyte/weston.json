@@ -1,0 +1,12 @@
+{
+  "name": "Weston",
+  "aliases": [],
+  "trap": false,
+  "desc": "Weston is the reference compositor for the Wayland protocol, used for testing and as a minimal embedded or kiosk desktop.",
+  "wiki": "Weston (software)",
+  "url": "https://wayland.freedesktop.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-18"
+}

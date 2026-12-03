@@ -1,0 +1,15 @@
+{
+  "name": "Sakura Editor",
+  "aliases": [
+    "Sakura"
+  ],
+  "trap": false,
+  "desc": "Sakura Editor is a Japanese free text editor for Windows.",
+  "wiki": null,
+  "url": "https://sakura-editor.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "editor-87"
+}

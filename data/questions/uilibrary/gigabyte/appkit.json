@@ -1,0 +1,12 @@
+{
+  "name": "AppKit",
+  "aliases": [],
+  "trap": false,
+  "desc": "AppKit is Apple's native macOS UI framework, providing windows, menus, controls and the event loop for desktop applications.",
+  "wiki": "AppKit",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-40"
+}

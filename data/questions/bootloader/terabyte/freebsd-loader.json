@@ -1,0 +1,15 @@
+{
+  "name": "FreeBSD loader",
+  "aliases": [
+    "freebsd boot loader",
+    "loader(8)"
+  ],
+  "trap": false,
+  "desc": "The FreeBSD loader is the BTX-based bootloader that presents the beastie menu and loads the FreeBSD kernel and modules.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-34"
+}

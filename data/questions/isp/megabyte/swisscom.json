@@ -1,0 +1,15 @@
+{
+  "name": "Swisscom",
+  "aliases": [
+    "Swisscom AG"
+  ],
+  "trap": false,
+  "desc": "Swisscom is a major Swiss telecommunications company that provides internet, mobile, and television services.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Swisscom",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-42"
+}

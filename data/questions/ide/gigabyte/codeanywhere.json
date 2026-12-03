@@ -1,0 +1,13 @@
+{
+  "name": "Codeanywhere",
+  "aliases": [],
+  "trap": false,
+  "desc": "Codeanywhere is a cloud IDE and development environment platform.",
+  "wiki": null,
+  "url": "https://www.codeanywhere.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-42"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "C",
+  "aliases": [
+    "C language",
+    "C programming language"
+  ],
+  "trap": false,
+  "desc": "Dennis Ritchie developed the C programming language at Bell Labs in the early 1970s to write Unix.",
+  "wiki": "C (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-1"
+}

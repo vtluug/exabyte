@@ -1,0 +1,15 @@
+{
+  "name": "Go modules",
+  "aliases": [
+    "go mod"
+  ],
+  "trap": false,
+  "desc": "Go modules are the dependency management system built into the Go toolchain.",
+  "wiki": null,
+  "url": "https://go.dev/ref/mod",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-15"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Tera Term",
+  "aliases": [
+    "TeraTerm"
+  ],
+  "trap": false,
+  "desc": "Tera Term is a free, open-source terminal emulator for Windows with SSH, Telnet, and serial support.",
+  "wiki": "Tera Term",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-43"
+}

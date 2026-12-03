@@ -1,0 +1,15 @@
+{
+  "name": "Apache License 1.1",
+  "aliases": [
+    "Apache 1.1"
+  ],
+  "trap": false,
+  "desc": "Apache 1.1 is an older version of the Apache License.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-45"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Gnutella",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gnutella is a decentralized peer-to-peer file-sharing protocol, notably implemented by LimeWire and similar clients.",
+  "wiki": "Gnutella",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-22"
+}

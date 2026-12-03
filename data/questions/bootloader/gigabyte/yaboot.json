@@ -1,0 +1,14 @@
+{
+  "name": "Yaboot",
+  "aliases": [
+    "yaboot bootloader"
+  ],
+  "trap": false,
+  "desc": "Yaboot is the traditional Linux bootloader on New World Power Macs and other Open Firmware PowerPC systems.",
+  "wiki": "Yaboot",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-27"
+}

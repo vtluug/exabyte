@@ -1,0 +1,12 @@
+{
+  "id": "init-26",
+  "name": "Epoch",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Epoch is a small init system and service manager for Linux.",
+  "wiki": null,
+  "url": "https://github.com/epoch-init/epoch",
+  "trap": false
+}

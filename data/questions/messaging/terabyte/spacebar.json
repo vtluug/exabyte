@@ -1,0 +1,14 @@
+{
+  "name": "Spacebar",
+  "aliases": [
+    "fosscord"
+  ],
+  "trap": false,
+  "desc": "Spacebar, formerly Fosscord, is an open-source, self-hostable Discord-compatible chat platform.",
+  "wiki": null,
+  "url": "https://spacebar.chat",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-56"
+}

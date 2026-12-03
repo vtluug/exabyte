@@ -1,0 +1,15 @@
+{
+  "name": "Oracle HTTP Server",
+  "aliases": [
+    "OHS"
+  ],
+  "trap": false,
+  "desc": "Oracle HTTP Server is an Apache-derived web server bundled with Oracle Fusion Middleware.",
+  "wiki": null,
+  "url": "https://docs.oracle.com/cd/E23943_01/web.1111/e10144/intro_ohs.htm",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-33"
+}

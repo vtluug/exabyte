@@ -1,0 +1,15 @@
+{
+  "name": "Apache HBase",
+  "aliases": [
+    "HBase"
+  ],
+  "trap": false,
+  "desc": "Apache HBase is a distributed wide-column database built on Hadoop.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-24"
+}

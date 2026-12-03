@@ -1,0 +1,13 @@
+{
+  "name": "FASTBuild",
+  "aliases": [],
+  "trap": false,
+  "desc": "FASTBuild is an open source build system focused on distributed compilation and caching for C++.",
+  "wiki": null,
+  "url": "https://www.fastbuild.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-62"
+}

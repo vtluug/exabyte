@@ -1,0 +1,15 @@
+{
+  "name": "pycodestyle",
+  "aliases": [
+    "PEP8"
+  ],
+  "trap": false,
+  "desc": "pycodestyle checks Python code against PEP 8 style rules.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-48"
+}

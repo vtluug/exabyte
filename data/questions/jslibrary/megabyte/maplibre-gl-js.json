@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-27",
+  "name": "MapLibre GL JS",
+  "aliases": [
+    "maplibre"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "MapLibre GL JS is an open-source library for vector maps in the browser.",
+  "wiki": "MapLibre",
+  "url": "https://maplibre.org",
+  "trap": false
+}

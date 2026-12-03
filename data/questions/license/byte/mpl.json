@@ -1,0 +1,15 @@
+{
+  "name": "MPL",
+  "aliases": [
+    "Mozilla Public License"
+  ],
+  "trap": false,
+  "desc": "The MPL is a weak copyleft license from Mozilla.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-9"
+}

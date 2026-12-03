@@ -1,0 +1,14 @@
+{
+  "name": "Wire",
+  "aliases": [
+    "wire messenger"
+  ],
+  "trap": false,
+  "desc": "Wire is an open-source messaging app with end-to-end encryption, aimed at both consumers and businesses.",
+  "wiki": "Wire (software)",
+  "url": "https://wire.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-16"
+}

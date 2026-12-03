@@ -1,0 +1,15 @@
+{
+  "name": "Popper",
+  "aliases": [
+    "popper.js",
+    "popperjs"
+  ],
+  "trap": false,
+  "desc": "Popper is a positioning engine library that places tooltips, popovers and dropdowns relative to a reference element, handling overflow.",
+  "wiki": null,
+  "url": "https://popper.js.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-34"
+}

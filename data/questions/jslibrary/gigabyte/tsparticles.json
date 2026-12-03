@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-114",
+  "name": "tsParticles",
+  "aliases": [
+    "tsparticles"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "tsParticles is a particle animation library for creating interactive backgrounds.",
+  "wiki": null,
+  "url": "https://particles.js.org",
+  "trap": false
+}

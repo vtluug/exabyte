@@ -1,0 +1,15 @@
+{
+  "name": "PNM",
+  "aliases": [
+    "Portable Any Map"
+  ],
+  "trap": false,
+  "desc": "PNM is the family name for Netpbm portable image formats.",
+  "wiki": "Netpbm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-60"
+}

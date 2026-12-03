@@ -1,0 +1,14 @@
+{
+  "name": "SciTE",
+  "aliases": [
+    "scite editor"
+  ],
+  "trap": false,
+  "desc": "SciTE is a lightweight, cross-platform text editor built on the Scintilla editing component, originally for Windows.",
+  "wiki": "SciTE",
+  "url": "https://www.scintilla.org/SciTE.html",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-41"
+}

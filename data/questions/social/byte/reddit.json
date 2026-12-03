@@ -1,0 +1,12 @@
+{
+  "name": "Reddit",
+  "aliases": [],
+  "trap": false,
+  "desc": "Reddit is a social news and discussion platform organized around user-created communities called subreddits.",
+  "wiki": "Reddit",
+  "url": "https://reddit.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-3"
+}

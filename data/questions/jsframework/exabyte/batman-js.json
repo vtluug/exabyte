@@ -1,0 +1,15 @@
+{
+  "name": "Batman.js",
+  "aliases": [
+    "batman",
+    "batmanjs"
+  ],
+  "trap": false,
+  "desc": "Batman.js is a JavaScript framework for building rich single-page applications, using CoffeeScript-friendly conventions and a Rails-inspired structure.",
+  "wiki": "Batman.js",
+  "url": "https://batmanjs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-63"
+}

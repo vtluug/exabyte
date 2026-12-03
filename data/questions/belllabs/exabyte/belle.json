@@ -1,0 +1,14 @@
+{
+  "name": "Belle",
+  "aliases": [
+    "Belle chess machine"
+  ],
+  "trap": false,
+  "desc": "Belle was a chess computer built by Ken Thompson and Joe Condon at Bell Labs, among the strongest machines of its era.",
+  "wiki": "Belle (chess machine)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-68"
+}

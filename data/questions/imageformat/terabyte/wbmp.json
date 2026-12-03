@@ -1,0 +1,15 @@
+{
+  "name": "WBMP",
+  "aliases": [
+    "Wireless Bitmap"
+  ],
+  "trap": false,
+  "desc": "WBMP is a monochrome bitmap format for mobile devices.",
+  "wiki": "Wireless Application Protocol Bitmap Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-87"
+}

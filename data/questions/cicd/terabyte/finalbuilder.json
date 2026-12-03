@@ -1,0 +1,13 @@
+{
+  "name": "FinalBuilder",
+  "aliases": [],
+  "trap": false,
+  "desc": "FinalBuilder is a Windows build and release automation tool from VSoft Technologies.",
+  "wiki": null,
+  "url": "https://www.finalbuilder.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-50"
+}

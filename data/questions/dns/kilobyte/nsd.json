@@ -1,0 +1,15 @@
+{
+  "name": "NSD",
+  "aliases": [
+    "Name Server Daemon"
+  ],
+  "trap": false,
+  "desc": "NSD is an authoritative DNS server from NLnet Labs.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-19"
+}

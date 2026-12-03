@@ -1,0 +1,16 @@
+{
+  "name": "APT39",
+  "aliases": [
+    "Chafer",
+    "Remix Kitten"
+  ],
+  "trap": false,
+  "desc": "An Iran-linked cyberespionage group, also tracked as Chafer, that targets telecommunications and travel sectors.",
+  "wiki": null,
+  "url": "https://attack.mitre.org/groups/G0087/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-48"
+}

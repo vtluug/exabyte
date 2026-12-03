@@ -1,0 +1,12 @@
+{
+  "name": "kterm",
+  "aliases": [],
+  "trap": false,
+  "desc": "kterm is an X11 terminal emulator with support for Japanese text and character encodings.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-62"
+}

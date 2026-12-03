@@ -1,0 +1,13 @@
+{
+  "name": "Radio astronomy",
+  "aliases": [],
+  "trap": false,
+  "desc": "Radio astronomy began when Karl Jansky detected radio waves from the Milky Way at Bell Labs in 1932.",
+  "wiki": "Radio astronomy",
+  "url": "https://en.wikipedia.org/wiki/Radio_astronomy",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-33"
+}

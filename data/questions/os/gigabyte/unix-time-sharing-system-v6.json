@@ -1,0 +1,14 @@
+{
+  "id": "os-262",
+  "name": "UNIX Time-Sharing System v6",
+  "wiki": "Version 6 Unix",
+  "aliases": [
+    "unix v6",
+    "version 6 unix"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "Version 6 Unix",
+  "trap": false
+}

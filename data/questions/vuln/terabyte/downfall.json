@@ -1,0 +1,17 @@
+{
+  "name": "Downfall",
+  "aliases": [
+    "CVE-2022-40982",
+    "Gather Data Sampling",
+    "GDS"
+  ],
+  "trap": false,
+  "desc": "A transient execution attack against Intel processors, tracked as CVE-2022-40982, that can leak data from vector registers.",
+  "wiki": null,
+  "url": "https://downfall.page/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-87"
+}

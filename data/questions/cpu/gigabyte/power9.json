@@ -1,0 +1,13 @@
+{
+  "name": "POWER9",
+  "aliases": [],
+  "trap": false,
+  "desc": "POWER9 is IBM's ninth-generation POWER architecture, used in Power Systems and Summit-class supercomputers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-36"
+}

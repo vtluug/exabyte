@@ -1,0 +1,15 @@
+{
+  "name": "Hitachi H8",
+  "aliases": [
+    "H8 microcontroller"
+  ],
+  "trap": false,
+  "desc": "8-bit and 16-bit microcontroller family from Hitachi.",
+  "wiki": "H8 Family",
+  "url": "https://en.wikipedia.org/wiki/H8_Family",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-43"
+}

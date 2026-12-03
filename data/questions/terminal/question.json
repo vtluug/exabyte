@@ -1,0 +1,48 @@
+{
+  "id": "terminal",
+  "prompt": "Name a terminal emulator",
+  "short": "Terminal emulator",
+  "invalid": [
+    {
+      "match": [
+        "bash",
+        "gnu bash"
+      ],
+      "message": "That is not a terminal emulator."
+    },
+    {
+      "match": [
+        "zsh"
+      ],
+      "message": "That is not a terminal emulator."
+    },
+    {
+      "match": [
+        "tmux"
+      ],
+      "message": "That is not a terminal emulator."
+    },
+    {
+      "match": [
+        "screen",
+        "gnu screen"
+      ],
+      "message": "That is not a terminal emulator."
+    },
+    {
+      "match": [
+        "tty",
+        "virtual console",
+        "virtual terminal"
+      ],
+      "message": "That is not a terminal emulator."
+    },
+    {
+      "match": [
+        "ssh",
+        "secure shell"
+      ],
+      "message": "That is not a terminal emulator."
+    }
+  ]
+}

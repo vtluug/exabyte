@@ -1,0 +1,14 @@
+{
+  "name": "Xed",
+  "aliases": [
+    "xed editor"
+  ],
+  "trap": false,
+  "desc": "Xed is the default text editor of Linux Mint, forked from Pluma and gedit.",
+  "wiki": "Xed (software)",
+  "url": "https://github.com/linuxmint/xed",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-19"
+}

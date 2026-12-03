@@ -1,0 +1,15 @@
+{
+  "name": "StyleCop",
+  "aliases": [
+    "StyleCop Analyzers"
+  ],
+  "trap": false,
+  "desc": "StyleCop is a static analysis tool that enforces C# coding style rules.",
+  "wiki": null,
+  "url": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-91"
+}

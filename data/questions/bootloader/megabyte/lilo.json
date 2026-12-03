@@ -1,0 +1,15 @@
+{
+  "name": "LILO",
+  "aliases": [
+    "lilo bootloader",
+    "linux loader"
+  ],
+  "trap": false,
+  "desc": "LILO (the LInux LOader) is a classic Linux bootloader that predates GRUB and relies on a map file written by the lilo command.",
+  "wiki": "LILO (bootloader)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-6"
+}

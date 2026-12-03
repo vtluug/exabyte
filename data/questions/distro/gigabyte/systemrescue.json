@@ -1,0 +1,13 @@
+{
+  "id": "distro-175",
+  "name": "SystemRescue",
+  "wiki": "SystemRescueCD",
+  "aliases": [
+    "system rescue cd"
+  ],
+  "source": "List of Linux distributions",
+  "views": 1621,
+  "desc": "SystemRescue (Previously known as \"SystemRescueCD\") is a Linux distribution for x86-64 and IA-32 computers. The primary purpose of SystemRescue is to repair unbootable or otherwise damaged computer systems after a system crash. SystemRescue is not intended to be used as a permanent operating system.",
+  "page_title": "SystemRescue",
+  "trap": false
+}

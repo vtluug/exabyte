@@ -1,0 +1,13 @@
+{
+  "id": "language-124",
+  "name": "Ladder",
+  "wiki": "Ladder logic",
+  "aliases": [
+    "ladder logic"
+  ],
+  "source": "List of programming languages",
+  "views": 6721,
+  "desc": "Ladder logic was originally a written method to document the design and construction of relay racks as used in manufacturing and process control. Each device in the relay rack would be represented by a symbol on the ladder diagram with connections between those devices shown. In addition,",
+  "page_title": "Ladder logic",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bourne shell",
+  "aliases": [
+    "sh",
+    "Bourne sh"
+  ],
+  "trap": false,
+  "desc": "Stephen Bourne wrote the Bourne shell at Bell Labs in the 1970s; its descendants include Bash and Dash.",
+  "wiki": "Bourne shell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-22"
+}

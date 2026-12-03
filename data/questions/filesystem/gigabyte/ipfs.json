@@ -1,0 +1,14 @@
+{
+  "name": "IPFS",
+  "aliases": [
+    "InterPlanetary File System"
+  ],
+  "trap": false,
+  "desc": "IPFS is a peer-to-peer content-addressed distributed filesystem for sharing data by CID.",
+  "wiki": "InterPlanetary File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-33"
+}

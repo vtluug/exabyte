@@ -1,0 +1,15 @@
+{
+  "name": "Meltdown",
+  "aliases": [
+    "Meltdown vulnerability",
+    "CVE-2017-5754"
+  ],
+  "trap": false,
+  "desc": "Meltdown exploited speculative execution to read kernel memory from user space on many Intel and some ARM processors.",
+  "wiki": "Meltdown (security vulnerability)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-22"
+}

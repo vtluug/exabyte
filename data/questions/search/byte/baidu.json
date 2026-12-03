@@ -1,0 +1,15 @@
+{
+  "name": "Baidu",
+  "aliases": [
+    "Baidu Search"
+  ],
+  "trap": false,
+  "desc": "Baidu is China's leading search engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-4"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Blue Oak Model License",
+  "aliases": [
+    "Blue Oak"
+  ],
+  "trap": false,
+  "desc": "The Blue Oak Model License is a permissive open-source license designed as a modern alternative to MIT and Apache.",
+  "wiki": null,
+  "url": "https://blueoakcouncil.org/license/1.0.0",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-70"
+}

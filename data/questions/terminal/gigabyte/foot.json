@@ -1,0 +1,14 @@
+{
+  "name": "foot",
+  "aliases": [
+    "foot terminal"
+  ],
+  "trap": false,
+  "desc": "foot is a lightweight, server-mode terminal emulator for Wayland, popular with sway and other wlroots compositors.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-31"
+}

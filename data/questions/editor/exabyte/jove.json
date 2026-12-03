@@ -1,0 +1,14 @@
+{
+  "name": "Jove",
+  "aliases": [
+    "jove editor"
+  ],
+  "trap": false,
+  "desc": "Jove is a small, Emacs-like text editor written by Jonathan Payne at Carnegie Mellon University.",
+  "wiki": "Jove (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-83"
+}

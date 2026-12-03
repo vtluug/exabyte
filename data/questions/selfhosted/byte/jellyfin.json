@@ -1,0 +1,14 @@
+{
+  "name": "Jellyfin",
+  "aliases": [
+    "Jellyfin Media Server"
+  ],
+  "trap": false,
+  "desc": "Jellyfin is a free and open-source media server for streaming movies, TV, music, and books to client devices.",
+  "wiki": "Jellyfin",
+  "url": "https://jellyfin.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-1"
+}

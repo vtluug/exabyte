@@ -1,0 +1,15 @@
+{
+  "name": "NEC",
+  "aliases": [
+    "NEC Corporation"
+  ],
+  "trap": false,
+  "desc": "NEC is a Japanese electronics company that makes routers, switches, and telecom network equipment.",
+  "wiki": "NEC",
+  "url": "https://www.nec.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-55"
+}

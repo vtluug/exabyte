@@ -1,0 +1,12 @@
+{
+  "name": "SecureCRT",
+  "aliases": [],
+  "trap": false,
+  "desc": "SecureCRT is VanDyke Software's commercial terminal emulator and SSH/Telnet client for Windows, macOS, and Linux.",
+  "wiki": "SecureCRT",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-42"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "xwd",
+  "aliases": [
+    "X Window dump"
+  ],
+  "trap": false,
+  "desc": "X11 utility that dumps a window or screen image to a file.",
+  "wiki": "Xwd",
+  "url": "https://www.x.org/archive/current/doc/man/man1/xwd.1.xhtml",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-79"
+}

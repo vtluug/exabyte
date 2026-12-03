@@ -1,0 +1,15 @@
+{
+  "name": "Avidemux",
+  "aliases": [
+    "Avidemux Video Editor"
+  ],
+  "trap": false,
+  "desc": "Avidemux is a simple video editor for cutting and filtering.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-22"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Site44",
+  "aliases": [
+    "site44.com",
+    "site 44"
+  ],
+  "trap": false,
+  "desc": "Site44 publishes a Dropbox folder as a website, with custom domains and automatic updates when files change.",
+  "wiki": null,
+  "url": "https://www.site44.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-39"
+}

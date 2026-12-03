@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-49",
+  "name": "Vanilla-tilt.js",
+  "aliases": [
+    "vanilla tilt"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Vanilla-tilt.js is a smooth 3D tilt effect library for DOM elements.",
+  "wiki": null,
+  "url": "https://micku7zu.github.io/vanilla-tilt.js/",
+  "trap": false
+}

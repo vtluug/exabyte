@@ -1,0 +1,15 @@
+{
+  "name": "BK-tree",
+  "aliases": [
+    "Burkhard Keller tree"
+  ],
+  "trap": false,
+  "desc": "A BK-tree indexes strings for edit-distance search.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-54"
+}

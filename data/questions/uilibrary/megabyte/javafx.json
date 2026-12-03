@@ -1,0 +1,14 @@
+{
+  "name": "JavaFX",
+  "aliases": [
+    "openjfx"
+  ],
+  "trap": false,
+  "desc": "JavaFX is a Java UI toolkit for rich client applications, offering scene graphs, FXML and CSS styling; it replaced Swing for many new Java desktop apps.",
+  "wiki": "JavaFX",
+  "url": "https://openjfx.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-14"
+}

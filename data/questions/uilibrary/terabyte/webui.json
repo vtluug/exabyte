@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-109",
+  "name": "WebUI",
+  "aliases": [
+    "webui c"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "WebUI is a tiny C/C++ library that binds a web browser to a native application.",
+  "wiki": null,
+  "url": "https://webui.me",
+  "trap": false
+}

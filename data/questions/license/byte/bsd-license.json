@@ -1,0 +1,15 @@
+{
+  "name": "BSD License",
+  "aliases": [
+    "BSD"
+  ],
+  "trap": false,
+  "desc": "BSD licenses are a family of permissive free software licenses.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-3"
+}

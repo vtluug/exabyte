@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-120",
+  "name": "Apollo Client",
+  "aliases": [
+    "apollo graphql"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Apollo Client is a GraphQL client and state-management library for JavaScript apps.",
+  "wiki": "Apollo GraphQL",
+  "url": "https://www.apollographql.com/docs/react/",
+  "trap": false
+}

@@ -1,0 +1,16 @@
+{
+  "name": "APT41",
+  "aliases": [
+    "Double Dragon",
+    "Wicked Panda",
+    "Barium"
+  ],
+  "trap": false,
+  "desc": "APT41 is a Chinese state-linked group that carries out both espionage and financially motivated intrusions.",
+  "wiki": "APT41",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-49"
+}

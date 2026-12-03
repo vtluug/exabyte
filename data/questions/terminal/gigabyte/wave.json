@@ -1,0 +1,14 @@
+{
+  "name": "Wave",
+  "aliases": [
+    "Wave Terminal"
+  ],
+  "trap": false,
+  "desc": "Wave Terminal is an open-source terminal with graphical blocks, AI assistance, and a built-in file browser.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-47"
+}

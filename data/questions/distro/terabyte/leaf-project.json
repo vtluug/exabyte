@@ -1,0 +1,11 @@
+{
+  "id": "distro-228",
+  "name": "LEAF Project",
+  "wiki": "LEAF Project",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 482,
+  "desc": "The LEAF (Linux Embedded Appliance Framework) Project is a secure, feature-rich, customizable embedded Linux network appliance for use in a variety of network topologies. Although it can be used in other ways, it is primarily used as an Internet gateway, router, firewall, and wireless access point.",
+  "page_title": "LEAF Project",
+  "trap": false
+}

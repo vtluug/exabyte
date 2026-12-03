@@ -1,0 +1,14 @@
+{
+  "name": "SquashFS",
+  "aliases": [
+    "Squash FS"
+  ],
+  "trap": false,
+  "desc": "SquashFS is a compressed read-only filesystem commonly used for live Linux images and embedded systems.",
+  "wiki": "SquashFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-16"
+}

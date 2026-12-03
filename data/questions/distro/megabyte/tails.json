@@ -1,0 +1,13 @@
+{
+  "id": "distro-79",
+  "name": "Tails",
+  "wiki": "Tails (operating system)",
+  "aliases": [
+    "tails os"
+  ],
+  "source": "List of Linux distributions",
+  "views": 18376,
+  "desc": "Tails, or \"The Amnesic Incognito Live System\", is a security-focused Debian-based Linux distribution running on a computer, aimed at preserving privacy and anonymity against surveillance. It connects to the Internet exclusively through the anonymity overlay network Tor.",
+  "page_title": "Tails (operating system)",
+  "trap": false
+}

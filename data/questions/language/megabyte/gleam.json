@@ -1,0 +1,11 @@
+{
+  "id": "language-95",
+  "name": "Gleam",
+  "wiki": "Gleam (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 4521,
+  "desc": "Gleam is a general-purpose, concurrent, functional, high-level programming language that compiles to Erlang or JavaScript source code. Gleam is a statically-typed language, which is different from the most popular languages that run on Erlang\u2019s virtual machine BEAM, Erlang and Elixir.",
+  "page_title": "Gleam (programming language)",
+  "trap": false
+}

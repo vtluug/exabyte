@@ -1,0 +1,14 @@
+{
+  "name": "F2FS",
+  "aliases": [
+    "Flash-Friendly File System"
+  ],
+  "trap": false,
+  "desc": "F2FS is a flash-friendly filesystem for NAND storage, designed by Samsung for Android and Linux.",
+  "wiki": "F2FS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-9"
+}

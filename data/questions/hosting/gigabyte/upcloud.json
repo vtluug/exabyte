@@ -1,0 +1,15 @@
+{
+  "name": "UpCloud",
+  "aliases": [
+    "UpCloud Ltd."
+  ],
+  "trap": false,
+  "desc": "UpCloud is a Finnish cloud hosting provider offering virtual private servers.",
+  "wiki": null,
+  "url": "https://upcloud.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-67"
+}

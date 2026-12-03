@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-46",
+  "name": "unified",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "unified is an ecosystem of plugins for parsing, transforming, and serializing content.",
+  "wiki": null,
+  "url": "https://unifiedjs.com",
+  "trap": false
+}

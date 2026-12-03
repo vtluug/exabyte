@@ -1,0 +1,14 @@
+{
+  "name": "OSNews",
+  "aliases": [
+    "OS News"
+  ],
+  "trap": false,
+  "desc": "OSNews is a long-running operating-system and computing news site.",
+  "wiki": "OSNews",
+  "url": "https://www.osnews.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-74"
+}

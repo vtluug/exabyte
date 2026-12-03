@@ -1,0 +1,12 @@
+{
+  "name": "XMODEM",
+  "aliases": [],
+  "trap": false,
+  "desc": "XMODEM is an early serial file-transfer protocol using 128-byte blocks and checksums, common on BBSes.",
+  "wiki": "XMODEM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-14"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "TouchGFX",
+  "aliases": [],
+  "trap": false,
+  "desc": "TouchGFX is a graphics framework from STMicroelectronics for building embedded GUIs on STM32 microcontrollers.",
+  "wiki": null,
+  "url": "https://www.touchgfx.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-27"
+}

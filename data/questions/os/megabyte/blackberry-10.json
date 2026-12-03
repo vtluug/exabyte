@@ -1,0 +1,16 @@
+{
+  "name": "BlackBerry 10",
+  "aliases": [
+    "BB10",
+    "BlackBerry 10 OS"
+  ],
+  "trap": false,
+  "desc": "BlackBerry 10 is a QNX-based mobile operating system released by BlackBerry in 2013.",
+  "wiki": "BlackBerry 10",
+  "url": "https://en.wikipedia.org/wiki/BlackBerry_10",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-29"
+}

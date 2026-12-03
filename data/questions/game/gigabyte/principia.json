@@ -1,0 +1,15 @@
+{
+  "id": "game-58",
+  "name": "Principia",
+  "aliases": [
+    "principia game",
+    "principia-web"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Principia is an open-source physics sandbox game by Bithack, released as open source in 2022 and available for Windows, Linux, and Android.",
+  "wiki": null,
+  "url": "https://principia-web.se/",
+  "trap": false
+}

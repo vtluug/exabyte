@@ -1,0 +1,16 @@
+{
+  "name": "embOS",
+  "aliases": [
+    "SEGGER embOS",
+    "embOS kernel"
+  ],
+  "trap": false,
+  "desc": "embOS is a commercial real-time kernel from SEGGER for embedded applications.",
+  "wiki": null,
+  "url": "https://www.segger.com/products/rtos/embos/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-60"
+}

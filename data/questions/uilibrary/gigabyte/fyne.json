@@ -1,0 +1,12 @@
+{
+  "name": "Fyne",
+  "aliases": [],
+  "trap": false,
+  "desc": "Fyne is an open-source cross-platform UI toolkit for Go, with a Material-inspired look and support for desktop and mobile.",
+  "wiki": "Fyne (software)",
+  "url": "https://fyne.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-53"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "distutils",
+  "aliases": [],
+  "trap": false,
+  "desc": "distutils was Python's original standard library build and packaging system, deprecated in favor of setuptools.",
+  "wiki": null,
+  "url": "https://docs.python.org/3/library/distutils.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-44"
+}

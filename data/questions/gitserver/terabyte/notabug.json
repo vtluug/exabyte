@@ -1,0 +1,14 @@
+{
+  "name": "NotABug",
+  "aliases": [
+    "notabug.org"
+  ],
+  "trap": false,
+  "desc": "NotABug is a small, community-run Git hosting site focused on libre software, using a Gitea-based forge.",
+  "wiki": null,
+  "url": "https://notabug.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-42"
+}

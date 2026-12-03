@@ -1,0 +1,15 @@
+{
+  "name": "VLAN hopping",
+  "aliases": [
+    "VLAN double tagging",
+    "VLAN hopping attack"
+  ],
+  "trap": false,
+  "desc": "VLAN hopping lets an attacker send traffic into a VLAN they should not reach, often via switch port or tagging weaknesses.",
+  "wiki": "VLAN hopping",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-109"
+}

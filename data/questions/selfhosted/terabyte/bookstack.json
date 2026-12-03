@@ -1,0 +1,14 @@
+{
+  "name": "BookStack",
+  "aliases": [
+    "BookStack wiki"
+  ],
+  "trap": false,
+  "desc": "BookStack is a self-hosted wiki and documentation platform organized into books, chapters, and pages.",
+  "wiki": "BookStack",
+  "url": "https://www.bookstackapp.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-71"
+}

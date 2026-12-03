@@ -1,0 +1,15 @@
+{
+  "name": "Cl0p",
+  "aliases": [
+    "Clop",
+    "Cl0p ransomware"
+  ],
+  "trap": false,
+  "desc": "Cl0p is a Russian-linked extortion group known for exploiting file-transfer software and stealing data.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-10"
+}

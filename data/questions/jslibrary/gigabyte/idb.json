@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-62",
+  "name": "idb",
+  "aliases": [
+    "idb-keyval"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "idb is a small promise-based wrapper for IndexedDB.",
+  "wiki": null,
+  "url": "https://github.com/jakearchibald/idb",
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Argo Workflows",
+  "aliases": [],
+  "trap": false,
+  "desc": "Argo Workflows is a Kubernetes-native workflow engine for CI/CD and batch jobs.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-17"
+}

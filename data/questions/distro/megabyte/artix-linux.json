@@ -1,0 +1,13 @@
+{
+  "id": "distro-23",
+  "name": "Artix Linux",
+  "wiki": "Artix Linux",
+  "aliases": [
+    "artix"
+  ],
+  "source": "List of Linux distributions",
+  "views": 9983,
+  "desc": "Artix Linux (or simply Artix ) is a rolling-release Linux distribution based on Arch Linux that avoids using systemd, instead allowing users to choose between OpenRC, runit, s6, and dinit. Artix Linux has its own repositories,",
+  "page_title": "Artix Linux",
+  "trap": false
+}

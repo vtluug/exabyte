@@ -1,0 +1,14 @@
+{
+  "name": "HP Saturn",
+  "aliases": [
+    "saturn"
+  ],
+  "trap": false,
+  "desc": "HP Saturn is a nibble-oriented processor architecture used in HP calculators from the 1980s, including the HP 48 series.",
+  "wiki": "HP Saturn",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-44"
+}

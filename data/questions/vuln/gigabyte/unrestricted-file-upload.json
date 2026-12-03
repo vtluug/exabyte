@@ -1,0 +1,15 @@
+{
+  "name": "Unrestricted file upload",
+  "aliases": [
+    "arbitrary file upload",
+    "insecure file upload"
+  ],
+  "trap": false,
+  "desc": "Unrestricted file upload lets users upload executable or dangerous files that the server later serves or runs.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-75"
+}

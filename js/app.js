@@ -470,7 +470,7 @@
     } catch (err) {
       dom.startBtn.disabled = true;
       dom.startBtn.textContent = "Data not loaded";
-      dom.dataMeta.textContent = "data/questions.json missing - run npm start";
+      dom.dataMeta.textContent = "data/questions.json missing - is the server running?";
       const p = document.createElement("p");
       p.className = "fineprint";
       p.textContent = "Could not load data/questions.json (" + err.message + "). Start the local server with `npm start` and open http://localhost:8080.";

@@ -1,0 +1,15 @@
+{
+  "name": "XCF",
+  "aliases": [
+    "GIMP XCF"
+  ],
+  "trap": false,
+  "desc": "XCF is GIMP's native layered image format.",
+  "wiki": "XCF (file format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-34"
+}

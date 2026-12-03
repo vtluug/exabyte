@@ -1,0 +1,15 @@
+{
+  "name": "AdGuard Home",
+  "aliases": [
+    "AdGuard DNS"
+  ],
+  "trap": false,
+  "desc": "AdGuard Home is a self-hosted DNS server with ad and tracker blocking.",
+  "wiki": null,
+  "url": "https://adguard.com/adguard-home/overview.html",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-13"
+}

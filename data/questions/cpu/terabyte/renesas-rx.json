@@ -1,0 +1,15 @@
+{
+  "name": "Renesas RX",
+  "aliases": [
+    "RX microcontroller"
+  ],
+  "trap": false,
+  "desc": "32-bit microcontroller family from Renesas.",
+  "wiki": "Renesas RX",
+  "url": "https://en.wikipedia.org/wiki/Renesas_RX",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-63"
+}

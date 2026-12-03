@@ -1,0 +1,14 @@
+{
+  "name": "FIN7",
+  "aliases": [
+    "FIN7 group"
+  ],
+  "trap": false,
+  "desc": "FIN7 is a financially motivated cybercrime group known for targeting payment systems and retail organizations.",
+  "wiki": "FIN7",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-13"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "vsh",
+  "aliases": [
+    "vsh shell"
+  ],
+  "trap": false,
+  "desc": "vsh is a Unix shell written in Rust with a focus on simplicity and interactive use.",
+  "wiki": null,
+  "url": "https://github.com/Vaimer9/vsh",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-49"
+}

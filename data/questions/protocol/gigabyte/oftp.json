@@ -1,0 +1,14 @@
+{
+  "name": "OFTP",
+  "aliases": [
+    "Odette File Transfer Protocol"
+  ],
+  "trap": false,
+  "desc": "OFTP (Odette File Transfer Protocol) is an EDI-oriented file transfer protocol used in automotive and manufacturing supply chains.",
+  "wiki": "OFTP",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-27"
+}

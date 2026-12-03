@@ -1,0 +1,12 @@
+{
+  "id": "init-31",
+  "name": "perp",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "perp is a persistent process supervisor and init system.",
+  "wiki": null,
+  "url": "https://b0llix.net/perp/",
+  "trap": false
+}

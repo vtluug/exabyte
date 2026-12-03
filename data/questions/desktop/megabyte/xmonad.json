@@ -1,0 +1,12 @@
+{
+  "name": "xmonad",
+  "aliases": [],
+  "trap": false,
+  "desc": "xmonad is a tiling window manager for X11 written in Haskell; its configuration is Haskell code, and it is known for automatic layouts.",
+  "wiki": "XMonad",
+  "url": "https://xmonad.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-21"
+}

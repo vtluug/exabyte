@@ -1,0 +1,27 @@
+{
+  "id": "crypto",
+  "prompt": "Name a cryptography algorithm",
+  "short": "Cryptography algorithm",
+  "invalid": [
+    {
+      "match": [
+        "cryptography",
+        "encryption",
+        "cipher",
+        "hash",
+        "protocol",
+        "tls",
+        "ssl",
+        "ssh",
+        "pgp",
+        "openssl",
+        "password",
+        "base64",
+        "encoding",
+        "checksum",
+        "crc32"
+      ],
+      "message": "That is not a specific cryptography algorithm."
+    }
+  ]
+}

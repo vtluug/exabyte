@@ -1,0 +1,14 @@
+{
+  "name": "WebDAV",
+  "aliases": [
+    "Web Distributed Authoring and Versioning"
+  ],
+  "trap": true,
+  "desc": "WebDAV extends HTTP with methods for authoring and managing files on remote web servers.",
+  "wiki": "WebDAV",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-8"
+}

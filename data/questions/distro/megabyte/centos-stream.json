@@ -1,0 +1,11 @@
+{
+  "id": "distro-29",
+  "name": "CentOS Stream",
+  "wiki": "CentOS Stream",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 5028,
+  "desc": "CentOS Stream is a community enterprise Linux distribution that exists as a midstream between the upstream development in Fedora Linux and the downstream development for Red Hat Enterprise Linux. CentOS Stream is being used by Meta Platforms (known for Facebook and WhatsApp) and X.",
+  "page_title": "CentOS Stream",
+  "trap": false
+}

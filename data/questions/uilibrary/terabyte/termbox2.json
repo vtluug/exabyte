@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-105",
+  "name": "termbox2",
+  "aliases": [
+    "termbox"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "termbox2 is a small terminal UI library with a simple cell-based API.",
+  "wiki": null,
+  "url": "https://github.com/termbox/termbox2",
+  "trap": false
+}

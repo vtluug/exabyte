@@ -1,0 +1,14 @@
+{
+  "id": "shell-24",
+  "name": "wish",
+  "aliases": [
+    "windowing shell"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "wish is the Tcl/Tk windowing shell for building graphical Tcl applications.",
+  "wiki": "Wish (Unix shell)",
+  "url": null,
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Plusnet",
+  "aliases": [
+    "Plusnet plc"
+  ],
+  "trap": false,
+  "desc": "Plusnet is a British internet service provider owned by BT Group.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Plusnet",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-54"
+}

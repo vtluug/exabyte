@@ -1,0 +1,16 @@
+{
+  "name": "Papyros Shell",
+  "aliases": [
+    "papyros",
+    "papyros compositor"
+  ],
+  "trap": false,
+  "desc": "Papyros Shell was a Material Design Wayland compositor and shell for the Papyros desktop.",
+  "wiki": null,
+  "url": "https://github.com/papyros/papyros-shell",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wayland-41"
+}

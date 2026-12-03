@@ -1,0 +1,16 @@
+{
+  "name": "BSD make",
+  "aliases": [
+    "bmake",
+    "pmake"
+  ],
+  "trap": false,
+  "desc": "BSD make is the make implementation used by FreeBSD, NetBSD, and OpenBSD, also known as bmake.",
+  "wiki": null,
+  "url": "https://man.freebsd.org/cgi/man.cgi?make(1)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-42"
+}

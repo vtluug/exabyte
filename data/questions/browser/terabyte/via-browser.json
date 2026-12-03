@@ -1,0 +1,15 @@
+{
+  "name": "Via Browser",
+  "aliases": [
+    "Via"
+  ],
+  "trap": false,
+  "desc": "Via Browser is a lightweight Android web browser focused on speed and minimal resource use.",
+  "wiki": null,
+  "url": "https://viayoo.com/en/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-154"
+}

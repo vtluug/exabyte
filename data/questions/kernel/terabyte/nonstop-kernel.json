@@ -1,0 +1,16 @@
+{
+  "name": "NonStop Kernel",
+  "aliases": [
+    "NSK",
+    "HPE NonStop Kernel"
+  ],
+  "trap": false,
+  "desc": "NonStop Kernel is the fault-tolerant operating system kernel used by HPE NonStop servers.",
+  "wiki": "NonStop OS",
+  "url": "https://en.wikipedia.org/wiki/NonStop_OS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-72"
+}

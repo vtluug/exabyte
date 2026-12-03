@@ -1,0 +1,15 @@
+{
+  "name": "Unigine",
+  "aliases": [
+    "UNIGINE Engine"
+  ],
+  "trap": false,
+  "desc": "Proprietary game engine known for engineering and simulation tools.",
+  "wiki": "Unigine",
+  "url": "https://unigine.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-75"
+}

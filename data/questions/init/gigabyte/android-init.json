@@ -1,0 +1,14 @@
+{
+  "name": "Android init",
+  "aliases": [
+    "android init system"
+  ],
+  "trap": false,
+  "desc": "Android init is the first userspace process on Android, parsing init.rc scripts and starting system services.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-12"
+}

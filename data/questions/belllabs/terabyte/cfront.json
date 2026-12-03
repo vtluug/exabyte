@@ -1,0 +1,14 @@
+{
+  "name": "Cfront",
+  "aliases": [
+    "C++ compiler front end"
+  ],
+  "trap": false,
+  "desc": "Cfront was Bjarne Stroustrup's first C++ compiler, written at Bell Labs and released in 1985.",
+  "wiki": "Cfront",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-46"
+}

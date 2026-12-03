@@ -1,0 +1,15 @@
+{
+  "name": "Killnet",
+  "aliases": [
+    "KillNet group"
+  ],
+  "trap": false,
+  "desc": "A Russian-aligned hacktivist collective known for distributed denial-of-service attacks on government and infrastructure targets.",
+  "wiki": "Killnet",
+  "url": "https://en.wikipedia.org/wiki/Killnet",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-35"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Protocol",
+  "aliases": [
+    "Protocol News"
+  ],
+  "trap": false,
+  "desc": "Protocol was a technology news publication owned by Politico, shut down in 2022.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-75"
+}

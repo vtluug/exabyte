@@ -1,0 +1,15 @@
+{
+  "name": "BPG",
+  "aliases": [
+    "Better Portable Graphics"
+  ],
+  "trap": false,
+  "desc": "BPG is a HEVC-based image format created by Fabrice Bellard.",
+  "wiki": "Better Portable Graphics",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-69"
+}

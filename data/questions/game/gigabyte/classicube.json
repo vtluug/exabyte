@@ -1,0 +1,15 @@
+{
+  "name": "ClassiCube",
+  "aliases": [
+    "Classi Cube"
+  ],
+  "trap": false,
+  "desc": "ClassiCube is a lightweight Minecraft-compatible client for many platforms.",
+  "wiki": null,
+  "url": "https://www.classicube.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "game-38"
+}

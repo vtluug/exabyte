@@ -1,0 +1,14 @@
+{
+  "name": "Psi",
+  "aliases": [
+    "psi im"
+  ],
+  "trap": false,
+  "desc": "Psi is an open-source XMPP desktop client focused on privacy and usability.",
+  "wiki": "Psi (instant messaging client)",
+  "url": "https://psi-im.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-47"
+}

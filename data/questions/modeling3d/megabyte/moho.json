@@ -1,0 +1,15 @@
+{
+  "name": "Moho",
+  "aliases": [
+    "Anime Studio"
+  ],
+  "trap": false,
+  "desc": "Moho is a 2D animation and rigging application.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-37"
+}

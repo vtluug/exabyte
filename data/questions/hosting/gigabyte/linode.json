@@ -1,0 +1,14 @@
+{
+  "id": "hosting-54",
+  "name": "Linode",
+  "wiki": "Linode",
+  "aliases": [
+    "Akamai Linode",
+    "akamai cloud"
+  ],
+  "source": "curated web hosting provider list",
+  "views": 3086,
+  "desc": "Linode () is an American cloud hosting provider that focuses on providing Linux-based virtual machines and cloud infrastructure. It's been operating as Akamai Cloud following its acquisition by Akamai Technologies. From the time of its launch in 2003, Linode provided virtual private server (VPS) hosting.",
+  "page_title": "Linode",
+  "trap": false
+}

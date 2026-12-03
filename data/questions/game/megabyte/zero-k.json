@@ -1,0 +1,14 @@
+{
+  "name": "Zero-K",
+  "aliases": [
+    "ZeroK"
+  ],
+  "trap": false,
+  "desc": "Free and open-source real-time strategy game built on the Spring engine, featuring physics-based combat and a large unit roster.",
+  "wiki": "Zero-K",
+  "url": "https://zero-k.info",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-32"
+}

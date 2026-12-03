@@ -1,0 +1,16 @@
+{
+  "name": "Concurrent DOS",
+  "aliases": [
+    "Concurrent PC DOS",
+    "Concurrent DOS XM"
+  ],
+  "trap": false,
+  "desc": "Concurrent DOS is a multitasking DOS-compatible operating system from Digital Research.",
+  "wiki": "Concurrent DOS",
+  "url": "https://en.wikipedia.org/wiki/Concurrent_DOS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-318"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-68",
+  "name": "Lenis",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Lenis is a lightweight library for smooth scrolling.",
+  "wiki": null,
+  "url": "https://lenis.darkroom.engineering",
+  "trap": false
+}

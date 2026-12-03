@@ -1,0 +1,15 @@
+{
+  "name": "Amazon EKS",
+  "aliases": [
+    "EKS"
+  ],
+  "trap": false,
+  "desc": "Amazon EKS is AWS's managed Kubernetes service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-6"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-37",
+  "name": "Select2",
+  "aliases": [
+    "select 2"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Select2 is a jQuery-based replacement for select boxes with searching and remote data support.",
+  "wiki": null,
+  "url": "https://select2.org",
+  "trap": false
+}

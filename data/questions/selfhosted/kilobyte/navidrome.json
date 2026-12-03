@@ -1,0 +1,14 @@
+{
+  "name": "Navidrome",
+  "aliases": [
+    "Navidrome Music Server"
+  ],
+  "trap": true,
+  "desc": "Navidrome is an open-source music server and streamer compatible with Subsonic and Airsonic clients.",
+  "wiki": "Navidrome",
+  "url": "https://www.navidrome.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-10"
+}

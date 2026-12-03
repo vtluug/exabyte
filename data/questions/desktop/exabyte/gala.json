@@ -1,0 +1,12 @@
+{
+  "name": "Gala",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gala is the window manager and compositor of elementary OS's Pantheon desktop, based on Mutter and known for its animations.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-71"
+}

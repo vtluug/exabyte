@@ -1,0 +1,15 @@
+{
+  "name": "Tokyo Linux Users Group",
+  "aliases": [
+    "TLUG"
+  ],
+  "trap": false,
+  "desc": "Tokyo Linux Users Group is a community for Linux users in Tokyo, Japan.",
+  "wiki": null,
+  "url": "https://www.tlug.jp/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-9"
+}

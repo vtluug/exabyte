@@ -1,0 +1,15 @@
+{
+  "name": "HTTP.sys",
+  "aliases": [
+    "HTTP Server API"
+  ],
+  "trap": false,
+  "desc": "HTTP.sys is the kernel-mode HTTP server in Windows that underlies IIS and other Windows HTTP services.",
+  "wiki": null,
+  "url": "https://learn.microsoft.com/en-us/windows/win32/http/http-server-api-overview",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-24"
+}

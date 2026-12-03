@@ -1,0 +1,14 @@
+{
+  "name": "Fractal",
+  "aliases": [
+    "fractal matrix"
+  ],
+  "trap": false,
+  "desc": "Fractal is an open-source Matrix client for GNOME, written in Rust.",
+  "wiki": "Fractal (software)",
+  "url": "https://gitlab.gnome.org/GNOME/fractal",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-22"
+}

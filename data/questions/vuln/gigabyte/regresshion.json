@@ -1,0 +1,15 @@
+{
+  "name": "RegreSSHion",
+  "aliases": [
+    "CVE-2024-6387"
+  ],
+  "trap": false,
+  "desc": "A signal handler race condition in OpenSSH's server, tracked as CVE-2024-6387, that can lead to unauthenticated remote code execution on glibc systems.",
+  "wiki": "RegreSSHion",
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-6387",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-68"
+}

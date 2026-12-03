@@ -1,0 +1,14 @@
+{
+  "name": "Azure Repos",
+  "aliases": [
+    "Azure DevOps Repos"
+  ],
+  "trap": false,
+  "desc": "Azure Repos is Microsoft's Git hosting service within Azure DevOps, offering pull requests and branch policies.",
+  "wiki": null,
+  "url": "https://azure.microsoft.com/products/devops/repos",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-16"
+}

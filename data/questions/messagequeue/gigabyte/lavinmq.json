@@ -1,0 +1,15 @@
+{
+  "name": "LavinMQ",
+  "aliases": [
+    "Lavin MQ"
+  ],
+  "trap": false,
+  "desc": "LavinMQ is a fast AMQP and MQTT message broker.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-52"
+}

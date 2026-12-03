@@ -1,0 +1,15 @@
+{
+  "name": "LightWave 3D",
+  "aliases": [
+    "LightWave"
+  ],
+  "trap": false,
+  "desc": "LightWave 3D is a 3D modeling and animation suite.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-16"
+}

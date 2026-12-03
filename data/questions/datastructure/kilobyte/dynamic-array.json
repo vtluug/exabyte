@@ -1,0 +1,15 @@
+{
+  "name": "Dynamic array",
+  "aliases": [
+    "Vector"
+  ],
+  "trap": false,
+  "desc": "A dynamic array grows automatically as elements are appended.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-18"
+}

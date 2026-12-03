@@ -1,0 +1,16 @@
+{
+  "name": "NNG",
+  "aliases": [
+    "NNG library",
+    "nanomsg-next-gen"
+  ],
+  "trap": false,
+  "desc": "A modern successor to nanomsg that provides brokerless messaging with a simplified API.",
+  "wiki": null,
+  "url": "https://nng.nanomsg.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-76"
+}

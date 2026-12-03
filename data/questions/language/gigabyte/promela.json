@@ -1,0 +1,11 @@
+{
+  "id": "language-368",
+  "name": "Promela",
+  "wiki": "Promela",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 434,
+  "desc": "PROMELA (Process or Protocol Meta Language) is a verification modeling language introduced by Gerard J. Holzmann. The language allows for the dynamic creation of concurrent processes to model, for example, distributed systems. In PROMELA models,",
+  "page_title": "Promela",
+  "trap": false
+}

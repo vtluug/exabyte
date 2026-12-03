@@ -1,0 +1,15 @@
+{
+  "name": "BGP hijacking",
+  "aliases": [
+    "BGP route hijacking",
+    "border gateway protocol hijacking"
+  ],
+  "trap": false,
+  "desc": "BGP hijacking announces false routing information to redirect or blackhole traffic for a network's address space.",
+  "wiki": "BGP hijacking",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-82"
+}

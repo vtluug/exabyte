@@ -1,0 +1,15 @@
+{
+  "name": "Hivelocity",
+  "aliases": [
+    "Hivelocity Inc."
+  ],
+  "trap": false,
+  "desc": "Hivelocity is an American provider of dedicated servers and bare metal cloud hosting.",
+  "wiki": null,
+  "url": "https://www.hivelocity.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-83"
+}

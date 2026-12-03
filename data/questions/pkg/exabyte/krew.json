@@ -1,0 +1,15 @@
+{
+  "name": "Krew",
+  "aliases": [
+    "Krew plugin manager"
+  ],
+  "trap": false,
+  "desc": "Krew is a package manager for kubectl plugins.",
+  "wiki": null,
+  "url": "https://krew.sigs.k8s.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-82"
+}

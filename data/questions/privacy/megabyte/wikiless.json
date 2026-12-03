@@ -1,0 +1,14 @@
+{
+  "name": "Wikiless",
+  "aliases": [
+    "wikiless.org"
+  ],
+  "trap": false,
+  "desc": "Wikiless is a privacy-focused frontend for Wikipedia that removes tracking and much of the surrounding clutter.",
+  "wiki": null,
+  "url": "https://wikiless.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-17"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GitFlic",
+  "aliases": [
+    "gitflic.ru"
+  ],
+  "trap": false,
+  "desc": "GitFlic is a Russian Git hosting and collaboration platform.",
+  "wiki": null,
+  "url": "https://gitflic.ru/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-37"
+}

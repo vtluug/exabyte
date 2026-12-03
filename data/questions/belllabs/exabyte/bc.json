@@ -1,0 +1,15 @@
+{
+  "name": "bc",
+  "aliases": [
+    "bc calculator",
+    "basic calculator"
+  ],
+  "trap": false,
+  "desc": "bc is an arbitrary-precision calculator language written at Bell Labs by Lorinda Cherry and Robert Morris.",
+  "wiki": "Bc (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-67"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Strava",
+  "aliases": [],
+  "trap": false,
+  "desc": "Strava is a fitness-focused social network for tracking runs, rides, and other activities.",
+  "wiki": "Strava",
+  "url": "https://strava.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-52"
+}

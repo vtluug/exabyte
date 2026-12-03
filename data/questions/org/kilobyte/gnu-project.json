@@ -1,0 +1,14 @@
+{
+  "name": "GNU Project",
+  "aliases": [
+    "GNU"
+  ],
+  "trap": true,
+  "desc": "The GNU Project, launched by Richard Stallman in 1983, develops the GNU operating system and tools such as GCC, Emacs, and Bash.",
+  "wiki": "GNU",
+  "url": "https://www.gnu.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-7"
+}

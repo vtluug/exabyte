@@ -1,0 +1,15 @@
+{
+  "name": "JOE",
+  "aliases": [
+    "joe editor",
+    "joe's own editor"
+  ],
+  "trap": false,
+  "desc": "JOE (Joe's Own Editor) is a terminal text editor with WordStar-like keybindings, first released in 1991.",
+  "wiki": "Joe's Own Editor",
+  "url": "https://joe-editor.sourceforge.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-28"
+}

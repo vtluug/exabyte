@@ -1,0 +1,14 @@
+{
+  "name": "HFS Plus",
+  "aliases": [
+    "Mac OS Extended"
+  ],
+  "trap": false,
+  "desc": "HFS+ was Apple's primary filesystem from Mac OS 8.1 until APFS replaced it.",
+  "wiki": "HFS Plus",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-11"
+}

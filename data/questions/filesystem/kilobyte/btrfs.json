@@ -1,0 +1,12 @@
+{
+  "name": "Btrfs",
+  "aliases": [],
+  "trap": true,
+  "desc": "Btrfs is a copy-on-write Linux filesystem with snapshots, subvolumes, checksums, and built-in RAID.",
+  "wiki": "Btrfs",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-5"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Maze",
+  "aliases": [
+    "Maze ransomware group"
+  ],
+  "trap": false,
+  "desc": "Maze was a ransomware group that popularized double extortion by stealing data before encrypting systems.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-37"
+}

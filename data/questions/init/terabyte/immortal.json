@@ -1,0 +1,15 @@
+{
+  "name": "immortal",
+  "aliases": [
+    "immortal supervisor"
+  ],
+  "trap": false,
+  "desc": "Immortal is a cross-platform process supervisor that starts, watches and restarts services.",
+  "wiki": null,
+  "url": "https://github.com/immortal/immortal",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-28"
+}

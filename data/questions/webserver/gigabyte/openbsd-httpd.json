@@ -1,0 +1,14 @@
+{
+  "name": "OpenBSD httpd",
+  "aliases": [
+    "httpd (OpenBSD)"
+  ],
+  "trap": false,
+  "desc": "OpenBSD httpd is a minimal, privilege-separated web server included in the OpenBSD base system.",
+  "wiki": null,
+  "url": "https://man.openbsd.org/httpd",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-31"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GLTron",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source light cycle racing game inspired by Tron.",
+  "wiki": "GLTron",
+  "url": "https://en.wikipedia.org/wiki/GLTron",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-86"
+}

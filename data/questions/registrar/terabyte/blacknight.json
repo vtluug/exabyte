@@ -1,0 +1,15 @@
+{
+  "name": "Blacknight",
+  "aliases": [
+    "Blacknight Solutions"
+  ],
+  "trap": false,
+  "desc": "Blacknight is an Irish domain registrar and web hosting company.",
+  "wiki": null,
+  "url": "https://www.blacknight.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "registrar-50"
+}

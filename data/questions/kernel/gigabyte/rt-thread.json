@@ -1,0 +1,15 @@
+{
+  "name": "RT-Thread",
+  "aliases": [
+    "RT-Thread kernel"
+  ],
+  "trap": false,
+  "desc": "RT-Thread is an open-source real-time kernel for embedded devices with a small footprint.",
+  "wiki": "RT-Thread",
+  "url": "https://www.rt-thread.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-45"
+}

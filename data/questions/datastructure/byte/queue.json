@@ -1,0 +1,13 @@
+{
+  "name": "Queue",
+  "aliases": [],
+  "trap": false,
+  "desc": "A queue is a first-in, first-out data structure.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-10"
+}

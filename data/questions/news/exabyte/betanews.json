@@ -1,0 +1,14 @@
+{
+  "name": "BetaNews",
+  "aliases": [
+    "Beta News"
+  ],
+  "trap": false,
+  "desc": "BetaNews is a technology news site covering software, hardware, and the internet.",
+  "wiki": "BetaNews",
+  "url": "https://betanews.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-81"
+}

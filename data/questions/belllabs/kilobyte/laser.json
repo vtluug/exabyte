@@ -1,0 +1,14 @@
+{
+  "name": "Laser",
+  "aliases": [
+    "continuous-wave laser"
+  ],
+  "trap": true,
+  "desc": "Bell Labs researchers proposed the laser concept and built the first continuous-wave laser, though the first working laser was demonstrated at Hughes Research Laboratories.",
+  "wiki": "Laser",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-5"
+}

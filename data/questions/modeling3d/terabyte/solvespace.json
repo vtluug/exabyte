@@ -1,0 +1,13 @@
+{
+  "name": "SolveSpace",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source parametric 3D CAD and constraint solver.",
+  "wiki": "SolveSpace",
+  "url": "https://solvespace.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "modeling3d-79"
+}

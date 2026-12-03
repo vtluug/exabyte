@@ -1,0 +1,13 @@
+{
+  "name": "Binomial heap",
+  "aliases": [],
+  "trap": false,
+  "desc": "Heap made of binomial trees supporting efficient melding.",
+  "wiki": "Binomial heap",
+  "url": "https://en.wikipedia.org/wiki/Binomial_heap",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-53"
+}

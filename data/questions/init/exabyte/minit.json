@@ -1,0 +1,15 @@
+{
+  "name": "minit",
+  "aliases": [
+    "minit init"
+  ],
+  "trap": false,
+  "desc": "minit is a minimal init system for Linux.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "init-40"
+}

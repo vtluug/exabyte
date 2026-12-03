@@ -1,0 +1,11 @@
+{
+  "id": "language-536",
+  "name": "LotusScript",
+  "wiki": "LotusScript",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 361,
+  "desc": "LotusScript is an object-oriented programming language used by Lotus Notes (since version 4.0) and other Lotus Development products. LotusScript is similar to Visual Basic. Developers familiar with one can easily understand the syntax and structure of code in the other.",
+  "page_title": "LotusScript",
+  "trap": false
+}

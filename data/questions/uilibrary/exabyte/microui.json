@@ -1,0 +1,12 @@
+{
+  "name": "microui",
+  "aliases": [],
+  "trap": false,
+  "desc": "microui is a tiny immediate-mode UI library in ANSI C, designed to be embedded in games and tools with a minimal footprint.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-115"
+}

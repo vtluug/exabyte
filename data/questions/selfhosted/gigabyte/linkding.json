@@ -1,0 +1,14 @@
+{
+  "name": "Linkding",
+  "aliases": [
+    "linkding bookmarks"
+  ],
+  "trap": false,
+  "desc": "Linkding is a self-hosted bookmark manager with tags, full-text search, and browser integration.",
+  "wiki": "Linkding",
+  "url": "https://github.com/sissbruecker/linkding",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-51"
+}

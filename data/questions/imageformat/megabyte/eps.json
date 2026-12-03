@@ -1,0 +1,15 @@
+{
+  "name": "EPS",
+  "aliases": [
+    "Encapsulated PostScript"
+  ],
+  "trap": false,
+  "desc": "EPS is a PostScript-based vector image and document format.",
+  "wiki": "Encapsulated PostScript",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-22"
+}

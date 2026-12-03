@@ -1,0 +1,13 @@
+{
+  "name": "Greenplum",
+  "aliases": [],
+  "trap": false,
+  "desc": "Greenplum is a massively parallel PostgreSQL-based data warehouse.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-51"
+}

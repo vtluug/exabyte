@@ -1,0 +1,16 @@
+{
+  "name": "Little Kernel",
+  "aliases": [
+    "LK",
+    "Little Kernel bootloader"
+  ],
+  "trap": false,
+  "desc": "Little Kernel is a small embedded kernel used in Android bootloaders and Qualcomm firmware.",
+  "wiki": null,
+  "url": "https://github.com/littlekernel/lk",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-68"
+}

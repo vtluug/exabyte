@@ -1,0 +1,15 @@
+{
+  "name": "mksh",
+  "aliases": [
+    "MirBSD Korn shell",
+    "MirBSD ksh"
+  ],
+  "trap": false,
+  "desc": "mksh is the MirBSD Korn shell, a compact, actively maintained pdksh descendant used as the Android shell and on some BSDs.",
+  "wiki": "KornShell",
+  "url": "http://www.mirbsd.org/mksh.htm",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-15"
+}

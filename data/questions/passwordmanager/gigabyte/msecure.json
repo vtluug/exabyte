@@ -1,0 +1,15 @@
+{
+  "name": "mSecure",
+  "aliases": [
+    "mSecure Password Manager"
+  ],
+  "trap": false,
+  "desc": "mSecure is a cross-platform password manager.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-42"
+}

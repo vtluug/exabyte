@@ -1,0 +1,11 @@
+{
+  "id": "language-308",
+  "name": "Lustre",
+  "wiki": "Lustre (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 776,
+  "desc": "Lustre is a formally defined, declarative, and synchronous dataflow programming language for programming reactive systems. It began as a research project in the early 1980s. A formal presentation of the language can be found in the 1991 Proceedings of the IEEE. In 1993 it progressed to practical,",
+  "page_title": "Lustre (programming language)",
+  "trap": false
+}

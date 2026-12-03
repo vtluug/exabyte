@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-136",
+  "name": "GLightbox",
+  "aliases": [
+    "glightbox"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "GLightbox is a touch-friendly, dependency-free lightbox and gallery library.",
+  "wiki": null,
+  "url": "https://biati-digital.github.io/glightbox/",
+  "trap": false
+}

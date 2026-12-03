@@ -1,0 +1,15 @@
+{
+  "name": "AfterStep",
+  "aliases": [
+    "after step"
+  ],
+  "trap": false,
+  "desc": "AfterStep is a window manager for X11 derived from FVWM, inspired by NeXTSTEP.",
+  "wiki": null,
+  "url": "https://www.afterstep.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "desktop-22"
+}

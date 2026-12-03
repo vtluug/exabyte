@@ -1,0 +1,15 @@
+{
+  "name": "HyperCam 2",
+  "aliases": [
+    "HyperCam2"
+  ],
+  "trap": false,
+  "desc": "HyperCam 2 is a classic Windows screen recording utility.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-26"
+}

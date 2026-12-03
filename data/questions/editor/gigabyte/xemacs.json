@@ -1,0 +1,13 @@
+{
+  "name": "XEmacs",
+  "aliases": [],
+  "trap": false,
+  "desc": "XEmacs is a fork of GNU Emacs with a graphical user interface and its own extension ecosystem.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/XEmacs",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-49"
+}

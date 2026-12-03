@@ -1,0 +1,15 @@
+{
+  "name": "Foundry Networks",
+  "aliases": [
+    "Foundry"
+  ],
+  "trap": false,
+  "desc": "Foundry Networks was a networking company known for high-performance switches, acquired by Brocade.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-69"
+}

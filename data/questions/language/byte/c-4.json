@@ -1,0 +1,13 @@
+{
+  "id": "language-4",
+  "name": "C#",
+  "wiki": "C Sharp (programming language)",
+  "aliases": [
+    "c sharp"
+  ],
+  "source": "List of programming languages",
+  "views": 38222,
+  "desc": "C# ( see SHARP) is a general-purpose high-level programming language supporting multiple paradigms. C# encompasses static typing, strong typing, lexically scoped, imperative, declarative, functional, generic, object-oriented (class-based), and component-oriented programming disciplines.",
+  "page_title": "C Sharp (programming language)",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SHA-224",
+  "aliases": [
+    "SHA224"
+  ],
+  "trap": false,
+  "desc": "SHA-224 is a truncated variant of SHA-256.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-76"
+}

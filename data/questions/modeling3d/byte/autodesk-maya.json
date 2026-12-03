@@ -1,0 +1,15 @@
+{
+  "name": "Autodesk Maya",
+  "aliases": [
+    "Maya"
+  ],
+  "trap": false,
+  "desc": "Maya is Autodesk's professional 3D animation and modeling software.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-4"
+}

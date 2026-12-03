@@ -1,0 +1,13 @@
+{
+  "id": "os-255",
+  "name": "TSS/370",
+  "wiki": "TSS/370",
+  "aliases": [
+    "tss370"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "TSS (operating system)",
+  "trap": false
+}

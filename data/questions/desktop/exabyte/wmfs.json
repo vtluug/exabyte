@@ -1,0 +1,15 @@
+{
+  "name": "WMFS",
+  "aliases": [
+    "wmfs wm"
+  ],
+  "trap": false,
+  "desc": "WMFS is a lightweight tiling window manager for X11 configured with a simple text file.",
+  "wiki": null,
+  "url": "https://github.com/xorg62/wmfs",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "desktop-79"
+}

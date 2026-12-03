@@ -1,0 +1,13 @@
+{
+  "name": "WebCrawler",
+  "aliases": [],
+  "trap": false,
+  "desc": "One of the earliest web search engines, launched in 1994 and now operated as a metasearch engine.",
+  "wiki": "WebCrawler",
+  "url": "https://en.wikipedia.org/wiki/WebCrawler",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-76"
+}

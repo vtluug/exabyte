@@ -1,0 +1,11 @@
+{
+  "id": "distro-231",
+  "name": "LinHES",
+  "wiki": "LinHES",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 379,
+  "desc": "LinHES (Linux Home Entertainment Server) is a Linux distribution designed for use on Home Theater PCs (HTPCs). Before version 6, it was called KnoppMyth. The most recent release (R8), for 64-bit machines only, is based on Arch Linux, though previous versions were based on Knoppix and Debian.",
+  "page_title": "LinHES",
+  "trap": false
+}

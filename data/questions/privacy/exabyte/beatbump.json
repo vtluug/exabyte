@@ -1,0 +1,15 @@
+{
+  "name": "Beatbump",
+  "aliases": [
+    "beat bump"
+  ],
+  "trap": false,
+  "desc": "Beatbump is an alternative YouTube Music frontend focused on privacy.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "privacy-52"
+}

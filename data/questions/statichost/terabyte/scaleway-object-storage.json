@@ -1,0 +1,13 @@
+{
+  "name": "Scaleway Object Storage",
+  "aliases": [],
+  "trap": false,
+  "desc": "Scaleway Object Storage is S3-compatible storage that supports static website hosting.",
+  "wiki": null,
+  "url": "https://www.scaleway.com/en/object-storage/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-37"
+}

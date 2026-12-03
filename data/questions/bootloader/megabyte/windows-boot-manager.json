@@ -1,0 +1,15 @@
+{
+  "name": "Windows Boot Manager",
+  "aliases": [
+    "bootmgr",
+    "windows bootloader"
+  ],
+  "trap": false,
+  "desc": "Windows Boot Manager (BOOTMGR) is the boot manager for modern Windows, reading the BCD store to choose between installed operating systems.",
+  "wiki": "Windows Boot Manager",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-13"
+}

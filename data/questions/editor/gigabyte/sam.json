@@ -1,0 +1,14 @@
+{
+  "name": "Sam",
+  "aliases": [
+    "sam editor"
+  ],
+  "trap": false,
+  "desc": "Sam is a graphical text editor from Bell Labs' Plan 9, developed by Rob Pike with a distinctive command language.",
+  "wiki": "Sam (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-40"
+}

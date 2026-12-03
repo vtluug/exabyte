@@ -1,0 +1,15 @@
+{
+  "name": "IANA",
+  "aliases": [
+    "Internet Assigned Numbers Authority"
+  ],
+  "trap": false,
+  "desc": "IANA manages global IP and DNS root allocations.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-12"
+}

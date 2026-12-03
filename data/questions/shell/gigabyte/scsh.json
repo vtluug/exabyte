@@ -1,0 +1,14 @@
+{
+  "name": "scsh",
+  "aliases": [
+    "Scheme shell"
+  ],
+  "trap": false,
+  "desc": "scsh (Scheme shell) is a Unix shell embedded in Scheme, exposing POSIX process and file-system operations as Scheme APIs.",
+  "wiki": "Scsh",
+  "url": "https://scsh.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-23"
+}

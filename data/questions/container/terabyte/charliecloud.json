@@ -1,0 +1,13 @@
+{
+  "name": "Charliecloud",
+  "aliases": [],
+  "trap": false,
+  "desc": "Charliecloud is a lightweight container runtime for HPC environments.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-59"
+}

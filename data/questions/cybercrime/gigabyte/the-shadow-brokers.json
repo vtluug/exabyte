@@ -1,0 +1,14 @@
+{
+  "name": "The Shadow Brokers",
+  "aliases": [
+    "ShadowBrokers"
+  ],
+  "trap": false,
+  "desc": "The Shadow Brokers is a group that leaked tools attributed to the Equation Group in 2016 and 2017.",
+  "wiki": "The Shadow Brokers",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-43"
+}

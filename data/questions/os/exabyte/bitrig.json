@@ -1,0 +1,11 @@
+{
+  "id": "os-426",
+  "name": "Bitrig",
+  "wiki": "Bitrig",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 149,
+  "desc": "Bitrig was an OpenBSD-based operating system targeted exclusively at the amd64 and armv7 platforms. It is no longer being developed, and some of the work that it had done was merged back into OpenBSD. Some of its achievements included porting FUSE/puffs support, libc++ to the platform to replace libstdc++,",
+  "page_title": "Bitrig",
+  "trap": false
+}

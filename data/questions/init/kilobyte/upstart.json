@@ -1,0 +1,14 @@
+{
+  "name": "Upstart",
+  "aliases": [
+    "upstart init"
+  ],
+  "trap": true,
+  "desc": "Upstart is an event-driven init system developed by Canonical, used by Ubuntu before its switch to systemd.",
+  "wiki": "Upstart (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-3"
+}

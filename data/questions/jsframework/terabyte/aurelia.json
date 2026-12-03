@@ -1,0 +1,15 @@
+{
+  "name": "Aurelia",
+  "aliases": [
+    "aureliajs",
+    "aurelia.js"
+  ],
+  "trap": false,
+  "desc": "Aurelia is an open-source JavaScript framework for web, mobile and desktop apps, known for standards-based templating and dependency injection.",
+  "wiki": null,
+  "url": "https://aurelia.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-37"
+}

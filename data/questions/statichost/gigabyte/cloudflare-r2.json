@@ -1,0 +1,15 @@
+{
+  "name": "Cloudflare R2",
+  "aliases": [
+    "R2"
+  ],
+  "trap": false,
+  "desc": "Cloudflare R2 is S3-compatible object storage that can serve static sites through a public bucket and custom domain.",
+  "wiki": null,
+  "url": "https://www.cloudflare.com/developer-platform/r2/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-17"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Fink",
+  "aliases": [
+    "fink package manager"
+  ],
+  "trap": false,
+  "desc": "Fink is a package manager for macOS and Darwin that ports Debian's APT/dpkg tooling to build Unix software.",
+  "wiki": "Fink (software)",
+  "url": "https://www.finkproject.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-79"
+}

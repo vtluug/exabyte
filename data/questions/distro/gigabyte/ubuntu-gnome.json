@@ -1,0 +1,11 @@
+{
+  "id": "distro-180",
+  "name": "Ubuntu GNOME",
+  "wiki": "Ubuntu GNOME",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 1212,
+  "desc": "Ubuntu GNOME (formerly Ubuntu GNOME Remix) is a discontinued Linux distribution, distributed as free and open-source software. It used a pure GNOME 3 desktop environment with GNOME Shell, rather than the Unity graphical shell. Starting with version 13.04 it became an official \"flavour\" of the Ubuntu operating system.",
+  "page_title": "Ubuntu GNOME",
+  "trap": false
+}

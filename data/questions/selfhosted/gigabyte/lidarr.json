@@ -1,0 +1,14 @@
+{
+  "name": "Lidarr",
+  "aliases": [
+    "Lidarr music"
+  ],
+  "trap": false,
+  "desc": "Lidarr is a self-hosted music collection manager that monitors artists and automates album downloads.",
+  "wiki": "Lidarr",
+  "url": "https://lidarr.audio",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-50"
+}

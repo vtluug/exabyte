@@ -1,0 +1,13 @@
+{
+  "name": "Tera",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tera is a Rust template engine inspired by Jinja2 and Django templates.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-24"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "AGPL",
+  "aliases": [
+    "GNU Affero General Public License"
+  ],
+  "trap": false,
+  "desc": "The AGPL extends GPL copyleft to network use.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-1"
+}

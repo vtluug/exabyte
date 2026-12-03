@@ -1,0 +1,15 @@
+{
+  "name": "BLOOM",
+  "aliases": [
+    "BigScience BLOOM"
+  ],
+  "trap": false,
+  "desc": "BLOOM is an open multilingual large language model developed by the BigScience collaboration.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/BLOOM_(language_model)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-31"
+}

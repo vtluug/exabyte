@@ -1,0 +1,11 @@
+{
+  "id": "os-64",
+  "name": "OpenIndiana",
+  "wiki": "OpenIndiana",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 6589,
+  "desc": "OpenIndiana (stylized as openindiana) is a free and open-source illumos distribution compatible with SPARC and x86-64 based computers. The project began in 2010, forked from OpenSolaris after OpenSolaris was discontinued by Oracle Corporation, and is hence descended from UNIX System V Release 4.",
+  "page_title": "OpenIndiana",
+  "trap": false
+}

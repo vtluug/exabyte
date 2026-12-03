@@ -1,0 +1,15 @@
+{
+  "name": "StreamNative",
+  "aliases": [
+    "StreamNative Cloud"
+  ],
+  "trap": false,
+  "desc": "A managed event streaming platform built on Apache Pulsar, offering cloud and self-managed deployments.",
+  "wiki": null,
+  "url": "https://streamnative.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-72"
+}

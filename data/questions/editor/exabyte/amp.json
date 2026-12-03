@@ -1,0 +1,15 @@
+{
+  "name": "amp",
+  "aliases": [
+    "amp editor"
+  ],
+  "trap": false,
+  "desc": "amp is a modal text editor written in Rust, inspired by Vim and Kakoune.",
+  "wiki": null,
+  "url": "https://github.com/algernon/amp",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "editor-78"
+}

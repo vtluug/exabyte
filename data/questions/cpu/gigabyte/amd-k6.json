@@ -1,0 +1,15 @@
+{
+  "name": "AMD K6",
+  "aliases": [
+    "K6"
+  ],
+  "trap": false,
+  "desc": "AMD x86 processor family used in late-1990s PCs.",
+  "wiki": "AMD K6",
+  "url": "https://en.wikipedia.org/wiki/AMD_K6",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-22"
+}

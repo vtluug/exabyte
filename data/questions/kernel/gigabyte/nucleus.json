@@ -1,0 +1,16 @@
+{
+  "name": "Nucleus",
+  "aliases": [
+    "Nucleus RTOS",
+    "Nucleus kernel"
+  ],
+  "trap": false,
+  "desc": "Nucleus is a real-time operating system kernel from Accelerated Technology, now owned by Siemens.",
+  "wiki": "Nucleus RTOS",
+  "url": "https://en.wikipedia.org/wiki/Nucleus_RTOS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-42"
+}

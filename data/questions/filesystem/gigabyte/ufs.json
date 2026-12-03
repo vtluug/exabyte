@@ -1,0 +1,15 @@
+{
+  "name": "UFS",
+  "aliases": [
+    "Unix File System",
+    "Berkeley Fast File System"
+  ],
+  "trap": false,
+  "desc": "UFS is the Unix File System used by BSD and Solaris, derived from the Berkeley Fast File System.",
+  "wiki": "Unix File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-41"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Ember.js",
+  "aliases": [
+    "ember",
+    "emberjs"
+  ],
+  "trap": true,
+  "desc": "Ember.js is an open-source, opinionated JavaScript framework for ambitious web applications, featuring routing, a data layer and conventions over configuration.",
+  "wiki": "Ember.js",
+  "url": "https://emberjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-8"
+}

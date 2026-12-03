@@ -1,0 +1,15 @@
+{
+  "name": "Trae",
+  "aliases": [
+    "Trae IDE"
+  ],
+  "trap": false,
+  "desc": "Trae is an AI-assisted IDE from ByteDance available for Windows and macOS.",
+  "wiki": null,
+  "url": "https://www.trae.ai/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-66"
+}

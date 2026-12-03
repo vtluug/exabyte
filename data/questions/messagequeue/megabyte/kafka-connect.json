@@ -1,0 +1,13 @@
+{
+  "name": "Kafka Connect",
+  "aliases": [],
+  "trap": false,
+  "desc": "Kafka Connect is a framework for streaming data between Kafka and other systems.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-31"
+}

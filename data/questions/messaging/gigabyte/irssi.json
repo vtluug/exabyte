@@ -1,0 +1,12 @@
+{
+  "name": "Irssi",
+  "aliases": [],
+  "trap": false,
+  "desc": "Irssi is a terminal-based, open-source IRC client popular among Unix users.",
+  "wiki": "Irssi",
+  "url": "https://irssi.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-25"
+}

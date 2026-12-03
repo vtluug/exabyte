@@ -1,0 +1,15 @@
+{
+  "name": "DDS",
+  "aliases": [
+    "DirectDraw Surface"
+  ],
+  "trap": false,
+  "desc": "DDS is a texture image format used by DirectX and games.",
+  "wiki": "DirectDraw Surface",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-19"
+}

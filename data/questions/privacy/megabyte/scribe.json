@@ -1,0 +1,14 @@
+{
+  "name": "Scribe",
+  "aliases": [
+    "scribe.rip"
+  ],
+  "trap": false,
+  "desc": "Scribe is an open-source, privacy-friendly frontend for Medium that provides a cleaner reading experience.",
+  "wiki": null,
+  "url": "https://sr.ht/~edwardloveall/Scribe",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-13"
+}

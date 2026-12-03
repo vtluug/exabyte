@@ -1,0 +1,15 @@
+{
+  "name": "Kajiki",
+  "aliases": [
+    "Kajiki templates"
+  ],
+  "trap": false,
+  "desc": "Kajiki is a fast XML-based Python template engine that compiles templates to Python code.",
+  "wiki": null,
+  "url": "https://pypi.org/project/Kajiki/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-55"
+}

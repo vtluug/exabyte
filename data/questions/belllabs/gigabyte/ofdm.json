@@ -1,0 +1,15 @@
+{
+  "name": "OFDM",
+  "aliases": [
+    "orthogonal frequency-division multiplexing"
+  ],
+  "trap": false,
+  "desc": "OFDM is a multicarrier modulation technique introduced by Robert W. Chang at Bell Labs in 1966.",
+  "wiki": "Orthogonal frequency-division multiplexing",
+  "url": "https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-30"
+}

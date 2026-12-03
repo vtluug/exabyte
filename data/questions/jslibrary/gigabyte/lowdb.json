@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-72",
+  "name": "lowdb",
+  "aliases": [
+    "low db"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "lowdb is a small local JSON database powered by Lodash.",
+  "wiki": null,
+  "url": "https://github.com/typicode/lowdb",
+  "trap": false
+}

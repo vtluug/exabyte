@@ -1,0 +1,16 @@
+{
+  "name": "PlayStation 5 system software",
+  "aliases": [
+    "PS5 system software",
+    "PS5 firmware"
+  ],
+  "trap": false,
+  "desc": "PlayStation 5 system software is the FreeBSD-based operating system of Sony's PlayStation 5 console.",
+  "wiki": "PlayStation 5 system software",
+  "url": "https://en.wikipedia.org/wiki/PlayStation_5_system_software",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-78"
+}

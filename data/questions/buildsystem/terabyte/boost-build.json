@@ -1,0 +1,15 @@
+{
+  "name": "Boost.Build",
+  "aliases": [
+    "B2"
+  ],
+  "trap": false,
+  "desc": "Boost.Build is the build system used by Boost C++ libraries.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-58"
+}

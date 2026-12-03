@@ -1,0 +1,13 @@
+{
+  "name": "Lumen5",
+  "aliases": [],
+  "trap": false,
+  "desc": "AI-assisted online video creation platform for social media.",
+  "wiki": null,
+  "url": "https://lumen5.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-47"
+}

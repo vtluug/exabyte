@@ -1,0 +1,28 @@
+{
+  "id": "cable",
+  "prompt": "Name a data cable type (not the connector)",
+  "short": "Data cable type",
+  "invalid": [
+    {
+      "match": [
+        "connector",
+        "plug",
+        "port",
+        "jack",
+        "socket",
+        "adapter",
+        "dongle",
+        "wireless",
+        "wifi",
+        "bluetooth",
+        "power cable",
+        "extension cord",
+        "charger",
+        "hub",
+        "data cable",
+        "cable"
+      ],
+      "message": "That is not a specific data cable type."
+    }
+  ]
+}

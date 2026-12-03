@@ -1,0 +1,15 @@
+{
+  "name": "Blaze",
+  "aliases": [
+    "Google Blaze"
+  ],
+  "trap": false,
+  "desc": "Blaze is Google's internal build system and the direct predecessor of the open source Bazel.",
+  "wiki": null,
+  "url": "https://bazel.build/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-57"
+}

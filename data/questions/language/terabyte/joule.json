@@ -1,0 +1,11 @@
+{
+  "id": "language-519",
+  "name": "Joule",
+  "wiki": "Joule (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 247,
+  "desc": "Joule is a capability-secure massively-concurrent dataflow programming language, designed for building distributed applications. It is so concurrent that the order of statements within a block is irrelevant to the operation of the block. Statements are executed whenever possible, based on their inputs.",
+  "page_title": "Joule (programming language)",
+  "trap": false
+}

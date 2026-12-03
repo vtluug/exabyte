@@ -1,0 +1,52 @@
+{
+  "id": "bootloader",
+  "prompt": "Name a bootloader",
+  "short": "Bootloader",
+  "invalid": [
+    {
+      "match": [
+        "uefi",
+        "bios",
+        "libreboot"
+      ],
+      "message": "That is not a bootloader."
+    },
+    {
+      "match": [
+        "linux",
+        "linux kernel",
+        "vmlinuz",
+        "vmlinux"
+      ],
+      "message": "That is not a bootloader."
+    },
+    {
+      "match": [
+        "systemd",
+        "init"
+      ],
+      "message": "That is not a bootloader."
+    },
+    {
+      "match": [
+        "efibootmgr",
+        "bootctl",
+        "easybcd",
+        "bcdedit"
+      ],
+      "message": "That is not a bootloader."
+    },
+    {
+      "match": [
+        "kexec"
+      ],
+      "message": "That is not a bootloader."
+    },
+    {
+      "match": [
+        "fastboot"
+      ],
+      "message": "That is not a bootloader."
+    }
+  ]
+}

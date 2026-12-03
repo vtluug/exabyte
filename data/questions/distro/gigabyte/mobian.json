@@ -1,0 +1,12 @@
+{
+  "id": "distro-144",
+  "name": "Mobian",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Mobian is a Debian-based Linux distribution for mobile devices.",
+  "wiki": "Mobian",
+  "url": "https://mobian-project.org",
+  "trap": false
+}

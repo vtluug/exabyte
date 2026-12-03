@@ -1,0 +1,15 @@
+{
+  "name": "Mistika",
+  "aliases": [
+    "Mistika Ultima"
+  ],
+  "trap": false,
+  "desc": "Professional video finishing and editing system from SGO.",
+  "wiki": null,
+  "url": "https://www.sgo.es/mistika/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-65"
+}

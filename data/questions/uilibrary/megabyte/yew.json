@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-38",
+  "name": "Yew",
+  "aliases": [
+    "yew rust"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Yew is a Rust framework for building client-side web applications with WebAssembly.",
+  "wiki": null,
+  "url": "https://yew.rs",
+  "trap": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-259",
+  "name": "Esterel",
+  "wiki": "Esterel",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 708,
+  "desc": "Esterel is a synchronous programming language for the development of complex reactive systems. The imperative programming style of Esterel allows the simple expression of parallelism and preemption. As a consequence, it is well suited for control-dominated model designs.",
+  "page_title": "Esterel",
+  "trap": false
+}

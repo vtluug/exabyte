@@ -1,0 +1,15 @@
+{
+  "name": "DPX",
+  "aliases": [
+    "Digital Picture Exchange"
+  ],
+  "trap": false,
+  "desc": "DPX is a digital intermediate image format used in film production.",
+  "wiki": "Digital Picture Exchange",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-44"
+}

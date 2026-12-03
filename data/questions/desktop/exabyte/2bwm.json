@@ -1,0 +1,13 @@
+{
+  "name": "2bwm",
+  "aliases": [],
+  "trap": false,
+  "desc": "2bwm is a fast floating window manager for X11 with keyboard-driven window control.",
+  "wiki": null,
+  "url": "https://github.com/venam/2bwm",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-66"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "distro-39",
+  "name": "DivestOS",
+  "wiki": "DivestOS",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 2911,
+  "desc": "DivestOS is a discontinued open source Android-based operating system. It was a soft fork of LineageOS that aimed to increase security and privacy with support for end-of-life devices. It removed many proprietary blobs and pre-installed open source apps.",
+  "page_title": "DivestOS",
+  "trap": false
+}

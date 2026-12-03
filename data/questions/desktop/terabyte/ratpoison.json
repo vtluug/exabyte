@@ -1,0 +1,12 @@
+{
+  "name": "ratpoison",
+  "aliases": [],
+  "trap": false,
+  "desc": "ratpoison is a minimalist keyboard-driven window manager for X11 that avoids mouse use and tiles windows like GNU screen.",
+  "wiki": "Ratpoison",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-60"
+}

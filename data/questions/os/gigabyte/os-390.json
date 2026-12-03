@@ -1,0 +1,13 @@
+{
+  "id": "os-221",
+  "name": "OS/390",
+  "wiki": "OS/390",
+  "aliases": [
+    "os390"
+  ],
+  "source": "List of operating systems",
+  "views": 657,
+  "desc": "OS/390 is an IBM operating system for the System/390 IBM mainframe computers.",
+  "page_title": "OS/390",
+  "trap": false
+}

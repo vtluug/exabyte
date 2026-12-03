@@ -1,0 +1,15 @@
+{
+  "name": "MoCA",
+  "aliases": [
+    "Multimedia over Coax Alliance"
+  ],
+  "trap": false,
+  "desc": "MoCA carries Ethernet over existing coaxial cable.",
+  "wiki": "Multimedia over Coax Alliance",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-72"
+}

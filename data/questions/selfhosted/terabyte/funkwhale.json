@@ -1,0 +1,14 @@
+{
+  "name": "Funkwhale",
+  "aliases": [
+    "Funkwhale social music"
+  ],
+  "trap": false,
+  "desc": "Funkwhale is a federated, self-hostable music and podcast platform built on ActivityPub.",
+  "wiki": "Funkwhale",
+  "url": "https://funkwhale.audio",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-75"
+}

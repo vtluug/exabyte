@@ -1,0 +1,13 @@
+{
+  "id": "distro-3",
+  "name": "Debian",
+  "wiki": "Debian",
+  "aliases": [
+    "debian linux"
+  ],
+  "source": "List of Linux distributions",
+  "views": 49526,
+  "desc": "Debian () is a free, general-purpose operating system developed by the Debian Project, a worldwide volunteer association founded by Ian Murdock on August 16, 1993. It is the second-oldest Linux distribution still maintained, after Slackware, and forms the base of many others. It is deployed across servers,",
+  "page_title": "Debian",
+  "trap": false
+}

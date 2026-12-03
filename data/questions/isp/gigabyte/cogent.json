@@ -1,0 +1,15 @@
+{
+  "name": "Cogent",
+  "aliases": [
+    "Cogent Communications"
+  ],
+  "trap": false,
+  "desc": "Cogent Communications is a multinational internet service provider and Tier 1 network operator.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Cogent_Communications",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-49"
+}

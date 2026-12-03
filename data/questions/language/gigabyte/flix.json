@@ -1,0 +1,11 @@
+{
+  "id": "language-266",
+  "name": "Flix",
+  "wiki": "Flix (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 445,
+  "desc": "Flix is a functional, imperative, and logic programming language developed at Aarhus University, with funding from the Independent Research Fund Denmark, and by a community of open source contributors. The Flix language supports algebraic data types, pattern matching, parametric polymorphism, currying,",
+  "page_title": "Flix (programming language)",
+  "trap": false
+}

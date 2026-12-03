@@ -1,0 +1,15 @@
+{
+  "name": "UFS2",
+  "aliases": [
+    "UFS 2"
+  ],
+  "trap": false,
+  "desc": "UFS2 is the modern version of the Unix File System used by FreeBSD, NetBSD, and OpenBSD.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "filesystem-42"
+}

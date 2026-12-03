@@ -1,0 +1,15 @@
+{
+  "name": "Knockout.js",
+  "aliases": [
+    "knockout",
+    "knockoutjs"
+  ],
+  "trap": false,
+  "desc": "Knockout.js is a JavaScript MVVM framework for declarative data binding and automatic UI updates, popular in the early 2010s.",
+  "wiki": "Knockout.js",
+  "url": "https://knockoutjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-52"
+}

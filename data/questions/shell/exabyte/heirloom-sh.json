@@ -1,0 +1,15 @@
+{
+  "name": "Heirloom sh",
+  "aliases": [
+    "heirloom bourne shell"
+  ],
+  "trap": false,
+  "desc": "Heirloom sh is the Bourne shell from the Heirloom Toolchest, derived from OpenSolaris.",
+  "wiki": null,
+  "url": "https://heirloom.sourceforge.net/sh.html",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "shell-45"
+}

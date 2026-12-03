@@ -1,0 +1,15 @@
+{
+  "name": "Njalla",
+  "aliases": [
+    "Njalla Domains"
+  ],
+  "trap": false,
+  "desc": "Njalla is a privacy-focused domain registrar.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-21"
+}

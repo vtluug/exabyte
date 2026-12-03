@@ -1,0 +1,15 @@
+{
+  "name": "Apache Gump",
+  "aliases": [
+    "Gump"
+  ],
+  "trap": false,
+  "desc": "Apache Gump is a continuous integration tool used to build and test Apache projects.",
+  "wiki": null,
+  "url": "https://gump.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-60"
+}

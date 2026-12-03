@@ -1,0 +1,16 @@
+{
+  "name": "Log4Shell",
+  "aliases": [
+    "Log4j",
+    "Log4jShell",
+    "CVE-2021-44228"
+  ],
+  "trap": false,
+  "desc": "Log4Shell was a critical Log4j 2 flaw in JNDI lookups that allowed remote code execution through crafted log messages.",
+  "wiki": "Log4Shell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-20"
+}

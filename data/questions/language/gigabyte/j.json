@@ -1,0 +1,15 @@
+{
+  "id": "language-289",
+  "name": "J++",
+  "wiki": "Visual J++",
+  "aliases": [
+    "J++ (J plus plus)",
+    "Visual J++",
+    "Visual J++ (Visual J plus plus)"
+  ],
+  "source": "List of programming languages",
+  "views": 1582,
+  "desc": "Visual J++ is Microsoft's discontinued implementation of Java. Syntax, reserved words (keywords), and formal grammar conventions are the same as Java's. It was introduced in 1996 and discontinued in January 2004, replaced to a certain extent by J# and C#. The implementation, MSJVM,",
+  "page_title": "Visual J++",
+  "trap": false
+}

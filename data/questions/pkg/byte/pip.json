@@ -1,0 +1,15 @@
+{
+  "name": "pip",
+  "aliases": [
+    "pip3",
+    "python pip"
+  ],
+  "trap": false,
+  "desc": "pip is the package installer for Python, fetching packages from PyPI and resolving dependencies.",
+  "wiki": "Pip (package manager)",
+  "url": "https://pip.pypa.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-3"
+}

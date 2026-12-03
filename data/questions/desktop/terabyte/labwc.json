@@ -1,0 +1,12 @@
+{
+  "name": "labwc",
+  "aliases": [],
+  "trap": false,
+  "desc": "labwc is a wlroots-based stacking Wayland compositor inspired by Openbox, configurable with Openbox-style XML themes and menus.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-50"
+}

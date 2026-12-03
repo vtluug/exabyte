@@ -1,0 +1,15 @@
+{
+  "name": "BeyondTrust",
+  "aliases": [
+    "Beyond Trust"
+  ],
+  "trap": false,
+  "desc": "BeyondTrust is a privileged access management company.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-33"
+}

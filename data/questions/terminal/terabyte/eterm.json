@@ -1,0 +1,12 @@
+{
+  "name": "Eterm",
+  "aliases": [],
+  "trap": false,
+  "desc": "Eterm is a terminal emulator from the Enlightenment project, known for its themable, transparent window styling.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-56"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Open redirect",
+  "aliases": [
+    "unvalidated redirect",
+    "open redirection"
+  ],
+  "trap": false,
+  "desc": "An open redirect takes a user-supplied destination and redirects there without validation, aiding phishing and token theft.",
+  "wiki": "Open redirect",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-61"
+}

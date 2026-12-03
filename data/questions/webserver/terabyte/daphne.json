@@ -1,0 +1,15 @@
+{
+  "name": "Daphne",
+  "aliases": [
+    "daphne asgi"
+  ],
+  "trap": false,
+  "desc": "Daphne is the original ASGI server for Django Channels and other Python async applications.",
+  "wiki": null,
+  "url": "https://github.com/django/daphne",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "webserver-48"
+}

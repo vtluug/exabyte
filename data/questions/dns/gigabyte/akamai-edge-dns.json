@@ -1,0 +1,16 @@
+{
+  "name": "Akamai Edge DNS",
+  "aliases": [
+    "Akamai DNS",
+    "Edge DNS"
+  ],
+  "trap": false,
+  "desc": "Akamai Edge DNS is Akamai's managed authoritative DNS service.",
+  "wiki": null,
+  "url": "https://www.akamai.com/products/edge-dns",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-36"
+}

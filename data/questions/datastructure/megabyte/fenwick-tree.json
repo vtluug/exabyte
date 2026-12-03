@@ -1,0 +1,16 @@
+{
+  "name": "Fenwick tree",
+  "aliases": [
+    "Binary indexed tree",
+    "BIT"
+  ],
+  "trap": false,
+  "desc": "A Fenwick tree supports prefix sums efficiently.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-34"
+}

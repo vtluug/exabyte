@@ -1,0 +1,12 @@
+{
+  "name": "MinTTY",
+  "aliases": [],
+  "trap": false,
+  "desc": "MinTTY is a terminal emulator for Cygwin, MSYS2, and Git for Windows with a native Windows interface.",
+  "wiki": "Mintty",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-12"
+}

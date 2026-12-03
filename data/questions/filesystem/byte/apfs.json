@@ -1,0 +1,14 @@
+{
+  "name": "APFS",
+  "aliases": [
+    "Apple File System"
+  ],
+  "trap": false,
+  "desc": "APFS is Apple's copy-on-write filesystem for macOS, iOS, and other Apple platforms, replacing HFS+.",
+  "wiki": "Apple File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-1"
+}

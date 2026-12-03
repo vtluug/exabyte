@@ -1,0 +1,15 @@
+{
+  "name": "CC BY-NC-SA",
+  "aliases": [
+    "Creative Commons Attribution NonCommercial ShareAlike"
+  ],
+  "trap": false,
+  "desc": "CC BY-NC-SA is a Creative Commons non-commercial share-alike license.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-26"
+}

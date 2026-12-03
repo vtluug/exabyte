@@ -1,0 +1,15 @@
+{
+  "name": "Construct",
+  "aliases": [
+    "Construct 3"
+  ],
+  "trap": false,
+  "desc": "Construct is a browser-based game engine with visual scripting.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-14"
+}

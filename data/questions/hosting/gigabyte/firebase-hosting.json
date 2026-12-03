@@ -1,0 +1,14 @@
+{
+  "id": "hosting-42",
+  "name": "Firebase Hosting",
+  "wiki": null,
+  "aliases": [
+    "firebase"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "Firebase Hosting is Google's managed web hosting service for static and server-rendered web apps.",
+  "page_title": null,
+  "url": null,
+  "trap": false
+}

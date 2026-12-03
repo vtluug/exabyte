@@ -1,0 +1,15 @@
+{
+  "name": "FreeBSD jail",
+  "aliases": [
+    "jails"
+  ],
+  "trap": false,
+  "desc": "FreeBSD jails are an OS-level virtualization mechanism that partitions a FreeBSD system into isolated environments.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/FreeBSD_jail",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-22"
+}

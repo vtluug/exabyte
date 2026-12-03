@@ -1,0 +1,13 @@
+{
+  "id": "distro-266",
+  "name": "Uruk GNU/Linux",
+  "wiki": "Uruk GNU/Linux",
+  "aliases": [
+    "Uruk"
+  ],
+  "source": "List of Linux distributions",
+  "views": 263,
+  "desc": "Uruk GNU/Linux-libre is a PureOS-based Linux distribution. The name Uruk is an Iraqi city that states its Iraqi origin. Uruk GNU/Linux 1.0 was released on 13 April 2016 and it ships with the most common software for popular tasks.",
+  "page_title": "Uruk GNU/Linux",
+  "trap": false
+}

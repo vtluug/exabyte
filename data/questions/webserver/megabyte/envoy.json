@@ -1,0 +1,15 @@
+{
+  "name": "Envoy",
+  "aliases": [
+    "envoy proxy"
+  ],
+  "trap": false,
+  "desc": "Envoy is a high-performance edge and service proxy designed for cloud-native applications.",
+  "wiki": null,
+  "url": "https://www.envoyproxy.io",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "webserver-7"
+}

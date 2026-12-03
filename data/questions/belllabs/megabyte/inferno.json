@@ -1,0 +1,14 @@
+{
+  "name": "Inferno",
+  "aliases": [
+    "Inferno OS"
+  ],
+  "trap": false,
+  "desc": "Inferno is a distributed operating system developed at Bell Labs in the 1990s, running on its Dis virtual machine and programmed in Limbo.",
+  "wiki": "Inferno (operating system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-12"
+}

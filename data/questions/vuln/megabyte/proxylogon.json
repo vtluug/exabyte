@@ -1,0 +1,16 @@
+{
+  "name": "ProxyLogon",
+  "aliases": [
+    "CVE-2021-26855",
+    "Exchange ProxyLogon"
+  ],
+  "trap": false,
+  "desc": "A chain of Microsoft Exchange Server vulnerabilities, tracked as CVE-2021-26855 and related CVEs, that allowed unauthenticated remote code execution.",
+  "wiki": null,
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26855",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-24"
+}

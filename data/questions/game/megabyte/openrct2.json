@@ -1,0 +1,12 @@
+{
+  "name": "OpenRCT2",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source reimplementation and expansion of RollerCoaster Tycoon 2, requiring the original game assets for full play.",
+  "wiki": "OpenRCT2",
+  "url": "https://openrct2.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-16"
+}

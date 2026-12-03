@@ -1,0 +1,15 @@
+{
+  "name": "Knot DNS",
+  "aliases": [
+    "Knot authoritative"
+  ],
+  "trap": false,
+  "desc": "Knot DNS is an authoritative DNS server from CZ.NIC.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-14"
+}

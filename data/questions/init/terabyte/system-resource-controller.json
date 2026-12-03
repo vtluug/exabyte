@@ -1,0 +1,16 @@
+{
+  "name": "System Resource Controller",
+  "aliases": [
+    "aix src",
+    "src"
+  ],
+  "trap": false,
+  "desc": "System Resource Controller is AIX's service management framework for starting and controlling subsystems.",
+  "wiki": "IBM AIX",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-35"
+}

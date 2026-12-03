@@ -1,0 +1,13 @@
+{
+  "name": "Webpack",
+  "aliases": [],
+  "trap": false,
+  "desc": "Webpack is a module bundler and build tool for JavaScript applications.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-11"
+}

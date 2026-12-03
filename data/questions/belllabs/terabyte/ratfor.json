@@ -1,0 +1,14 @@
+{
+  "name": "Ratfor",
+  "aliases": [
+    "rational Fortran"
+  ],
+  "trap": false,
+  "desc": "Ratfor, a Fortran preprocessor adding C-like control flow, was created by Brian Kernighan at Bell Labs.",
+  "wiki": "Ratfor",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-55"
+}

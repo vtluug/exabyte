@@ -1,0 +1,14 @@
+{
+  "name": "Berty",
+  "aliases": [
+    "berty messenger"
+  ],
+  "trap": false,
+  "desc": "Berty is an open-source, peer-to-peer messenger that works over Bluetooth, Wi-Fi, or the internet.",
+  "wiki": null,
+  "url": "https://berty.tech",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-61"
+}

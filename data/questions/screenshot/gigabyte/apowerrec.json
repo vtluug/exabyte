@@ -1,0 +1,13 @@
+{
+  "name": "ApowerREC",
+  "aliases": [],
+  "trap": false,
+  "desc": "Screen recording and screenshot tool from Apowersoft.",
+  "wiki": null,
+  "url": "https://www.apowersoft.com/screen-recorder",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-47"
+}

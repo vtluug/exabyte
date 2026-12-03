@@ -1,0 +1,14 @@
+{
+  "id": "kernel-86",
+  "name": "Compute Node Linux",
+  "wiki": "Compute Node Linux",
+  "aliases": [
+    "cnl",
+    "Compute Node Linux kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 215,
+  "desc": "Compute Node Linux (CNL) is a runtime environment based on the Linux kernel for the Cray XT3, Cray XT4, Cray XT5, Cray XT6, Cray XE6 and Cray XK6 supercomputer systems based on SUSE Linux Enterprise Server. CNL forms part of the Cray Linux Environment. As of November 2011 systems running CNL were ranked 3rd,",
+  "page_title": "Compute Node Linux",
+  "trap": false
+}

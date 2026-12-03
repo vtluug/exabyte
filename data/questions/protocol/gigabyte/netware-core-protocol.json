@@ -1,0 +1,14 @@
+{
+  "name": "NetWare Core Protocol",
+  "aliases": [
+    "NCP"
+  ],
+  "trap": false,
+  "desc": "NetWare Core Protocol (NCP) is Novell NetWare's file and print service protocol for LAN clients.",
+  "wiki": "NetWare Core Protocol",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-26"
+}

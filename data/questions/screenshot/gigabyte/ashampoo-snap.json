@@ -1,0 +1,15 @@
+{
+  "name": "Ashampoo Snap",
+  "aliases": [
+    "Snap by Ashampoo"
+  ],
+  "trap": false,
+  "desc": "Screenshot and screen recording software from Ashampoo.",
+  "wiki": null,
+  "url": "https://www.ashampoo.com/snap",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-48"
+}

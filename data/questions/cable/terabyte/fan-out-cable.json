@@ -1,0 +1,15 @@
+{
+  "name": "Fan-out cable",
+  "aliases": [
+    "fanout cable"
+  ],
+  "trap": false,
+  "desc": "Fan-out cable splits a multi-fiber or multi-lane link into individual channels.",
+  "wiki": "Fan-out cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-90"
+}

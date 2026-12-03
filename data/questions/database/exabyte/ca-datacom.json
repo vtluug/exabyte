@@ -1,0 +1,15 @@
+{
+  "name": "CA Datacom",
+  "aliases": [
+    "Datacom"
+  ],
+  "trap": false,
+  "desc": "CA Datacom is a mainframe relational database management system from Broadcom.",
+  "wiki": "CA Datacom",
+  "url": "https://en.wikipedia.org/wiki/CA_Datacom",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-83"
+}

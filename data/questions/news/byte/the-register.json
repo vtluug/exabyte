@@ -1,0 +1,14 @@
+{
+  "name": "The Register",
+  "aliases": [
+    "The Reg"
+  ],
+  "trap": false,
+  "desc": "The Register is a British technology news site known for irreverent coverage of enterprise IT and security.",
+  "wiki": "The Register",
+  "url": "https://www.theregister.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-5"
+}

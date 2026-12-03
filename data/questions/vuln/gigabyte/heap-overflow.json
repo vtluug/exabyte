@@ -1,0 +1,15 @@
+{
+  "name": "Heap overflow",
+  "aliases": [
+    "heap buffer overflow",
+    "heap-based buffer overflow"
+  ],
+  "trap": false,
+  "desc": "A heap overflow writes past the bounds of heap-allocated memory, corrupting allocator metadata or neighboring objects.",
+  "wiki": "Heap overflow",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-48"
+}

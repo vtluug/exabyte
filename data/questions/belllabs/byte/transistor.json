@@ -1,0 +1,14 @@
+{
+  "name": "Transistor",
+  "aliases": [
+    "point-contact transistor"
+  ],
+  "trap": false,
+  "desc": "The first working point-contact transistor was invented at Bell Labs in 1947 by John Bardeen, Walter Brattain, and William Shockley.",
+  "wiki": "Transistor",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-2"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Edlin",
+  "aliases": [],
+  "trap": false,
+  "desc": "Edlin is a line-oriented text editor included with MS-DOS and early Windows versions.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Edlin",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-53"
+}

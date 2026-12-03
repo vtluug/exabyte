@@ -1,0 +1,13 @@
+{
+  "name": "CloudTube",
+  "aliases": [],
+  "trap": false,
+  "desc": "CloudTube is an open-source privacy frontend for watching YouTube.",
+  "wiki": null,
+  "url": "https://git.sr.ht/~cadence/cloudtube",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-39"
+}

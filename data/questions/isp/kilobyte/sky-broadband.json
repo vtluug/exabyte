@@ -1,0 +1,15 @@
+{
+  "name": "Sky Broadband",
+  "aliases": [
+    "Sky"
+  ],
+  "trap": false,
+  "desc": "Sky Broadband is a UK internet service provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-20"
+}

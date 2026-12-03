@@ -1,0 +1,14 @@
+{
+  "name": "ed",
+  "aliases": [
+    "ed editor"
+  ],
+  "trap": true,
+  "desc": "ed is a line-oriented text editor written by Ken Thompson at Bell Labs in the early 1970s, and an ancestor of vi.",
+  "wiki": "Ed (text editor)",
+  "url": "https://www.gnu.org/software/ed/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-5"
+}

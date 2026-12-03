@@ -1,0 +1,11 @@
+{
+  "id": "distro-193",
+  "name": "4MLinux",
+  "wiki": "4MLinux",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 438,
+  "desc": "4MLinux is a lightweight Linux distribution. It is named \"4MLinux\" since it has 4 main components of the OS. Maintenance (it can be used a rescue Live CD), Multimedia (There is inbuilt support for almost every multimedia format), Miniserver (It comes with a 64-bit server is included running LAMP suite),",
+  "page_title": "4MLinux",
+  "trap": false
+}

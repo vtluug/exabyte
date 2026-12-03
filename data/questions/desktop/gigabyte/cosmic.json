@@ -1,0 +1,15 @@
+{
+  "name": "COSMIC",
+  "aliases": [
+    "cosmic desktop",
+    "cosmic de"
+  ],
+  "trap": false,
+  "desc": "COSMIC is a Rust-based desktop environment developed by System76 for Pop!_OS, featuring its own Wayland compositor and tiling support.",
+  "wiki": "COSMIC (desktop environment)",
+  "url": "https://system76.com/cosmic",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-25"
+}

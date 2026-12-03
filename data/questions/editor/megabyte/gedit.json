@@ -1,0 +1,14 @@
+{
+  "name": "gedit",
+  "aliases": [
+    "gnome gedit"
+  ],
+  "trap": false,
+  "desc": "gedit is a free, open-source text editor for GNOME, designed for simplicity and extensibility through plugins.",
+  "wiki": "Gedit",
+  "url": "https://gedit-technology.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-10"
+}

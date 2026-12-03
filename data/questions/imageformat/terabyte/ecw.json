@@ -1,0 +1,15 @@
+{
+  "name": "ECW",
+  "aliases": [
+    "Enhanced Compression Wavelet"
+  ],
+  "trap": false,
+  "desc": "ECW is a wavelet-compressed geospatial image format.",
+  "wiki": "ECW (file format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-70"
+}

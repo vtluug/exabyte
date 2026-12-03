@@ -1,0 +1,16 @@
+{
+  "name": "Session hijacking",
+  "aliases": [
+    "session hijack",
+    "cookie hijacking"
+  ],
+  "trap": false,
+  "desc": "Session hijacking steals or guesses a session token to impersonate an authenticated user.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-26"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SLUG",
+  "aliases": [
+    "Sydney Linux Users Group"
+  ],
+  "trap": false,
+  "desc": "SLUG is the Sydney Linux Users Group.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-19"
+}

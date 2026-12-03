@@ -1,0 +1,11 @@
+{
+  "id": "language-429",
+  "name": "Actor",
+  "wiki": "Actor (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 254,
+  "desc": "The Actor programming language was invented by Charles Duff of The Whitewater Group in 1988. It was an offshoot of some object-oriented extensions to the Forth language he had been working on. Actor is a pure object-oriented language in the style of Smalltalk. Like Smalltalk, everything is an object,",
+  "page_title": "Actor (programming language)",
+  "trap": false
+}

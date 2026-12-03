@@ -1,0 +1,12 @@
+{
+  "name": "Xonotic",
+  "aliases": [],
+  "trap": true,
+  "desc": "Free and open-source arena first-person shooter forked from Nexuiz, featuring fast movement, futuristic weapons, and community-run servers.",
+  "wiki": "Xonotic",
+  "url": "https://xonotic.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-10"
+}

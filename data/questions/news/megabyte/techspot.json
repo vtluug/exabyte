@@ -1,0 +1,14 @@
+{
+  "name": "TechSpot",
+  "aliases": [
+    "Tech Spot"
+  ],
+  "trap": false,
+  "desc": "TechSpot is a technology news and reviews site covering hardware, software, and gaming.",
+  "wiki": "TechSpot",
+  "url": "https://www.techspot.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-25"
+}

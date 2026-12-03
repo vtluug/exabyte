@@ -1,0 +1,15 @@
+{
+  "name": "launch_daemon",
+  "aliases": [
+    "haiku launch daemon"
+  ],
+  "trap": false,
+  "desc": "launch_daemon is Haiku's service manager and init system, starting system and user services at boot.",
+  "wiki": "Haiku (operating system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-30"
+}

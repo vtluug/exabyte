@@ -1,0 +1,15 @@
+{
+  "name": "Curve25519",
+  "aliases": [
+    "X25519"
+  ],
+  "trap": false,
+  "desc": "Curve25519 is an elliptic curve used for fast, secure key exchange.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-15"
+}

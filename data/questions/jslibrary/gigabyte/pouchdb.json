@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-91",
+  "name": "PouchDB",
+  "aliases": [
+    "pouch db"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "PouchDB is an open-source JavaScript database that syncs with CouchDB.",
+  "wiki": "PouchDB",
+  "url": "https://pouchdb.com",
+  "trap": false
+}

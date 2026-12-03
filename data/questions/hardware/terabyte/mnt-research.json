@@ -1,0 +1,14 @@
+{
+  "id": "hardware-323",
+  "name": "MNT Research",
+  "aliases": [
+    "mnt"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "MNT Research makes open-hardware, repairable computers such as the MNT Reform.",
+  "wiki": "MNT Research",
+  "url": "https://mntre.com",
+  "trap": false
+}

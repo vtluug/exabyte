@@ -1,0 +1,16 @@
+{
+  "name": "JPEG XR",
+  "aliases": [
+    "HD Photo",
+    "JXR"
+  ],
+  "trap": false,
+  "desc": "JPEG XR is a Microsoft image format with HDR and lossless support.",
+  "wiki": "JPEG XR",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-27"
+}

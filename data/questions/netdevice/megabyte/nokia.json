@@ -1,0 +1,15 @@
+{
+  "name": "Nokia",
+  "aliases": [
+    "Nokia Networks"
+  ],
+  "trap": false,
+  "desc": "Nokia is a Finnish telecommunications equipment company known for network infrastructure.",
+  "wiki": null,
+  "url": "https://www.nokia.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-32"
+}

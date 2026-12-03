@@ -1,0 +1,15 @@
+{
+  "name": "FileCore",
+  "aliases": [
+    "filecore filesystem"
+  ],
+  "trap": false,
+  "desc": "FileCore is the RISC OS filesystem that underlies ADFS and other Acorn storage formats.",
+  "wiki": null,
+  "url": "https://www.riscosopen.org/wiki/documentation/show/FileCore",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-76"
+}

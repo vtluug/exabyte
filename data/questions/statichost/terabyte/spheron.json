@@ -1,0 +1,15 @@
+{
+  "name": "Spheron",
+  "aliases": [
+    "Spheron Network"
+  ],
+  "trap": false,
+  "desc": "Spheron is a decentralized hosting platform for deploying static sites to IPFS and other Web3 networks.",
+  "wiki": null,
+  "url": "https://spheron.network/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-40"
+}

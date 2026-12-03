@@ -1,0 +1,14 @@
+{
+  "name": "Lumina",
+  "aliases": [
+    "lumina desktop"
+  ],
+  "trap": false,
+  "desc": "Lumina is a lightweight desktop environment developed for FreeBSD and other Unix-like systems, built with Qt and focused on simplicity.",
+  "wiki": "Lumina (desktop environment)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-52"
+}

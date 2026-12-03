@@ -1,0 +1,15 @@
+{
+  "name": "Armbian",
+  "aliases": [
+    "Armbian Linux"
+  ],
+  "trap": false,
+  "desc": "Armbian is a build framework and Linux distribution for ARM single-board computers based on Debian or Ubuntu.",
+  "wiki": null,
+  "url": "https://www.armbian.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-22"
+}

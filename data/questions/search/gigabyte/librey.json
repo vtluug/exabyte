@@ -1,0 +1,15 @@
+{
+  "name": "LibreY",
+  "aliases": [
+    "Libre Y"
+  ],
+  "trap": false,
+  "desc": "LibreY is a privacy-respecting metasearch engine frontend.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-58"
+}

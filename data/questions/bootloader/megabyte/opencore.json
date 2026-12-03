@@ -1,0 +1,14 @@
+{
+  "name": "OpenCore",
+  "aliases": [
+    "opencore bootloader"
+  ],
+  "trap": false,
+  "desc": "OpenCore is a modular bootloader from the Acidanthera project, used for Hackintosh builds and supported Macs as a replacement for Clover.",
+  "wiki": null,
+  "url": "https://github.com/acidanthera/OpenCorePkg",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-8"
+}

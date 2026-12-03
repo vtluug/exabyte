@@ -1,0 +1,13 @@
+{
+  "id": "distro-4",
+  "name": "Fedora",
+  "wiki": "Fedora (operating system)",
+  "aliases": [
+    "fedora linux"
+  ],
+  "source": "List of Linux distributions",
+  "views": 36171,
+  "desc": "Fedora Linux is a Linux distribution developed by the Fedora Project. It was originally developed in 2003 as a continuation of the Red Hat Linux project. It contains software distributed under various free and open-source licenses and aims to be on the leading edge of open-source technologies.",
+  "page_title": "Fedora Linux",
+  "trap": false
+}

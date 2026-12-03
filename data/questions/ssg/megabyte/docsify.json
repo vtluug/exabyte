@@ -1,0 +1,13 @@
+{
+  "name": "Docsify",
+  "aliases": [],
+  "trap": false,
+  "desc": "Docsify generates documentation sites dynamically from Markdown without a build step.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-15"
+}

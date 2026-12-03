@@ -1,0 +1,15 @@
+{
+  "name": "make",
+  "aliases": [
+    "GNU make",
+    "make build tool"
+  ],
+  "trap": false,
+  "desc": "Stuart Feldman created make at Bell Labs in 1976 to automate builds from dependency rules.",
+  "wiki": "Make (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-15"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "browser-60",
+  "name": "Comodo Dragon",
+  "wiki": "Comodo Dragon",
+  "aliases": [
+    "dragon browser"
+  ],
+  "source": "List of web browsers",
+  "views": 795,
+  "desc": "Comodo Dragon is a discontinued freeware web browser based on Chromium and produced by Comodo Group. Sporting a similar interface to Google Chrome, Dragon does not implement Chrome's user tracking and some other potentially privacy-compromising features, replacing them with its own user tracking implementations,",
+  "page_title": "Comodo Dragon",
+  "trap": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "browser-167",
+  "name": "Ghostzilla",
+  "wiki": "Ghostzilla",
+  "aliases": [],
+  "source": "List of web browsers",
+  "views": 198,
+  "desc": "Ghostzilla is a discontinued open source web browser for Microsoft Windows based on Mozilla Application Suite 1.0.1. It ran the browser inside the window space of another application (e.g. in Microsoft Outlook), where the page was then made to look like the content in an email.",
+  "page_title": "Ghostzilla",
+  "trap": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-11",
+  "name": "visionOS",
+  "wiki": "visionOS",
+  "aliases": [
+    "vision os"
+  ],
+  "source": "List of operating systems",
+  "views": 6274,
+  "desc": "visionOS is an extended reality operating system derived primarily from iPadOS and its core frameworks (including UIKit, SwiftUI, ARKit and RealityKit), and mixed reality-specific frameworks for foveated rendering and real-time interaction. It was developed by Apple Inc.",
+  "page_title": "VisionOS",
+  "trap": false
+}

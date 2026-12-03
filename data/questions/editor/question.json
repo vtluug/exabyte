@@ -1,0 +1,53 @@
+{
+  "id": "editor",
+  "prompt": "Name a text editor",
+  "short": "Text editor",
+  "invalid": [
+    {
+      "match": [
+        "microsoft word",
+        "ms word",
+        "word"
+      ],
+      "message": "That is not a text editor."
+    },
+    {
+      "match": [
+        "libreoffice writer",
+        "writer"
+      ],
+      "message": "That is not a text editor."
+    },
+    {
+      "match": [
+        "intellij",
+        "intellij idea"
+      ],
+      "message": "That is not a text editor."
+    },
+    {
+      "match": [
+        "sed"
+      ],
+      "message": "That is not a text editor."
+    },
+    {
+      "match": [
+        "cat"
+      ],
+      "message": "That is not a text editor."
+    },
+    {
+      "match": [
+        "less"
+      ],
+      "message": "That is not a text editor."
+    },
+    {
+      "match": [
+        "wordpad"
+      ],
+      "message": "That is not a text editor."
+    }
+  ]
+}

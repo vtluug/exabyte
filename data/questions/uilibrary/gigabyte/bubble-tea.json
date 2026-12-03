@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-42",
+  "name": "Bubble Tea",
+  "aliases": [
+    "bubbletea"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Bubble Tea is a Go framework for terminal user interfaces based on The Elm Architecture.",
+  "wiki": null,
+  "url": "https://github.com/charmbracelet/bubbletea",
+  "trap": false
+}

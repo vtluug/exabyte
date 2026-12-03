@@ -1,0 +1,16 @@
+{
+  "name": "BLASTPASS",
+  "aliases": [
+    "CVE-2023-4863",
+    "BLASTPASS exploit"
+  ],
+  "trap": false,
+  "desc": "A zero-click iOS exploit chain that abused the libwebp heap buffer overflow tracked as CVE-2023-4863.",
+  "wiki": null,
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4863",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-34"
+}

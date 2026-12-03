@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-160",
+  "name": "Ajv",
+  "aliases": [
+    "ajv"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Ajv is a JSON Schema validator for JavaScript.",
+  "wiki": "Ajv",
+  "url": "https://ajv.js.org",
+  "trap": false
+}

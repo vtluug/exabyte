@@ -1,0 +1,13 @@
+{
+  "id": "os-194",
+  "name": "KERNAL",
+  "wiki": "KERNAL",
+  "aliases": [
+    "commodore kernal"
+  ],
+  "source": "List of operating systems",
+  "views": 1831,
+  "desc": "KERNAL is Commodore's name for the ROM-resident operating system core used in its 8-bit home computers, from the PET in 1977 to its successors the VIC-20, Commodore 64, Plus/4, Commodore 16, and Commodore 128, all of which used extended but related versions of the KERNAL.",
+  "page_title": "KERNAL",
+  "trap": false
+}

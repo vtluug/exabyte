@@ -1,0 +1,16 @@
+{
+  "name": "find",
+  "aliases": [
+    "find command",
+    "Unix find"
+  ],
+  "trap": false,
+  "desc": "find is the Unix file search utility written by Dick Haight at Bell Labs.",
+  "wiki": "Find (Unix)",
+  "url": "https://en.wikipedia.org/wiki/Find_(Unix)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-50"
+}

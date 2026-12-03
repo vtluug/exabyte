@@ -1,0 +1,15 @@
+{
+  "name": "PAM",
+  "aliases": [
+    "Portable Arbitrary Map"
+  ],
+  "trap": false,
+  "desc": "PAM is a Netpbm format for arbitrary image channels and depth.",
+  "wiki": "Netpbm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-56"
+}

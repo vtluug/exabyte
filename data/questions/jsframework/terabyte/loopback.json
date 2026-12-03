@@ -1,0 +1,16 @@
+{
+  "name": "LoopBack",
+  "aliases": [
+    "loopback.js",
+    "loopbackjs"
+  ],
+  "trap": false,
+  "desc": "LoopBack is a Node.js framework for building APIs from data models and connectors.",
+  "wiki": null,
+  "url": "https://loopback.io",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "jsframework-53"
+}

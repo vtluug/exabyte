@@ -1,0 +1,14 @@
+{
+  "id": "distro-130",
+  "name": "Kaisen Linux",
+  "aliases": [
+    "kaisen"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Kaisen Linux is a Debian-based distribution aimed at IT professionals.",
+  "wiki": "Kaisen Linux",
+  "url": null,
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Qt License",
+  "aliases": [
+    "Qt Commercial License"
+  ],
+  "trap": false,
+  "desc": "Qt is available under commercial and open-source licenses such as LGPL.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-40"
+}

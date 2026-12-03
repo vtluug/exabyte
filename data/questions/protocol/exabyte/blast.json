@@ -1,0 +1,14 @@
+{
+  "name": "BLAST",
+  "aliases": [
+    "Blocked Asynchronous Transmission"
+  ],
+  "trap": false,
+  "desc": "BLAST (Blocked Asynchronous Transmission) is a serial file-transfer protocol designed for noisy links.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-60"
+}

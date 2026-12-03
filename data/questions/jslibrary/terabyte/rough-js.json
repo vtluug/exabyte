@@ -1,0 +1,15 @@
+{
+  "name": "Rough.js",
+  "aliases": [
+    "Rough"
+  ],
+  "trap": false,
+  "desc": "Rough.js is a graphics library for drawing hand-drawn, sketch-style shapes on Canvas and SVG.",
+  "wiki": null,
+  "url": "https://roughjs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-154"
+}

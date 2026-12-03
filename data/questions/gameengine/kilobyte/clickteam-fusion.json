@@ -1,0 +1,16 @@
+{
+  "name": "Clickteam Fusion",
+  "aliases": [
+    "Fusion 2.5",
+    "Multimedia Fusion"
+  ],
+  "trap": false,
+  "desc": "Clickteam Fusion is a visual game development tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-12"
+}

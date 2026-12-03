@@ -1,0 +1,13 @@
+{
+  "name": "Segment tree",
+  "aliases": [],
+  "trap": false,
+  "desc": "A segment tree supports range queries and updates.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-24"
+}

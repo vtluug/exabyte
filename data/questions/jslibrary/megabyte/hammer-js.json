@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-18",
+  "name": "Hammer.js",
+  "aliases": [
+    "hammerjs",
+    "hammer"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Hammer.js is a JavaScript library for multi-touch gestures.",
+  "wiki": "Hammer.js",
+  "url": "https://hammerjs.github.io",
+  "trap": false
+}

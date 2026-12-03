@@ -1,0 +1,14 @@
+{
+  "name": "GNOME Console",
+  "aliases": [
+    "kgx"
+  ],
+  "trap": false,
+  "desc": "GNOME Console (kgx) is a simple terminal emulator for GNOME.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-33"
+}

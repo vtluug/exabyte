@@ -1,0 +1,15 @@
+{
+  "name": "Edie Windsor",
+  "aliases": [
+    "Edith Windsor"
+  ],
+  "trap": false,
+  "desc": "Edie Windsor was an IBM programmer and LGBTQ+ rights activist whose case struck down DOMA.",
+  "wiki": "Edie Windsor",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "pride-6"
+}

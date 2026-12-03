@@ -1,0 +1,15 @@
+{
+  "name": "Foiled twisted pair",
+  "aliases": [
+    "FTP cable"
+  ],
+  "trap": false,
+  "desc": "Foiled twisted pair adds an overall foil shield around the cable.",
+  "wiki": "Twisted pair",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-68"
+}

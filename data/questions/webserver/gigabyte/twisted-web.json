@@ -1,0 +1,13 @@
+{
+  "name": "Twisted Web",
+  "aliases": [],
+  "trap": false,
+  "desc": "Twisted Web is the HTTP server and web framework component of the Twisted networking engine for Python.",
+  "wiki": null,
+  "url": "https://twisted.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-37"
+}

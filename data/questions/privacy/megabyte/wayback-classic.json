@@ -1,0 +1,12 @@
+{
+  "name": "Wayback Classic",
+  "aliases": [],
+  "trap": false,
+  "desc": "Wayback Classic is an open-source frontend for the Wayback Machine that presents archived pages in a simpler interface.",
+  "wiki": null,
+  "url": "https://github.com/ticky/wayback-classic",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-16"
+}

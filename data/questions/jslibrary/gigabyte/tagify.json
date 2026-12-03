@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-108",
+  "name": "Tagify",
+  "aliases": [
+    "tagify"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Tagify is a lightweight tag-input library with autocomplete and drag-and-drop support.",
+  "wiki": null,
+  "url": "https://yaireo.github.io/tagify/",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-15",
+  "name": "CesiumJS",
+  "aliases": [
+    "cesium"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "CesiumJS is a JavaScript library for 3D geospatial visualization.",
+  "wiki": "Cesium (software)",
+  "url": "https://cesium.com/platform/cesiumjs/",
+  "trap": false
+}

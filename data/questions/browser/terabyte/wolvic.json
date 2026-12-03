@@ -1,0 +1,13 @@
+{
+  "name": "Wolvic",
+  "aliases": [],
+  "trap": false,
+  "desc": "Wolvic is an open-source web browser for virtual and augmented reality headsets, forked from Firefox Reality.",
+  "wiki": null,
+  "url": "https://wolvic.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-155"
+}

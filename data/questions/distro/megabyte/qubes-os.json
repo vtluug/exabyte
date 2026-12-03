@@ -1,0 +1,13 @@
+{
+  "id": "distro-71",
+  "name": "Qubes OS",
+  "wiki": "Qubes OS",
+  "aliases": [
+    "qubes"
+  ],
+  "source": "List of Linux distributions",
+  "views": 10485,
+  "desc": "Qubes OS is a security-focused desktop operating system that aims to provide security through compartmentalization. Compartmentalization is provided through the use of virtualization technology. This allows the segmentation of applications into secure virtual machines called qubes.",
+  "page_title": "Qubes OS",
+  "trap": false
+}

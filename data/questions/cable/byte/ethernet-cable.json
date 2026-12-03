@@ -1,0 +1,16 @@
+{
+  "name": "Ethernet cable",
+  "aliases": [
+    "Ethernet",
+    "network cable"
+  ],
+  "trap": false,
+  "desc": "Ethernet cable carries twisted-pair network signals, commonly with RJ45 connectors.",
+  "wiki": "Ethernet",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-3"
+}

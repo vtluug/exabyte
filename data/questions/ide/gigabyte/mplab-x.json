@@ -1,0 +1,15 @@
+{
+  "name": "MPLAB X",
+  "aliases": [
+    "MPLAB X IDE"
+  ],
+  "trap": false,
+  "desc": "MPLAB X is Microchip's IDE for PIC and dsPIC development.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-57"
+}

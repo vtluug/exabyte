@@ -1,0 +1,12 @@
+{
+  "name": "Phabricator",
+  "aliases": [],
+  "trap": false,
+  "desc": "Phabricator was an open-source suite including Diffusion for Git hosting and Differential for code review; now discontinued.",
+  "wiki": "Phabricator",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-10"
+}

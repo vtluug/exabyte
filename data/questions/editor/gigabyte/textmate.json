@@ -1,0 +1,14 @@
+{
+  "name": "TextMate",
+  "aliases": [
+    "textmate editor"
+  ],
+  "trap": false,
+  "desc": "TextMate is a general-purpose macOS text editor by MacroMates, known for its grammar and bundle system.",
+  "wiki": "TextMate",
+  "url": "https://macromates.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-44"
+}

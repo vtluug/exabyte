@@ -1,0 +1,14 @@
+{
+  "name": "Tiiny.host",
+  "aliases": [
+    "tiinyhost"
+  ],
+  "trap": false,
+  "desc": "Tiiny.host is a simple static host: upload a ZIP or HTML file and get a live link, with custom domains on paid plans.",
+  "wiki": null,
+  "url": "https://tiiny.host/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-12"
+}

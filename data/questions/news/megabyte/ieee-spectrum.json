@@ -1,0 +1,15 @@
+{
+  "name": "IEEE Spectrum",
+  "aliases": [
+    "Spectrum IEEE"
+  ],
+  "trap": false,
+  "desc": "Technology news and analysis publication from IEEE.",
+  "wiki": "IEEE Spectrum",
+  "url": "https://spectrum.ieee.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-21"
+}

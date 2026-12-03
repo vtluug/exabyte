@@ -1,0 +1,15 @@
+{
+  "name": "Fibonacci heap",
+  "aliases": [
+    "Fib heap"
+  ],
+  "trap": false,
+  "desc": "Mergeable heap with amortized constant-time insert and decrease-key.",
+  "wiki": "Fibonacci heap",
+  "url": "https://en.wikipedia.org/wiki/Fibonacci_heap",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-57"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Firebase Realtime Database",
+  "aliases": [
+    "Firebase RTDB"
+  ],
+  "trap": false,
+  "desc": "Firebase Realtime Database is a cloud-hosted NoSQL database with live sync.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-29"
+}

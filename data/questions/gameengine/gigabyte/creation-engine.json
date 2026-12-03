@@ -1,0 +1,15 @@
+{
+  "name": "Creation Engine",
+  "aliases": [
+    "Creation Engine 2"
+  ],
+  "trap": false,
+  "desc": "Bethesda game engine used for Skyrim, Fallout, and Starfield.",
+  "wiki": "Creation Engine",
+  "url": "https://bethesda.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-59"
+}

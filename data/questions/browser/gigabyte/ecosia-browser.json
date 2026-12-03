@@ -1,0 +1,15 @@
+{
+  "name": "Ecosia Browser",
+  "aliases": [
+    "Ecosia"
+  ],
+  "trap": false,
+  "desc": "Ecosia Browser is a web browser from the Ecosia search engine, which uses its profits to fund environmental projects.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Ecosia",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-66"
+}

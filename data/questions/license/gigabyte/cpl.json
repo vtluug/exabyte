@@ -1,0 +1,15 @@
+{
+  "name": "CPL",
+  "aliases": [
+    "Common Public License"
+  ],
+  "trap": false,
+  "desc": "The CPL was an early Eclipse Foundation copyleft license.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-52"
+}

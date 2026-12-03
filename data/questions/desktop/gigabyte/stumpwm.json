@@ -1,0 +1,12 @@
+{
+  "name": "StumpWM",
+  "aliases": [],
+  "trap": false,
+  "desc": "StumpWM is a tiling window manager for X11 written in Common Lisp, configured and extended interactively in Lisp.",
+  "wiki": "StumpWM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-37"
+}

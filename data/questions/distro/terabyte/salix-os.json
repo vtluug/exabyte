@@ -1,0 +1,13 @@
+{
+  "id": "distro-254",
+  "name": "Salix OS",
+  "wiki": "Salix OS",
+  "aliases": [
+    "Salix"
+  ],
+  "source": "List of Linux distributions",
+  "views": 862,
+  "desc": "Salix OS is a multi-purpose Linux distribution based on Slackware.",
+  "page_title": "Salix OS",
+  "trap": false
+}

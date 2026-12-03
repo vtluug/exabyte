@@ -1,0 +1,13 @@
+{
+  "id": "os-233",
+  "name": "RISC iX",
+  "wiki": "RISC iX",
+  "aliases": [
+    "riscix"
+  ],
+  "source": "List of operating systems",
+  "views": 607,
+  "desc": "RISC iX is a discontinued Unix operating system designed to run on a series of workstations based on the Acorn Archimedes microcomputer. Heavily based on 4.3BSD, it was initially completed in 1988, a year after Arthur but before RISC OS. It was introduced in the ARM2-based R140 workstation in 1989,",
+  "page_title": "RISC iX",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Headless UI",
+  "aliases": [
+    "HeadlessUI"
+  ],
+  "trap": false,
+  "desc": "Headless UI provides unstyled, accessible UI components for React and Vue.",
+  "wiki": null,
+  "url": "https://headlessui.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "uilibrary-55"
+}

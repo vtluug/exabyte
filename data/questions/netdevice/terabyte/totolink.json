@@ -1,0 +1,13 @@
+{
+  "name": "Totolink",
+  "aliases": [],
+  "trap": false,
+  "desc": "Totolink is a Chinese networking equipment brand.",
+  "wiki": null,
+  "url": "https://www.totolink.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-76"
+}

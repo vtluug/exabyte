@@ -1,0 +1,15 @@
+{
+  "name": "3Com",
+  "aliases": [
+    "3Com Corporation"
+  ],
+  "trap": false,
+  "desc": "3Com was an early networking company known for Ethernet and network interface cards.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-40"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Porkbun",
+  "aliases": [
+    "Pork Bun"
+  ],
+  "trap": false,
+  "desc": "Porkbun is an independent domain registrar known for simple pricing.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-10"
+}

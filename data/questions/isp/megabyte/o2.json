@@ -1,0 +1,16 @@
+{
+  "name": "O2",
+  "aliases": [
+    "O2 UK",
+    "Telef\u00f3nica UK"
+  ],
+  "trap": false,
+  "desc": "O2 is a telecommunications brand owned by Telef\u00f3nica that provides mobile and broadband services in the UK and Germany.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/O2_(brand)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-37"
+}

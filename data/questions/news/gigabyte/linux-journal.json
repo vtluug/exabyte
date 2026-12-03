@@ -1,0 +1,14 @@
+{
+  "name": "Linux Journal",
+  "aliases": [
+    "LinuxJournal"
+  ],
+  "trap": false,
+  "desc": "Linux Journal was a long-running Linux and open-source magazine and website.",
+  "wiki": "Linux Journal",
+  "url": "https://www.linuxjournal.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-47"
+}

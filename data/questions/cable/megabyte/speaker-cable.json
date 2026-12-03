@@ -1,0 +1,15 @@
+{
+  "name": "Speaker cable",
+  "aliases": [
+    "speaker wire"
+  ],
+  "trap": false,
+  "desc": "Speaker cable carries amplified audio from an amplifier to loudspeakers.",
+  "wiki": "Speaker wire",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-53"
+}

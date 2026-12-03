@@ -1,0 +1,15 @@
+{
+  "name": "Ulead MediaStudio Pro",
+  "aliases": [
+    "MediaStudio Pro"
+  ],
+  "trap": false,
+  "desc": "Discontinued video editing software from Ulead Systems.",
+  "wiki": "Ulead MediaStudio Pro",
+  "url": "https://en.wikipedia.org/wiki/Ulead_MediaStudio_Pro",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-66"
+}

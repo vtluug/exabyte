@@ -1,0 +1,14 @@
+{
+  "name": "Kermit 95",
+  "aliases": [
+    "K95"
+  ],
+  "trap": false,
+  "desc": "Kermit 95 is a terminal emulator and communications client for Windows and OS/2 from the Kermit Project.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-61"
+}

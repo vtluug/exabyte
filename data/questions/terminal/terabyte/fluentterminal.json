@@ -1,0 +1,15 @@
+{
+  "name": "FluentTerminal",
+  "aliases": [
+    "Fluent Terminal"
+  ],
+  "trap": false,
+  "desc": "FluentTerminal is a Windows terminal emulator with Fluent Design and tabs.",
+  "wiki": null,
+  "url": "https://github.com/felixse/FluentTerminal",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "terminal-58"
+}

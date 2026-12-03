@@ -1,0 +1,15 @@
+{
+  "name": "Mantine",
+  "aliases": [
+    "Mantine UI"
+  ],
+  "trap": false,
+  "desc": "Mantine is a React component library with hooks and theming.",
+  "wiki": null,
+  "url": "https://mantine.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "uilibrary-17"
+}

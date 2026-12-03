@@ -1,0 +1,16 @@
+{
+  "name": "Remote file inclusion",
+  "aliases": [
+    "RFI",
+    "remote file inclusion vulnerability"
+  ],
+  "trap": false,
+  "desc": "A vulnerability where an application includes a remote file based on user input, often leading to remote code execution.",
+  "wiki": null,
+  "url": "https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/11.2-Testing_for_Remote_File_Inclusion",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-70"
+}

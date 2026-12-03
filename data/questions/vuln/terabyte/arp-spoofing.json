@@ -1,0 +1,15 @@
+{
+  "name": "ARP spoofing",
+  "aliases": [
+    "ARP poisoning",
+    "ARP spoofing attack"
+  ],
+  "trap": false,
+  "desc": "ARP spoofing sends forged ARP replies to associate an attacker's MAC address with another host's IP on a local network.",
+  "wiki": "ARP spoofing",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-81"
+}

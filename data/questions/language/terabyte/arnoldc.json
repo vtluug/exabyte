@@ -1,0 +1,14 @@
+{
+  "id": "language-443",
+  "name": "ArnoldC",
+  "aliases": [
+    "arnold c"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "ArnoldC is an esoteric language whose keywords are Arnold Schwarzenegger quotes.",
+  "wiki": null,
+  "url": "https://github.com/lhartikk/ArnoldC",
+  "trap": false
+}

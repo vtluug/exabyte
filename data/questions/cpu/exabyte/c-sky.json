@@ -1,0 +1,14 @@
+{
+  "id": "cpu-74",
+  "name": "C-SKY",
+  "aliases": [
+    "csky"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "C-SKY is a Chinese RISC instruction set architecture.",
+  "wiki": "C-SKY",
+  "url": null,
+  "trap": false
+}

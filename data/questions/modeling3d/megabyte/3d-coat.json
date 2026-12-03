@@ -1,0 +1,13 @@
+{
+  "name": "3D-Coat",
+  "aliases": [],
+  "trap": false,
+  "desc": "3D-Coat is a digital sculpting and texture painting application.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-26"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Angband",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free and open-source dungeon-crawling roguelike derived from Moria and inspired by Tolkien, with deep item and monster systems.",
+  "wiki": "Angband (video game)",
+  "url": "https://angband.github.io/angband/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-114"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Tiny Tiny RSS",
+  "aliases": [
+    "TTRSS",
+    "TinyTinyRSS"
+  ],
+  "trap": false,
+  "desc": "Tiny Tiny RSS is a self-hosted web-based RSS feed reader and aggregator with a plugin ecosystem.",
+  "wiki": "Tiny Tiny RSS",
+  "url": "https://tt-rss.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-63"
+}

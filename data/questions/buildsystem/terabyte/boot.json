@@ -1,0 +1,15 @@
+{
+  "name": "Boot",
+  "aliases": [
+    "Boot Clojure"
+  ],
+  "trap": false,
+  "desc": "Boot is a Clojure build tool that composes build tasks as a pipeline of functions.",
+  "wiki": null,
+  "url": "https://github.com/boot-clj/boot",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-59"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Typesense",
+  "aliases": [],
+  "trap": false,
+  "desc": "Typesense is an open-source search engine optimized for instant search.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-11"
+}

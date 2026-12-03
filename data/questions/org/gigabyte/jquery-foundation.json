@@ -1,0 +1,15 @@
+{
+  "name": "jQuery Foundation",
+  "aliases": [
+    "jquery.org"
+  ],
+  "trap": false,
+  "desc": "The jQuery Foundation was a nonprofit that supported jQuery and other JavaScript projects before merging into the JS Foundation.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/JQuery_Foundation",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-31"
+}

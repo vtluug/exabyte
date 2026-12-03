@@ -1,0 +1,15 @@
+{
+  "name": "Fastly",
+  "aliases": [
+    "Fastly CDN"
+  ],
+  "trap": false,
+  "desc": "Fastly is an edge cloud and CDN provider.",
+  "wiki": null,
+  "url": "https://www.fastly.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hosting-16"
+}

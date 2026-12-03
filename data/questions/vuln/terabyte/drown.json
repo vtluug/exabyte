@@ -1,0 +1,15 @@
+{
+  "name": "DROWN",
+  "aliases": [
+    "DROWN attack",
+    "CVE-2016-0800"
+  ],
+  "trap": false,
+  "desc": "DROWN exploited servers still supporting SSLv2 to decrypt TLS traffic and impersonate services through cross-protocol attacks.",
+  "wiki": "DROWN attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-88"
+}

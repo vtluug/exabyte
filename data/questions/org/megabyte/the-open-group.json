@@ -1,0 +1,13 @@
+{
+  "name": "The Open Group",
+  "aliases": [],
+  "trap": false,
+  "desc": "The Open Group is a standards consortium that owns the UNIX trademark and publishes POSIX-related standards.",
+  "wiki": null,
+  "url": "https://www.opengroup.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "org-26"
+}

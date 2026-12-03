@@ -1,0 +1,14 @@
+{
+  "name": "FastTrack",
+  "aliases": [
+    "KaZaA protocol"
+  ],
+  "trap": false,
+  "desc": "FastTrack was a peer-to-peer file-sharing protocol used by KaZaA and other early-2000s clients.",
+  "wiki": "FastTrack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-20"
+}

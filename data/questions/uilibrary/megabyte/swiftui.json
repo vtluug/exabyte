@@ -1,0 +1,12 @@
+{
+  "name": "SwiftUI",
+  "aliases": [],
+  "trap": false,
+  "desc": "SwiftUI is Apple's declarative UI framework for building apps across iOS, macOS, watchOS and tvOS using Swift.",
+  "wiki": "SwiftUI",
+  "url": "https://developer.apple.com/swiftui/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-22"
+}

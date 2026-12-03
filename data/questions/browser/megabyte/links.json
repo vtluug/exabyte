@@ -1,0 +1,11 @@
+{
+  "id": "browser-30",
+  "name": "Links",
+  "wiki": "Links (web browser)",
+  "aliases": [],
+  "source": "List of web browsers",
+  "views": 3953,
+  "desc": "Links is a free software text and graphical web browser with a pull-down menu system. It renders complex pages, has partial HTML 4.0 support (including tables, frames, and support for UTF-8), supports color and monochrome terminals, and allows horizontal scrolling.",
+  "page_title": "Links (web browser)",
+  "trap": false
+}

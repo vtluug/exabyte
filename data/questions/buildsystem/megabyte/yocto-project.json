@@ -1,0 +1,15 @@
+{
+  "name": "Yocto Project",
+  "aliases": [
+    "Yocto"
+  ],
+  "trap": false,
+  "desc": "The Yocto Project is an open source collaboration that provides tools for building custom embedded Linux distributions.",
+  "wiki": null,
+  "url": "https://www.yoctoproject.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-39"
+}

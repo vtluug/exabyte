@@ -1,0 +1,15 @@
+{
+  "name": "Ikoula",
+  "aliases": [
+    "Ikoula Net"
+  ],
+  "trap": false,
+  "desc": "Ikoula is a French hosting provider offering dedicated servers and cloud services.",
+  "wiki": null,
+  "url": "https://www.ikoula.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-87"
+}

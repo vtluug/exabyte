@@ -1,0 +1,14 @@
+{
+  "name": "diff",
+  "aliases": [
+    "diff utility"
+  ],
+  "trap": false,
+  "desc": "Douglas McIlroy wrote the original diff utility at Bell Labs in the early 1970s.",
+  "wiki": "Diff",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-49"
+}

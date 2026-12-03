@@ -1,0 +1,15 @@
+{
+  "name": "Session fixation",
+  "aliases": [
+    "session fixation attack",
+    "session fixation vulnerability"
+  ],
+  "trap": false,
+  "desc": "Session fixation forces a victim to use an attacker-known session identifier, which the attacker then reuses after login.",
+  "wiki": "Session fixation",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-100"
+}

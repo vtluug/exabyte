@@ -1,0 +1,13 @@
+{
+  "name": "FydeOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "FydeOS is a ChromiumOS-based operating system that runs web, Android, and Linux applications.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/FydeOS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-217"
+}

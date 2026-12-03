@@ -1,0 +1,15 @@
+{
+  "name": "React",
+  "aliases": [
+    "reactjs",
+    "react.js"
+  ],
+  "trap": false,
+  "desc": "React is a declarative, component-based JavaScript framework for building user interfaces, maintained by Meta and widely used for web and native apps.",
+  "wiki": "React (software)",
+  "url": "https://react.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-3"
+}

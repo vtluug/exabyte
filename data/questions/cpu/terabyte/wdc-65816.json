@@ -1,0 +1,16 @@
+{
+  "name": "WDC 65816",
+  "aliases": [
+    "65816",
+    "65C816"
+  ],
+  "trap": false,
+  "desc": "The WDC 65816 is a 16-bit extension of the 6502, used in the Apple IIGS and Super Nintendo.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-69"
+}

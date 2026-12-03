@@ -1,0 +1,15 @@
+{
+  "name": "Heliax",
+  "aliases": [
+    "Heliax cable"
+  ],
+  "trap": false,
+  "desc": "Heliax is a corrugated coaxial cable for low-loss radio frequency runs.",
+  "wiki": "Heliax",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-104"
+}

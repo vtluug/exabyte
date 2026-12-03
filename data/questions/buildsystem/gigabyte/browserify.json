@@ -1,0 +1,15 @@
+{
+  "name": "Browserify",
+  "aliases": [
+    "Browserify.js"
+  ],
+  "trap": false,
+  "desc": "Browserify bundles Node.js modules for the browser.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-40"
+}

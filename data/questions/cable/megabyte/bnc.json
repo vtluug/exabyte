@@ -1,0 +1,15 @@
+{
+  "name": "BNC",
+  "aliases": [
+    "BNC cable"
+  ],
+  "trap": false,
+  "desc": "BNC cable is a coaxial cable with bayonet connectors used in video and test gear.",
+  "wiki": "BNC connector",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-27"
+}

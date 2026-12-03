@@ -1,0 +1,15 @@
+{
+  "name": "Visual Studio for Mac",
+  "aliases": [
+    "VS for Mac"
+  ],
+  "trap": false,
+  "desc": "Visual Studio for Mac was Microsoft's IDE for macOS, retired in 2024 in favor of VS Code and cloud workflows.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Visual_Studio_for_Mac",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-67"
+}

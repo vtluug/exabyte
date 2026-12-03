@@ -1,0 +1,13 @@
+{
+  "name": "Mullvad VPN",
+  "aliases": [],
+  "trap": false,
+  "desc": "A Swedish privacy-focused VPN service known for flat-rate pricing and anonymous account numbers.",
+  "wiki": "Mullvad",
+  "url": "https://mullvad.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-18"
+}

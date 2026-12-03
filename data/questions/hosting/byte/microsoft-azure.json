@@ -1,0 +1,13 @@
+{
+  "id": "hosting-4",
+  "name": "Microsoft Azure",
+  "wiki": "Microsoft Azure",
+  "aliases": [
+    "Azure"
+  ],
+  "source": "curated web hosting provider list",
+  "views": 25617,
+  "desc": "Microsoft Azure, sometimes stylized Azure, and formerly Windows Azure, is the cloud computing platform developed by Microsoft. It offers management, access and development of applications and services to individuals, companies, and governments through its global infrastructure.",
+  "page_title": "Microsoft Azure",
+  "trap": false
+}

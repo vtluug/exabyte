@@ -1,0 +1,14 @@
+{
+  "id": "os-298",
+  "name": "AOS",
+  "wiki": "Data General AOS",
+  "aliases": [
+    "advanced operating system",
+    "data general aos"
+  ],
+  "source": "List of operating systems",
+  "views": 214,
+  "desc": "Data General AOS (an abbreviation for Advanced Operating System) was the name of a family of operating systems for Data General 16-bit Eclipse C, M, and S minicomputers, followed by AOS/VS and AOS/RT32 (1980) and later AOS/VS II (1988) for the 32-bit Eclipse MV line.",
+  "page_title": "Data General AOS",
+  "trap": false
+}

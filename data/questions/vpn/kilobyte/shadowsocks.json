@@ -1,0 +1,13 @@
+{
+  "name": "Shadowsocks",
+  "aliases": [],
+  "trap": false,
+  "desc": "Shadowsocks is an encrypted proxy protocol designed for censorship circumvention.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-8"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GitHub Pages",
+  "aliases": [
+    "gh pages",
+    "github.io"
+  ],
+  "trap": false,
+  "desc": "GitHub Pages serves static sites straight from a GitHub repository, with free hosting, custom domains and optional Jekyll builds.",
+  "wiki": "GitHub",
+  "url": "https://pages.github.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-1"
+}

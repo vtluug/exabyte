@@ -1,0 +1,13 @@
+{
+  "id": "language-405",
+  "name": "TMG",
+  "wiki": "TMG (language)",
+  "aliases": [
+    "TMG (TransMoGrifier)"
+  ],
+  "source": "List of programming languages",
+  "views": 641,
+  "desc": "In computing, TMG (Transmogrifier) is a recursive descent compiler-compiler developed by Robert M. McClure and presented in 1965.",
+  "page_title": "TMG (language)",
+  "trap": false
+}

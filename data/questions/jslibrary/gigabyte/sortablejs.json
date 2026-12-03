@@ -1,0 +1,14 @@
+{
+  "name": "SortableJS",
+  "aliases": [
+    "sortable"
+  ],
+  "trap": false,
+  "desc": "SortableJS is a JavaScript library for reorderable drag-and-drop lists, tables and grids, with touch support and no dependencies.",
+  "wiki": null,
+  "url": "https://sortablejs.github.io/Sortable",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-104"
+}

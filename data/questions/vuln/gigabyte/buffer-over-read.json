@@ -1,0 +1,15 @@
+{
+  "name": "Buffer over-read",
+  "aliases": [
+    "out-of-bounds read",
+    "buffer overread"
+  ],
+  "trap": false,
+  "desc": "A buffer over-read reads past the end of a buffer, leaking adjacent memory or crashing the process.",
+  "wiki": "Buffer over-read",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-39"
+}

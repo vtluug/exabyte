@@ -1,0 +1,15 @@
+{
+  "name": "Docmost",
+  "aliases": [
+    "Docmost wiki"
+  ],
+  "trap": false,
+  "desc": "Docmost is a self-hosted collaborative wiki and documentation platform.",
+  "wiki": null,
+  "url": "https://docmost.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-72"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-61",
+  "name": "html-to-image",
+  "aliases": [
+    "html to image"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "html-to-image generates images from DOM nodes using SVG and canvas.",
+  "wiki": null,
+  "url": "https://github.com/bubkoo/html-to-image",
+  "trap": false
+}

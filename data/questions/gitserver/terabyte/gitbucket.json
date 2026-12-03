@@ -1,0 +1,12 @@
+{
+  "name": "GitBucket",
+  "aliases": [],
+  "trap": false,
+  "desc": "GitBucket is an open-source Scala-based Git hosting application with a GitHub-like UI, runnable from a single JAR.",
+  "wiki": null,
+  "url": "https://gitbucket.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-35"
+}

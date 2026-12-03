@@ -1,0 +1,15 @@
+{
+  "name": "Moxxy",
+  "aliases": [
+    "Moxxy XMPP"
+  ],
+  "trap": false,
+  "desc": "Moxxy is an experimental open-source XMPP client for Android built with Flutter.",
+  "wiki": null,
+  "url": "https://codeberg.org/moxxy/moxxy",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-64"
+}

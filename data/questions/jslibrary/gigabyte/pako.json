@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-82",
+  "name": "pako",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "pako is a zlib port for JavaScript with fast compression and decompression.",
+  "wiki": null,
+  "url": "https://nodeca.github.io/pako/",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "CleanShot X",
+  "aliases": [
+    "CleanShot"
+  ],
+  "trap": false,
+  "desc": "CleanShot X is a screenshot and screen recording app for macOS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-21"
+}

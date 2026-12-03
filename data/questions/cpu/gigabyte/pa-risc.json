@@ -1,0 +1,15 @@
+{
+  "name": "PA-RISC",
+  "aliases": [
+    "parisc",
+    "hp pa-risc"
+  ],
+  "trap": false,
+  "desc": "PA-RISC is Hewlett-Packard's reduced instruction set architecture used in HP 9000 workstations and servers from the late 1980s.",
+  "wiki": "PA-RISC",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-31"
+}

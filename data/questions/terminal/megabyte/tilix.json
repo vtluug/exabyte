@@ -1,0 +1,12 @@
+{
+  "name": "Tilix",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tilix is a GTK3 tiling terminal emulator for GNOME with split panes and saved layouts.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-21"
+}

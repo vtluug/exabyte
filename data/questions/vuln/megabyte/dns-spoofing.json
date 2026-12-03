@@ -1,0 +1,15 @@
+{
+  "name": "DNS spoofing",
+  "aliases": [
+    "DNS cache poisoning",
+    "DNS poisoning"
+  ],
+  "trap": false,
+  "desc": "DNS spoofing supplies forged DNS responses so clients resolve a name to an attacker-chosen address.",
+  "wiki": "DNS spoofing",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-16"
+}

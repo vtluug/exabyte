@@ -1,0 +1,15 @@
+{
+  "name": "Remix",
+  "aliases": [
+    "remix run",
+    "remix.run"
+  ],
+  "trap": false,
+  "desc": "Remix is a full-stack web framework built on React that emphasizes web standards, nested routes, server loaders and progressive enhancement.",
+  "wiki": null,
+  "url": "https://remix.run",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-31"
+}

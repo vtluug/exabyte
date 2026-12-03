@@ -1,0 +1,15 @@
+{
+  "name": "Nix",
+  "aliases": [
+    "Nix build system"
+  ],
+  "trap": false,
+  "desc": "Nix is a purely functional package manager and build system.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-17"
+}

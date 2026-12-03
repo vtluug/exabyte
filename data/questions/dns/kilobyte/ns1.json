@@ -1,0 +1,15 @@
+{
+  "name": "NS1",
+  "aliases": [
+    "NS1 DNS"
+  ],
+  "trap": false,
+  "desc": "NS1 is an authoritative DNS and traffic management platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-18"
+}

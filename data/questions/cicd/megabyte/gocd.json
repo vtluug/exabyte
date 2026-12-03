@@ -1,0 +1,15 @@
+{
+  "name": "GoCD",
+  "aliases": [
+    "Go CD"
+  ],
+  "trap": false,
+  "desc": "GoCD is an open-source continuous delivery server focused on modeling pipelines.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-24"
+}

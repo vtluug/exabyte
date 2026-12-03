@@ -1,0 +1,15 @@
+{
+  "name": "GPFS",
+  "aliases": [
+    "IBM General Parallel File System",
+    "IBM Spectrum Scale"
+  ],
+  "trap": false,
+  "desc": "GPFS is IBM's high-performance parallel filesystem for HPC and enterprise clusters, now called Spectrum Scale.",
+  "wiki": "GPFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-54"
+}

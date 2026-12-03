@@ -1,0 +1,14 @@
+{
+  "name": "Gamescope",
+  "aliases": [
+    "Gamescope compositor"
+  ],
+  "trap": true,
+  "desc": "Gamescope is Valve's gaming micro-compositor, used by Steam Deck to handle scaling, resolution, and frame limiting.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-4"
+}

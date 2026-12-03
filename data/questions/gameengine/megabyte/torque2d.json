@@ -1,0 +1,15 @@
+{
+  "name": "Torque2D",
+  "aliases": [
+    "Torque 2D"
+  ],
+  "trap": false,
+  "desc": "Torque2D is an open-source 2D game engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-51"
+}

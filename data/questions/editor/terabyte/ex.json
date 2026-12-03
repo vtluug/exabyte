@@ -1,0 +1,14 @@
+{
+  "name": "ex",
+  "aliases": [
+    "ex editor"
+  ],
+  "trap": false,
+  "desc": "ex is the line-oriented predecessor of vi, still used for non-interactive editing and POSIX scripts.",
+  "wiki": "Ex (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-55"
+}

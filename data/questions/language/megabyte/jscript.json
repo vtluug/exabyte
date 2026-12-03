@@ -1,0 +1,11 @@
+{
+  "id": "language-117",
+  "name": "JScript",
+  "wiki": "JScript",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1970,
+  "desc": "JScript is Microsoft's legacy dialect of the ECMAScript standard that is used in Microsoft's Internet Explorer web browser and HTML Applications, and as a standalone Windows scripting language. It is proprietary software. JScript is implemented as an Active Scripting engine.",
+  "page_title": "JScript",
+  "trap": false
+}

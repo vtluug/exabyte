@@ -1,0 +1,15 @@
+{
+  "name": "DBRX",
+  "aliases": [
+    "Databricks DBRX"
+  ],
+  "trap": false,
+  "desc": "DBRX is an open mixture-of-experts large language model released by Databricks in 2024.",
+  "wiki": null,
+  "url": "https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-45"
+}

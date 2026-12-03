@@ -1,0 +1,15 @@
+{
+  "name": "Magecart",
+  "aliases": [
+    "Magecart group"
+  ],
+  "trap": false,
+  "desc": "Magecart is a loose group of attackers known for card-skimming scripts on e-commerce sites.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-94"
+}

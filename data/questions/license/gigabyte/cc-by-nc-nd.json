@@ -1,0 +1,15 @@
+{
+  "name": "CC BY-NC-ND",
+  "aliases": [
+    "Creative Commons Attribution NonCommercial NoDerivatives"
+  ],
+  "trap": false,
+  "desc": "CC BY-NC-ND is the most restrictive Creative Commons license.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-48"
+}

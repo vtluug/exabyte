@@ -1,0 +1,15 @@
+{
+  "name": "Realtek",
+  "aliases": [
+    "Realtek Semiconductor"
+  ],
+  "trap": false,
+  "desc": "Realtek is a Taiwanese semiconductor company known for Ethernet and Wi-Fi chips.",
+  "wiki": null,
+  "url": "https://www.realtek.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-14"
+}

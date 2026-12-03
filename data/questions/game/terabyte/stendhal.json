@@ -1,0 +1,15 @@
+{
+  "name": "Stendhal",
+  "aliases": [
+    "Stendhal Game"
+  ],
+  "trap": false,
+  "desc": "Open-source 2D MMORPG with retro pixel graphics.",
+  "wiki": null,
+  "url": "https://stendhalgame.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-106"
+}

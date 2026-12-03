@@ -1,0 +1,15 @@
+{
+  "name": "Linux Users of Victoria",
+  "aliases": [
+    "LUV"
+  ],
+  "trap": false,
+  "desc": "Linux Users of Victoria is a Melbourne-based organization supporting Linux and open source users.",
+  "wiki": null,
+  "url": "https://luv.asn.au/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linuxug-5"
+}

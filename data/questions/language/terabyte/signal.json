@@ -1,0 +1,11 @@
+{
+  "id": "language-596",
+  "name": "SIGNAL",
+  "wiki": "SIGNAL (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 300,
+  "desc": "SIGNAL is a programming language based on synchronized dataflow (flows + synchronization): a process is a set of equations on elementary flows describing both data and control. The SIGNAL formal model provides the capability to describe systems with several clocks (polychronous systems) as relational specifications.",
+  "page_title": "SIGNAL (programming language)",
+  "trap": false
+}

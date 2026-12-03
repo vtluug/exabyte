@@ -1,0 +1,15 @@
+{
+  "name": "Nintendo",
+  "aliases": [
+    "Nintendo Co., Ltd."
+  ],
+  "trap": false,
+  "desc": "Nintendo is a Japanese company known for game consoles such as the NES, Switch, and Game Boy.",
+  "wiki": "Nintendo",
+  "url": "https://www.nintendo.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-14"
+}

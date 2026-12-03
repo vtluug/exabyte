@@ -1,0 +1,13 @@
+{
+  "name": "Count sketch",
+  "aliases": [],
+  "trap": false,
+  "desc": "Probabilistic sketch for estimating item frequencies in a stream.",
+  "wiki": "Count sketch",
+  "url": "https://en.wikipedia.org/wiki/Count_sketch",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-71"
+}

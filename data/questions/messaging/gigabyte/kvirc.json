@@ -1,0 +1,15 @@
+{
+  "name": "KvIRC",
+  "aliases": [
+    "kvirc client"
+  ],
+  "trap": false,
+  "desc": "KvIRC is a free IRC client with a scriptable interface.",
+  "wiki": null,
+  "url": "https://www.kvirc.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "messaging-26"
+}

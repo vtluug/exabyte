@@ -1,0 +1,15 @@
+{
+  "name": "Live2D",
+  "aliases": [
+    "Live2D Cubism"
+  ],
+  "trap": false,
+  "desc": "Live2D is a 2D animation technology for expressive characters.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-33"
+}

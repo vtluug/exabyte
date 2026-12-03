@@ -1,0 +1,13 @@
+{
+  "name": "Buildroot",
+  "aliases": [],
+  "trap": false,
+  "desc": "Buildroot is a tool that simplifies building embedded Linux systems through cross-compilation.",
+  "wiki": null,
+  "url": "https://buildroot.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "buildsystem-43"
+}

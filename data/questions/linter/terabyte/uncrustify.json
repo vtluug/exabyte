@@ -1,0 +1,13 @@
+{
+  "name": "Uncrustify",
+  "aliases": [],
+  "trap": false,
+  "desc": "Uncrustify is a source code formatter for C, C++, C#, Java, and other languages.",
+  "wiki": null,
+  "url": "https://github.com/uncrustify/uncrustify",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-106"
+}

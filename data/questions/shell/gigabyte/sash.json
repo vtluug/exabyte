@@ -1,0 +1,14 @@
+{
+  "name": "sash",
+  "aliases": [
+    "Stand-alone shell"
+  ],
+  "trap": false,
+  "desc": "sash (stand-alone shell) is a statically linked rescue shell with many utilities built in, useful when system libraries are broken.",
+  "wiki": "Stand-alone shell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-22"
+}

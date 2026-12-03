@@ -1,0 +1,16 @@
+{
+  "name": "Sun Java System Web Server",
+  "aliases": [
+    "Sun ONE Web Server",
+    "iPlanet Web Server"
+  ],
+  "trap": false,
+  "desc": "Sun Java System Web Server was a Sun Microsystems web server derived from Netscape Enterprise Server.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Sun_Java_System_Web_Server",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-59"
+}

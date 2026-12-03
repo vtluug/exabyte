@@ -1,0 +1,15 @@
+{
+  "name": "Vector",
+  "aliases": [
+    "Vector.dev"
+  ],
+  "trap": false,
+  "desc": "Vector is a high-performance observability data pipeline.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-57"
+}

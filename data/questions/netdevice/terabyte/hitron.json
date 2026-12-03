@@ -1,0 +1,15 @@
+{
+  "name": "Hitron",
+  "aliases": [
+    "Hitron Technologies"
+  ],
+  "trap": false,
+  "desc": "Hitron Technologies makes cable modems, routers, and broadband gateways.",
+  "wiki": "Hitron",
+  "url": "https://www.hitrontech.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-71"
+}

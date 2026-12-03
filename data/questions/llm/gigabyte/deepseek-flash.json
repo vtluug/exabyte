@@ -1,0 +1,13 @@
+{
+  "name": "DeepSeek Flash",
+  "aliases": [],
+  "trap": false,
+  "desc": "DeepSeek Flash is a fast model variant listed in the prompt examples.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-34"
+}

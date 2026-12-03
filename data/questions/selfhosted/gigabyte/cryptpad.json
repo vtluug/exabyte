@@ -1,0 +1,13 @@
+{
+  "name": "CryptPad",
+  "aliases": [],
+  "trap": false,
+  "desc": "CryptPad is a self-hosted end-to-end encrypted collaborative document suite.",
+  "wiki": null,
+  "url": "https://cryptpad.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-43"
+}

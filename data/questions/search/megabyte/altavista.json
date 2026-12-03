@@ -1,0 +1,15 @@
+{
+  "name": "AltaVista",
+  "aliases": [
+    "Alta Vista"
+  ],
+  "trap": false,
+  "desc": "AltaVista was an early and influential web search engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-20"
+}

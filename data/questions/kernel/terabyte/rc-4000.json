@@ -1,0 +1,14 @@
+{
+  "id": "kernel-75",
+  "name": "RC 4000",
+  "aliases": [
+    "rc4000"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "The RC 4000 multiprogramming system introduced an early microkernel design.",
+  "wiki": "RC 4000 multiprogramming system",
+  "url": null,
+  "trap": false
+}

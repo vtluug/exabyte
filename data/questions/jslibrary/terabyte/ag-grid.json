@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-118",
+  "name": "AG Grid",
+  "aliases": [
+    "ag-grid"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "AG Grid is a feature-rich JavaScript data grid for web applications.",
+  "wiki": "AG Grid",
+  "url": "https://www.ag-grid.com",
+  "trap": false
+}

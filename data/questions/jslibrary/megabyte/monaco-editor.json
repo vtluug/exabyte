@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-30",
+  "name": "Monaco Editor",
+  "aliases": [
+    "monaco"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Monaco Editor is the code editor that powers VS Code, available as a browser library.",
+  "wiki": "Monaco (editor)",
+  "url": "https://microsoft.github.io/monaco-editor/",
+  "trap": false
+}

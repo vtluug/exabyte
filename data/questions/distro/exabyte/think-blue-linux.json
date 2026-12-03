@@ -1,0 +1,13 @@
+{
+  "id": "distro-296",
+  "name": "Think Blue Linux",
+  "wiki": "Think Blue Linux",
+  "aliases": [
+    "Think Blue"
+  ],
+  "source": "List of Linux distributions",
+  "views": 195,
+  "desc": "Think Blue Linux (sometimes ThinkBlue Linux) is a discontinued port of Linux to IBM S/390 (later, zSeries) mainframe computers, done by the Millenux subsidiary of the German company Thinking Objects Software GmbH.",
+  "page_title": "Think Blue Linux",
+  "trap": false
+}

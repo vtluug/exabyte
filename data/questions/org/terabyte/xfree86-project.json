@@ -1,0 +1,15 @@
+{
+  "name": "XFree86 Project",
+  "aliases": [
+    "XFree86"
+  ],
+  "trap": false,
+  "desc": "The XFree86 Project developed the XFree86 implementation of the X Window System before the X.Org fork.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/XFree86",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-84"
+}

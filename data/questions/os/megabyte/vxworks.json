@@ -1,0 +1,13 @@
+{
+  "id": "os-97",
+  "name": "VxWorks",
+  "wiki": "VxWorks",
+  "aliases": [
+    "vx works"
+  ],
+  "source": "List of operating systems",
+  "views": 5719,
+  "desc": "VxWorks is a real-time operating system (or RTOS) developed as proprietary software by Wind River Systems, a subsidiary of Aptiv. First released in 1987, VxWorks is designed for use in embedded systems requiring real-time, deterministic performance and in many cases,",
+  "page_title": "VxWorks",
+  "trap": false
+}

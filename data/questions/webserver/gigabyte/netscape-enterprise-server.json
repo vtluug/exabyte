@@ -1,0 +1,15 @@
+{
+  "name": "Netscape Enterprise Server",
+  "aliases": [
+    "Netscape Enterprise"
+  ],
+  "trap": false,
+  "desc": "Netscape Enterprise Server was a web server from Netscape Communications introduced in the mid-1990s.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Netscape_Enterprise_Server",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-29"
+}

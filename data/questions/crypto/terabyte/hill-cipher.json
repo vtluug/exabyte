@@ -1,0 +1,15 @@
+{
+  "name": "Hill cipher",
+  "aliases": [
+    "Hill"
+  ],
+  "trap": false,
+  "desc": "The Hill cipher uses linear algebra over a matrix to encrypt blocks of text.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-70"
+}

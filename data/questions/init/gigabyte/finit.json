@@ -1,0 +1,12 @@
+{
+  "name": "finit",
+  "aliases": [],
+  "trap": false,
+  "desc": "finit is a small, fast init for embedded and desktop Linux with dependency-based service startup and plugin support.",
+  "wiki": null,
+  "url": "https://github.com/finit-project/finit",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-15"
+}

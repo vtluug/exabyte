@@ -1,0 +1,15 @@
+{
+  "name": "NILFS2",
+  "aliases": [
+    "NILFS",
+    "New Implementation of a Log-structured File System"
+  ],
+  "trap": false,
+  "desc": "NILFS2 is a log-structured Linux filesystem with continuous snapshots and fast recovery.",
+  "wiki": "NILFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-63"
+}

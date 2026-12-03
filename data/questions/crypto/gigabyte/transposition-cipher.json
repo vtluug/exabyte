@@ -1,0 +1,15 @@
+{
+  "name": "Transposition cipher",
+  "aliases": [
+    "Permutation cipher"
+  ],
+  "trap": false,
+  "desc": "A transposition cipher rearranges the positions of characters rather than replacing them.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-62"
+}

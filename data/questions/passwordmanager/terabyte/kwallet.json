@@ -1,0 +1,16 @@
+{
+  "name": "KWallet",
+  "aliases": [
+    "KDE Wallet",
+    "KWalletManager"
+  ],
+  "trap": false,
+  "desc": "A password and wallet management system integrated with the KDE Plasma desktop.",
+  "wiki": "KWallet",
+  "url": "https://en.wikipedia.org/wiki/KWallet",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "passwordmanager-57"
+}

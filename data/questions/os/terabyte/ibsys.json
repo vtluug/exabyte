@@ -1,0 +1,11 @@
+{
+  "id": "os-342",
+  "name": "IBSYS",
+  "wiki": "IBM 7090/94 IBSYS",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 471,
+  "desc": "IBSYS is a discontinued tape-based operating system that IBM supplied with its IBM 709, IBM 7090 and IBM 7094 computers, and a significantly different, though similar operating system provided with IBM 7040 and IBM 7044 computers.",
+  "page_title": "IBM 7090/94 IBSYS",
+  "trap": false
+}

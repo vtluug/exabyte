@@ -1,0 +1,15 @@
+{
+  "name": "Nova",
+  "aliases": [
+    "Amazon Nova"
+  ],
+  "trap": false,
+  "desc": "Nova is Amazon's family of foundation models.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-40"
+}

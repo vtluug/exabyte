@@ -1,0 +1,15 @@
+{
+  "name": "Outline VPN",
+  "aliases": [
+    "Outline VPN client"
+  ],
+  "trap": false,
+  "desc": "An open-source VPN client and server built on Shadowsocks, designed for censorship circumvention.",
+  "wiki": "Outline VPN",
+  "url": "https://getoutline.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-48"
+}

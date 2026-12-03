@@ -1,0 +1,15 @@
+{
+  "name": "Mirage",
+  "aliases": [
+    "mirage matrix"
+  ],
+  "trap": false,
+  "desc": "Mirage is a Matrix client built with Qt Quick.",
+  "wiki": null,
+  "url": "https://github.com/mirukana/mirage",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "messaging-45"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Pidgin",
+  "aliases": [
+    "pidgin im"
+  ],
+  "trap": false,
+  "desc": "Pidgin is a free, multi-protocol desktop chat client supporting XMPP, IRC, and other networks.",
+  "wiki": "Pidgin (software)",
+  "url": "https://pidgin.im",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-10"
+}

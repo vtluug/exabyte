@@ -1,0 +1,14 @@
+{
+  "name": "HPFS",
+  "aliases": [
+    "High Performance File System"
+  ],
+  "trap": false,
+  "desc": "HPFS is IBM's high-performance filesystem from OS/2, later supported by Windows NT and Linux.",
+  "wiki": "HPFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-58"
+}

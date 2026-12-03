@@ -1,0 +1,15 @@
+{
+  "name": "Cisco",
+  "aliases": [
+    "Cisco Systems"
+  ],
+  "trap": false,
+  "desc": "Cisco Systems is a major American networking hardware and software company known for routers, switches, and collaboration products.",
+  "wiki": null,
+  "url": "https://www.cisco.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-1"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "os-66",
+  "name": "OPENSTEP",
+  "wiki": "OPENSTEP",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 4566,
+  "desc": "OpenStep is an object-oriented application programming interface (API) specification developed by NeXT and Sun Microsystems, separating the application frameworks from the NeXTSTEP operating system so they could be implemented on multiple platforms.",
+  "page_title": "OpenStep",
+  "trap": false
+}

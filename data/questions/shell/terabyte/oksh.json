@@ -1,0 +1,14 @@
+{
+  "name": "oksh",
+  "aliases": [
+    "OpenBSD Korn shell"
+  ],
+  "trap": false,
+  "desc": "oksh is the portable version of OpenBSD's ksh, a lean pdksh-derived shell used on BSD and Linux systems.",
+  "wiki": null,
+  "url": "https://github.com/ibara/oksh",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-36"
+}

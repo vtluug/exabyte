@@ -1,0 +1,15 @@
+{
+  "name": "Compaq",
+  "aliases": [
+    "Compaq Computer"
+  ],
+  "trap": false,
+  "desc": "Compaq was an American computer manufacturer known for PCs and servers, later acquired by HP.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-28"
+}

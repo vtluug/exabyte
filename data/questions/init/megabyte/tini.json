@@ -1,0 +1,14 @@
+{
+  "name": "tini",
+  "aliases": [
+    "tini init"
+  ],
+  "trap": false,
+  "desc": "tini is a tiny init for containers that reaps orphaned processes and forwards signals to its child process.",
+  "wiki": null,
+  "url": "https://github.com/krallin/tini",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-10"
+}

@@ -1,0 +1,15 @@
+{
+  "name": ".NET MAUI",
+  "aliases": [
+    "maui",
+    "dotnet maui"
+  ],
+  "trap": false,
+  "desc": ".NET MAUI is Microsoft's cross-platform UI framework for building Android, iOS, macOS and Windows apps from C# and XAML.",
+  "wiki": ".NET MAUI",
+  "url": "https://dotnet.microsoft.com/apps/maui",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-39"
+}

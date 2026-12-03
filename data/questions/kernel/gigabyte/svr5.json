@@ -1,0 +1,14 @@
+{
+  "id": "kernel-47",
+  "name": "SVR5",
+  "wiki": "UNIX System V",
+  "aliases": [
+    "system v release 5",
+    "SVR5 kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 0,
+  "desc": "",
+  "page_title": "UNIX System V",
+  "trap": false
+}

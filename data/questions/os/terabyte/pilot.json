@@ -1,0 +1,11 @@
+{
+  "id": "os-378",
+  "name": "Pilot",
+  "wiki": "Pilot (operating system)",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 294,
+  "desc": "Pilot is a single-user, multitasking operating system designed by Xerox PARC in early 1977. Pilot was written in the Mesa programming language, totalling about 24,000 lines of code.",
+  "page_title": "Pilot (operating system)",
+  "trap": false
+}

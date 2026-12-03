@@ -1,0 +1,14 @@
+{
+  "name": "MATE",
+  "aliases": [
+    "mate desktop"
+  ],
+  "trap": false,
+  "desc": "MATE is a desktop environment forked from GNOME 2, continuing its traditional panel-and-menu layout with GTK-based applications.",
+  "wiki": "MATE (software)",
+  "url": "https://mate-desktop.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-13"
+}

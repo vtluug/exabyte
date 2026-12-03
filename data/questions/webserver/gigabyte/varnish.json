@@ -1,0 +1,15 @@
+{
+  "name": "Varnish",
+  "aliases": [
+    "varnish cache"
+  ],
+  "trap": false,
+  "desc": "Varnish Cache is an HTTP accelerator that caches responses in front of a web server.",
+  "wiki": null,
+  "url": "https://varnish-cache.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "webserver-40"
+}

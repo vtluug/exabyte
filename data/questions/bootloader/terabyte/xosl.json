@@ -1,0 +1,15 @@
+{
+  "name": "XOSL",
+  "aliases": [
+    "xosl boot manager",
+    "extended operating system loader"
+  ],
+  "trap": false,
+  "desc": "XOSL (Extended Operating System Loader) is a graphical x86 boot manager that can manage many operating systems and partitions.",
+  "wiki": "XOSL",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-46"
+}

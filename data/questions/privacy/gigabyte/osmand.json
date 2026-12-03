@@ -1,0 +1,15 @@
+{
+  "name": "OsmAnd",
+  "aliases": [
+    "OsmAnd Maps"
+  ],
+  "trap": false,
+  "desc": "OsmAnd is an open-source offline maps and navigation app for Android and iOS.",
+  "wiki": null,
+  "url": "https://osmand.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-26"
+}

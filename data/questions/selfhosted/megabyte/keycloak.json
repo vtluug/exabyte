@@ -1,0 +1,15 @@
+{
+  "name": "Keycloak",
+  "aliases": [
+    "Keycloak IAM"
+  ],
+  "trap": false,
+  "desc": "Keycloak is an open-source identity and access management server.",
+  "wiki": null,
+  "url": "https://www.keycloak.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-22"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "kernel-34",
+  "name": "Hubris",
+  "wiki": "Hubris (operating system)",
+  "aliases": [
+    "Hubris kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 0,
+  "desc": "",
+  "page_title": null,
+  "trap": false
+}

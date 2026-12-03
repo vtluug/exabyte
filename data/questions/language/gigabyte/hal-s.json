@@ -1,0 +1,11 @@
+{
+  "id": "language-277",
+  "name": "HAL/S",
+  "wiki": "HAL/S",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 850,
+  "desc": "HAL/S (High-order Assembly Language/Shuttle) is a real-time aerospace programming language compiler and cross-compiler for avionics applications used by NASA and associated agencies (JPL, etc.). It has been used in many U.S.",
+  "page_title": "HAL/S",
+  "trap": false
+}

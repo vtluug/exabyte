@@ -1,0 +1,16 @@
+{
+  "name": "Ascon",
+  "aliases": [
+    "Ascon-AEAD128",
+    "Ascon hash"
+  ],
+  "trap": false,
+  "desc": "A family of lightweight authenticated encryption and hashing algorithms selected by NIST for constrained devices.",
+  "wiki": "Ascon (cipher)",
+  "url": "https://ascon.iaik.tugraz.at/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-46"
+}

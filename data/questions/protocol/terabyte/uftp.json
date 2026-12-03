@@ -1,0 +1,14 @@
+{
+  "id": "protocol-57",
+  "name": "UFTP",
+  "aliases": [
+    "udp file transfer protocol"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "UFTP is a UDP-based file transfer protocol for multicast and large file distribution.",
+  "wiki": "UFTP",
+  "url": null,
+  "trap": false
+}

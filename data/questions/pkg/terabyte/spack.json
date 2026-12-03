@@ -1,0 +1,14 @@
+{
+  "name": "Spack",
+  "aliases": [
+    "spack package manager"
+  ],
+  "trap": false,
+  "desc": "Spack is a package manager for supercomputers and HPC, supporting many compiler and dependency configurations.",
+  "wiki": "Spack",
+  "url": "https://spack.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-69"
+}

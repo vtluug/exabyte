@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-52",
+  "name": "FTXUI",
+  "aliases": [
+    "ftx ui"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "FTXUI is a C++ library for building terminal user interfaces.",
+  "wiki": null,
+  "url": "https://github.com/ArthurSonzogni/FTXUI",
+  "trap": false
+}

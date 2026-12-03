@@ -1,0 +1,15 @@
+{
+  "name": "Kinsta Static Site Hosting",
+  "aliases": [
+    "Kinsta Static Sites"
+  ],
+  "trap": false,
+  "desc": "Kinsta Static Site Hosting is a managed service for deploying static sites from Git with a global CDN.",
+  "wiki": null,
+  "url": "https://kinsta.com/static-site-hosting/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-25"
+}

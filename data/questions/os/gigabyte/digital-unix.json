@@ -1,0 +1,15 @@
+{
+  "id": "os-167",
+  "name": "Digital UNIX",
+  "wiki": "Tru64 UNIX",
+  "aliases": [
+    "tru64 unix",
+    "tru64",
+    "dec unix"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "Tru64 UNIX",
+  "trap": false
+}

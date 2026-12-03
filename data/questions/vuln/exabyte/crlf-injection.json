@@ -1,0 +1,15 @@
+{
+  "name": "CRLF injection",
+  "aliases": [
+    "carriage return line feed injection",
+    "HTTP header injection"
+  ],
+  "trap": false,
+  "desc": "CRLF injection inserts carriage-return and line-feed characters into headers or logs, enabling response splitting or log forging.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-114"
+}

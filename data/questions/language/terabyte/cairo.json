@@ -1,0 +1,16 @@
+{
+  "name": "Cairo",
+  "aliases": [
+    "Cairo language",
+    "Cairo programming language"
+  ],
+  "trap": false,
+  "desc": "Cairo is a programming language for writing provable smart contracts on the Starknet network.",
+  "wiki": null,
+  "url": "https://www.starknet.io/cairo-book/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-452"
+}

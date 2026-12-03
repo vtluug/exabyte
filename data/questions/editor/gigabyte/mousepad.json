@@ -1,0 +1,14 @@
+{
+  "name": "Mousepad",
+  "aliases": [
+    "mousepad editor"
+  ],
+  "trap": false,
+  "desc": "Mousepad is the lightweight default text editor of the Xfce desktop environment.",
+  "wiki": "Mousepad (software)",
+  "url": "https://docs.xfce.org/apps/mousepad/start",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-36"
+}

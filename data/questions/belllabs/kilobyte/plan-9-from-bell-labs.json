@@ -1,0 +1,15 @@
+{
+  "name": "Plan 9 from Bell Labs",
+  "aliases": [
+    "Plan 9",
+    "Plan9"
+  ],
+  "trap": true,
+  "desc": "Plan 9 is a distributed operating system developed at Bell Labs in the 1980s by the Unix team, introducing 9P and UTF-8.",
+  "wiki": "Plan 9 from Bell Labs",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-6"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Cloudflare",
+  "aliases": [
+    "Cloudflare Inc."
+  ],
+  "trap": false,
+  "desc": "Cloudflare provides CDN, edge hosting, and web security services.",
+  "wiki": "Cloudflare",
+  "url": "https://www.cloudflare.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-5"
+}

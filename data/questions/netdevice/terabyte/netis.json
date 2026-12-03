@@ -1,0 +1,15 @@
+{
+  "name": "Netis",
+  "aliases": [
+    "Netis Systems"
+  ],
+  "trap": false,
+  "desc": "Netis is a Chinese networking equipment brand known for budget routers and adapters.",
+  "wiki": null,
+  "url": "https://www.netis-systems.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-72"
+}

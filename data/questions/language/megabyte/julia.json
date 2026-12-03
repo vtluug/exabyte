@@ -1,0 +1,11 @@
+{
+  "id": "language-118",
+  "name": "Julia",
+  "wiki": "Julia (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 17550,
+  "desc": "Julia is a dynamic general-purpose programming language. As a high-level language, distinctive aspects of Julia's design include a type system with parametric polymorphism, the use of multiple dispatch as a core programming paradigm, just-in-time compilation and a parallel garbage collection implementation. Notably,",
+  "page_title": "Julia (programming language)",
+  "trap": false
+}

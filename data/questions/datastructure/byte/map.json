@@ -1,0 +1,16 @@
+{
+  "name": "Map",
+  "aliases": [
+    "Dictionary",
+    "Associative array"
+  ],
+  "trap": false,
+  "desc": "A map associates keys with values.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-8"
+}

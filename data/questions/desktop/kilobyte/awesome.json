@@ -1,0 +1,15 @@
+{
+  "name": "awesome",
+  "aliases": [
+    "awesomewm",
+    "awesome wm"
+  ],
+  "trap": true,
+  "desc": "awesome is a highly configurable tiling window manager for X11, extended and configured in Lua and popular in the ricing community.",
+  "wiki": "Awesome (window manager)",
+  "url": "https://awesomewm.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-5"
+}

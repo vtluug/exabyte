@@ -1,0 +1,15 @@
+{
+  "name": "B",
+  "aliases": [
+    "B language",
+    "B programming language"
+  ],
+  "trap": false,
+  "desc": "B is a programming language developed by Ken Thompson and Dennis Ritchie at Bell Labs around 1969; C succeeded it.",
+  "wiki": "B (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-45"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-127",
+  "name": "Embla Carousel",
+  "aliases": [
+    "embla"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Embla Carousel is a lightweight, extensible carousel library with touch support.",
+  "wiki": null,
+  "url": "https://www.embla-carousel.com",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Lighttpd",
+  "aliases": [
+    "lighty"
+  ],
+  "trap": true,
+  "desc": "Lighttpd is a lightweight open-source web server optimized for high concurrency with a small memory footprint.",
+  "wiki": "Lighttpd",
+  "url": "https://www.lighttpd.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-4"
+}

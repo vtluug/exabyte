@@ -1,0 +1,14 @@
+{
+  "name": "Swupd",
+  "aliases": [
+    "swupd clear linux"
+  ],
+  "trap": false,
+  "desc": "swupd is the package and update manager developed for Intel's Clear Linux, using bundled content and delta updates.",
+  "wiki": "Swupd",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-70"
+}

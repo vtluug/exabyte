@@ -1,0 +1,15 @@
+{
+  "name": "Iridium Browser",
+  "aliases": [
+    "Iridium"
+  ],
+  "trap": false,
+  "desc": "Iridium Browser is a Chromium-based browser focused on privacy and user control over data transmission.",
+  "wiki": null,
+  "url": "https://github.com/iridium-browser/iridium-browser",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-129"
+}

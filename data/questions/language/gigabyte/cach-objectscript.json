@@ -1,0 +1,13 @@
+{
+  "id": "language-233",
+  "name": "Cach\u00e9 ObjectScript",
+  "wiki": "Cach\u00e9 ObjectScript",
+  "aliases": [
+    "objectscript"
+  ],
+  "source": "List of programming languages",
+  "views": 438,
+  "desc": "Cach\u00e9 ObjectScript is a part of the Cach\u00e9 database system sold by InterSystems. The language is a functional superset of the ANSI-standard MUMPS programming language. Since Cach\u00e9 is at its core a MUMPS implementation, it can run ANSI MUMPS routines with no change. To appeal as a commercial product,",
+  "page_title": "Cach\u00e9 ObjectScript",
+  "trap": false
+}

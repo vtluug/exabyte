@@ -1,0 +1,15 @@
+{
+  "name": "YADIFA",
+  "aliases": [
+    "YADIFA DNS"
+  ],
+  "trap": false,
+  "desc": "YADIFA is an authoritative DNS server from EURid.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-68"
+}

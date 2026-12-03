@@ -1,0 +1,14 @@
+{
+  "id": "kernel-58",
+  "name": "Contiki",
+  "wiki": "Contiki",
+  "aliases": [
+    "contiki os",
+    "Contiki kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 3125,
+  "desc": "Contiki is an operating system for networked, memory-constrained systems with a focus on low-power wireless Internet of Things (IoT) devices. Contiki is used for systems for street lighting, sound monitoring for smart cities, radiation monitoring and alarms.",
+  "page_title": "Contiki",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "posh",
+  "aliases": [
+    "policy-compliant ordinary shell"
+  ],
+  "trap": false,
+  "desc": "posh is a pdksh-derived shell that aims for strict POSIX compliance and is packaged by Debian.",
+  "wiki": null,
+  "url": "https://packages.debian.org/bookworm/posh",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-37"
+}

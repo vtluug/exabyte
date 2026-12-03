@@ -1,0 +1,15 @@
+{
+  "name": "OpenNIC DNS",
+  "aliases": [
+    "OpenNIC"
+  ],
+  "trap": false,
+  "desc": "OpenNIC is a community DNS project offering alternative root servers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-32"
+}

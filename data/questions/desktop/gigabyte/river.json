@@ -1,0 +1,12 @@
+{
+  "name": "river",
+  "aliases": [],
+  "trap": false,
+  "desc": "river is a dynamic tiling Wayland compositor focused on minimalism and extensibility, with layouts handled by external programs.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-35"
+}

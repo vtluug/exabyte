@@ -1,0 +1,12 @@
+{
+  "name": "Phoronix",
+  "aliases": [],
+  "trap": false,
+  "desc": "Phoronix is a Linux-focused hardware and software news site known for benchmarks and kernel coverage.",
+  "wiki": "Phoronix",
+  "url": "https://www.phoronix.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-3"
+}

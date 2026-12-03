@@ -1,0 +1,13 @@
+{
+  "name": "OpenTyrian",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source port of the vertical-scrolling shooter Tyrian.",
+  "wiki": "Tyrian (video game)",
+  "url": "https://github.com/opentyrian/opentyrian",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-99"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-136",
+  "name": "Miranda",
+  "wiki": "Miranda (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1500,
+  "desc": "Miranda is a lazy, purely functional programming language designed by David Turner as a successor to his earlier programming languages SASL and KRC, using some concepts from ML and Hope. It was produced by Research Software Ltd.",
+  "page_title": "Miranda (programming language)",
+  "trap": false
+}

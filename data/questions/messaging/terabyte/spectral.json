@@ -1,0 +1,15 @@
+{
+  "name": "Spectral",
+  "aliases": [
+    "spectral matrix"
+  ],
+  "trap": false,
+  "desc": "Spectral is a Qt-based Matrix client for desktop.",
+  "wiki": null,
+  "url": "https://gitlab.com/spectral-im/spectral",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "messaging-57"
+}

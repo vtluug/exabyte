@@ -1,0 +1,13 @@
+{
+  "id": "hosting-20",
+  "name": "Hetzner",
+  "wiki": "Hetzner",
+  "aliases": [
+    "Hetzner Online"
+  ],
+  "source": "curated web hosting provider list",
+  "views": 6306,
+  "desc": "Hetzner Online GmbH is a company and data center operator based in Gunzenhausen, Bavaria, in Germany.",
+  "page_title": "Hetzner",
+  "trap": false
+}

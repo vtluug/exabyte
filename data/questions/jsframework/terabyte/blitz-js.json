@@ -1,0 +1,15 @@
+{
+  "name": "Blitz.js",
+  "aliases": [
+    "blitzjs"
+  ],
+  "trap": false,
+  "desc": "Blitz.js is a full-stack React framework with a zero-API data layer.",
+  "wiki": null,
+  "url": "https://blitzjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "jsframework-38"
+}

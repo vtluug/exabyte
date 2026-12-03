@@ -1,0 +1,16 @@
+{
+  "name": "Elastic License",
+  "aliases": [
+    "Elastic License 2.0",
+    "ELv2"
+  ],
+  "trap": false,
+  "desc": "The Elastic License restricts providing the software as a managed service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-28"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-8",
+  "name": "htmx",
+  "aliases": [
+    "htmx"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "htmx is a small JavaScript library that lets HTML attributes issue AJAX requests and swap page fragments.",
+  "wiki": "Htmx",
+  "url": "https://htmx.org",
+  "trap": true
+}

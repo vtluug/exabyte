@@ -1,0 +1,13 @@
+{
+  "name": "grim",
+  "aliases": [],
+  "trap": false,
+  "desc": "grim is a command-line screenshot tool for Wayland.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-3"
+}

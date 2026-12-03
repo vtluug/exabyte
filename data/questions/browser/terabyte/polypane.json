@@ -1,0 +1,13 @@
+{
+  "name": "Polypane",
+  "aliases": [],
+  "trap": false,
+  "desc": "Polypane is a Chromium-based browser for web developers focused on responsive design and accessibility testing.",
+  "wiki": null,
+  "url": "https://polypane.app/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-138"
+}

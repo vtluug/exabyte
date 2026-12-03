@@ -1,0 +1,13 @@
+{
+  "id": "distro-129",
+  "name": "Hyperbola GNU/Linux-libre",
+  "wiki": "Hyperbola GNU/Linux-libre",
+  "aliases": [
+    "hyperbola"
+  ],
+  "source": "List of Linux distributions",
+  "views": 2178,
+  "desc": "Hyperbola GNU/Linux-libre is a Linux distribution for the i686 and x86-64 architectures, including the GNU operating system components and the Linux-libre kernel instead of the generic Linux kernel. Free Software Foundation considers it a completely free operating system,",
+  "page_title": "Hyperbola GNU/Linux-libre",
+  "trap": false
+}

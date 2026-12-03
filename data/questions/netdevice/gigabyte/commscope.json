@@ -1,0 +1,15 @@
+{
+  "name": "CommScope",
+  "aliases": [
+    "CommScope Holding"
+  ],
+  "trap": false,
+  "desc": "CommScope makes network infrastructure including broadband, fiber, and wireless equipment.",
+  "wiki": "CommScope",
+  "url": "https://www.commscope.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-46"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "MASQUE",
+  "aliases": [
+    "Multiplexed Application Substrate over QUIC Encryption"
+  ],
+  "trap": false,
+  "desc": "An IETF tunneling protocol that multiplexes proxied traffic over QUIC, used for VPN-like and HTTP proxying.",
+  "wiki": null,
+  "url": "https://datatracker.ietf.org/doc/rfc9484/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-61"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Restify",
+  "aliases": [
+    "restifyjs"
+  ],
+  "trap": false,
+  "desc": "Restify is a Node.js framework focused on building RESTful APIs and services.",
+  "wiki": null,
+  "url": "http://restify.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-32"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "o2switch",
+  "aliases": [],
+  "trap": false,
+  "desc": "o2switch is a French shared web hosting provider.",
+  "wiki": null,
+  "url": "https://www.o2switch.fr/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-97"
+}

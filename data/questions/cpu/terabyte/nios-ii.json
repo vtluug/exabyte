@@ -1,0 +1,15 @@
+{
+  "name": "Nios II",
+  "aliases": [
+    "nios2",
+    "nios ii soft core"
+  ],
+  "trap": false,
+  "desc": "Nios II is a 32-bit RISC soft-core processor architecture from Altera, configurable in FPGAs.",
+  "wiki": "Nios II",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-58"
+}

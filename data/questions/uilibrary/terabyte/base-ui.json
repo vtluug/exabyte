@@ -1,0 +1,15 @@
+{
+  "name": "Base UI",
+  "aliases": [
+    "BaseUI"
+  ],
+  "trap": false,
+  "desc": "Base UI is an unstyled React component library from the creators of Radix, MUI, and Floating UI.",
+  "wiki": null,
+  "url": "https://base-ui.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "uilibrary-82"
+}

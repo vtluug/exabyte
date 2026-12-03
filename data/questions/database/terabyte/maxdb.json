@@ -1,0 +1,16 @@
+{
+  "name": "MaxDB",
+  "aliases": [
+    "SAP MaxDB",
+    "SAP DB"
+  ],
+  "trap": false,
+  "desc": "MaxDB is a relational database management system from SAP, formerly known as SAP DB and based on the Adabas D codebase.",
+  "wiki": "MaxDB",
+  "url": "https://maxdb.sap.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-76"
+}

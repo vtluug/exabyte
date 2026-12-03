@@ -1,0 +1,12 @@
+{
+  "name": "Ghostty",
+  "aliases": [],
+  "trap": false,
+  "desc": "Ghostty is a fast, native terminal emulator created by Mitchell Hashimoto, with platform-native interfaces.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-32"
+}

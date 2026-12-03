@@ -1,0 +1,15 @@
+{
+  "name": "GAG",
+  "aliases": [
+    "gag boot manager",
+    "gag bootloader"
+  ],
+  "trap": false,
+  "desc": "GAG (Graphical Boot Manager) is a small graphical boot menu that can chainload up to nine operating systems from different partitions.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-16"
+}

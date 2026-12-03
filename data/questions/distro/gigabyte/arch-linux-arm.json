@@ -1,0 +1,13 @@
+{
+  "id": "distro-98",
+  "name": "Arch Linux ARM",
+  "wiki": "Arch Linux ARM",
+  "aliases": [
+    "arch arm"
+  ],
+  "source": "List of Linux distributions",
+  "views": 1179,
+  "desc": "Arch Linux ARM is a port of Arch Linux for ARM processors. Its design philosophy is \"simplicity and full control to the end user,\" and like its parent operating system Arch Linux, aims to be very Unix-like.",
+  "page_title": "Arch Linux ARM",
+  "trap": false
+}

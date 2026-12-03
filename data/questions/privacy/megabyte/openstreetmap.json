@@ -1,0 +1,13 @@
+{
+  "name": "OpenStreetMap",
+  "aliases": [],
+  "trap": false,
+  "desc": "OpenStreetMap is a collaborative open map of the world that serves as a privacy-friendly alternative to Google Maps.",
+  "wiki": null,
+  "url": "https://www.openstreetmap.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-8"
+}

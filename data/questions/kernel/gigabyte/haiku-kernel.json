@@ -1,0 +1,13 @@
+{
+  "id": "kernel-33",
+  "name": "Haiku kernel",
+  "wiki": "Haiku (operating system)",
+  "aliases": [
+    "Haiku"
+  ],
+  "source": "curated kernel list",
+  "views": 0,
+  "desc": "",
+  "page_title": "Haiku (operating system)",
+  "trap": false
+}

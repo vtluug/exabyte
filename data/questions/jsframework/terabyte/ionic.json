@@ -1,0 +1,15 @@
+{
+  "name": "Ionic",
+  "aliases": [
+    "ionic framework",
+    "ionicjs"
+  ],
+  "trap": false,
+  "desc": "Ionic is an open-source framework for building cross-platform mobile and web apps with web technologies, UI components and Capacitor integration.",
+  "wiki": "Ionic (mobile app framework)",
+  "url": "https://ionicframework.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-51"
+}

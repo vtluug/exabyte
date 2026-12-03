@@ -1,0 +1,15 @@
+{
+  "name": "fd",
+  "aliases": [
+    "fd-find"
+  ],
+  "trap": false,
+  "desc": "fd is a fast, user-friendly alternative to find.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-57"
+}

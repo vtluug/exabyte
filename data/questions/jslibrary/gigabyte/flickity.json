@@ -1,0 +1,15 @@
+{
+  "name": "Flickity",
+  "aliases": [
+    "flickityjs"
+  ],
+  "trap": false,
+  "desc": "Flickity is a touch-friendly carousel library with draggable and flickable slides.",
+  "wiki": null,
+  "url": "https://flickity.metafizzy.co/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-57"
+}

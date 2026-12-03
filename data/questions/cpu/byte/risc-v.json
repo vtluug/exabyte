@@ -1,0 +1,14 @@
+{
+  "name": "RISC-V",
+  "aliases": [
+    "riscv"
+  ],
+  "trap": false,
+  "desc": "RISC-V is an open standard, royalty-free reduced instruction set architecture, governed by RISC-V International and used in embedded and server chips.",
+  "wiki": "RISC-V",
+  "url": "https://riscv.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-3"
+}

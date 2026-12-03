@@ -1,0 +1,11 @@
+{
+  "id": "language-36",
+  "name": "Agda",
+  "wiki": "Agda (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 4830,
+  "desc": "Agda is a dependently typed functional programming language originally developed by Ulf Norell at Chalmers University of Technology with implementation described in his PhD thesis. The original Agda system was developed at Chalmers by Catarina Coquand in 1999. The current version, originally named Agda 2,",
+  "page_title": "Agda (programming language)",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "DNS4EU",
+  "aliases": [
+    "DNS4 EU"
+  ],
+  "trap": false,
+  "desc": "DNS4EU is a European public DNS resolver project.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-44"
+}

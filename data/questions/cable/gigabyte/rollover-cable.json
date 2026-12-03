@@ -1,0 +1,15 @@
+{
+  "name": "Rollover cable",
+  "aliases": [
+    "Cisco console cable"
+  ],
+  "trap": false,
+  "desc": "Rollover cable reverses pin order and is used for console connections.",
+  "wiki": "Rollover cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-83"
+}

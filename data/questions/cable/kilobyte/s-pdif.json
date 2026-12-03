@@ -1,0 +1,15 @@
+{
+  "name": "S/PDIF",
+  "aliases": [
+    "SPDIF"
+  ],
+  "trap": false,
+  "desc": "S/PDIF carries digital audio over coaxial or optical cable.",
+  "wiki": "S/PDIF",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-18"
+}

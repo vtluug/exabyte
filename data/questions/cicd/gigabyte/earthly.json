@@ -1,0 +1,13 @@
+{
+  "name": "Earthly",
+  "aliases": [],
+  "trap": false,
+  "desc": "Earthly is a build automation tool for reproducible CI/CD pipelines.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-38"
+}

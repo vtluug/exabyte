@@ -1,0 +1,13 @@
+{
+  "id": "browser-101",
+  "name": "surf",
+  "wiki": "surf (web browser)",
+  "aliases": [
+    "surf browser"
+  ],
+  "source": "List of web browsers",
+  "views": 1845,
+  "desc": "surf is a minimalist web browser developed by suckless.org. The user interface does not include any graphical control elements; it is controlled via keyboard shortcuts or external tools, which may manipulate its behavior by setting its window's properties.",
+  "page_title": "Surf (web browser)",
+  "trap": false
+}

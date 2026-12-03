@@ -1,0 +1,13 @@
+{
+  "id": "distro-10",
+  "name": "Slackware",
+  "wiki": "Slackware",
+  "aliases": [
+    "slackware linux"
+  ],
+  "source": "List of Linux distributions",
+  "views": 15535,
+  "desc": "Slackware is a Linux distribution created by Patrick Volkerding in 1993. Originally based on Softlanding Linux System (SLS), Slackware has been the basis for many other Linux distributions, most notably the first versions of SUSE Linux distributions, and is the oldest distribution that is still maintained.",
+  "page_title": "Slackware",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Geany",
+  "aliases": [
+    "geany ide"
+  ],
+  "trap": false,
+  "desc": "Geany is a lightweight, cross-platform text editor with basic IDE features, built on GTK.",
+  "wiki": "Geany",
+  "url": "https://www.geany.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-9"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-66",
+  "name": "Konva",
+  "aliases": [
+    "konvajs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Konva is a 2D canvas library for desktop and mobile applications.",
+  "wiki": null,
+  "url": "https://konvajs.org",
+  "trap": false
+}

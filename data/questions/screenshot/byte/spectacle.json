@@ -1,0 +1,15 @@
+{
+  "name": "Spectacle",
+  "aliases": [
+    "KDE Spectacle"
+  ],
+  "trap": false,
+  "desc": "Spectacle is the screenshot utility for KDE Plasma.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-8"
+}

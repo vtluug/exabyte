@@ -1,0 +1,12 @@
+{
+  "name": "ConEmu",
+  "aliases": [],
+  "trap": false,
+  "desc": "ConEmu is a Windows console emulator that can host multiple tabs and shells in one window.",
+  "wiki": "ConEmu",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-28"
+}

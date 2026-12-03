@@ -1,0 +1,15 @@
+{
+  "name": "Zephyr",
+  "aliases": [
+    "mit zephyr",
+    "zephyr protocol"
+  ],
+  "trap": false,
+  "desc": "Zephyr is a historical instant-messaging protocol developed at MIT in the 1980s.",
+  "wiki": "Zephyr (protocol)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-60"
+}

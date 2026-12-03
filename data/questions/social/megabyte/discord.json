@@ -1,0 +1,14 @@
+{
+  "name": "Discord",
+  "aliases": [
+    "discord app"
+  ],
+  "trap": false,
+  "desc": "Discord is a chat and community platform with servers, channels, voice, and video, popular with gamers.",
+  "wiki": "Discord",
+  "url": "https://discord.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-21"
+}

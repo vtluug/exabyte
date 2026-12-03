@@ -1,0 +1,15 @@
+{
+  "name": "Gradle",
+  "aliases": [
+    "gradle build tool"
+  ],
+  "trap": false,
+  "desc": "Gradle is a build automation tool for JVM projects that also manages dependencies.",
+  "wiki": null,
+  "url": "https://gradle.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-4"
+}

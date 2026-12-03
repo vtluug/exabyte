@@ -1,0 +1,12 @@
+{
+  "name": "Quetre",
+  "aliases": [],
+  "trap": false,
+  "desc": "Quetre is an open-source frontend for Quora that blocks ads and trackers and requires no account.",
+  "wiki": null,
+  "url": "https://github.com/zyachel/quetre",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-30"
+}

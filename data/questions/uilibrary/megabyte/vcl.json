@@ -1,0 +1,14 @@
+{
+  "name": "VCL",
+  "aliases": [
+    "visual component library"
+  ],
+  "trap": false,
+  "desc": "The Visual Component Library (VCL) is Delphi and C++Builder's native UI framework for Windows, based on components and the Object Pascal runtime.",
+  "wiki": "Visual Component Library",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-30"
+}

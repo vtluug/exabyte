@@ -1,0 +1,13 @@
+{
+  "id": "distro-74",
+  "name": "Rocky Linux",
+  "wiki": "Rocky Linux",
+  "aliases": [
+    "rocky"
+  ],
+  "source": "List of Linux distributions",
+  "views": 10918,
+  "desc": "Rocky Linux is a free and open source Linux distribution developed by Rocky Enterprise Software Foundation, which is a privately owned benefit corporation that describes itself as a \"self-imposed not-for-profit\". It is intended to be a downstream,",
+  "page_title": "Rocky Linux",
+  "trap": false
+}

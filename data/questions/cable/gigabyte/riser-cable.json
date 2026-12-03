@@ -1,0 +1,15 @@
+{
+  "name": "Riser cable",
+  "aliases": [
+    "riser-rated cable"
+  ],
+  "trap": false,
+  "desc": "Riser cable is rated for vertical runs between floors.",
+  "wiki": "Riser cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-82"
+}

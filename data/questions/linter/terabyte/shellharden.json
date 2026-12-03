@@ -1,0 +1,15 @@
+{
+  "name": "shellharden",
+  "aliases": [
+    "Shell harden"
+  ],
+  "trap": false,
+  "desc": "shellharden rewrites shell scripts to be safer.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-104"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "gitserver",
+  "prompt": "Name a Git server or hosting service",
+  "short": "Git server",
+  "invalid": [
+    {
+      "match": [
+        "git"
+      ],
+      "message": "That is not a Git server or hosting service."
+    },
+    {
+      "match": [
+        "mercurial"
+      ],
+      "message": "That is not a Git server or hosting service."
+    },
+    {
+      "match": [
+        "subversion",
+        "svn"
+      ],
+      "message": "That is not a Git server or hosting service."
+    },
+    {
+      "match": [
+        "fossil"
+      ],
+      "message": "That is not a Git server or hosting service."
+    },
+    {
+      "match": [
+        "perforce"
+      ],
+      "message": "That is not a Git server or hosting service."
+    },
+    {
+      "match": [
+        "gitkraken"
+      ],
+      "message": "That is not a Git server or hosting service."
+    },
+    {
+      "match": [
+        "github desktop"
+      ],
+      "message": "That is not a Git server or hosting service."
+    }
+  ]
+}

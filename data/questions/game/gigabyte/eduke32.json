@@ -1,0 +1,13 @@
+{
+  "name": "EDuke32",
+  "aliases": [],
+  "trap": false,
+  "desc": "EDuke32 is a Duke Nukem 3D source port with modern enhancements.",
+  "wiki": null,
+  "url": "https://www.eduke32.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "game-41"
+}

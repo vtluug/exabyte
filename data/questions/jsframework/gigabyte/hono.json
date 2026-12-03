@@ -1,0 +1,15 @@
+{
+  "name": "Hono",
+  "aliases": [
+    "honojs",
+    "hono.js"
+  ],
+  "trap": false,
+  "desc": "Hono is an ultrafast, small web framework for JavaScript runtimes including Cloudflare Workers, Deno, Bun and Node.js.",
+  "wiki": null,
+  "url": "https://hono.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-24"
+}

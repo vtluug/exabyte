@@ -1,0 +1,15 @@
+{
+  "name": "Fair Source License",
+  "aliases": [
+    "Fair Source"
+  ],
+  "trap": false,
+  "desc": "Fair Source is a family of source-available licenses with usage limits.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-54"
+}

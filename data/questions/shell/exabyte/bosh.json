@@ -1,0 +1,14 @@
+{
+  "name": "bosh",
+  "aliases": [
+    "Schily Bourne shell"
+  ],
+  "trap": false,
+  "desc": "bosh is the Schily Bourne shell, a maintained port of the original Bourne shell included in the schilytools collection.",
+  "wiki": null,
+  "url": "https://sourceforge.net/projects/schilytools/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-41"
+}

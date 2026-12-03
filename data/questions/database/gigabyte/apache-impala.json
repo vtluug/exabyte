@@ -1,0 +1,15 @@
+{
+  "name": "Apache Impala",
+  "aliases": [
+    "Impala"
+  ],
+  "trap": false,
+  "desc": "Apache Impala is a massively parallel SQL query engine for data stored in Hadoop.",
+  "wiki": "Apache Impala",
+  "url": "https://impala.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-43"
+}

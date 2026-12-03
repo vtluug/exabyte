@@ -1,0 +1,13 @@
+{
+  "name": "PrimeVue",
+  "aliases": [],
+  "trap": false,
+  "desc": "PrimeVue is a UI component library for Vue.js with a large set of themes and components.",
+  "wiki": null,
+  "url": "https://primevue.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-68"
+}

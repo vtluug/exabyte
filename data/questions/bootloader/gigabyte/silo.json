@@ -1,0 +1,15 @@
+{
+  "name": "SILO",
+  "aliases": [
+    "silo bootloader",
+    "sparc linux loader"
+  ],
+  "trap": false,
+  "desc": "SILO (SPARC Improved bootLOader) is the Linux bootloader for Sun SPARC systems and can also replace the standard Solaris loader.",
+  "wiki": "SILO (bootloader)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-25"
+}

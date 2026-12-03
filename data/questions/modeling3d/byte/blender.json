@@ -1,0 +1,13 @@
+{
+  "name": "Blender",
+  "aliases": [],
+  "trap": false,
+  "desc": "Blender is a free and open-source 3D creation suite.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-5"
+}

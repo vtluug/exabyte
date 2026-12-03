@@ -1,0 +1,12 @@
+{
+  "name": "Hackaday",
+  "aliases": [],
+  "trap": false,
+  "desc": "Hackaday is a hardware hacking and maker news site covering electronics, reverse engineering, and DIY projects.",
+  "wiki": "Hackaday",
+  "url": "https://hackaday.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-44"
+}

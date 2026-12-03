@@ -1,0 +1,14 @@
+{
+  "id": "browser-12",
+  "name": "Tor Browser",
+  "wiki": "Tor Browser",
+  "aliases": [
+    "Tor",
+    "tor browser bundle"
+  ],
+  "source": "List of web browsers",
+  "views": 0,
+  "desc": "",
+  "page_title": "Tor (network)",
+  "trap": true
+}

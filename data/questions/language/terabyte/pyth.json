@@ -1,0 +1,12 @@
+{
+  "id": "language-581",
+  "name": "Pyth",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Pyth is a Python-inspired code-golf language.",
+  "wiki": null,
+  "url": "https://github.com/isaacg1/pyth",
+  "trap": false
+}

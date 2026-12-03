@@ -1,0 +1,13 @@
+{
+  "name": "OpenSpades",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source voxel first-person shooter inspired by Ace of Spades.",
+  "wiki": null,
+  "url": "https://github.com/yvt/openspades",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-56"
+}

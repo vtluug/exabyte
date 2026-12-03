@@ -1,0 +1,11 @@
+{
+  "id": "language-622",
+  "name": "Xod",
+  "wiki": "XOD (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 234,
+  "desc": "XOD is a visual programming language for microcontrollers, started in 2016. As a supported platform, XOD started with Arduino boards compatibility and Raspberry Pi. It is free and open-source software released under the GNU Affero General Public License, version 3.0.",
+  "page_title": "XOD (programming language)",
+  "trap": false
+}

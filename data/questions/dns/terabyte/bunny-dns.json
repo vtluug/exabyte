@@ -1,0 +1,15 @@
+{
+  "name": "Bunny DNS",
+  "aliases": [
+    "Bunny.net DNS"
+  ],
+  "trap": false,
+  "desc": "Bunny DNS is a scriptable DNS hosting service from Bunny.net.",
+  "wiki": null,
+  "url": "https://bunny.net/dns/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dns-59"
+}

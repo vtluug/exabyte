@@ -1,0 +1,14 @@
+{
+  "name": "ArchiveBox",
+  "aliases": [
+    "ArchiveBox archiver"
+  ],
+  "trap": false,
+  "desc": "ArchiveBox is a self-hosted web archiving tool that saves pages, media, and metadata for long-term access.",
+  "wiki": "ArchiveBox",
+  "url": "https://archivebox.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-70"
+}

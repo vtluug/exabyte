@@ -1,0 +1,15 @@
+{
+  "name": "Cactus",
+  "aliases": [
+    "Cactus static site generator"
+  ],
+  "trap": false,
+  "desc": "Cactus is a Python static site generator for simple websites.",
+  "wiki": null,
+  "url": "https://github.com/eudicots/Cactus",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-50"
+}

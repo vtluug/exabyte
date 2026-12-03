@@ -1,0 +1,12 @@
+{
+  "id": "cpu-60",
+  "name": "PDP-6",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "PDP-6 is a 36-bit mainframe architecture from Digital Equipment Corporation.",
+  "wiki": "PDP-6",
+  "url": null,
+  "trap": false
+}

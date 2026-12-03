@@ -1,0 +1,15 @@
+{
+  "name": "Hare",
+  "aliases": [
+    "Hare language"
+  ],
+  "trap": false,
+  "desc": "Hare is a systems programming language designed for simplicity, portability, and low resource use.",
+  "wiki": null,
+  "url": "https://harelang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-506"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Prototype.js",
+  "aliases": [
+    "prototype",
+    "prototypejs"
+  ],
+  "trap": false,
+  "desc": "Prototype.js is a JavaScript library from 2005 that added DOM helpers, Ajax and class-style inheritance; it powered early Rails apps.",
+  "wiki": "Prototype JavaScript Framework",
+  "url": "http://prototypejs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-151"
+}

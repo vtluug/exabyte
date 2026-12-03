@@ -1,0 +1,14 @@
+{
+  "name": "Vivarium",
+  "aliases": [
+    "Vivarium compositor"
+  ],
+  "trap": false,
+  "desc": "Vivarium is a dynamic tiling Wayland compositor built on wlroots, used as a compositor testbed.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-27"
+}

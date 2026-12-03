@@ -1,0 +1,14 @@
+{
+  "name": "csh",
+  "aliases": [
+    "C shell"
+  ],
+  "trap": false,
+  "desc": "csh (C shell) is Bill Joy's BSD shell with C-like syntax and history; it introduced many interactive conveniences but is rarely used for scripting.",
+  "wiki": "C shell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-6"
+}

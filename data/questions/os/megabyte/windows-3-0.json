@@ -1,0 +1,14 @@
+{
+  "id": "os-106",
+  "name": "Windows 3.0",
+  "wiki": "Windows 3.0",
+  "aliases": [
+    "win 3.0",
+    "windows 3"
+  ],
+  "source": "List of operating systems",
+  "views": 17546,
+  "desc": "Windows 3.0 is the third major release of Microsoft Windows, a family of graphical user shells and operating systems, launched on May 22, 1990. It introduced a new graphical user interface (GUI) that represented applications as clickable icons, instead of the list of file names in its predecessors.",
+  "page_title": "Windows 3.0",
+  "trap": false
+}

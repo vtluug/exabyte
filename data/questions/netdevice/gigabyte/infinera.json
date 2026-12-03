@@ -1,0 +1,15 @@
+{
+  "name": "Infinera",
+  "aliases": [
+    "Infinera Corporation"
+  ],
+  "trap": false,
+  "desc": "Infinera is an American optical networking equipment manufacturer.",
+  "wiki": null,
+  "url": "https://www.infinera.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-52"
+}

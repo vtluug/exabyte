@@ -1,0 +1,15 @@
+{
+  "name": "Babylon.js",
+  "aliases": [
+    "BabylonJS"
+  ],
+  "trap": false,
+  "desc": "Babylon.js is a JavaScript 3D engine for web games.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-10"
+}

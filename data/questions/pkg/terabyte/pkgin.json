@@ -1,0 +1,14 @@
+{
+  "name": "pkgin",
+  "aliases": [
+    "pkgin netbsd"
+  ],
+  "trap": false,
+  "desc": "pkgin is a binary package manager for NetBSD and pkgsrc systems, with an APT-like command-line interface.",
+  "wiki": "Pkgin",
+  "url": "https://pkgin.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-67"
+}

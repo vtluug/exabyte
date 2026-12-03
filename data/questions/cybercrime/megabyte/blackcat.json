@@ -1,0 +1,15 @@
+{
+  "name": "BlackCat",
+  "aliases": [
+    "ALPHV",
+    "ALPHV/BlackCat"
+  ],
+  "trap": false,
+  "desc": "BlackCat, also known as ALPHV, was a ransomware group that operated a ransomware-as-a-service program.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-9"
+}

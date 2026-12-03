@@ -1,0 +1,15 @@
+{
+  "name": "ADAT",
+  "aliases": [
+    "ADAT optical"
+  ],
+  "trap": false,
+  "desc": "ADAT optical cable carries eight channels of digital audio over TOSLINK.",
+  "wiki": "Alesis ADAT",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-60"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "IceWM",
+  "aliases": [],
+  "trap": false,
+  "desc": "IceWM is a lightweight stacking window manager for X11, popular on older and low-resource systems, with a task bar and optional themes.",
+  "wiki": "IceWM",
+  "url": "https://ice-wm.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-30"
+}

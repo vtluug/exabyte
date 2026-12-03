@@ -1,0 +1,13 @@
+{
+  "name": "Deepin Terminal",
+  "aliases": [],
+  "trap": false,
+  "desc": "Deepin Terminal is the terminal emulator of the Deepin desktop environment.",
+  "wiki": null,
+  "url": "https://github.com/linuxdeepin/deepin-terminal",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "terminal-55"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "A-Frame",
+  "aliases": [
+    "AFrame"
+  ],
+  "trap": false,
+  "desc": "A-Frame is a web framework for building VR experiences.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-39"
+}

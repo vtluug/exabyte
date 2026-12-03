@@ -1,0 +1,14 @@
+{
+  "name": "Lapce",
+  "aliases": [
+    "lapce editor"
+  ],
+  "trap": false,
+  "desc": "Lapce is a fast, open-source code editor written in Rust with a GPU-accelerated UI and built-in LSP support.",
+  "wiki": "Lapce",
+  "url": "https://lapce.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-59"
+}

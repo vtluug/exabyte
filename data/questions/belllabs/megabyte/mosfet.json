@@ -1,0 +1,15 @@
+{
+  "name": "MOSFET",
+  "aliases": [
+    "metal-oxide-semiconductor field-effect transistor",
+    "MOS transistor"
+  ],
+  "trap": false,
+  "desc": "Mohamed Atalla and Dawon Kahng invented the MOSFET at Bell Labs in 1959, the basis of modern electronics.",
+  "wiki": "MOSFET",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-16"
+}

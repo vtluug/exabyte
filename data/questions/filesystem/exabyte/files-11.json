@@ -1,0 +1,15 @@
+{
+  "name": "Files-11",
+  "aliases": [
+    "Files-11 On-Disk Structure",
+    "ODS-5"
+  ],
+  "trap": false,
+  "desc": "Files-11 is the OpenVMS filesystem, with versioned files and an on-disk structure called ODS.",
+  "wiki": "Files-11",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-77"
+}

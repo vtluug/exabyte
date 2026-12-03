@@ -1,0 +1,14 @@
+{
+  "name": "Nekoweb",
+  "aliases": [
+    "nekoweb.org"
+  ],
+  "trap": false,
+  "desc": "Nekoweb is a free, donation-run static host for personal websites, with FTP, WebDAV, Git support and custom domains.",
+  "wiki": null,
+  "url": "https://nekoweb.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-27"
+}

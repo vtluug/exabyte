@@ -1,0 +1,13 @@
+{
+  "name": "Breakout cable",
+  "aliases": [],
+  "trap": false,
+  "desc": "Breakout cable splits a high-density link into several separate connections.",
+  "wiki": "Breakout cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-89"
+}

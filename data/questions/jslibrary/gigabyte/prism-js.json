@@ -1,0 +1,15 @@
+{
+  "name": "Prism.js",
+  "aliases": [
+    "prism",
+    "prismjs"
+  ],
+  "trap": false,
+  "desc": "Prism is a lightweight syntax highlighting library for web pages, supporting many languages and themes.",
+  "wiki": "Prism (syntax highlighter)",
+  "url": "https://prismjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-92"
+}

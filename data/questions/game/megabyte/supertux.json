@@ -1,0 +1,12 @@
+{
+  "name": "SuperTux",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free and open-source 2D platformer starring Linux mascot Tux, inspired by Super Mario Bros. and featuring numerous fan-made levels.",
+  "wiki": "SuperTux",
+  "url": "https://www.supertux.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-22"
+}

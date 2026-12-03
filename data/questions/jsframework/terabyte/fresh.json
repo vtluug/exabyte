@@ -1,0 +1,15 @@
+{
+  "name": "Fresh",
+  "aliases": [
+    "fresh deno"
+  ],
+  "trap": false,
+  "desc": "Fresh is a Deno web framework that ships no JavaScript to the client by default.",
+  "wiki": null,
+  "url": "https://fresh.deno.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "jsframework-46"
+}

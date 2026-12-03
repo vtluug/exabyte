@@ -1,0 +1,13 @@
+{
+  "id": "os-33",
+  "name": "Compatible Time-Sharing System",
+  "wiki": "Compatible Time-Sharing System",
+  "aliases": [
+    "ctss"
+  ],
+  "source": "List of operating systems",
+  "views": 2378,
+  "desc": "The Compatible Time-Sharing System (CTSS) was the first general purpose time-sharing operating system. Compatible Time Sharing is time sharing which is compatible with batch processing, in that they operate concurrently. CTSS was developed at the MIT Computation Center (\"Comp Center\").",
+  "page_title": "Compatible Time-Sharing System",
+  "trap": false
+}

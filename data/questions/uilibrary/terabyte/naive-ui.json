@@ -1,0 +1,15 @@
+{
+  "name": "Naive UI",
+  "aliases": [
+    "Naive"
+  ],
+  "trap": false,
+  "desc": "Naive UI is a Vue 3 component library with a TypeScript-first API and themeable design.",
+  "wiki": null,
+  "url": "https://www.naiveui.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-98"
+}

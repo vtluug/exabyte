@@ -1,0 +1,13 @@
+{
+  "id": "browser-156",
+  "name": "xB Browser",
+  "wiki": "xB Browser",
+  "aliases": [
+    "xB"
+  ],
+  "source": "List of web browsers",
+  "views": 575,
+  "desc": "xB Browser (formerly known as TorPark and Xerobank browser ) is a web browser designed to run on both the Tor and XeroBank anonymity networks, and is available as component of the xB Machine and the xB Installer. It is designed for use on portable media such as a USB flash drive,",
+  "page_title": "XB Browser",
+  "trap": false
+}

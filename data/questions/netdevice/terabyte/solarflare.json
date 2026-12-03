@@ -1,0 +1,15 @@
+{
+  "name": "Solarflare",
+  "aliases": [
+    "Solarflare Communications"
+  ],
+  "trap": false,
+  "desc": "Solarflare Communications made low-latency Ethernet adapters for servers and financial networks.",
+  "wiki": "Solarflare",
+  "url": "https://en.wikipedia.org/wiki/Solarflare",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-74"
+}

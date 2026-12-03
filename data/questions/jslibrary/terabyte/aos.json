@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-119",
+  "name": "AOS",
+  "aliases": [
+    "animate on scroll"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "AOS is a library for animating elements as they scroll into view.",
+  "wiki": null,
+  "url": "https://michalsnik.github.io/aos/",
+  "trap": false
+}

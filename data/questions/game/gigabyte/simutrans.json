@@ -1,0 +1,12 @@
+{
+  "name": "Simutrans",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free and open-source transport simulation game where players build and manage rail, road, air, and water networks.",
+  "wiki": "Simutrans",
+  "url": "https://www.simutrans.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-62"
+}

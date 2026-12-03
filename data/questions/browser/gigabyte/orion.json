@@ -1,0 +1,14 @@
+{
+  "id": "browser-91",
+  "name": "Orion",
+  "wiki": null,
+  "aliases": [
+    "orion browser"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "Orion is a WebKit-based web browser developed by Kagi for macOS, iOS, and Linux.",
+  "page_title": null,
+  "url": null,
+  "trap": false
+}

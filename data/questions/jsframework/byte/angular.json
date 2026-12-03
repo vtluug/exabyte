@@ -1,0 +1,16 @@
+{
+  "name": "Angular",
+  "aliases": [
+    "angular 2",
+    "angular2",
+    "angular io"
+  ],
+  "trap": false,
+  "desc": "Angular is a TypeScript-based open-source web application framework led by the Angular Team at Google, using components, dependency injection and RxJS.",
+  "wiki": "Angular (web framework)",
+  "url": "https://angular.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-1"
+}

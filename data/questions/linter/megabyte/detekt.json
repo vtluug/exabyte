@@ -1,0 +1,13 @@
+{
+  "name": "detekt",
+  "aliases": [],
+  "trap": false,
+  "desc": "detekt is a static analysis tool for Kotlin.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-35"
+}

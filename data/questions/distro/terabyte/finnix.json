@@ -1,0 +1,11 @@
+{
+  "id": "distro-212",
+  "name": "Finnix",
+  "wiki": "Finnix",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 425,
+  "desc": "Finnix is a Debian-based Live CD operating system, developed by Ryan Finnie and intended for system administrators for tasks such as filesystem recovery, network monitoring and OS installation. Finnix is a relatively small distribution, with an ISO download size of approximately 500 MiB,",
+  "page_title": "Finnix",
+  "trap": false
+}

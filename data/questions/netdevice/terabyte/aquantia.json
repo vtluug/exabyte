@@ -1,0 +1,15 @@
+{
+  "name": "Aquantia",
+  "aliases": [
+    "Aquantia Corp."
+  ],
+  "trap": false,
+  "desc": "Aquantia made high-speed Ethernet controllers and PHY chips before being acquired by Marvell.",
+  "wiki": "Aquantia",
+  "url": "https://en.wikipedia.org/wiki/Aquantia",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-63"
+}

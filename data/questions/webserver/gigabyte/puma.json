@@ -1,0 +1,14 @@
+{
+  "name": "Puma",
+  "aliases": [
+    "Puma web server"
+  ],
+  "trap": false,
+  "desc": "Puma is a multi-threaded Ruby web server used by Rails and Rack applications, supporting HTTP and Unix sockets.",
+  "wiki": "Puma (web server)",
+  "url": "https://puma.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-35"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GNOME Builder",
+  "aliases": [],
+  "trap": false,
+  "desc": "GNOME Builder is an integrated development environment focused on creating GNOME applications.",
+  "wiki": null,
+  "url": "https://apps.gnome.org/Builder/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-28"
+}

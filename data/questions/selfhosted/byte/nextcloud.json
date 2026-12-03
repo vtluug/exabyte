@@ -1,0 +1,12 @@
+{
+  "name": "Nextcloud",
+  "aliases": [],
+  "trap": false,
+  "desc": "Nextcloud is an open-source suite for file sync, sharing, calendars, contacts, and collaborative office documents.",
+  "wiki": "Nextcloud",
+  "url": "https://nextcloud.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-2"
+}

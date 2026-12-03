@@ -1,0 +1,15 @@
+{
+  "name": "JSPM",
+  "aliases": [
+    "JavaScript Package Manager"
+  ],
+  "trap": false,
+  "desc": "JSPM is a JavaScript package manager and module loader.",
+  "wiki": null,
+  "url": "https://jspm.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-60"
+}

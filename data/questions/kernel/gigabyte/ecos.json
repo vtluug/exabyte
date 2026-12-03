@@ -1,0 +1,16 @@
+{
+  "name": "eCos",
+  "aliases": [
+    "eCos kernel",
+    "Embedded Configurable Operating System"
+  ],
+  "trap": false,
+  "desc": "eCos is a configurable real-time kernel and operating system for embedded systems.",
+  "wiki": "ECos",
+  "url": "https://ecos.sourceware.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-29"
+}

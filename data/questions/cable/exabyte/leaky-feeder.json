@@ -1,0 +1,15 @@
+{
+  "name": "Leaky feeder",
+  "aliases": [
+    "leaky feeder cable"
+  ],
+  "trap": false,
+  "desc": "Leaky feeder is a coaxial cable that radiates signal along tunnels and buildings.",
+  "wiki": "Leaky feeder",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-105"
+}

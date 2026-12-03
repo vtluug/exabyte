@@ -1,0 +1,15 @@
+{
+  "name": "Open Source Collective",
+  "aliases": [
+    "OSC"
+  ],
+  "trap": false,
+  "desc": "Open Source Collective is a fiscal host for open-source projects on Open Collective.",
+  "wiki": null,
+  "url": "https://oscollective.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "org-72"
+}

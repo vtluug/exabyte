@@ -1,0 +1,15 @@
+{
+  "name": "Brackets",
+  "aliases": [
+    "Adobe Brackets"
+  ],
+  "trap": false,
+  "desc": "Brackets is an open source code editor for web development that was originally created by Adobe.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Brackets_(text_editor)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-8"
+}

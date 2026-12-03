@@ -1,0 +1,15 @@
+{
+  "name": "HitFilm Express",
+  "aliases": [
+    "HitFilm"
+  ],
+  "trap": false,
+  "desc": "HitFilm Express is a free video editor and compositor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-28"
+}

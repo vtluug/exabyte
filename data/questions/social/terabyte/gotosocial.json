@@ -1,0 +1,12 @@
+{
+  "name": "GoToSocial",
+  "aliases": [],
+  "trap": false,
+  "desc": "GoToSocial is a lightweight, open-source ActivityPub server for federated social networking.",
+  "wiki": null,
+  "url": "https://gotosocial.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-69"
+}

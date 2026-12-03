@@ -1,0 +1,16 @@
+{
+  "name": "AngularJS",
+  "aliases": [
+    "angular 1",
+    "angular1",
+    "ng1"
+  ],
+  "trap": false,
+  "desc": "AngularJS is the original 2010 JavaScript MVVM framework by Google, using controllers, directives and two-way data binding; it was superseded by Angular.",
+  "wiki": "AngularJS",
+  "url": "https://angularjs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-19"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SproutCore",
+  "aliases": [
+    "sprout core"
+  ],
+  "trap": false,
+  "desc": "SproutCore is an open-source JavaScript framework for rich desktop-style web applications, notably used by Apple's iCloud web apps.",
+  "wiki": "SproutCore",
+  "url": "https://sproutcore.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-61"
+}

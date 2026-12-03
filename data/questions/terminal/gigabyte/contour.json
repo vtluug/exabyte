@@ -1,0 +1,14 @@
+{
+  "name": "Contour",
+  "aliases": [
+    "Contour Terminal"
+  ],
+  "trap": false,
+  "desc": "Contour is a GPU-accelerated terminal emulator focused on modern terminal features and configurability.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-29"
+}

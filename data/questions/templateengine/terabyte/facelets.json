@@ -1,0 +1,13 @@
+{
+  "name": "Facelets",
+  "aliases": [],
+  "trap": false,
+  "desc": "Facelets is the view description and templating technology for Jakarta Faces.",
+  "wiki": "Facelets",
+  "url": "https://jakarta.ee/specifications/faces/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-41"
+}

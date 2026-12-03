@@ -1,0 +1,15 @@
+{
+  "name": "Buddy",
+  "aliases": [
+    "Buddy Works"
+  ],
+  "trap": false,
+  "desc": "Buddy is a CI/CD and DevOps automation platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-20"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mercusys",
+  "aliases": [],
+  "trap": false,
+  "desc": "Mercusys is a budget networking brand owned by TP-Link.",
+  "wiki": null,
+  "url": "https://www.mercusys.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-54"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "FireWire",
+  "aliases": [
+    "IEEE 1394",
+    "FireWire cable"
+  ],
+  "trap": false,
+  "desc": "FireWire is a serial bus and cable standard for high-speed peripherals.",
+  "wiki": "IEEE 1394",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-16"
+}

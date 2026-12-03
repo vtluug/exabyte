@@ -1,0 +1,15 @@
+{
+  "name": "Null pointer dereference",
+  "aliases": [
+    "null dereference",
+    "NPD"
+  ],
+  "trap": false,
+  "desc": "A null pointer dereference uses a pointer that is null, typically crashing the program and sometimes enabling exploitation.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-95"
+}

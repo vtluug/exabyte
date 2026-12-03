@@ -1,0 +1,11 @@
+{
+  "id": "os-456",
+  "name": "SuperTinyKernel RTOS",
+  "wiki": "SuperTinyKernel RTOS",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 186,
+  "desc": "SuperTinyKernel RTOS (STK) is a lightweight, high-performance, deterministic real-time operating system (RTOS) for resource-constrained embedded systems. It is implemented in C++ with a clean object-oriented design and released under the MIT License. Unlike many traditional RTOSes,",
+  "page_title": "SuperTinyKernel RTOS",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "HTTPS",
+  "aliases": [
+    "HTTP Secure",
+    "HTTP over TLS"
+  ],
+  "trap": false,
+  "desc": "HTTPS is HTTP carried over TLS, adding encryption and integrity for web pages and file downloads.",
+  "wiki": "HTTPS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-3"
+}

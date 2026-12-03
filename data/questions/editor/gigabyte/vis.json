@@ -1,0 +1,14 @@
+{
+  "id": "editor-48",
+  "name": "vis",
+  "aliases": [
+    "vis editor"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "vis is a vi-like text editor with structural regular expressions and multiple cursors.",
+  "wiki": "Vis (text editor)",
+  "url": "https://github.com/martanne/vis",
+  "trap": false
+}

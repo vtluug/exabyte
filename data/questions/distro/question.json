@@ -1,0 +1,52 @@
+{
+  "id": "distro",
+  "prompt": "Name a Linux distro",
+  "short": "Linux distro",
+  "invalid": [
+    {
+      "match": [
+        "linux",
+        "gnu",
+        "unix",
+        "kernel"
+      ],
+      "message": "That is not a Linux distribution."
+    },
+    {
+      "match": [
+        "windows",
+        "macos",
+        "ios",
+        "android",
+        "chromeos",
+        "freebsd",
+        "openbsd"
+      ],
+      "message": "That is not a Linux distribution."
+    },
+    {
+      "match": [
+        "os x"
+      ],
+      "message": "That is not a Linux distribution."
+    },
+    {
+      "match": [
+        "systemd"
+      ],
+      "message": "That is not a Linux distribution."
+    },
+    {
+      "match": [
+        "pacman"
+      ],
+      "message": "That is not a Linux distribution."
+    },
+    {
+      "match": [
+        "wsl"
+      ],
+      "message": "That is not a Linux distribution."
+    }
+  ]
+}

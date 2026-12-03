@@ -1,0 +1,13 @@
+{
+  "id": "distro-2",
+  "name": "CentOS",
+  "wiki": "CentOS",
+  "aliases": [
+    "centos linux"
+  ],
+  "source": "List of Linux distributions",
+  "views": 11224,
+  "desc": "CentOS (, from Community Enterprise Operating System; also known as CentOS Linux) is a discontinued Linux distribution that provided a free and open-source community-supported computing platform, functionally compatible with its upstream source, Red Hat Enterprise Linux (RHEL). In January 2014,",
+  "page_title": "CentOS",
+  "trap": false
+}

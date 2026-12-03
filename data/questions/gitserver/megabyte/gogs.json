@@ -1,0 +1,14 @@
+{
+  "name": "Gogs",
+  "aliases": [
+    "Gogs Git"
+  ],
+  "trap": false,
+  "desc": "Gogs is a lightweight self-hosted Git service written in Go, a predecessor of Gitea known for low resource use.",
+  "wiki": "Gogs",
+  "url": "https://gogs.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-9"
+}

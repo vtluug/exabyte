@@ -1,0 +1,11 @@
+{
+  "id": "distro-131",
+  "name": "Kali NetHunter",
+  "wiki": "Kali NetHunter",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 2626,
+  "desc": "Kali NetHunter is a free and open-source mobile penetration testing platform for Android devices, based on Kali Linux. Kali NetHunter is available for non-rooted devices (NetHunter Rootless), for rooted devices that have a standard recovery (NetHunter Lite),",
+  "page_title": "Kali NetHunter",
+  "trap": false
+}

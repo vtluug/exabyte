@@ -1,0 +1,14 @@
+{
+  "id": "os-102",
+  "name": "Windows 11",
+  "wiki": "Windows 11",
+  "aliases": [
+    "win11",
+    "win 11"
+  ],
+  "source": "List of operating systems",
+  "views": 105337,
+  "desc": "Windows 11 is the current major release of Microsoft's Windows NT operating system, released on October 5, 2021, as the successor to Windows 10. It is available as a free upgrade for devices running Windows 10 that meet its system requirements. The Windows Server counterpart, Windows Server 2025,",
+  "page_title": "Windows 11",
+  "trap": false
+}

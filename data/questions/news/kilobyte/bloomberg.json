@@ -1,0 +1,15 @@
+{
+  "name": "Bloomberg",
+  "aliases": [
+    "Bloomberg Technology"
+  ],
+  "trap": false,
+  "desc": "Bloomberg is a financial news and data company with extensive technology coverage.",
+  "wiki": null,
+  "url": "https://www.bloomberg.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-10"
+}

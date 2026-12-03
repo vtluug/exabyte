@@ -1,0 +1,15 @@
+{
+  "name": "Ribbon cable",
+  "aliases": [
+    "flat cable"
+  ],
+  "trap": false,
+  "desc": "Ribbon cable bundles many parallel conductors into a flat strip.",
+  "wiki": "Ribbon cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-46"
+}

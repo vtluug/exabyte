@@ -1,0 +1,12 @@
+{
+  "name": "FOX Toolkit",
+  "aliases": [],
+  "trap": false,
+  "desc": "FOX is a cross-platform C++ GUI toolkit designed for lightweight, high-performance desktop applications.",
+  "wiki": "FOX toolkit",
+  "url": "http://www.fox-toolkit.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-88"
+}

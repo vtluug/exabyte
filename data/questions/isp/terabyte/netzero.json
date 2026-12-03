@@ -1,0 +1,15 @@
+{
+  "name": "NetZero",
+  "aliases": [
+    "NetZero ISP"
+  ],
+  "trap": false,
+  "desc": "NetZero is an American internet service provider known for its free dial-up internet service.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/NetZero",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-59"
+}

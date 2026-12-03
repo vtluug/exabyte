@@ -1,0 +1,15 @@
+{
+  "name": "InfiniBand cable",
+  "aliases": [
+    "InfiniBand"
+  ],
+  "trap": false,
+  "desc": "InfiniBand cable carries high-speed switched fabric links in HPC and data centers.",
+  "wiki": "InfiniBand",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-38"
+}

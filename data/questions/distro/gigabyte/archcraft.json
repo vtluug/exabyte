@@ -1,0 +1,15 @@
+{
+  "name": "Archcraft",
+  "aliases": [
+    "Archcraft OS"
+  ],
+  "trap": false,
+  "desc": "Archcraft is a minimal Arch-based Linux distribution with preconfigured window managers.",
+  "wiki": null,
+  "url": "https://archcraft.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-100"
+}

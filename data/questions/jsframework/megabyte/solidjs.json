@@ -1,0 +1,16 @@
+{
+  "name": "SolidJS",
+  "aliases": [
+    "solid",
+    "solid js",
+    "solid.js"
+  ],
+  "trap": false,
+  "desc": "SolidJS is a declarative JavaScript framework using fine-grained reactivity and compiled templates, with a JSX-based API similar to React.",
+  "wiki": null,
+  "url": "https://www.solidjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-16"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "WatchGuard",
+  "aliases": [
+    "WatchGuard Technologies"
+  ],
+  "trap": false,
+  "desc": "WatchGuard Technologies is an American network security company known for firewalls.",
+  "wiki": null,
+  "url": "https://www.watchguard.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-37"
+}

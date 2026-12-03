@@ -1,0 +1,12 @@
+{
+  "name": "MATE Terminal",
+  "aliases": [],
+  "trap": false,
+  "desc": "MATE Terminal is the GNOME Terminal fork maintained for the MATE desktop.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-11"
+}

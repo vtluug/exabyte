@@ -1,0 +1,15 @@
+{
+  "name": "Razor",
+  "aliases": [
+    "ASP.NET Razor"
+  ],
+  "trap": false,
+  "desc": "Razor is Microsoft's templating syntax for ASP.NET and Blazor views.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-7"
+}

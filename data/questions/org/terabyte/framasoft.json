@@ -1,0 +1,15 @@
+{
+  "name": "Framasoft",
+  "aliases": [
+    "framasoft.org"
+  ],
+  "trap": false,
+  "desc": "Framasoft is a French nonprofit association that develops and promotes free and open-source software and services.",
+  "wiki": null,
+  "url": "https://framasoft.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-61"
+}

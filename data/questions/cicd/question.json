@@ -1,0 +1,22 @@
+{
+  "id": "cicd",
+  "prompt": "Name a CI/CD tool",
+  "short": "CI/CD tool",
+  "invalid": [
+    {
+      "match": [
+        "ci",
+        "cd",
+        "cicd",
+        "pipeline",
+        "build",
+        "deploy",
+        "deployment",
+        "automation",
+        "git",
+        "devops"
+      ],
+      "message": "That is not a specific CI/CD tool."
+    }
+  ]
+}

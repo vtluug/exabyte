@@ -1,0 +1,15 @@
+{
+  "name": "IntelliJ IDEA",
+  "aliases": [
+    "IntelliJ"
+  ],
+  "trap": false,
+  "desc": "IntelliJ IDEA is JetBrains' IDE for Java and JVM languages.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-3"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "privacy",
+  "prompt": "Name a privacy-friendly alternative to a major website",
+  "short": "Privacy-friendly alternative",
+  "invalid": [
+    {
+      "match": [
+        "duckduckgo",
+        "duck duck go"
+      ],
+      "message": "That is not a privacy frontend."
+    },
+    {
+      "match": [
+        "tor"
+      ],
+      "message": "That is not a privacy frontend."
+    },
+    {
+      "match": [
+        "vpn"
+      ],
+      "message": "That is not a privacy frontend."
+    },
+    {
+      "match": [
+        "ublock origin",
+        "ublock"
+      ],
+      "message": "That is not a privacy frontend."
+    },
+    {
+      "match": [
+        "libredirect"
+      ],
+      "message": "That is not a privacy frontend."
+    },
+    {
+      "match": [
+        "firefox"
+      ],
+      "message": "That is not a privacy frontend."
+    },
+    {
+      "match": [
+        "pi-hole",
+        "pihole"
+      ],
+      "message": "That is not a privacy frontend."
+    }
+  ]
+}

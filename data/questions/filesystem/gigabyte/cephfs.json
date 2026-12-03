@@ -1,0 +1,14 @@
+{
+  "name": "CephFS",
+  "aliases": [
+    "Ceph File System"
+  ],
+  "trap": false,
+  "desc": "CephFS is the POSIX-compliant distributed filesystem layer of the Ceph storage platform.",
+  "wiki": "Ceph (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-24"
+}

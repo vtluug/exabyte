@@ -1,0 +1,14 @@
+{
+  "name": "ZDNet",
+  "aliases": [
+    "ZD Net"
+  ],
+  "trap": false,
+  "desc": "ZDNet is a business technology news site covering enterprise IT, security, and hardware.",
+  "wiki": "ZDNet",
+  "url": "https://www.zdnet.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-33"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "OpenWindows",
+  "aliases": [],
+  "trap": false,
+  "desc": "OpenWindows was Sun Microsystems' X11-based desktop environment for Solaris and SunOS in the 1990s, including the OLIT toolkit.",
+  "wiki": "OpenWindows",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-77"
+}

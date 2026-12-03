@@ -1,0 +1,15 @@
+{
+  "name": "CLUG",
+  "aliases": [
+    "Calgary Linux Users Group"
+  ],
+  "trap": false,
+  "desc": "CLUG is the Calgary Linux Users Group.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-21"
+}

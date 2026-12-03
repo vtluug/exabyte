@@ -1,0 +1,14 @@
+{
+  "name": "VentureBeat",
+  "aliases": [
+    "VB"
+  ],
+  "trap": false,
+  "desc": "VentureBeat is a technology news site focused on enterprise AI, startups, and venture capital.",
+  "wiki": "VentureBeat",
+  "url": "https://venturebeat.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-30"
+}

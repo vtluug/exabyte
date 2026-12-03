@@ -1,0 +1,13 @@
+{
+  "id": "distro-34",
+  "name": "CyanogenMod",
+  "wiki": "CyanogenMod",
+  "aliases": [
+    "cyanogen mod"
+  ],
+  "source": "List of Linux distributions",
+  "views": 10023,
+  "desc": "CyanogenMod ( sy-AN-oh-jen-mod; CM) is a discontinued open-source operating system for mobile devices, based on the Android mobile platform. Developed between 2009 and 2016, it is free and open-source software based on the official releases of Android by Google, with added original and third-party code,",
+  "page_title": "CyanogenMod",
+  "trap": false
+}

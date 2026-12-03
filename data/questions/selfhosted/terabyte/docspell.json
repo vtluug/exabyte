@@ -1,0 +1,14 @@
+{
+  "name": "Docspell",
+  "aliases": [
+    "Docspell DMS"
+  ],
+  "trap": false,
+  "desc": "Docspell is a self-hosted document management system that stores, tags, and full-text searches scanned documents.",
+  "wiki": "Docspell",
+  "url": "https://docspell.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-73"
+}

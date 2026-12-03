@@ -1,0 +1,15 @@
+{
+  "name": "HFS",
+  "aliases": [
+    "Hierarchical File System",
+    "Mac OS Standard"
+  ],
+  "trap": false,
+  "desc": "HFS was Apple's original hierarchical filesystem, used from the early Macintosh until HFS+.",
+  "wiki": "Hierarchical File System (Apple)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-57"
+}

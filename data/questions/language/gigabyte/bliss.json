@@ -1,0 +1,11 @@
+{
+  "id": "language-228",
+  "name": "BLISS",
+  "wiki": "BLISS",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1302,
+  "desc": "BLISS is a system programming language developed at Carnegie Mellon University (CMU) by W. A. Wulf, D. B. Russell, and A. N. Habermann around 1970. It was perhaps the best known system language until C debuted a few years later, after which C became common and BLISS faded into obscurity.",
+  "page_title": "BLISS",
+  "trap": false
+}

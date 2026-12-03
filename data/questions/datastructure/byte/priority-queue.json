@@ -1,0 +1,13 @@
+{
+  "name": "Priority queue",
+  "aliases": [],
+  "trap": false,
+  "desc": "A priority queue returns the highest- or lowest-priority element first.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-9"
+}

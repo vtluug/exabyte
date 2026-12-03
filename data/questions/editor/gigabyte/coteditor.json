@@ -1,0 +1,13 @@
+{
+  "name": "CotEditor",
+  "aliases": [],
+  "trap": false,
+  "desc": "CotEditor is an open source text editor for macOS written in Swift.",
+  "wiki": null,
+  "url": "https://coteditor.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-24"
+}

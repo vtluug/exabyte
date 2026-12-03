@@ -1,0 +1,15 @@
+{
+  "name": "SPARC",
+  "aliases": [
+    "sparc v8",
+    "sparc v9"
+  ],
+  "trap": true,
+  "desc": "SPARC is a reduced instruction set architecture introduced by Sun Microsystems in 1987, used in Unix workstations and servers.",
+  "wiki": "SPARC",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-10"
+}

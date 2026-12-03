@@ -1,0 +1,16 @@
+{
+  "name": "Double free",
+  "aliases": [
+    "double-free vulnerability",
+    "CWE-415"
+  ],
+  "trap": false,
+  "desc": "A memory corruption vulnerability where a program frees the same memory allocation twice, potentially enabling code execution.",
+  "wiki": null,
+  "url": "https://cwe.mitre.org/data/definitions/415.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-43"
+}

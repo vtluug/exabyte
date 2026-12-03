@@ -1,0 +1,13 @@
+{
+  "id": "os-36",
+  "name": "CP/M",
+  "wiki": "CP/M",
+  "aliases": [
+    "cpm"
+  ],
+  "source": "List of operating systems",
+  "views": 13478,
+  "desc": "CP/M, originally standing for Control Program/Monitor and later Control Program for Microcomputers, is a mass-market operating system created in 1974 for Intel 8080-based microcomputers by Gary Kildall of Digital Research, Inc.",
+  "page_title": "CP/M",
+  "trap": false
+}

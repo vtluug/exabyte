@@ -1,0 +1,14 @@
+{
+  "name": "SimpleX Chat",
+  "aliases": [
+    "simplex"
+  ],
+  "trap": false,
+  "desc": "SimpleX Chat is an open-source messenger that uses no user identifiers and routes messages through relay servers.",
+  "wiki": "SimpleX Chat",
+  "url": "https://simplex.chat",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-14"
+}

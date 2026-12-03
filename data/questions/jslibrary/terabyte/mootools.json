@@ -1,0 +1,14 @@
+{
+  "name": "MooTools",
+  "aliases": [
+    "moo tools"
+  ],
+  "trap": false,
+  "desc": "MooTools is a modular JavaScript library offering DOM effects, classes and utilities, popular for web animation in the late 2000s.",
+  "wiki": "MooTools",
+  "url": "https://mootools.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-149"
+}

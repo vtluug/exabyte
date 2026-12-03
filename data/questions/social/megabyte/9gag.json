@@ -1,0 +1,15 @@
+{
+  "name": "9GAG",
+  "aliases": [
+    "9GAG.com"
+  ],
+  "trap": false,
+  "desc": "9GAG is a social content platform for user-posted memes and images.",
+  "wiki": null,
+  "url": "https://9gag.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-19"
+}

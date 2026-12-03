@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-133",
+  "name": "Flatpickr",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Flatpickr is a lightweight JavaScript date and time picker.",
+  "wiki": null,
+  "url": "https://flatpickr.js.org",
+  "trap": false
+}

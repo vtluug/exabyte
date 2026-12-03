@@ -1,0 +1,14 @@
+{
+  "name": "MINIX file system",
+  "aliases": [
+    "Minix fs"
+  ],
+  "trap": false,
+  "desc": "MINIX file system is the original Linux filesystem, a simple Unix-style design from MINIX.",
+  "wiki": "MINIX file system",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-62"
+}

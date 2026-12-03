@@ -1,0 +1,12 @@
+{
+  "id": "hardware-328",
+  "name": "Nitrokey",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Nitrokey makes open-source USB security tokens and privacy hardware.",
+  "wiki": "Nitrokey",
+  "url": "https://www.nitrokey.com",
+  "trap": false
+}

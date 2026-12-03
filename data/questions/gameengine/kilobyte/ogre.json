@@ -1,0 +1,15 @@
+{
+  "name": "OGRE",
+  "aliases": [
+    "Object-Oriented Graphics Rendering Engine"
+  ],
+  "trap": false,
+  "desc": "OGRE is a scene-oriented 3D rendering engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-26"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Radware",
+  "aliases": [
+    "Radware Ltd"
+  ],
+  "trap": false,
+  "desc": "Radware is an Israeli company known for application delivery and DDoS protection.",
+  "wiki": null,
+  "url": "https://www.radware.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-58"
+}

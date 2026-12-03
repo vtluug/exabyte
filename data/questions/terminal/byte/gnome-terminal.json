@@ -1,0 +1,12 @@
+{
+  "name": "GNOME Terminal",
+  "aliases": [],
+  "trap": false,
+  "desc": "GNOME Terminal is the default terminal emulator of the GNOME desktop, built on the VTE library.",
+  "wiki": "GNOME Terminal",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-2"
+}

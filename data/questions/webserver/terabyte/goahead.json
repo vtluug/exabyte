@@ -1,0 +1,15 @@
+{
+  "name": "GoAhead",
+  "aliases": [
+    "GoAhead WebServer"
+  ],
+  "trap": false,
+  "desc": "GoAhead is an embedded web server from Embedthis designed for resource-constrained devices.",
+  "wiki": null,
+  "url": "https://www.embedthis.com/goahead/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-51"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Fluent Bit",
+  "aliases": [
+    "FluentBit"
+  ],
+  "trap": false,
+  "desc": "Fluent Bit is a lightweight log and metrics processor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-29"
+}

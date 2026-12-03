@@ -1,0 +1,15 @@
+{
+  "name": "Mozhi",
+  "aliases": [
+    "Mozhi Translate"
+  ],
+  "trap": false,
+  "desc": "Mozhi is an open-source alternative frontend for multiple translation engines.",
+  "wiki": null,
+  "url": "https://codeberg.org/aryak/mozhi",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "privacy-58"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Component video",
+  "aliases": [
+    "component cable"
+  ],
+  "trap": false,
+  "desc": "Component video cable carries analog video as separate luminance and color signals.",
+  "wiki": "Component video",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-30"
+}

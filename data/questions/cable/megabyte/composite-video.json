@@ -1,0 +1,15 @@
+{
+  "name": "Composite video",
+  "aliases": [
+    "composite cable"
+  ],
+  "trap": false,
+  "desc": "Composite video cable carries analog video on a single conductor.",
+  "wiki": "Composite video",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-31"
+}

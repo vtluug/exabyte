@@ -1,0 +1,13 @@
+{
+  "name": "uTox",
+  "aliases": [],
+  "trap": false,
+  "desc": "uTox is a lightweight open-source Tox client.",
+  "wiki": null,
+  "url": "https://github.com/uTox/uTox",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-35"
+}

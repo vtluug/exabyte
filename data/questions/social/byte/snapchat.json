@@ -1,0 +1,14 @@
+{
+  "name": "Snapchat",
+  "aliases": [
+    "snap"
+  ],
+  "trap": false,
+  "desc": "Snapchat is Snap Inc.'s multimedia messaging and social app known for disappearing posts and stories.",
+  "wiki": "Snapchat",
+  "url": "https://snapchat.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-4"
+}

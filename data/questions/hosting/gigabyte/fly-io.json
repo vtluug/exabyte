@@ -1,0 +1,15 @@
+{
+  "name": "Fly.io",
+  "aliases": [
+    "Fly"
+  ],
+  "trap": false,
+  "desc": "Fly.io is a platform for running applications close to users in global micro-VMs.",
+  "wiki": null,
+  "url": "https://fly.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-43"
+}

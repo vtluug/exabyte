@@ -1,0 +1,16 @@
+{
+  "name": "Spring4Shell",
+  "aliases": [
+    "CVE-2022-22965",
+    "Spring4Shell vulnerability"
+  ],
+  "trap": false,
+  "desc": "A critical remote code execution flaw in Spring Framework, tracked as CVE-2022-22965, exploitable through data binding in Java web applications.",
+  "wiki": null,
+  "url": "https://spring.io/blog/2022/03/31/spring-framework-rce-early-announcement",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-30"
+}

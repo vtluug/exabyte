@@ -1,0 +1,16 @@
+{
+  "name": "x86-64",
+  "aliases": [
+    "amd64",
+    "x64",
+    "intel 64"
+  ],
+  "trap": false,
+  "desc": "x86-64 is the 64-bit extension of the x86 instruction set, also called AMD64 or Intel 64, used by most desktop and server CPUs.",
+  "wiki": "X86-64",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-5"
+}

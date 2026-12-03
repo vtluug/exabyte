@@ -1,0 +1,13 @@
+{
+  "id": "distro-113",
+  "name": "Container Linux",
+  "wiki": "Container Linux",
+  "aliases": [
+    "Container"
+  ],
+  "source": "List of Linux distributions",
+  "views": 1572,
+  "desc": "Container Linux (formerly CoreOS Linux) is a discontinued open-source lightweight operating system based on the Linux kernel and designed for providing infrastructure for clustered deployments. One of its focuses was scalability. As an operating system,",
+  "page_title": "Container Linux",
+  "trap": false
+}

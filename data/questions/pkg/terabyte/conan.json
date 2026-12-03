@@ -1,0 +1,14 @@
+{
+  "name": "Conan",
+  "aliases": [
+    "conan c++"
+  ],
+  "trap": false,
+  "desc": "Conan is a decentralized package manager for C and C++, aimed at binary dependency management across platforms.",
+  "wiki": "Conan (software)",
+  "url": "https://conan.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-57"
+}

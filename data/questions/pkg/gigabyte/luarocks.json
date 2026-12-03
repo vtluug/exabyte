@@ -1,0 +1,14 @@
+{
+  "name": "LuaRocks",
+  "aliases": [
+    "luarocks package manager"
+  ],
+  "trap": false,
+  "desc": "LuaRocks is the package manager for Lua, distributing rocks that bundle Lua modules and native components.",
+  "wiki": "LuaRocks",
+  "url": "https://luarocks.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-40"
+}

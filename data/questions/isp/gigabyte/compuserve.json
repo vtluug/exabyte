@@ -1,0 +1,13 @@
+{
+  "name": "CompuServe",
+  "aliases": [],
+  "trap": false,
+  "desc": "CompuServe was an early American online service that became a major internet service provider.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/CompuServe",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-50"
+}

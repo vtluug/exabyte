@@ -1,0 +1,15 @@
+{
+  "name": "Mari",
+  "aliases": [
+    "Foundry Mari"
+  ],
+  "trap": false,
+  "desc": "Mari is a professional 3D texture painting tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-35"
+}

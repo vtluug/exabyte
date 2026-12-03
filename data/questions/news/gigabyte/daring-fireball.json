@@ -1,0 +1,13 @@
+{
+  "name": "Daring Fireball",
+  "aliases": [],
+  "trap": false,
+  "desc": "Technology blog by John Gruber focused on Apple and design.",
+  "wiki": "Daring Fireball",
+  "url": "https://daringfireball.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-39"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "PRESENT",
+  "aliases": [
+    "PRESENT cipher"
+  ],
+  "trap": false,
+  "desc": "A lightweight block cipher designed for constrained hardware and standardized in ISO/IEC 29192-2.",
+  "wiki": "PRESENT",
+  "url": "https://en.wikipedia.org/wiki/PRESENT",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-74"
+}

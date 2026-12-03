@@ -1,0 +1,14 @@
+{
+  "name": "9to5Google",
+  "aliases": [
+    "9 to 5 Google"
+  ],
+  "trap": false,
+  "desc": "9to5Google is a Google-focused news site covering Android, Chrome, and Google services.",
+  "wiki": "9to5Google",
+  "url": "https://9to5google.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-62"
+}

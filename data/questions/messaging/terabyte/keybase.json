@@ -1,0 +1,14 @@
+{
+  "name": "Keybase",
+  "aliases": [
+    "keybase chat"
+  ],
+  "trap": false,
+  "desc": "Keybase is an open-source encrypted chat and file-sharing app built around public-key identities.",
+  "wiki": "Keybase",
+  "url": "https://keybase.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-43"
+}

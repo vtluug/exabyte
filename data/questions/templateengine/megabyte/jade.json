@@ -1,0 +1,13 @@
+{
+  "name": "Jade",
+  "aliases": [],
+  "trap": false,
+  "desc": "Jade is the former name of the Pug JavaScript templating engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-19"
+}

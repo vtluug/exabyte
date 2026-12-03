@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-14",
+  "name": "ApexCharts",
+  "aliases": [
+    "apex charts"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "ApexCharts is a modern charting library with interactive SVG charts.",
+  "wiki": null,
+  "url": "https://apexcharts.com",
+  "trap": false
+}

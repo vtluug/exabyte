@@ -1,0 +1,15 @@
+{
+  "name": "MoviePy",
+  "aliases": [
+    "Movie Py"
+  ],
+  "trap": false,
+  "desc": "MoviePy is a Python library for video editing and compositing.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-33"
+}

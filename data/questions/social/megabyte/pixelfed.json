@@ -1,0 +1,12 @@
+{
+  "name": "Pixelfed",
+  "aliases": [],
+  "trap": false,
+  "desc": "Pixelfed is a free, open-source, federated photo-sharing social network built on ActivityPub.",
+  "wiki": "Pixelfed",
+  "url": "https://pixelfed.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-31"
+}

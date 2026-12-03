@@ -1,0 +1,14 @@
+{
+  "id": "distro-230",
+  "name": "Lightweight Portable Security",
+  "wiki": "Lightweight Portable Security",
+  "aliases": [
+    "lps",
+    "tens"
+  ],
+  "source": "List of Linux distributions",
+  "views": 882,
+  "desc": "Lightweight Portable Security (LPS) or Trusted End Node Security (TENS) was a Linux LiveCD (or LiveUSB) distribution. The application Encryption Wizard, originally bundled with TENS is still actively maintained.",
+  "page_title": "Lightweight Portable Security",
+  "trap": false
+}

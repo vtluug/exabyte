@@ -1,0 +1,14 @@
+{
+  "name": "Linux Magazine",
+  "aliases": [
+    "LinuxMagazine"
+  ],
+  "trap": false,
+  "desc": "Linux Magazine is a print and online publication for Linux administrators and enthusiasts.",
+  "wiki": "Linux Magazine",
+  "url": "https://www.linux-magazine.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-71"
+}

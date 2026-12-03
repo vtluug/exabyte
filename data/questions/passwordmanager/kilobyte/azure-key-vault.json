@@ -1,0 +1,15 @@
+{
+  "name": "Azure Key Vault",
+  "aliases": [
+    "Key Vault"
+  ],
+  "trap": false,
+  "desc": "Azure Key Vault is Microsoft's cloud secrets and key management service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-8"
+}

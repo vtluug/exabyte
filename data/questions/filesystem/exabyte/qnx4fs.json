@@ -1,0 +1,14 @@
+{
+  "name": "QNX4FS",
+  "aliases": [
+    "QNX4 filesystem"
+  ],
+  "trap": false,
+  "desc": "QNX4FS is the filesystem used by QNX 4, a real-time Unix-like operating system.",
+  "wiki": "QNX4FS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-84"
+}

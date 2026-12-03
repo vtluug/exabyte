@@ -1,0 +1,15 @@
+{
+  "name": "DNS0.eu",
+  "aliases": [
+    "DNS0"
+  ],
+  "trap": false,
+  "desc": "DNS0.eu is a European public DNS resolver focused on privacy.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-43"
+}

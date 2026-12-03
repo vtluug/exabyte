@@ -1,0 +1,15 @@
+{
+  "name": "Technitium DNS",
+  "aliases": [
+    "Technitium DNS Server"
+  ],
+  "trap": false,
+  "desc": "Technitium DNS Server is a self-hosted DNS and DHCP server.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-56"
+}

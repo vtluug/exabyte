@@ -1,0 +1,13 @@
+{
+  "name": "Tantivy",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tantivy is a full-text search library written in Rust.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-17"
+}

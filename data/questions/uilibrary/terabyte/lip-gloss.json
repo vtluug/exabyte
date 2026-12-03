@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-95",
+  "name": "Lip Gloss",
+  "aliases": [
+    "lipgloss"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Lip Gloss is a Go library for styling terminal layouts and text.",
+  "wiki": null,
+  "url": "https://github.com/charmbracelet/lipgloss",
+  "trap": false
+}

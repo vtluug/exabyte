@@ -1,0 +1,14 @@
+{
+  "name": "Komga",
+  "aliases": [
+    "Komga comics"
+  ],
+  "trap": false,
+  "desc": "Komga is a self-hosted comics and manga server with a web reader, OPDS support, and library organization.",
+  "wiki": "Komga",
+  "url": "https://komga.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-79"
+}

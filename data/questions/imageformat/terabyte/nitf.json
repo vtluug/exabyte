@@ -1,0 +1,15 @@
+{
+  "name": "NITF",
+  "aliases": [
+    "National Imagery Transmission Format"
+  ],
+  "trap": false,
+  "desc": "NITF is a geospatial and intelligence imagery format.",
+  "wiki": "National Imagery Transmission Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-77"
+}

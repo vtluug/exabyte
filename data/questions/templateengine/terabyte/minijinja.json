@@ -1,0 +1,13 @@
+{
+  "name": "MiniJinja",
+  "aliases": [],
+  "trap": false,
+  "desc": "MiniJinja is a Jinja-compatible template engine written in Rust.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-46"
+}

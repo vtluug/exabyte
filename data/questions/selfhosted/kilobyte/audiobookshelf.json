@@ -1,0 +1,12 @@
+{
+  "name": "Audiobookshelf",
+  "aliases": [],
+  "trap": true,
+  "desc": "Audiobookshelf is a self-hosted audiobook and podcast server with mobile apps, progress sync, and library management.",
+  "wiki": "Audiobookshelf",
+  "url": "https://www.audiobookshelf.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-5"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "AnonymousOverflow",
+  "aliases": [
+    "anonymous overflow"
+  ],
+  "trap": false,
+  "desc": "AnonymousOverflow is a privacy-friendly frontend for Stack Overflow and Stack Exchange sites.",
+  "wiki": null,
+  "url": "https://github.com/httpjamesm/AnonymousOverflow",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-18"
+}

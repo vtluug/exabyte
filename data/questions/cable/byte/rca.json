@@ -1,0 +1,15 @@
+{
+  "name": "RCA",
+  "aliases": [
+    "RCA cable"
+  ],
+  "trap": false,
+  "desc": "RCA cables carry analog audio or composite video over coaxial conductors.",
+  "wiki": "RCA connector",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-7"
+}

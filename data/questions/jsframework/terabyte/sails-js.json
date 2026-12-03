@@ -1,0 +1,15 @@
+{
+  "name": "Sails.js",
+  "aliases": [
+    "sails",
+    "sailsjs"
+  ],
+  "trap": false,
+  "desc": "Sails.js is a Node.js MVC framework modeled on Ruby on Rails, with an ORM, blueprint routes and real-time WebSocket support.",
+  "wiki": "Sails.js",
+  "url": "https://sailsjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-58"
+}

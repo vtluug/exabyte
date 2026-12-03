@@ -1,0 +1,16 @@
+{
+  "name": "OKL4",
+  "aliases": [
+    "OKL4 microkernel",
+    "Open Kernel Labs OKL4"
+  ],
+  "trap": false,
+  "desc": "OKL4 is a commercial L4 microkernel from Open Kernel Labs used in embedded systems.",
+  "wiki": "OKL4",
+  "url": "https://en.wikipedia.org/wiki/OKL4",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-74"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Modernizr",
+  "aliases": [
+    "modernizrjs"
+  ],
+  "trap": false,
+  "desc": "Modernizr is a JavaScript library that detects browser HTML5 and CSS3 feature support, enabling progressive enhancement.",
+  "wiki": "Modernizr",
+  "url": "https://modernizr.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-148"
+}

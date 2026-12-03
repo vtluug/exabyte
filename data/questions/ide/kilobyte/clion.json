@@ -1,0 +1,13 @@
+{
+  "name": "CLion",
+  "aliases": [],
+  "trap": false,
+  "desc": "CLion is JetBrains' IDE for C and C++.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-10"
+}

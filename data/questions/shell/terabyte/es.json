@@ -1,0 +1,14 @@
+{
+  "name": "es",
+  "aliases": [
+    "es shell"
+  ],
+  "trap": false,
+  "desc": "es is an extensible Unix shell from the early 1990s that added first-class functions and functional programming to rc-style syntax.",
+  "wiki": "Rc (Unix shell)",
+  "url": "https://wryun.github.io/es-shell/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-27"
+}

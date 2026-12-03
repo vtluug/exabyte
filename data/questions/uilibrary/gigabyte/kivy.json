@@ -1,0 +1,12 @@
+{
+  "name": "Kivy",
+  "aliases": [],
+  "trap": false,
+  "desc": "Kivy is an open-source Python framework for multi-touch apps, using its own graphics stack and KV language for UI layout.",
+  "wiki": "Kivy (framework)",
+  "url": "https://kivy.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-59"
+}

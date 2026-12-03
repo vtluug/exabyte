@@ -1,0 +1,15 @@
+{
+  "name": "Cloudflare Queues",
+  "aliases": [
+    "Cloudflare Queue"
+  ],
+  "trap": false,
+  "desc": "A managed message queue service from Cloudflare for asynchronous processing at the edge.",
+  "wiki": null,
+  "url": "https://developers.cloudflare.com/queues/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-64"
+}

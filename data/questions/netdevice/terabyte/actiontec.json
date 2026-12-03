@@ -1,0 +1,15 @@
+{
+  "name": "Actiontec",
+  "aliases": [
+    "Actiontec Electronics"
+  ],
+  "trap": false,
+  "desc": "Actiontec Electronics makes home networking gear including routers, gateways, and adapters.",
+  "wiki": "Actiontec",
+  "url": "https://www.actiontec.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-62"
+}

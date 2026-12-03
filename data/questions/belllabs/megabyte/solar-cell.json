@@ -1,0 +1,15 @@
+{
+  "name": "Solar cell",
+  "aliases": [
+    "silicon solar cell",
+    "photovoltaic cell"
+  ],
+  "trap": false,
+  "desc": "Bell Labs demonstrated the first practical silicon solar cell in 1954, with about 6% efficiency.",
+  "wiki": "Solar cell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-18"
+}

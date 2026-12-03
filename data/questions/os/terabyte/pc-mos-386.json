@@ -1,0 +1,14 @@
+{
+  "id": "os-374",
+  "name": "PC-MOS/386",
+  "wiki": "PC-MOS/386",
+  "aliases": [
+    "pc-mos",
+    "pcmos/386"
+  ],
+  "source": "List of operating systems",
+  "views": 335,
+  "desc": "PC-MOS/386 is a multi-user, multitasking computer operating system produced by The Software Link (TSL), announced at COMDEX in November 1986 for February 1987 release. PC-MOS/386, a successor to PC-MOS, can run many MS-DOS programs on the host machine or a terminal connected to it. Unlike MS-DOS,",
+  "page_title": "PC-MOS/386",
+  "trap": false
+}

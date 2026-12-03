@@ -1,0 +1,16 @@
+{
+  "name": "HTML Tidy",
+  "aliases": [
+    "tidy",
+    "tidy-html5"
+  ],
+  "trap": false,
+  "desc": "HTML Tidy is a tool that cleans up and checks HTML and XML for errors and poor markup.",
+  "wiki": null,
+  "url": "https://tidy.sourceforge.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-75"
+}

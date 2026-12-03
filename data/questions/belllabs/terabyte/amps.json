@@ -1,0 +1,15 @@
+{
+  "name": "AMPS",
+  "aliases": [
+    "Advanced Mobile Phone System",
+    "analog cellular"
+  ],
+  "trap": false,
+  "desc": "Advanced Mobile Phone System, the first analog cellular standard in North America, was developed at Bell Labs in the 1970s.",
+  "wiki": "Advanced Mobile Phone System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-44"
+}

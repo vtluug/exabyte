@@ -1,0 +1,15 @@
+{
+  "name": "Woodpecker CI",
+  "aliases": [
+    "Woodpecker"
+  ],
+  "trap": false,
+  "desc": "Woodpecker is a simple self-hosted CI/CD engine with pipeline-as-code.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-29"
+}

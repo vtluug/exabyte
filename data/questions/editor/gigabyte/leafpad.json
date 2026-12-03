@@ -1,0 +1,14 @@
+{
+  "name": "Leafpad",
+  "aliases": [
+    "leafpad editor"
+  ],
+  "trap": false,
+  "desc": "Leafpad is a lightweight GTK2 text editor, once the default in LXDE and often used as a Windows Notepad replacement.",
+  "wiki": "Leafpad",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-32"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "SystemVerilog",
+  "aliases": [],
+  "trap": false,
+  "desc": "SystemVerilog is an extension of Verilog with verification features for designing and testing digital systems.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/SystemVerilog",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-402"
+}

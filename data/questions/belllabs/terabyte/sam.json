@@ -1,0 +1,14 @@
+{
+  "name": "sam",
+  "aliases": [
+    "sam editor"
+  ],
+  "trap": false,
+  "desc": "sam is a graphical text editor created by Rob Pike at Bell Labs for Unix and Plan 9.",
+  "wiki": "Sam (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-57"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Fedora Silverblue",
+  "aliases": [
+    "Silverblue"
+  ],
+  "trap": false,
+  "desc": "Fedora Silverblue is an immutable desktop variant of Fedora with the GNOME desktop and rpm-ostree updates.",
+  "wiki": null,
+  "url": "https://fedoraproject.org/atomic-desktops/silverblue/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-122"
+}

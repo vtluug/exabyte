@@ -1,0 +1,11 @@
+{
+  "id": "os-460",
+  "name": "TUNIS",
+  "wiki": "TUNIS",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 83,
+  "desc": "TUNIS (Toronto University System) is a Unix-like operating system, developed at the University of Toronto in the early 1980s. TUNIS was a portable operating system compatible with Unix V7, but with a completely redesigned kernel, written in Concurrent Euclid.",
+  "page_title": "TUNIS",
+  "trap": false
+}

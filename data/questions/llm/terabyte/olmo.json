@@ -1,0 +1,16 @@
+{
+  "name": "OLMo",
+  "aliases": [
+    "Open Language Model",
+    "AllenAI OLMo"
+  ],
+  "trap": false,
+  "desc": "OLMo is an open language model family from the Allen Institute for AI with open weights, data, and code.",
+  "wiki": null,
+  "url": "https://allenai.org/olmo",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "llm-49"
+}

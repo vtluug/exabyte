@@ -1,0 +1,15 @@
+{
+  "name": "BURG",
+  "aliases": [
+    "burg bootloader",
+    "burg boot manager"
+  ],
+  "trap": false,
+  "desc": "BURG is a GRUB fork with a graphical, themeable boot menu that was popular in the late 2000s and early 2010s.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-29"
+}

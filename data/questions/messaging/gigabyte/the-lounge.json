@@ -1,0 +1,14 @@
+{
+  "name": "The Lounge",
+  "aliases": [
+    "thelounge"
+  ],
+  "trap": false,
+  "desc": "The Lounge is a self-hosted, open-source IRC web client that stays connected around the clock.",
+  "wiki": null,
+  "url": "https://thelounge.chat",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-34"
+}

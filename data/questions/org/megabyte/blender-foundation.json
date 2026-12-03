@@ -1,0 +1,15 @@
+{
+  "name": "Blender Foundation",
+  "aliases": [
+    "Blender"
+  ],
+  "trap": false,
+  "desc": "The Blender Foundation is the Dutch nonprofit that stewards Blender and the Blender Institute.",
+  "wiki": null,
+  "url": "https://www.blender.org/foundation/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "org-12"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GitLink",
+  "aliases": [
+    "gitlink.org.cn"
+  ],
+  "trap": false,
+  "desc": "GitLink is a Chinese Git hosting and collaboration platform.",
+  "wiki": null,
+  "url": "https://gitlink.org.cn/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-46"
+}

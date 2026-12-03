@@ -1,0 +1,13 @@
+{
+  "id": "language-278",
+  "name": "Halide",
+  "wiki": "Halide (programming language)",
+  "aliases": [
+    "Halide (programming language)"
+  ],
+  "source": "List of programming languages",
+  "views": 525,
+  "desc": "Halide is a computer programming language designed for writing digital image processing code that takes advantage of memory locality, vectorized computation and multi-core central processing units (CPU) and graphics processing units (GPU). Halide is implemented as an internal domain-specific language (DSL) in C++.",
+  "page_title": "Halide (programming language)",
+  "trap": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-213",
+  "name": "Action!",
+  "wiki": "Action! (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 547,
+  "desc": "Action! is a procedural programming language and integrated development environment written by Clinton Parker for the Atari 8-bit computers. The language, similar to ALGOL, maps cleanly to the MOS Technology 6502 of the Atari computer without complex compiler optimizations.",
+  "page_title": "Action! (programming language)",
+  "trap": false
+}

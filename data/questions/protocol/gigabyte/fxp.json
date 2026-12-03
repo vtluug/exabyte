@@ -1,0 +1,14 @@
+{
+  "name": "FXP",
+  "aliases": [
+    "File eXchange Protocol"
+  ],
+  "trap": false,
+  "desc": "FXP (File eXchange Protocol) lets one FTP client transfer files directly between two FTP servers.",
+  "wiki": "File eXchange Protocol",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-21"
+}

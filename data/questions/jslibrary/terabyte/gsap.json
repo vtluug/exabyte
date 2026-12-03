@@ -1,0 +1,15 @@
+{
+  "name": "GSAP",
+  "aliases": [
+    "greensock",
+    "green sock animation platform"
+  ],
+  "trap": false,
+  "desc": "GSAP (GreenSock Animation Platform) is a JavaScript animation library for high-performance tweening of DOM, SVG, canvas and WebGL content.",
+  "wiki": "GSAP",
+  "url": "https://gsap.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-138"
+}

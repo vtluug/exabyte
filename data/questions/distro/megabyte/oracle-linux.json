@@ -1,0 +1,14 @@
+{
+  "id": "distro-66",
+  "name": "Oracle Linux",
+  "wiki": "Oracle Linux",
+  "aliases": [
+    "oracle enterprise linux",
+    "Oracle"
+  ],
+  "source": "List of Linux distributions",
+  "views": 6376,
+  "desc": "Oracle Linux (abbreviated OL, formerly known as Oracle Enterprise Linux or OEL) is a Linux distribution packaged and freely distributed by Oracle, available partially under the GNU General Public License since late 2006. It is, in part, compiled from Red Hat Enterprise Linux (RHEL) source code,",
+  "page_title": "Oracle Linux",
+  "trap": false
+}

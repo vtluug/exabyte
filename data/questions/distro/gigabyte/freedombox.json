@@ -1,0 +1,13 @@
+{
+  "name": "FreedomBox",
+  "aliases": [],
+  "trap": false,
+  "desc": "FreedomBox is a Debian-based home server operating system backed by the FreedomBox Foundation.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/FreedomBox",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-123"
+}

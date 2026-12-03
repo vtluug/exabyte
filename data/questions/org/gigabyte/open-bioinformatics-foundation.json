@@ -1,0 +1,14 @@
+{
+  "name": "Open Bioinformatics Foundation",
+  "aliases": [
+    "OBF"
+  ],
+  "trap": false,
+  "desc": "The Open Bioinformatics Foundation supports open-source bioinformatics projects such as Biopython, BioPerl, and BioJava.",
+  "wiki": "Open Bioinformatics Foundation",
+  "url": "https://www.open-bio.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-38"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Google Cloud Tasks",
+  "aliases": [
+    "Cloud Tasks"
+  ],
+  "trap": false,
+  "desc": "A managed task queue service from Google Cloud for asynchronous execution of tasks outside a user request.",
+  "wiki": null,
+  "url": "https://cloud.google.com/tasks",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-65"
+}

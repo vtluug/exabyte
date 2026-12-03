@@ -1,0 +1,15 @@
+{
+  "name": "FTPS",
+  "aliases": [
+    "FTP Secure",
+    "FTP over TLS"
+  ],
+  "trap": false,
+  "desc": "FTPS is FTP protected by TLS/SSL, encrypting control and data connections; it is distinct from SFTP.",
+  "wiki": "FTPS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-9"
+}

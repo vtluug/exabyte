@@ -1,0 +1,16 @@
+{
+  "name": "DAC cable",
+  "aliases": [
+    "DAC",
+    "Direct attach copper"
+  ],
+  "trap": false,
+  "desc": "DAC cable is a direct-attach copper cable used for short high-speed network links.",
+  "wiki": "Direct-attach copper",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-33"
+}

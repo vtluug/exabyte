@@ -1,0 +1,11 @@
+{
+  "id": "language-150",
+  "name": "occam",
+  "wiki": "occam (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1096,
+  "desc": "Occam is a programming language which is concurrent and builds on the communicating sequential processes (CSP) process algebra, and shares many of its features. It is named after philosopher William of Ockham, after whom Occam's razor is named. Occam is an imperative procedural language (such as Pascal).",
+  "page_title": "Occam (programming language)",
+  "trap": false
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Aruba Networks",
+  "aliases": [
+    "Aruba",
+    "HPE Aruba"
+  ],
+  "trap": false,
+  "desc": "Aruba Networks, now part of HPE, makes enterprise wireless access points and switches.",
+  "wiki": null,
+  "url": "https://www.arubanetworks.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-20"
+}

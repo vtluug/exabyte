@@ -1,0 +1,13 @@
+{
+  "id": "language-107",
+  "name": "IBM RPG",
+  "wiki": "IBM RPG",
+  "aliases": [
+    "RPG"
+  ],
+  "source": "List of programming languages",
+  "views": 3278,
+  "desc": "RPG is a high-level programming language for business applications, introduced in 1959 for the IBM 1401. It is most well known as the primary programming language of IBM's midrange computer product line, including the IBM i operating system. RPG has traditionally featured a number of distinctive concepts,",
+  "page_title": "IBM RPG",
+  "trap": false
+}

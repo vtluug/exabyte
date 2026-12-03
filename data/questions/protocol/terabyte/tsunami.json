@@ -1,0 +1,14 @@
+{
+  "id": "protocol-55",
+  "name": "Tsunami",
+  "aliases": [
+    "tsunami protocol"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Tsunami is a UDP-based file transfer protocol designed for fast transfer over long-distance networks.",
+  "wiki": null,
+  "url": "https://github.com/hpc/tsunami",
+  "trap": false
+}

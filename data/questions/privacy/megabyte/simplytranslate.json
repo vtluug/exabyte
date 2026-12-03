@@ -1,0 +1,14 @@
+{
+  "name": "SimplyTranslate",
+  "aliases": [
+    "simply translate"
+  ],
+  "trap": false,
+  "desc": "SimplyTranslate is an open-source frontend for Google Translate and other engines that avoids tracking.",
+  "wiki": null,
+  "url": "https://codeberg.org/ManeraKai/simplytranslate",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-14"
+}

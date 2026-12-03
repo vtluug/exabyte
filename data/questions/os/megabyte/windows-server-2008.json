@@ -1,0 +1,13 @@
+{
+  "id": "os-130",
+  "name": "Windows Server 2008",
+  "wiki": "Windows Server 2008",
+  "aliases": [
+    "server 2008"
+  ],
+  "source": "List of operating systems",
+  "views": 5054,
+  "desc": "Windows Server 2008, codenamed \"Longhorn Server\" is the seventh major version of the Windows NT operating system produced by Microsoft to be released under the Windows Server brand name. It was released to manufacturing on February 4, 2008, and generally to retail on February 27, 2008. Derived from Windows Vista,",
+  "page_title": "Windows Server 2008",
+  "trap": false
+}

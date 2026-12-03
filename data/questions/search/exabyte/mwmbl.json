@@ -1,0 +1,15 @@
+{
+  "name": "Mwmbl",
+  "aliases": [
+    "Mwmbl search"
+  ],
+  "trap": false,
+  "desc": "A free and open-source search engine that uses a distributed crawler and community-built index.",
+  "wiki": null,
+  "url": "https://mwmbl.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-90"
+}

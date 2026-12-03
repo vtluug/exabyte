@@ -1,0 +1,15 @@
+{
+  "name": "Terminus",
+  "aliases": [
+    "Terminus terminal"
+  ],
+  "trap": false,
+  "desc": "Terminus is a modern, extensible terminal emulator for Windows, macOS, and Linux.",
+  "wiki": null,
+  "url": "https://termius.com/terminus",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "terminal-45"
+}

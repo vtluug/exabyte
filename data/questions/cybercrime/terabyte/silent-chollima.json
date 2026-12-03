@@ -1,0 +1,15 @@
+{
+  "name": "Silent Chollima",
+  "aliases": [
+    "SilentChollima"
+  ],
+  "trap": false,
+  "desc": "Silent Chollima is a North Korean group targeting cryptocurrency and financial organizations.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cybercrime-65"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "LUGOD",
+  "aliases": [
+    "Linux Users Group of Davis"
+  ],
+  "trap": false,
+  "desc": "LUGOD is the Linux Users Group of Davis, California.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-25"
+}

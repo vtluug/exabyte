@@ -1,0 +1,13 @@
+{
+  "id": "os-450",
+  "name": "OS4000",
+  "wiki": "OS4000",
+  "aliases": [
+    "os 4000"
+  ],
+  "source": "List of operating systems",
+  "views": 116,
+  "desc": "OS4000 is a proprietary operating system introduced by GEC Computers Limited in 1977 as the successor to GEC DOS, for its range of GEC 4000 series 16-bit, and later 32-bit, minicomputers. OS4000 was developed through to late 1990s, and has been in a support-only mode since then.",
+  "page_title": "OS4000",
+  "trap": false
+}

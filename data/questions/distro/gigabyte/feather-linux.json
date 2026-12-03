@@ -1,0 +1,13 @@
+{
+  "id": "distro-120",
+  "name": "Feather Linux",
+  "wiki": "Feather Linux",
+  "aliases": [
+    "Feather"
+  ],
+  "source": "List of Linux distributions",
+  "views": 0,
+  "desc": "",
+  "page_title": "Knoppix",
+  "trap": false
+}

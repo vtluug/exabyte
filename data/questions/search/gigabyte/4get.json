@@ -1,0 +1,15 @@
+{
+  "name": "4get",
+  "aliases": [
+    "4get search"
+  ],
+  "trap": false,
+  "desc": "4get is a privacy-focused metasearch engine frontend.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-50"
+}

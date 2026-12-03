@@ -1,0 +1,15 @@
+{
+  "name": "Template Toolkit",
+  "aliases": [
+    "TT2"
+  ],
+  "trap": false,
+  "desc": "Template Toolkit is a Perl templating system used by many Perl web applications.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-33"
+}

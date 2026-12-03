@@ -1,0 +1,15 @@
+{
+  "name": "Barrelfish",
+  "aliases": [
+    "barrel fish"
+  ],
+  "trap": false,
+  "desc": "Barrelfish is a research OS from ETH Zurich and Microsoft Research built around a multikernel architecture.",
+  "wiki": "Barrelfish",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-55"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "RecordMyDesktop",
+  "aliases": [],
+  "trap": false,
+  "desc": "RecordMyDesktop is a desktop session recorder for Linux.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-62"
+}

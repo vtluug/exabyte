@@ -1,0 +1,13 @@
+{
+  "name": "FrankenWM",
+  "aliases": [],
+  "trap": false,
+  "desc": "FrankenWM is a dynamic tiling window manager for X11 with a small codebase and simple configuration.",
+  "wiki": null,
+  "url": "https://github.com/sulami/FrankenWM",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-70"
+}

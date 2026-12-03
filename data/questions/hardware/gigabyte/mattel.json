@@ -1,0 +1,15 @@
+{
+  "name": "Mattel",
+  "aliases": [
+    "Mattel Inc."
+  ],
+  "trap": false,
+  "desc": "Mattel is an American toy company that produced the Intellivision game console.",
+  "wiki": "Mattel",
+  "url": "https://www.mattel.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-189"
+}

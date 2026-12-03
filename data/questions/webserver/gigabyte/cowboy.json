@@ -1,0 +1,15 @@
+{
+  "name": "Cowboy",
+  "aliases": [
+    "Cowboy HTTP server"
+  ],
+  "trap": false,
+  "desc": "Cowboy is a small and fast HTTP server for Erlang and Elixir.",
+  "wiki": null,
+  "url": "https://github.com/ninenines/cowboy",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-22"
+}

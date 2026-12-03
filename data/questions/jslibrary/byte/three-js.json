@@ -1,0 +1,15 @@
+{
+  "name": "Three.js",
+  "aliases": [
+    "three",
+    "threejs"
+  ],
+  "trap": false,
+  "desc": "Three.js is a JavaScript library for creating and displaying 3D graphics in the browser using WebGL.",
+  "wiki": "Three.js",
+  "url": "https://threejs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-7"
+}

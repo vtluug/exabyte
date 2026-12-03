@@ -1,0 +1,13 @@
+{
+  "name": "MonsterWM",
+  "aliases": [],
+  "trap": false,
+  "desc": "MonsterWM is a minimal dynamic tiling window manager for X11.",
+  "wiki": null,
+  "url": "https://github.com/c00kiemon5ter/monsterwm",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-75"
+}

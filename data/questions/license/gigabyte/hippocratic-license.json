@@ -1,0 +1,16 @@
+{
+  "name": "Hippocratic License",
+  "aliases": [
+    "Hippocratic License 3.0",
+    "HL3"
+  ],
+  "trap": false,
+  "desc": "The Hippocratic License is a source-available license that adds ethical use restrictions.",
+  "wiki": null,
+  "url": "https://firstdonoharm.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-56"
+}

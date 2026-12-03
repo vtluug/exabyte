@@ -1,0 +1,15 @@
+{
+  "name": "X11 License",
+  "aliases": [
+    "X11"
+  ],
+  "trap": false,
+  "desc": "The X11 License is a permissive license used by the X Window System.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-67"
+}

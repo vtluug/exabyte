@@ -1,0 +1,12 @@
+{
+  "name": "Terminate",
+  "aliases": [],
+  "trap": false,
+  "desc": "Terminate is a DOS terminal emulator from the early 1990s used for BBS and serial communications.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-94"
+}

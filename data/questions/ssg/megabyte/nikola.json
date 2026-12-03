@@ -1,0 +1,13 @@
+{
+  "name": "Nikola",
+  "aliases": [],
+  "trap": false,
+  "desc": "Nikola is a Python static site generator with many input formats.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-20"
+}

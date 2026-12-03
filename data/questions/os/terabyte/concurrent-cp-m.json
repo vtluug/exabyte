@@ -1,0 +1,15 @@
+{
+  "name": "Concurrent CP/M",
+  "aliases": [
+    "CCP/M"
+  ],
+  "trap": false,
+  "desc": "Concurrent CP/M is a multitasking version of CP/M from Digital Research for IBM PC compatibles.",
+  "wiki": "Concurrent CP/M",
+  "url": "https://en.wikipedia.org/wiki/Concurrent_CP/M",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-317"
+}

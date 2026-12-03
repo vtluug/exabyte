@@ -1,0 +1,15 @@
+{
+  "name": "PLUG",
+  "aliases": [
+    "Portland Linux/Unix Group"
+  ],
+  "trap": false,
+  "desc": "PLUG is the Portland Linux/Unix Group.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-7"
+}

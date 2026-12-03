@@ -1,0 +1,15 @@
+{
+  "name": "Apache Nutch",
+  "aliases": [
+    "Nutch"
+  ],
+  "trap": false,
+  "desc": "An open-source web crawler and search framework built on Apache Lucene.",
+  "wiki": "Apache Nutch",
+  "url": "https://nutch.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-80"
+}

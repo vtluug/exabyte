@@ -1,0 +1,13 @@
+{
+  "name": "autopep8",
+  "aliases": [],
+  "trap": false,
+  "desc": "autopep8 automatically formats Python code to PEP 8.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-32"
+}

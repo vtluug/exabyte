@@ -1,0 +1,14 @@
+{
+  "name": "OpenSSL Software Foundation",
+  "aliases": [
+    "OSF OpenSSL"
+  ],
+  "trap": false,
+  "desc": "The OpenSSL Software Foundation is a nonprofit that raises funds and supports development of the OpenSSL toolkit.",
+  "wiki": "OpenSSL Software Foundation",
+  "url": "https://www.openssl.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-80"
+}

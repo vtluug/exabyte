@@ -1,0 +1,15 @@
+{
+  "name": "Apache Lucene",
+  "aliases": [
+    "Lucene"
+  ],
+  "trap": false,
+  "desc": "Apache Lucene is a high-performance Java search library.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-2"
+}

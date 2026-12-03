@@ -1,0 +1,15 @@
+{
+  "name": "Fault injection",
+  "aliases": [
+    "fault injection attack",
+    "voltage glitching"
+  ],
+  "trap": false,
+  "desc": "Fault injection deliberately introduces voltage, clock, or other disturbances to induce errors that bypass security checks.",
+  "wiki": "Fault injection",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-92"
+}

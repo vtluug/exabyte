@@ -1,0 +1,15 @@
+{
+  "name": "Gitorious",
+  "aliases": [
+    "gitorious.org"
+  ],
+  "trap": false,
+  "desc": "Gitorious was a free Git hosting platform that GitLab acquired and shut down in 2015.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Gitorious",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-40"
+}

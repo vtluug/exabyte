@@ -1,0 +1,14 @@
+{
+  "name": "Tent",
+  "aliases": [
+    "tent bandcamp"
+  ],
+  "trap": false,
+  "desc": "Tent is an open-source frontend for Bandcamp that provides a cleaner, tracker-free way to browse music.",
+  "wiki": null,
+  "url": "https://forgejo.sny.sh/sun/Tent",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-34"
+}

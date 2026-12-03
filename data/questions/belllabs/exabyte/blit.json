@@ -1,0 +1,15 @@
+{
+  "name": "Blit",
+  "aliases": [
+    "Blit terminal"
+  ],
+  "trap": false,
+  "desc": "The Blit was a programmable bitmap terminal developed at Bell Labs for Unix.",
+  "wiki": "Blit (computer terminal)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "belllabs-69"
+}

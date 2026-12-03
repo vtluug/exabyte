@@ -1,0 +1,14 @@
+{
+  "name": "Weibo",
+  "aliases": [
+    "sina weibo"
+  ],
+  "trap": false,
+  "desc": "Weibo is a Chinese microblogging social platform, often compared to Twitter/X.",
+  "wiki": "Weibo",
+  "url": "https://weibo.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-34"
+}

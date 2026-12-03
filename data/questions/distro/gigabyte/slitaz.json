@@ -1,0 +1,11 @@
+{
+  "id": "distro-169",
+  "name": "SliTaz",
+  "wiki": "SliTaz GNU/Linux",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 1180,
+  "desc": "SliTaz GNU/Linux is a lightweight Linux distribution, community-based, suitable for use on older hardware and as a Live CD or Live USB. SliTaz stands for \"Simple, Light, Incredible, Temporary Autonomous Zone\" according to the boot screen.",
+  "page_title": "SliTaz",
+  "trap": false
+}

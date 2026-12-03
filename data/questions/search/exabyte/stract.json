@@ -1,0 +1,15 @@
+{
+  "name": "Stract",
+  "aliases": [
+    "Stract search"
+  ],
+  "trap": false,
+  "desc": "An open-source search engine that provides an API and a web interface with its own independent index.",
+  "wiki": null,
+  "url": "https://stract.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-92"
+}

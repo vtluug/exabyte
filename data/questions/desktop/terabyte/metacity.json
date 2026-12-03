@@ -1,0 +1,12 @@
+{
+  "name": "Metacity",
+  "aliases": [],
+  "trap": false,
+  "desc": "Metacity was the window manager of GNOME 2 and early GNOME 3, later replaced by Mutter and still available in GNOME Flashback.",
+  "wiki": "Metacity",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-54"
+}

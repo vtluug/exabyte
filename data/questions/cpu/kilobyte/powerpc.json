@@ -1,0 +1,15 @@
+{
+  "name": "PowerPC",
+  "aliases": [
+    "ppc",
+    "power pc"
+  ],
+  "trap": true,
+  "desc": "PowerPC is a reduced instruction set architecture created by the AIM alliance in 1991, used in classic Macs, game consoles and embedded systems.",
+  "wiki": "PowerPC",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-9"
+}

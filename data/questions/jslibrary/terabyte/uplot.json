@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-157",
+  "name": "uPlot",
+  "aliases": [
+    "u plot"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "uPlot is a fast, tiny charting library for time-series data.",
+  "wiki": null,
+  "url": "https://github.com/leeoniya/uPlot",
+  "trap": false
+}

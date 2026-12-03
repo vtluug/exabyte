@@ -1,0 +1,15 @@
+{
+  "name": "Hyperapp",
+  "aliases": [
+    "hyperappjs"
+  ],
+  "trap": false,
+  "desc": "Hyperapp is a tiny JavaScript framework for building declarative web applications with a functional state model.",
+  "wiki": null,
+  "url": "https://hyperapp.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-50"
+}

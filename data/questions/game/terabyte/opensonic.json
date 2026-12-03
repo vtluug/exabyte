@@ -1,0 +1,14 @@
+{
+  "id": "game-97",
+  "name": "OpenSonic",
+  "aliases": [
+    "open sonic"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "OpenSonic is an open-source Sonic the Hedgehog-inspired platformer engine.",
+  "wiki": "OpenSonic",
+  "url": "https://opensnc.sourceforge.net",
+  "trap": false
+}

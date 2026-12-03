@@ -1,0 +1,14 @@
+{
+  "name": "Barebox",
+  "aliases": [
+    "barebox bootloader"
+  ],
+  "trap": false,
+  "desc": "Barebox is an embedded Linux bootloader that began as U-Boot v2 and is now an independent project with a device-tree-driven design.",
+  "wiki": "Barebox",
+  "url": "https://barebox.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-14"
+}

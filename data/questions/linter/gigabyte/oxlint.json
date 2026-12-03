@@ -1,0 +1,15 @@
+{
+  "name": "Oxlint",
+  "aliases": [
+    "Oxc linter"
+  ],
+  "trap": false,
+  "desc": "Oxlint is a fast Rust-based linter for JavaScript and TypeScript from the Oxc project.",
+  "wiki": null,
+  "url": "https://oxc.rs/docs/guide/usage/linter",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-80"
+}

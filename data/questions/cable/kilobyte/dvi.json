@@ -1,0 +1,15 @@
+{
+  "name": "DVI",
+  "aliases": [
+    "DVI cable"
+  ],
+  "trap": false,
+  "desc": "DVI carries digital or analog video between displays and computers.",
+  "wiki": "Digital Visual Interface",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-15"
+}

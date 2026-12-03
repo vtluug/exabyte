@@ -1,0 +1,16 @@
+{
+  "name": "NTT",
+  "aliases": [
+    "Nippon Telegraph and Telephone",
+    "NTT Communications"
+  ],
+  "trap": false,
+  "desc": "NTT is a Japanese telecommunications company that provides internet and network services worldwide.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/NTT_Inc.",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-36"
+}

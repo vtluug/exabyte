@@ -1,0 +1,13 @@
+{
+  "name": "Scriban",
+  "aliases": [],
+  "trap": false,
+  "desc": "Scriban is a .NET template engine and scripting language.",
+  "wiki": null,
+  "url": "https://github.com/scriban/scriban",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-50"
+}

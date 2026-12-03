@@ -1,0 +1,15 @@
+{
+  "name": "p5.js",
+  "aliases": [
+    "p5",
+    "p5js"
+  ],
+  "trap": false,
+  "desc": "p5.js is a JavaScript library for creative coding, making drawing, interaction, sound and webcam input accessible to artists and beginners.",
+  "wiki": "P5.js",
+  "url": "https://p5js.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-32"
+}

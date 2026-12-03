@@ -1,0 +1,15 @@
+{
+  "name": "SearXNG",
+  "aliases": [
+    "SearX"
+  ],
+  "trap": false,
+  "desc": "SearXNG is a privacy-respecting metasearch engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-15"
+}

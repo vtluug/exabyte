@@ -1,0 +1,17 @@
+{
+  "name": "Play ransomware group",
+  "aliases": [
+    "Play",
+    "PlayCrypt",
+    "Play ransomware"
+  ],
+  "trap": false,
+  "desc": "A ransomware group active since 2022 that targets organizations worldwide and operates a leak site for stolen data.",
+  "wiki": null,
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-38"
+}

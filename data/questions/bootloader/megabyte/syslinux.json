@@ -1,0 +1,14 @@
+{
+  "name": "SYSLINUX",
+  "aliases": [
+    "syslinux bootloader"
+  ],
+  "trap": false,
+  "desc": "SYSLINUX is a family of lightweight bootloaders for FAT, ext, ISO and PXE media, commonly used on live CDs and USB installers.",
+  "wiki": "SYSLINUX",
+  "url": "https://www.syslinux.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-11"
+}

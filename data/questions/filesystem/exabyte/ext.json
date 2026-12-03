@@ -1,0 +1,14 @@
+{
+  "name": "ext",
+  "aliases": [
+    "Extended file system"
+  ],
+  "trap": false,
+  "desc": "ext was the original Extended file system for Linux, quickly superseded by ext2.",
+  "wiki": "Extended file system",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-75"
+}

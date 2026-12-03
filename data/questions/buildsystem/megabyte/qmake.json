@@ -1,0 +1,13 @@
+{
+  "name": "qmake",
+  "aliases": [],
+  "trap": false,
+  "desc": "qmake is Qt's build system tool for generating Makefiles and project files.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-33"
+}

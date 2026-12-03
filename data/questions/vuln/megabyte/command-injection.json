@@ -1,0 +1,15 @@
+{
+  "name": "Command injection",
+  "aliases": [
+    "OS command injection",
+    "shell injection"
+  ],
+  "trap": false,
+  "desc": "Command injection passes untrusted input into a shell or command interpreter, causing unintended commands to execute.",
+  "wiki": "Command injection",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-12"
+}

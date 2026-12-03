@@ -1,0 +1,13 @@
+{
+  "name": "udocker",
+  "aliases": [],
+  "trap": false,
+  "desc": "udocker runs Docker containers without root privileges.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-66"
+}

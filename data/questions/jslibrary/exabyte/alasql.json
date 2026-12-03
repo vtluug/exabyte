@@ -1,0 +1,15 @@
+{
+  "name": "AlaSQL",
+  "aliases": [
+    "ala sql",
+    "alasql.js"
+  ],
+  "trap": false,
+  "desc": "AlaSQL is a JavaScript SQL database library that runs in the browser and Node.js, querying in-memory data and supporting joins.",
+  "wiki": null,
+  "url": "https://alasql.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-161"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Firefox Reality",
+  "aliases": [],
+  "trap": false,
+  "desc": "Firefox Reality was a Mozilla web browser designed for standalone virtual and augmented reality headsets.",
+  "wiki": null,
+  "url": "https://github.com/MozillaReality/FirefoxReality",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-124"
+}

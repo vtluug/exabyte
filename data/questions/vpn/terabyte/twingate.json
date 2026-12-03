@@ -1,0 +1,15 @@
+{
+  "name": "Twingate",
+  "aliases": [
+    "Twingate ZTNA"
+  ],
+  "trap": false,
+  "desc": "A zero-trust network access platform that connects users to private resources without a traditional VPN gateway.",
+  "wiki": null,
+  "url": "https://www.twingate.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vpn-65"
+}

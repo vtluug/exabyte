@@ -1,0 +1,15 @@
+{
+  "name": "Cross-site request forgery",
+  "aliases": [
+    "CSRF",
+    "XSRF"
+  ],
+  "trap": false,
+  "desc": "Cross-site request forgery makes a logged-in user's browser send an unwanted authenticated request to a vulnerable site.",
+  "wiki": "Cross-site request forgery",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-13"
+}

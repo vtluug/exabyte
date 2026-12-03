@@ -1,0 +1,14 @@
+{
+  "name": "Acme",
+  "aliases": [
+    "acme editor"
+  ],
+  "trap": false,
+  "desc": "Acme is a mouse-driven text editor and user interface from Plan 9, written by Rob Pike.",
+  "wiki": "Acme (text editor)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-77"
+}

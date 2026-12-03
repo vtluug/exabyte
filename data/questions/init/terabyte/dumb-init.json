@@ -1,0 +1,12 @@
+{
+  "name": "dumb-init",
+  "aliases": [],
+  "trap": false,
+  "desc": "dumb-init is a minimal PID 1 init for containers that forwards signals and reaps zombie processes.",
+  "wiki": null,
+  "url": "https://github.com/Yelp/dumb-init",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-25"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Crimson Editor",
+  "aliases": [
+    "crimson"
+  ],
+  "trap": false,
+  "desc": "Crimson Editor is a free text editor for Windows with syntax highlighting.",
+  "wiki": null,
+  "url": "http://www.crimsoneditor.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "editor-80"
+}

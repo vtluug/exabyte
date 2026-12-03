@@ -1,0 +1,13 @@
+{
+  "name": "M-tree",
+  "aliases": [],
+  "trap": false,
+  "desc": "Metric tree index for nearest-neighbor search in metric spaces.",
+  "wiki": "M-tree",
+  "url": "https://en.wikipedia.org/wiki/M-tree",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-78"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GUUG",
+  "aliases": [
+    "German Unix User Group"
+  ],
+  "trap": false,
+  "desc": "GUUG is the German Unix User Group.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linuxug-23"
+}

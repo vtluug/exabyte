@@ -1,0 +1,11 @@
+{
+  "id": "language-670",
+  "name": "PLANC",
+  "wiki": "PLANC",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 80,
+  "desc": "PLANC (Programming LAnguage for Nd Computers, pronounced as plank) is a high-level programming language. Compilers were developed by Norsk Data for several architectures, including the Motorola 68000, 88000, Intel x86, and the Norsk Data Nord-10 minicomputers and ND-500 superminicomputer.",
+  "page_title": "PLANC",
+  "trap": false
+}

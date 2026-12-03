@@ -1,0 +1,14 @@
+{
+  "name": "MikuInvidious",
+  "aliases": [
+    "miku invidious"
+  ],
+  "trap": false,
+  "desc": "MikuInvidious is an Invidious-based, open-source frontend for Bilibili, the Chinese video platform.",
+  "wiki": null,
+  "url": "https://0xacab.org/johnxina/mikuinvidious",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-57"
+}

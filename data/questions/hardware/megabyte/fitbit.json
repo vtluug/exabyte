@@ -1,0 +1,15 @@
+{
+  "name": "Fitbit",
+  "aliases": [
+    "Fitbit Inc."
+  ],
+  "trap": false,
+  "desc": "Fitbit is a manufacturer of fitness trackers and smartwatches, owned by Google.",
+  "wiki": "Fitbit",
+  "url": "https://www.fitbit.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-58"
+}

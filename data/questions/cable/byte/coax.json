@@ -1,0 +1,16 @@
+{
+  "name": "Coax",
+  "aliases": [
+    "Coaxial cable",
+    "coax cable"
+  ],
+  "trap": false,
+  "desc": "Coaxial cable carries radio-frequency signals over a central conductor and shield.",
+  "wiki": "Coaxial cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-1"
+}

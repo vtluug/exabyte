@@ -1,0 +1,16 @@
+{
+  "name": "OWASP",
+  "aliases": [
+    "Open Web Application Security Project",
+    "OWASP Foundation"
+  ],
+  "trap": false,
+  "desc": "OWASP is a nonprofit foundation that produces open-source security resources, including the OWASP Top Ten.",
+  "wiki": null,
+  "url": "https://owasp.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-19"
+}

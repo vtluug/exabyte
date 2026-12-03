@@ -1,0 +1,15 @@
+{
+  "name": "Skipjack",
+  "aliases": [
+    "Skipjack cipher"
+  ],
+  "trap": false,
+  "desc": "A block cipher developed by the NSA for the Clipper chip, using an 80-bit key and 64-bit blocks.",
+  "wiki": "Skipjack (cipher)",
+  "url": "https://en.wikipedia.org/wiki/Skipjack_(cipher)",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-78"
+}

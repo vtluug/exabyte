@@ -1,0 +1,15 @@
+{
+  "name": "Sonic",
+  "aliases": [
+    "Sonic search"
+  ],
+  "trap": false,
+  "desc": "Sonic is a fast, lightweight search backend.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-71"
+}

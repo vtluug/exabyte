@@ -1,0 +1,13 @@
+{
+  "name": "runV",
+  "aliases": [],
+  "trap": false,
+  "desc": "runV is an OCI-compatible container runtime that uses hardware virtualization to provide stronger isolation.",
+  "wiki": null,
+  "url": "https://github.com/hyperhq/runv",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-70"
+}

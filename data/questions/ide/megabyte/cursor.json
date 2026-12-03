@@ -1,0 +1,15 @@
+{
+  "name": "Cursor",
+  "aliases": [
+    "Cursor IDE"
+  ],
+  "trap": false,
+  "desc": "Cursor is an AI-first code editor and IDE built on the VS Code codebase by Anysphere.",
+  "wiki": null,
+  "url": "https://cursor.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-22"
+}

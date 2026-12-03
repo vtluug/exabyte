@@ -1,0 +1,15 @@
+{
+  "name": "Lazarus",
+  "aliases": [
+    "Lazarus IDE"
+  ],
+  "trap": false,
+  "desc": "Lazarus is a free Pascal and Object Pascal IDE.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-55"
+}

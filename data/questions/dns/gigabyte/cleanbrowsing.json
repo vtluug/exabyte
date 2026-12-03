@@ -1,0 +1,15 @@
+{
+  "name": "CleanBrowsing",
+  "aliases": [
+    "Clean Browsing"
+  ],
+  "trap": false,
+  "desc": "CleanBrowsing is a DNS filtering service for families and organizations.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-38"
+}

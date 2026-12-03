@@ -1,0 +1,14 @@
+{
+  "name": "CPAN",
+  "aliases": [
+    "comprehensive perl archive network"
+  ],
+  "trap": false,
+  "desc": "CPAN is Perl's package repository and distribution system, with clients such as cpan and cpanm for installing modules.",
+  "wiki": "CPAN",
+  "url": "https://www.cpan.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-34"
+}

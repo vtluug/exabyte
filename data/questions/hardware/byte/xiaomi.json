@@ -1,0 +1,15 @@
+{
+  "name": "Xiaomi",
+  "aliases": [
+    "Mi"
+  ],
+  "trap": false,
+  "desc": "Xiaomi is a Chinese electronics company known for smartphones, smart home devices, and lifestyle products.",
+  "wiki": null,
+  "url": "https://www.mi.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-24"
+}

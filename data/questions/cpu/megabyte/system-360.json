@@ -1,0 +1,14 @@
+{
+  "name": "System/360",
+  "aliases": [
+    "ibm system 360"
+  ],
+  "trap": false,
+  "desc": "IBM System/360 is a family of mainframe computers whose 1964 instruction set architecture influenced later IBM mainframes.",
+  "wiki": "IBM System/360",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-17"
+}

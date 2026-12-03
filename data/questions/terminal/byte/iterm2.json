@@ -1,0 +1,14 @@
+{
+  "name": "iTerm2",
+  "aliases": [
+    "iTerm 2"
+  ],
+  "trap": false,
+  "desc": "iTerm2 is a feature-rich terminal emulator for macOS and the successor to the original iTerm.",
+  "wiki": "ITerm2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-3"
+}

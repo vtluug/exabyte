@@ -1,0 +1,13 @@
+{
+  "name": "Twin-lead",
+  "aliases": [],
+  "trap": false,
+  "desc": "Twin-lead is a flat two-conductor cable used for antennas and balanced lines.",
+  "wiki": "Twin-lead",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-87"
+}

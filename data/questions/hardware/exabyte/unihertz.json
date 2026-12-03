@@ -1,0 +1,15 @@
+{
+  "name": "Unihertz",
+  "aliases": [
+    "Unihertz phones"
+  ],
+  "trap": false,
+  "desc": "Unihertz is a Chinese company making small and rugged smartphones.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-416"
+}

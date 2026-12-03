@@ -1,0 +1,11 @@
+{
+  "id": "language-232",
+  "name": "C/AL",
+  "wiki": "C/AL",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 729,
+  "desc": "C/AL (Client/server Application Language) was the programming language used within C/SIDE the Client/Server Integrated Development Environment in Microsoft Dynamics NAV (formerly known as Navision Attain) and Microsoft Dynamics 365 Business Central up until (and including) version 14. It has been replaced by AL.",
+  "page_title": "C/AL",
+  "trap": false
+}

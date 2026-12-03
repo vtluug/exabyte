@@ -1,0 +1,12 @@
+{
+  "name": "aterm",
+  "aliases": [],
+  "trap": false,
+  "desc": "aterm is a lightweight terminal emulator for X11, developed for the AfterStep window manager.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-51"
+}

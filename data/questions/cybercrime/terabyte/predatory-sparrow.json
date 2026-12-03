@@ -1,0 +1,16 @@
+{
+  "name": "Predatory Sparrow",
+  "aliases": [
+    "Gonjeshke Darande",
+    "Predatory Sparrow group"
+  ],
+  "trap": false,
+  "desc": "A hacker group that has carried out destructive cyberattacks inside Iran, including on fuel distribution and banking systems.",
+  "wiki": "Predatory Sparrow",
+  "url": "https://en.wikipedia.org/wiki/Predatory_Sparrow",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-62"
+}

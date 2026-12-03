@@ -1,0 +1,14 @@
+{
+  "name": "Gitee",
+  "aliases": [
+    "Gitee.com"
+  ],
+  "trap": false,
+  "desc": "Gitee is a major Chinese Git hosting platform offering repositories, CI and enterprise editions.",
+  "wiki": "Gitee",
+  "url": "https://gitee.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-21"
+}

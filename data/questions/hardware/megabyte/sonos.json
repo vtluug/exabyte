@@ -1,0 +1,15 @@
+{
+  "name": "Sonos",
+  "aliases": [
+    "Sonos Inc."
+  ],
+  "trap": false,
+  "desc": "Sonos is an American manufacturer of wireless smart speakers and home audio devices.",
+  "wiki": "Sonos",
+  "url": "https://www.sonos.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-117"
+}

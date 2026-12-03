@@ -1,0 +1,14 @@
+{
+  "name": "Cinnamon",
+  "aliases": [
+    "cinnamon desktop"
+  ],
+  "trap": false,
+  "desc": "Cinnamon is a desktop environment developed by Linux Mint, offering a traditional layout with a panel, menu and window list on GTK.",
+  "wiki": "Cinnamon (desktop environment)",
+  "url": "https://cinnamon-spices.linuxmint.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-9"
+}

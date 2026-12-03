@@ -1,0 +1,13 @@
+{
+  "name": "Bookdown",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bookdown is an R package for authoring books and static sites from Markdown.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-37"
+}

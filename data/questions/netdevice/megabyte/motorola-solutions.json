@@ -1,0 +1,15 @@
+{
+  "name": "Motorola Solutions",
+  "aliases": [
+    "Motorola"
+  ],
+  "trap": false,
+  "desc": "Motorola Solutions makes two-way radios, communications infrastructure, and network equipment.",
+  "wiki": "Motorola Solutions",
+  "url": "https://www.motorolasolutions.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-31"
+}

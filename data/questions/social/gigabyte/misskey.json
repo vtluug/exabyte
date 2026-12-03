@@ -1,0 +1,12 @@
+{
+  "name": "Misskey",
+  "aliases": [],
+  "trap": false,
+  "desc": "Misskey is a free, open-source, federated microblogging platform from Japan with a customizable UI.",
+  "wiki": "Misskey",
+  "url": "https://misskey.page",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-45"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Meizu",
+  "aliases": [],
+  "trap": false,
+  "desc": "Meizu is a Chinese consumer electronics company known for smartphones and audio players.",
+  "wiki": null,
+  "url": "https://www.meizu.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-192"
+}

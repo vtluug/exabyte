@@ -1,0 +1,15 @@
+{
+  "name": "Eclipse Theia",
+  "aliases": [
+    "Theia"
+  ],
+  "trap": false,
+  "desc": "Eclipse Theia is an extensible IDE framework for cloud and desktop.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-46"
+}

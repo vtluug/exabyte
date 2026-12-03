@@ -1,0 +1,12 @@
+{
+  "name": "Phosh",
+  "aliases": [],
+  "trap": false,
+  "desc": "Phosh is a mobile graphical shell and compositor built on GNOME technologies, used on Linux phones such as the Librem 5 and postmarketOS.",
+  "wiki": "Phosh",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-59"
+}

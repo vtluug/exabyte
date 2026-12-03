@@ -1,0 +1,15 @@
+{
+  "name": "SonarLint",
+  "aliases": [
+    "Sonar Lint"
+  ],
+  "trap": false,
+  "desc": "SonarLint is an IDE plugin for finding code quality issues as you write.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-54"
+}

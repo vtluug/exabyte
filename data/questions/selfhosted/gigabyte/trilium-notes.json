@@ -1,0 +1,15 @@
+{
+  "name": "Trilium Notes",
+  "aliases": [
+    "TriliumNext",
+    "Trilium"
+  ],
+  "trap": false,
+  "desc": "Trilium Notes is a self-hosted hierarchical note-taking application with rich text, code notes, and encryption.",
+  "wiki": "Trilium Notes",
+  "url": "https://triliumnotes.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-64"
+}

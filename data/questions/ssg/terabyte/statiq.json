@@ -1,0 +1,15 @@
+{
+  "name": "Statiq",
+  "aliases": [
+    "Statiq Web"
+  ],
+  "trap": false,
+  "desc": "Statiq is a .NET static site generation framework and the successor to Wyam.",
+  "wiki": null,
+  "url": "https://www.statiq.dev/web",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-47"
+}

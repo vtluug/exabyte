@@ -1,0 +1,13 @@
+{
+  "id": "language-21",
+  "name": "TypeScript",
+  "wiki": "TypeScript",
+  "aliases": [
+    "ts"
+  ],
+  "source": "List of programming languages",
+  "views": 34591,
+  "desc": "TypeScript (TS) is a high-level programming language that adds static typing with optional type annotations to JavaScript. It is designed for developing large applications. It transpiles to JavaScript. It is developed by Microsoft as free and open-source software released under the Apache License 2.0.",
+  "page_title": "TypeScript",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-106",
+  "name": "Turbo Vision",
+  "aliases": [
+    "turbovision"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Turbo Vision is a classic C++ text-mode user-interface library.",
+  "wiki": "Turbo Vision",
+  "url": "https://github.com/magiblot/tvision",
+  "trap": false
+}

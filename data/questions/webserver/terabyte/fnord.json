@@ -1,0 +1,12 @@
+{
+  "name": "fnord",
+  "aliases": [],
+  "trap": false,
+  "desc": "fnord is a tiny, fast static web server for Unix with virtual hosting and CGI, designed to be simple and secure.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-50"
+}

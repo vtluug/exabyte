@@ -1,0 +1,15 @@
+{
+  "name": "Positron",
+  "aliases": [
+    "Positron IDE"
+  ],
+  "trap": false,
+  "desc": "Positron is a data science IDE from Posit built on VS Code and focused on R and Python.",
+  "wiki": null,
+  "url": "https://positron.posit.co/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ide-59"
+}

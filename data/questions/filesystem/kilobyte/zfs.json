@@ -1,0 +1,12 @@
+{
+  "name": "ZFS",
+  "aliases": [],
+  "trap": true,
+  "desc": "ZFS is a copy-on-write filesystem and volume manager known for pooled storage, checksums, snapshots, and RAID-Z.",
+  "wiki": "ZFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-7"
+}

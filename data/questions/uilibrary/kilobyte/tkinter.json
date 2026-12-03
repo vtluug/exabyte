@@ -1,0 +1,14 @@
+{
+  "name": "Tkinter",
+  "aliases": [
+    "python tkinter"
+  ],
+  "trap": true,
+  "desc": "Tkinter is Python's standard GUI package, a binding to the Tcl/Tk toolkit included with most Python installations.",
+  "wiki": "Tkinter",
+  "url": "https://docs.python.org/3/library/tkinter.html",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-11"
+}

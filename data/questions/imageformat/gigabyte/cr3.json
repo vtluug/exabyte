@@ -1,0 +1,15 @@
+{
+  "name": "CR3",
+  "aliases": [
+    "Canon Raw 3"
+  ],
+  "trap": false,
+  "desc": "CR3 is Canon's newer raw image format based on ISO BMFF.",
+  "wiki": "Raw image format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-43"
+}

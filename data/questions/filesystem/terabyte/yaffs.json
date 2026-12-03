@@ -1,0 +1,15 @@
+{
+  "name": "YAFFS",
+  "aliases": [
+    "Yet Another Flash Filing System"
+  ],
+  "trap": false,
+  "desc": "YAFFS is a filesystem designed for NAND flash memory, used in embedded systems.",
+  "wiki": "YAFFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "filesystem-73"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Octopress",
+  "aliases": [],
+  "trap": false,
+  "desc": "Octopress is a blogging framework built on top of Jekyll.",
+  "wiki": null,
+  "url": "https://octopress.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-44"
+}

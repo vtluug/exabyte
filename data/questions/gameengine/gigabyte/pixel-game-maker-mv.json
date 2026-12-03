@@ -1,0 +1,15 @@
+{
+  "name": "Pixel Game Maker MV",
+  "aliases": [
+    "Pixel Game Maker"
+  ],
+  "trap": false,
+  "desc": "Pixel Game Maker MV is a 2D game creation tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-67"
+}

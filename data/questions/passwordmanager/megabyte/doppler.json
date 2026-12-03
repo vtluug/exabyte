@@ -1,0 +1,15 @@
+{
+  "name": "Doppler",
+  "aliases": [
+    "Doppler Secrets"
+  ],
+  "trap": false,
+  "desc": "Doppler is a secrets management platform for developers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-20"
+}

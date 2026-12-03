@@ -1,0 +1,13 @@
+{
+  "id": "language-342",
+  "name": "OpenQASM",
+  "wiki": "OpenQASM",
+  "aliases": [
+    "open quantum assembly language"
+  ],
+  "source": "List of programming languages",
+  "views": 986,
+  "desc": "Open Quantum Assembly Language (OpenQASM; pronounced open kazm) is a programming language designed for describing quantum circuits and algorithms for execution on quantum computers.",
+  "page_title": "OpenQASM",
+  "trap": false
+}

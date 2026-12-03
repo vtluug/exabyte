@@ -1,0 +1,14 @@
+{
+  "name": "GitHub",
+  "aliases": [
+    "github.com"
+  ],
+  "trap": false,
+  "desc": "GitHub is Microsoft's Git hosting platform for repositories, pull requests, issues, Actions CI and collaboration.",
+  "wiki": "GitHub",
+  "url": "https://github.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-1"
+}

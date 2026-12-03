@@ -1,0 +1,20 @@
+{
+  "id": "datastructure",
+  "prompt": "Name a data structure",
+  "short": "Data structure",
+  "invalid": [
+    {
+      "match": [
+        "data structure",
+        "structure",
+        "algorithm",
+        "programming",
+        "database",
+        "memory",
+        "pointer",
+        "variable"
+      ],
+      "message": "That is not a specific data structure."
+    }
+  ]
+}

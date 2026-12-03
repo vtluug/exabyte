@@ -1,0 +1,56 @@
+{
+  "id": "kernel",
+  "prompt": "Name a kernel",
+  "short": "Kernel",
+  "invalid": [
+    {
+      "match": [
+        "unix",
+        "gnu",
+        "posix"
+      ],
+      "message": "That is not a kernel."
+    },
+    {
+      "match": [
+        "ubuntu",
+        "debian",
+        "fedora",
+        "arch linux",
+        "linux mint",
+        "gentoo",
+        "opensuse",
+        "android",
+        "chromeos"
+      ],
+      "message": "That is not a kernel."
+    },
+    {
+      "match": [
+        "windows",
+        "macos",
+        "ios",
+        "darwin"
+      ],
+      "message": "That is not a kernel."
+    },
+    {
+      "match": [
+        "systemd",
+        "grub",
+        "bash",
+        "zsh",
+        "bios",
+        "uefi",
+        "shell"
+      ],
+      "message": "That is not a kernel."
+    },
+    {
+      "match": [
+        "os x"
+      ],
+      "message": "That is not a kernel."
+    }
+  ]
+}

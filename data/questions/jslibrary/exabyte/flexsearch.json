@@ -1,0 +1,15 @@
+{
+  "name": "FlexSearch",
+  "aliases": [
+    "flex search",
+    "flexsearch.js"
+  ],
+  "trap": false,
+  "desc": "FlexSearch is a JavaScript full-text search library designed for speed and low memory, with contextual indexing and web worker support.",
+  "wiki": null,
+  "url": "https://github.com/nextapps-de/flexsearch",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-170"
+}

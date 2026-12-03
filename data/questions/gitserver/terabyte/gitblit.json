@@ -1,0 +1,12 @@
+{
+  "name": "Gitblit",
+  "aliases": [],
+  "trap": false,
+  "desc": "Gitblit is a pure-Java open-source Git server and repository browser for Windows, Linux and macOS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-34"
+}

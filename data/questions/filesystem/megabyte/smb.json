@@ -1,0 +1,15 @@
+{
+  "name": "SMB",
+  "aliases": [
+    "CIFS",
+    "SMB/CIFS"
+  ],
+  "trap": false,
+  "desc": "SMB is the network file-sharing protocol used by Windows, Samba, and most NAS devices.",
+  "wiki": "Server Message Block",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-15"
+}

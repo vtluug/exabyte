@@ -1,0 +1,15 @@
+{
+  "name": "Handshake",
+  "aliases": [
+    "Handshake DNS"
+  ],
+  "trap": false,
+  "desc": "Handshake is a decentralized naming and DNS project.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-47"
+}

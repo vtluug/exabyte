@@ -1,0 +1,13 @@
+{
+  "name": "EE Times",
+  "aliases": [],
+  "trap": false,
+  "desc": "Electronics engineering news outlet covering chips and design.",
+  "wiki": "EE Times",
+  "url": "https://en.wikipedia.org/wiki/EE_Times",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-42"
+}

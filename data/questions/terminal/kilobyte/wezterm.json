@@ -1,0 +1,12 @@
+{
+  "name": "WezTerm",
+  "aliases": [],
+  "trap": true,
+  "desc": "WezTerm is a GPU-accelerated, cross-platform terminal emulator and multiplexer written in Rust.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-10"
+}

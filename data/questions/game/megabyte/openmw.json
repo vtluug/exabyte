@@ -1,0 +1,14 @@
+{
+  "name": "OpenMW",
+  "aliases": [
+    "Open Morrowind"
+  ],
+  "trap": false,
+  "desc": "Open-source game engine recreation of The Elder Scrolls III: Morrowind, adding modern features while requiring Morrowind data files.",
+  "wiki": "OpenMW",
+  "url": "https://openmw.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-14"
+}

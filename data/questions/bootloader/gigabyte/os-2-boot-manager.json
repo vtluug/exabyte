@@ -1,0 +1,14 @@
+{
+  "name": "OS/2 Boot Manager",
+  "aliases": [
+    "ibm boot manager"
+  ],
+  "trap": false,
+  "desc": "OS/2 Boot Manager is IBM's partition-based boot menu for choosing between OS/2, DOS, Windows and other operating systems.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-22"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Touch-Tone",
+  "aliases": [
+    "DTMF",
+    "dual-tone multi-frequency"
+  ],
+  "trap": false,
+  "desc": "Bell Labs developed Touch-Tone dialing in the early 1960s, replacing rotary pulses with dual-tone multifrequency signals.",
+  "wiki": "Touch-Tone",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-38"
+}

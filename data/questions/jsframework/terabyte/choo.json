@@ -1,0 +1,15 @@
+{
+  "name": "Choo",
+  "aliases": [
+    "choojs"
+  ],
+  "trap": false,
+  "desc": "Choo is a small JavaScript framework for building single-page applications with a component-based architecture.",
+  "wiki": null,
+  "url": "https://choo.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-41"
+}

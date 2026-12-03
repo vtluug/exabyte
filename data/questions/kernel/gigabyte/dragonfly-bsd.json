@@ -1,0 +1,15 @@
+{
+  "id": "kernel-28",
+  "name": "DragonFly BSD",
+  "wiki": "DragonFly BSD",
+  "aliases": [
+    "DragonFly BSD kernel",
+    "DragonFly kernel",
+    "dragonfly"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 5030,
+  "desc": "DragonFly BSD is a free and open-source Unix-like operating system forked from FreeBSD 4.8. Matthew Dillon, an Amiga developer in the late 1980s and early 1990s, and FreeBSD developer between 1994 and 2003, began working on DragonFly BSD in June 2003 and announced it on the FreeBSD mailing lists on 16 July 2003.",
+  "page_title": "DragonFly BSD",
+  "trap": false
+}

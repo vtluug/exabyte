@@ -1,0 +1,15 @@
+{
+  "name": "dep",
+  "aliases": [
+    "Go dep"
+  ],
+  "trap": false,
+  "desc": "dep was an early dependency management tool for Go, now superseded by Go modules.",
+  "wiki": null,
+  "url": "https://github.com/golang/dep",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-58"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "uilibrary-49",
+  "name": "Flet",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Flet is a Python framework for building multi-platform user interfaces with Flutter.",
+  "wiki": null,
+  "url": "https://flet.dev",
+  "trap": false
+}

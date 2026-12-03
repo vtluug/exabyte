@@ -1,0 +1,15 @@
+{
+  "name": "Komodo Edit",
+  "aliases": [
+    "Komodo"
+  ],
+  "trap": false,
+  "desc": "Komodo Edit is a free, multi-language code editor from ActiveState.",
+  "wiki": null,
+  "url": "https://www.activestate.com/products/komodo-edit/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "editor-30"
+}

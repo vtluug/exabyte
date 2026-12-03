@@ -1,0 +1,15 @@
+{
+  "name": "Hash table",
+  "aliases": [
+    "Hash map"
+  ],
+  "trap": false,
+  "desc": "A hash table maps keys to values using a hash function.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-5"
+}

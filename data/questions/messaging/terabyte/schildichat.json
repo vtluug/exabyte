@@ -1,0 +1,15 @@
+{
+  "name": "SchildiChat",
+  "aliases": [
+    "schildi chat"
+  ],
+  "trap": false,
+  "desc": "SchildiChat is a Matrix client for Android and desktop based on Element with extra customization.",
+  "wiki": null,
+  "url": "https://schildi.chat",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "messaging-52"
+}

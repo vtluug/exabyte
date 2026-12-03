@@ -1,0 +1,15 @@
+{
+  "name": "Home Assistant",
+  "aliases": [
+    "Hass",
+    "HomeAssistant"
+  ],
+  "trap": false,
+  "desc": "Home Assistant is an open-source home automation platform that runs locally and integrates thousands of devices.",
+  "wiki": "Home Assistant",
+  "url": "https://www.home-assistant.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-17"
+}

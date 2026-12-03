@@ -1,0 +1,16 @@
+{
+  "name": "Three",
+  "aliases": [
+    "Three UK",
+    "Hutchison 3G"
+  ],
+  "trap": false,
+  "desc": "Three is a British mobile network operator and internet service provider now part of VodafoneThree.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Three_UK",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "isp-56"
+}

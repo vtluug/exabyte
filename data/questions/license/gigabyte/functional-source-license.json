@@ -1,0 +1,15 @@
+{
+  "name": "Functional Source License",
+  "aliases": [
+    "FSL"
+  ],
+  "trap": false,
+  "desc": "The Functional Source License is a source-available license that converts to open source.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-55"
+}

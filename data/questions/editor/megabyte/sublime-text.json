@@ -1,0 +1,14 @@
+{
+  "name": "Sublime Text",
+  "aliases": [
+    "sublime"
+  ],
+  "trap": false,
+  "desc": "Sublime Text is a shareware, cross-platform text and code editor known for its speed, command palette and package ecosystem.",
+  "wiki": "Sublime Text",
+  "url": "https://www.sublimetext.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-16"
+}

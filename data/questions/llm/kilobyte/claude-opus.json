@@ -1,0 +1,13 @@
+{
+  "name": "Claude Opus",
+  "aliases": [],
+  "trap": false,
+  "desc": "Claude Opus is the most capable tier in Anthropic's Claude 3 and later families.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-8"
+}

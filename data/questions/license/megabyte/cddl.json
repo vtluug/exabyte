@@ -1,0 +1,15 @@
+{
+  "name": "CDDL",
+  "aliases": [
+    "Common Development and Distribution License"
+  ],
+  "trap": false,
+  "desc": "The CDDL is a weak copyleft license originally from Sun.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-27"
+}

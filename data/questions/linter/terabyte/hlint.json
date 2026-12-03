@@ -1,0 +1,13 @@
+{
+  "name": "HLint",
+  "aliases": [],
+  "trap": false,
+  "desc": "HLint is a linting tool that suggests improvements to Haskell code.",
+  "wiki": null,
+  "url": "https://github.com/ndmitchell/hlint",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-101"
+}

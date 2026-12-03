@@ -1,0 +1,16 @@
+{
+  "name": "Boost Software License",
+  "aliases": [
+    "Boost License",
+    "BSL-1.0"
+  ],
+  "trap": false,
+  "desc": "The Boost Software License is a permissive license for Boost libraries.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-23"
+}

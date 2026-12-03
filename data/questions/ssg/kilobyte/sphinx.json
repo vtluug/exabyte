@@ -1,0 +1,13 @@
+{
+  "name": "Sphinx",
+  "aliases": [],
+  "trap": false,
+  "desc": "Sphinx is a Python documentation generator that builds HTML and other formats.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-11"
+}

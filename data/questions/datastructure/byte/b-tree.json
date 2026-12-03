@@ -1,0 +1,13 @@
+{
+  "name": "B-tree",
+  "aliases": [],
+  "trap": false,
+  "desc": "A B-tree is a self-balancing tree optimized for block storage.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-2"
+}

@@ -1,0 +1,102 @@
+{
+  "generated": "2026-12-02",
+  "method": "Wikipedia 60-day pageviews + independent editorial grading",
+  "answerCount": 6442,
+  "promptCount": 62,
+  "tiers": {
+    "1": {
+      "name": "Byte",
+      "points": 10,
+      "depth": 100
+    },
+    "2": {
+      "name": "Kilobyte",
+      "points": 15,
+      "depth": 150
+    },
+    "3": {
+      "name": "Megabyte",
+      "points": 30,
+      "depth": 300
+    },
+    "4": {
+      "name": "Gigabyte",
+      "points": 60,
+      "depth": 600
+    },
+    "5": {
+      "name": "Terabyte",
+      "points": 85,
+      "depth": 850
+    },
+    "6": {
+      "name": "Exabyte",
+      "points": 100,
+      "depth": 1000
+    }
+  },
+  "questions": [
+    "browser",
+    "language",
+    "distro",
+    "kernel",
+    "os",
+    "hardware",
+    "hosting",
+    "init",
+    "pkg",
+    "editor",
+    "privacy",
+    "messaging",
+    "desktop",
+    "game",
+    "news",
+    "webserver",
+    "uilibrary",
+    "gitserver",
+    "social",
+    "jsframework",
+    "jslibrary",
+    "protocol",
+    "cpu",
+    "belllabs",
+    "org",
+    "selfhosted",
+    "vuln",
+    "cybercrime",
+    "filesystem",
+    "bootloader",
+    "terminal",
+    "wayland",
+    "statichost",
+    "shell",
+    "netdevice",
+    "pride",
+    "linuxug",
+    "llm",
+    "isp",
+    "templateengine",
+    "database",
+    "ssg",
+    "cicd",
+    "container",
+    "ide",
+    "linter",
+    "buildsystem",
+    "crypto",
+    "vpn",
+    "messagequeue",
+    "search",
+    "dns",
+    "registrar",
+    "license",
+    "passwordmanager",
+    "datastructure",
+    "gameengine",
+    "screenshot",
+    "modeling3d",
+    "videoeditor",
+    "cable",
+    "imageformat"
+  ]
+}

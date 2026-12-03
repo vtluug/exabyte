@@ -1,0 +1,13 @@
+{
+  "name": "Antora",
+  "aliases": [],
+  "trap": false,
+  "desc": "Antora is a static site generator for AsciiDoc documentation sites.",
+  "wiki": "Antora",
+  "url": "https://antora.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-21"
+}

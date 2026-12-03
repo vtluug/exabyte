@@ -1,0 +1,11 @@
+{
+  "id": "language-116",
+  "name": "jq",
+  "wiki": "jq (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 2666,
+  "desc": "jq is a widely-used command-line utility and very high-level, functional, domain-specific programming language designed for processing JSON data. jq filters its input data to produce modified output in a manner similar to AWK or sed.",
+  "page_title": "Jq (programming language)",
+  "trap": false
+}

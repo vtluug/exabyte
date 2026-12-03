@@ -1,0 +1,14 @@
+{
+  "id": "cpu-73",
+  "name": "ARC",
+  "aliases": [
+    "arc processor"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "ARC is a configurable RISC architecture from Synopsys.",
+  "wiki": "ARC (processor)",
+  "url": null,
+  "trap": false
+}

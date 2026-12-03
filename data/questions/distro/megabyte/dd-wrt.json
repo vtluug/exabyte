@@ -1,0 +1,11 @@
+{
+  "id": "distro-36",
+  "name": "DD-WRT",
+  "wiki": "DD-WRT",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 3062,
+  "desc": "DD-WRT is Linux-based firmware for wireless routers and access points. Originally designed for the Linksys WRT54G series, it now runs on a wide variety of models.",
+  "page_title": "DD-WRT",
+  "trap": false
+}

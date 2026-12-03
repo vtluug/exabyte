@@ -1,0 +1,15 @@
+{
+  "name": "OpenBIOS",
+  "aliases": [
+    "open bios"
+  ],
+  "trap": false,
+  "desc": "OpenBIOS is a free implementation of IEEE 1275 Open Firmware, used by QEMU and PowerPC emulation.",
+  "wiki": null,
+  "url": "https://www.openbios.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "bootloader-38"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Fluentd",
+  "aliases": [],
+  "trap": false,
+  "desc": "Fluentd is an open-source data collector for unified logging.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-30"
+}

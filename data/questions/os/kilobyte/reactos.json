@@ -1,0 +1,13 @@
+{
+  "id": "os-18",
+  "name": "ReactOS",
+  "wiki": "ReactOS",
+  "aliases": [
+    "react os"
+  ],
+  "source": "List of operating systems",
+  "views": 20534,
+  "desc": "ReactOS is a free and open-source operating system for i586/AMD64 personal computers that is intended to be binary-compatible with computer programs and device drivers developed for Windows Server 2003 and later versions of Microsoft Windows.",
+  "page_title": "ReactOS",
+  "trap": true
+}

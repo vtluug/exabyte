@@ -1,0 +1,15 @@
+{
+  "name": "Blisk",
+  "aliases": [
+    "Blisk Browser"
+  ],
+  "trap": false,
+  "desc": "Blisk is a Chromium-based browser for web developers with device emulation and collaboration tools.",
+  "wiki": null,
+  "url": "https://blisk.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-110"
+}

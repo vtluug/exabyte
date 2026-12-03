@@ -1,0 +1,15 @@
+{
+  "id": "uilibrary-84",
+  "name": "Clay",
+  "aliases": [
+    "clay-ui",
+    "clay ui"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Clay is a single-header C library for high-performance UI layout.",
+  "wiki": null,
+  "url": "https://github.com/nicbarker/clay",
+  "trap": false
+}

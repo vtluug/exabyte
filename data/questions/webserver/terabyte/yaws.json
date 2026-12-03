@@ -1,0 +1,15 @@
+{
+  "name": "Yaws",
+  "aliases": [
+    "Yaws web server"
+  ],
+  "trap": false,
+  "desc": "Yaws is an Erlang web server and framework used for dynamic web applications.",
+  "wiki": null,
+  "url": "https://github.com/erlyaws/yaws",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-62"
+}

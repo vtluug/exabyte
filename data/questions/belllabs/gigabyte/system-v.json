@@ -1,0 +1,15 @@
+{
+  "name": "System V",
+  "aliases": [
+    "UNIX System V"
+  ],
+  "trap": false,
+  "desc": "System V is a major release of Unix from AT&T Bell Labs, ancestor of many commercial Unixes.",
+  "wiki": "UNIX System V",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "belllabs-36"
+}

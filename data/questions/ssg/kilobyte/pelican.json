@@ -1,0 +1,13 @@
+{
+  "name": "Pelican",
+  "aliases": [],
+  "trap": false,
+  "desc": "Pelican is a Python static site generator for blogs and websites.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-10"
+}

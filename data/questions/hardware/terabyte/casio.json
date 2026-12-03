@@ -1,0 +1,13 @@
+{
+  "name": "Casio",
+  "aliases": [],
+  "trap": false,
+  "desc": "Casio is a Japanese electronics company known for calculators, watches, and rugged devices.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-274"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "language-23",
+  "name": "Brainfuck",
+  "wiki": null,
+  "aliases": [
+    "bf"
+  ],
+  "source": "curated",
+  "views": 0,
+  "desc": "Brainfuck is an esoteric programming language created in 1993 by Urban M\u00fcller, designed to be minimal and Turing-complete.",
+  "page_title": null,
+  "url": null,
+  "trap": true
+}

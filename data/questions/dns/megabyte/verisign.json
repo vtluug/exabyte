@@ -1,0 +1,13 @@
+{
+  "name": "Verisign",
+  "aliases": [],
+  "trap": false,
+  "desc": "Verisign operates key DNS registry and infrastructure services.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-33"
+}

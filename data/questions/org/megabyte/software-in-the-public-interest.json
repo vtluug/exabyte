@@ -1,0 +1,14 @@
+{
+  "name": "Software in the Public Interest",
+  "aliases": [
+    "SPI"
+  ],
+  "trap": false,
+  "desc": "Software in the Public Interest, founded in 1997, is a nonprofit fiscal sponsor for Debian and other free-software projects.",
+  "wiki": "Software in the Public Interest",
+  "url": "https://www.spi-inc.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-23"
+}

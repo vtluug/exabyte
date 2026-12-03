@@ -1,0 +1,14 @@
+{
+  "id": "os-159",
+  "name": "Cosmos",
+  "wiki": "Cosmos (operating system)",
+  "aliases": [
+    "c# open source managed operating system",
+    "cosmos os"
+  ],
+  "source": "List of operating systems",
+  "views": 948,
+  "desc": "C# Open Source Managed Operating System (Cosmos) is a toolkit for building GUI and command-line based operating systems, written mostly in the programming language C# and small amounts of a high-level assembly language named X#. Cosmos is a backronym, in that the acronym was chosen before the meaning.",
+  "page_title": "Cosmos (operating system)",
+  "trap": false
+}

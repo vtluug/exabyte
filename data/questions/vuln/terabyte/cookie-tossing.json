@@ -1,0 +1,15 @@
+{
+  "name": "Cookie tossing",
+  "aliases": [
+    "cookie toss"
+  ],
+  "trap": false,
+  "desc": "Cookie tossing plants a cookie with a broader domain scope to shadow or overwrite another application's cookie.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-84"
+}

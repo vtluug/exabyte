@@ -1,0 +1,15 @@
+{
+  "name": "LWN.net",
+  "aliases": [
+    "LWN",
+    "Linux Weekly News"
+  ],
+  "trap": false,
+  "desc": "LWN.net is a Linux and free-software news site known for deep kernel and development coverage.",
+  "wiki": "LWN.net",
+  "url": "https://lwn.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-49"
+}

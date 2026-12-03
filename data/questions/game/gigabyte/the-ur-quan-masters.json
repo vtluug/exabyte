@@ -1,0 +1,15 @@
+{
+  "name": "The Ur-Quan Masters",
+  "aliases": [
+    "UQM"
+  ],
+  "trap": false,
+  "desc": "Open-source port of Star Control II with updated code and assets.",
+  "wiki": "The Ur-Quan Masters",
+  "url": "https://en.wikipedia.org/wiki/The_Ur-Quan_Masters",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-66"
+}

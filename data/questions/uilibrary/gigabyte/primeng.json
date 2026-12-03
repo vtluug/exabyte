@@ -1,0 +1,13 @@
+{
+  "name": "PrimeNG",
+  "aliases": [],
+  "trap": false,
+  "desc": "PrimeNG is a UI component library for Angular with a large collection of widgets.",
+  "wiki": null,
+  "url": "https://primeng.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-66"
+}

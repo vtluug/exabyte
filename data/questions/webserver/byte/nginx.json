@@ -1,0 +1,14 @@
+{
+  "name": "nginx",
+  "aliases": [
+    "engine x"
+  ],
+  "trap": false,
+  "desc": "nginx is a high-performance open-source web server and reverse proxy known for its event-driven design and low resource use.",
+  "wiki": "Nginx",
+  "url": "https://nginx.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-2"
+}

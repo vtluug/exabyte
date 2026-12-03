@@ -1,0 +1,13 @@
+{
+  "id": "os-422",
+  "name": "XTS-400",
+  "wiki": "XTS-400",
+  "aliases": [
+    "xts400"
+  ],
+  "source": "List of operating systems",
+  "views": 396,
+  "desc": "The XTS-400 is a multilevel secure computer operating system sold by BAE Systems. It is multiuser and multitasking that uses multilevel scheduling in processing data and information. It works in networked environments and supports Gigabit Ethernet and both IPv4 and IPv6.",
+  "page_title": "XTS-400",
+  "trap": false
+}

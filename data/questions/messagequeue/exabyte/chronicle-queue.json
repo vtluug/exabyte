@@ -1,0 +1,15 @@
+{
+  "name": "Chronicle Queue",
+  "aliases": [
+    "OpenHFT Chronicle Queue"
+  ],
+  "trap": false,
+  "desc": "A low-latency persisted queue from Chronicle Software for high-throughput event streaming.",
+  "wiki": null,
+  "url": "https://chronicle.software/products/chronicle-queue/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-75"
+}

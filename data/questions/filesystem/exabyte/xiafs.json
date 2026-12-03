@@ -1,0 +1,12 @@
+{
+  "name": "Xiafs",
+  "aliases": [],
+  "trap": false,
+  "desc": "Xiafs was an early Linux filesystem, simpler than ext and used briefly in the 1990s.",
+  "wiki": "Xiafs",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-86"
+}

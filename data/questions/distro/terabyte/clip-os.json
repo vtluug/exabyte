@@ -1,0 +1,13 @@
+{
+  "id": "distro-203",
+  "name": "Clip OS",
+  "wiki": "CLIP OS",
+  "aliases": [
+    "Clip"
+  ],
+  "source": "List of Linux distributions",
+  "views": 229,
+  "desc": "CLIP OS is a Linux-based operating system created by ANSSI, the National Cybersecurity Agency of France. The aim is to produce a hardened operating system to secure sensitive information which meets the needs of the French Administration.",
+  "page_title": "CLIP OS",
+  "trap": false
+}

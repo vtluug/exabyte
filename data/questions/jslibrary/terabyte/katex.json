@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-145",
+  "name": "KaTeX",
+  "aliases": [
+    "katex"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "KaTeX is a fast JavaScript library for rendering LaTeX math in the browser.",
+  "wiki": "KaTeX",
+  "url": "https://katex.org",
+  "trap": false
+}

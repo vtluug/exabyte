@@ -1,0 +1,15 @@
+{
+  "name": "Esenthel",
+  "aliases": [
+    "Esenthel Engine"
+  ],
+  "trap": false,
+  "desc": "Esenthel is a game engine with a focus on large worlds.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-44"
+}

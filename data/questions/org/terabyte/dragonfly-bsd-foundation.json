@@ -1,0 +1,15 @@
+{
+  "name": "DragonFly BSD Foundation",
+  "aliases": [
+    "DragonFly Foundation"
+  ],
+  "trap": false,
+  "desc": "The DragonFly BSD Foundation supports the DragonFly BSD operating system.",
+  "wiki": null,
+  "url": "https://www.dragonflybsd.org/foundation/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "org-59"
+}

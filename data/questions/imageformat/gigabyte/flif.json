@@ -1,0 +1,15 @@
+{
+  "name": "FLIF",
+  "aliases": [
+    "Free Lossless Image Format"
+  ],
+  "trap": false,
+  "desc": "FLIF is a lossless image format with progressive compression.",
+  "wiki": "Free Lossless Image Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-45"
+}

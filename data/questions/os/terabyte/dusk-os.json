@@ -1,0 +1,12 @@
+{
+  "id": "os-328",
+  "name": "Dusk OS",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Dusk OS is a Forth-based operating system for low-resource and collapsed-infrastructure computing.",
+  "wiki": "Dusk OS",
+  "url": "https://duskos.org",
+  "trap": false
+}

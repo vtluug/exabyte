@@ -1,0 +1,14 @@
+{
+  "name": "st",
+  "aliases": [
+    "suckless terminal"
+  ],
+  "trap": true,
+  "desc": "st is the suckless project's minimal terminal emulator for X11, configured by editing its C source.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-9"
+}

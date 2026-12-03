@@ -1,0 +1,15 @@
+{
+  "name": "Polymer",
+  "aliases": [
+    "polymerjs",
+    "polymer.js"
+  ],
+  "trap": false,
+  "desc": "Polymer is a Google-led open-source framework for building web applications from Web Components, with data binding and a component catalog.",
+  "wiki": "Polymer (library)",
+  "url": "https://polymer-library.polymer-project.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-27"
+}

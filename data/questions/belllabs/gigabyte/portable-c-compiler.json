@@ -1,0 +1,14 @@
+{
+  "name": "Portable C Compiler",
+  "aliases": [
+    "pcc"
+  ],
+  "trap": false,
+  "desc": "The Portable C Compiler, written by Stephen C. Johnson at Bell Labs, made C easy to port to new machines.",
+  "wiki": "Portable C Compiler",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-32"
+}

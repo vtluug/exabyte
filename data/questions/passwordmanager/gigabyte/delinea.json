@@ -1,0 +1,15 @@
+{
+  "name": "Delinea",
+  "aliases": [
+    "Thycotic"
+  ],
+  "trap": false,
+  "desc": "Delinea is a privileged access management company formed from Thycotic and Centrify.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-35"
+}

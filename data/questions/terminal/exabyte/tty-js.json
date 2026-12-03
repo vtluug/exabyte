@@ -1,0 +1,13 @@
+{
+  "name": "tty.js",
+  "aliases": [],
+  "trap": false,
+  "desc": "tty.js is a terminal emulator for the browser built on Node.js and socket.io.",
+  "wiki": null,
+  "url": "https://github.com/chjj/tty.js",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-97"
+}

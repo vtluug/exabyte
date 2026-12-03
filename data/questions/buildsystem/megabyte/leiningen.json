@@ -1,0 +1,15 @@
+{
+  "name": "Leiningen",
+  "aliases": [
+    "lein"
+  ],
+  "trap": false,
+  "desc": "Leiningen is a build tool for Clojure.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-29"
+}

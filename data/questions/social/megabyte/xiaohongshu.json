@@ -1,0 +1,16 @@
+{
+  "name": "Xiaohongshu",
+  "aliases": [
+    "RedNote",
+    "Little Red Book"
+  ],
+  "trap": false,
+  "desc": "Xiaohongshu is a Chinese social commerce app known internationally as RedNote.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Xiaohongshu",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-35"
+}

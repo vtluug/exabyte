@@ -1,0 +1,15 @@
+{
+  "name": "Google Code",
+  "aliases": [
+    "code.google.com"
+  ],
+  "trap": false,
+  "desc": "Google Code was a code hosting service that supported Git, Mercurial, and Subversion before shutting down in 2016.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Google_Code",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-26"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "IND$FILE",
+  "aliases": [],
+  "trap": false,
+  "desc": "IND$FILE is a file-transfer protocol for IBM 3270 terminal sessions, used to move files to and from mainframes.",
+  "wiki": "IND$FILE",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-24"
+}

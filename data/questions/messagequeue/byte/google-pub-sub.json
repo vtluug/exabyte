@@ -1,0 +1,15 @@
+{
+  "name": "Google Pub/Sub",
+  "aliases": [
+    "Cloud Pub/Sub"
+  ],
+  "trap": false,
+  "desc": "Google Pub/Sub is a managed messaging and event ingestion service.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-6"
+}

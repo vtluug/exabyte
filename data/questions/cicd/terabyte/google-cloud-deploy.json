@@ -1,0 +1,15 @@
+{
+  "name": "Google Cloud Deploy",
+  "aliases": [
+    "Cloud Deploy"
+  ],
+  "trap": false,
+  "desc": "Google Cloud Deploy is a managed continuous delivery service for GKE and Cloud Run.",
+  "wiki": null,
+  "url": "https://cloud.google.com/deploy",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-51"
+}

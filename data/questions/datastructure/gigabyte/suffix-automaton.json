@@ -1,0 +1,13 @@
+{
+  "name": "Suffix automaton",
+  "aliases": [],
+  "trap": false,
+  "desc": "A suffix automaton recognizes all substrings of a string.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-67"
+}

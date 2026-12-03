@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-111",
+  "name": "ImTui",
+  "aliases": [
+    "imgui tui"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "ImTui is a terminal UI backend for Dear ImGui.",
+  "wiki": null,
+  "url": "https://github.com/ggerganov/imtui",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "id": "init-23",
+  "name": "daemontools",
+  "aliases": [
+    "daemontools supervise"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "daemontools is a collection of tools for managing Unix services, including supervise.",
+  "wiki": "Daemontools",
+  "url": "https://cr.yp.to/daemontools.html",
+  "trap": false
+}

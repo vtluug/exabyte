@@ -1,0 +1,14 @@
+{
+  "name": "Abyss Web Server",
+  "aliases": [
+    "Abyss"
+  ],
+  "trap": false,
+  "desc": "Abyss Web Server is a proprietary compact web server for Windows, macOS and Linux with a web administration console.",
+  "wiki": "Abyss Web Server",
+  "url": "https://www.aprelium.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-43"
+}

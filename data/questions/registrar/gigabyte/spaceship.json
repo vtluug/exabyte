@@ -1,0 +1,15 @@
+{
+  "name": "Spaceship",
+  "aliases": [
+    "Spaceship Domains"
+  ],
+  "trap": false,
+  "desc": "Spaceship is a domain registrar and web services brand from Namecheap.",
+  "wiki": null,
+  "url": "https://www.spaceship.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "registrar-46"
+}

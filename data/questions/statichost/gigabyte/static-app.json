@@ -1,0 +1,14 @@
+{
+  "name": "Static.app",
+  "aliases": [
+    "staticapp"
+  ],
+  "trap": false,
+  "desc": "Static.app is a drag-and-drop static hosting service with a browser editor, SSL, forms and custom domains.",
+  "wiki": null,
+  "url": "https://static.app/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-29"
+}

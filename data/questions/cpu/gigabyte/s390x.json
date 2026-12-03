@@ -1,0 +1,16 @@
+{
+  "name": "s390x",
+  "aliases": [
+    "s390",
+    "ibm z",
+    "z architecture"
+  ],
+  "trap": false,
+  "desc": "s390x is IBM's 64-bit mainframe instruction set architecture, the successor to System/390 and the basis for Linux on IBM Z.",
+  "wiki": "IBM Z",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-37"
+}

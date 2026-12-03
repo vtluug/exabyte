@@ -1,0 +1,13 @@
+{
+  "id": "os-42",
+  "name": "Genode",
+  "wiki": "Genode",
+  "aliases": [
+    "genode os"
+  ],
+  "source": "List of operating systems",
+  "views": 2171,
+  "desc": "Genode is a novel OS architecture that aims to improve software safety by applying a strict organizational structure to all software components including device drivers, system services, and applications. Within the Genode project,",
+  "page_title": "Genode",
+  "trap": false
+}

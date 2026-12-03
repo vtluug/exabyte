@@ -1,0 +1,15 @@
+{
+  "name": "Xnapper",
+  "aliases": [
+    "Xnapper App"
+  ],
+  "trap": false,
+  "desc": "macOS screenshot tool for creating polished shareable images.",
+  "wiki": null,
+  "url": "https://xnapper.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-78"
+}

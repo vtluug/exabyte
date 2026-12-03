@@ -1,0 +1,11 @@
+{
+  "id": "os-299",
+  "name": "Apache Mynewt",
+  "wiki": "Apache Mynewt",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 302,
+  "desc": "Apache Mynewt is a modular real-time operating system for connected Internet of things (IoT) devices that must operate for long times under power, memory, and storage constraints. It is free and open-source software incubating under the Apache Software Foundation,",
+  "page_title": "Apache Mynewt",
+  "trap": false
+}

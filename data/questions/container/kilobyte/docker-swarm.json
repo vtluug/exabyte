@@ -1,0 +1,15 @@
+{
+  "name": "Docker Swarm",
+  "aliases": [
+    "Swarm"
+  ],
+  "trap": false,
+  "desc": "Docker Swarm is Docker's native container orchestration mode.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-10"
+}

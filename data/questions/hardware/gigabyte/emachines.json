@@ -1,0 +1,15 @@
+{
+  "name": "eMachines",
+  "aliases": [
+    "e machines"
+  ],
+  "trap": false,
+  "desc": "eMachines was a budget PC manufacturer later acquired by Gateway.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-163"
+}

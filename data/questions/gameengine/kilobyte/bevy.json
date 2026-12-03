@@ -1,0 +1,15 @@
+{
+  "name": "Bevy",
+  "aliases": [
+    "Bevy Engine"
+  ],
+  "trap": false,
+  "desc": "Bevy is a data-driven game engine written in Rust.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-11"
+}

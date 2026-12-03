@@ -1,0 +1,14 @@
+{
+  "name": "The Perl Foundation",
+  "aliases": [
+    "TPF"
+  ],
+  "trap": false,
+  "desc": "The Perl Foundation is a nonprofit that supports the Perl and Raku programming language communities.",
+  "wiki": "The Perl Foundation",
+  "url": "https://www.perlfoundation.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-57"
+}

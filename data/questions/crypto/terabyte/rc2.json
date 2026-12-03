@@ -1,0 +1,15 @@
+{
+  "name": "RC2",
+  "aliases": [
+    "RC2 cipher"
+  ],
+  "trap": false,
+  "desc": "A block cipher designed by Ron Rivest as a drop-in replacement for DES, with a variable key size.",
+  "wiki": "RC2",
+  "url": "https://datatracker.ietf.org/doc/rfc2268/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-75"
+}

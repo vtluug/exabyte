@@ -1,0 +1,13 @@
+{
+  "name": "MT Framework",
+  "aliases": [],
+  "trap": false,
+  "desc": "Capcom game engine used for Resident Evil and Monster Hunter titles.",
+  "wiki": "MT Framework",
+  "url": "https://en.wikipedia.org/wiki/MT_Framework",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-66"
+}

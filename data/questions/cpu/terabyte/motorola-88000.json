@@ -1,0 +1,15 @@
+{
+  "name": "Motorola 88000",
+  "aliases": [
+    "m88000",
+    "88000"
+  ],
+  "trap": false,
+  "desc": "The Motorola 88000 is a 32-bit RISC instruction set architecture from 1988, used in early Unix workstations and embedded systems.",
+  "wiki": "Motorola 88000",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-56"
+}

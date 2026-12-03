@@ -1,0 +1,15 @@
+{
+  "name": "VP tree",
+  "aliases": [
+    "Vantage point tree"
+  ],
+  "trap": false,
+  "desc": "A VP tree indexes points using distance-based partitioning.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-81"
+}

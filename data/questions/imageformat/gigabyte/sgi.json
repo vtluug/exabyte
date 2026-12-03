@@ -1,0 +1,15 @@
+{
+  "name": "SGI",
+  "aliases": [
+    "Silicon Graphics Image"
+  ],
+  "trap": false,
+  "desc": "SGI is a raster image format from Silicon Graphics.",
+  "wiki": "Silicon Graphics Image",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-63"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Hiawatha",
+  "aliases": [],
+  "trap": false,
+  "desc": "Hiawatha is a lightweight open-source web server focused on security, with built-in protection against common attacks.",
+  "wiki": "Hiawatha (web server)",
+  "url": "https://www.hiawatha-webserver.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-23"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "NOVA",
+  "aliases": [
+    "NOVA OS"
+  ],
+  "trap": false,
+  "desc": "NOVA is a microkernel-based OS designed for virtualization, developed at UNSW and NICTA.",
+  "wiki": "NOVA (operating system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-90"
+}

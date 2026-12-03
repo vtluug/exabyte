@@ -1,0 +1,15 @@
+{
+  "name": "Commons Clause",
+  "aliases": [
+    "Commons Clause License"
+  ],
+  "trap": false,
+  "desc": "The Commons Clause adds a restriction against selling software to a permissive license.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-51"
+}

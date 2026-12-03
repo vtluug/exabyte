@@ -1,0 +1,15 @@
+{
+  "name": "Strapi",
+  "aliases": [
+    "Strapi CMS"
+  ],
+  "trap": false,
+  "desc": "Strapi is an open-source headless CMS for building APIs.",
+  "wiki": null,
+  "url": "https://strapi.io",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-32"
+}

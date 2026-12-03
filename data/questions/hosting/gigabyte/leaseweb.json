@@ -1,0 +1,13 @@
+{
+  "name": "Leaseweb",
+  "aliases": [],
+  "trap": false,
+  "desc": "Leaseweb is a Dutch hosting provider offering dedicated servers, cloud, and colocation.",
+  "wiki": "Leaseweb",
+  "url": "https://www.leaseweb.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-53"
+}

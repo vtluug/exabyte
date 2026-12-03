@@ -1,0 +1,12 @@
+{
+  "name": "wterm",
+  "aliases": [],
+  "trap": false,
+  "desc": "wterm is a lightweight rxvt-derived terminal emulator for X11.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-79"
+}

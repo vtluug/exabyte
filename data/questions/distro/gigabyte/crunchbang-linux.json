@@ -1,0 +1,13 @@
+{
+  "id": "distro-116",
+  "name": "CrunchBang Linux",
+  "wiki": "CrunchBang Linux",
+  "aliases": [
+    "CrunchBang"
+  ],
+  "source": "List of Linux distributions",
+  "views": 1116,
+  "desc": "CrunchBang Linux (abbreviated #!) is an unmaintained Linux distribution derived from Debian by Philip Newborough (who is more commonly known by his username, corenominal). CrunchBang was designed to use comparatively few system resources.",
+  "page_title": "CrunchBang Linux",
+  "trap": false
+}

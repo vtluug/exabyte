@@ -1,0 +1,14 @@
+{
+  "name": "Armagetron Advanced",
+  "aliases": [
+    "Armagetron"
+  ],
+  "trap": false,
+  "desc": "Free and open-source 3D light-cycle racing game based on Tron, with multiplayer matches and customizable game modes.",
+  "wiki": "Armagetron Advanced",
+  "url": "https://armagetronad.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-35"
+}

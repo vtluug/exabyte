@@ -1,0 +1,12 @@
+{
+  "name": "Termux",
+  "aliases": [],
+  "trap": false,
+  "desc": "Termux is an Android terminal emulator that bundles a Linux userland and package manager.",
+  "wiki": "Termux",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-19"
+}

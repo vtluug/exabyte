@@ -1,0 +1,11 @@
+{
+  "id": "language-521",
+  "name": "Kaleidoscope",
+  "wiki": "Kaleidoscope (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 193,
+  "desc": "The Kaleidoscope programming language is a constraint programming language embedding constraints into an imperative object-oriented language. It adds keywords always, once, and assert..during (formerly while..assert) to make statements about relational invariants. Objects have constraint constructors,",
+  "page_title": "Kaleidoscope (programming language)",
+  "trap": false
+}

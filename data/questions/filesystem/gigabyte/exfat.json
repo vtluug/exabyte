@@ -1,0 +1,14 @@
+{
+  "name": "exFAT",
+  "aliases": [
+    "Extended File Allocation Table"
+  ],
+  "trap": false,
+  "desc": "exFAT is a Microsoft filesystem for flash drives and SD cards, designed to overcome FAT32's size limits.",
+  "wiki": "ExFAT",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-28"
+}

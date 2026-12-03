@@ -1,0 +1,12 @@
+{
+  "name": "dhttpd",
+  "aliases": [],
+  "trap": false,
+  "desc": "dhttpd is a small, minimal HTTP server for Unix-like systems intended for serving static files with little configuration.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-65"
+}

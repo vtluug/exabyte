@@ -1,0 +1,14 @@
+{
+  "id": "hosting-1",
+  "name": "Amazon Web Services",
+  "wiki": "Amazon Web Services",
+  "aliases": [
+    "AWS",
+    "Amazon Web"
+  ],
+  "source": "curated web hosting provider list",
+  "views": 132263,
+  "desc": "Amazon Web Services, Inc. (AWS) is a subsidiary of Amazon that provides on-demand cloud computing platforms and APIs to individuals, companies, and governments, on a metered, pay-as-you-go basis.",
+  "page_title": "Amazon Web Services",
+  "trap": false
+}

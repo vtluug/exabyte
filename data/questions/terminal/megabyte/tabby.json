@@ -1,0 +1,14 @@
+{
+  "name": "Tabby",
+  "aliases": [
+    "Tabby Terminal"
+  ],
+  "trap": false,
+  "desc": "Tabby is a modern Electron-based terminal emulator with tabs, split panes, and saved SSH profiles.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-15"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "IVPN DNS",
+  "aliases": [
+    "IVPN"
+  ],
+  "trap": false,
+  "desc": "IVPN DNS is a privacy-focused DNS service from IVPN.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-49"
+}

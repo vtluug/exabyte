@@ -1,0 +1,15 @@
+{
+  "name": "Lightcomm",
+  "aliases": [
+    "Lightcomm Technology"
+  ],
+  "trap": false,
+  "desc": "Lightcomm Technology is a Chinese manufacturer of set-top boxes, smart devices, and consumer electronics.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hardware-315"
+}

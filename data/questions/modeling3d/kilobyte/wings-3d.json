@@ -1,0 +1,15 @@
+{
+  "name": "Wings 3D",
+  "aliases": [
+    "Wings3D"
+  ],
+  "trap": false,
+  "desc": "Wings 3D is an open-source subdivision modeler.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-24"
+}

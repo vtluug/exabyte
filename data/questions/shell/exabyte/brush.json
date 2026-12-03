@@ -1,0 +1,15 @@
+{
+  "name": "brush",
+  "aliases": [
+    "brush shell"
+  ],
+  "trap": false,
+  "desc": "brush is a bash-compatible shell written in Rust, aiming to run existing shell scripts.",
+  "wiki": null,
+  "url": "https://github.com/reubeno/brush",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "shell-42"
+}

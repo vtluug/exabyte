@@ -1,0 +1,14 @@
+{
+  "name": "jQuery",
+  "aliases": [
+    "jquery library"
+  ],
+  "trap": false,
+  "desc": "jQuery is a fast, small JavaScript library for DOM traversal and manipulation, event handling, animation and AJAX, released by John Resig in 2006.",
+  "wiki": "JQuery",
+  "url": "https://jquery.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-4"
+}

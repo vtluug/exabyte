@@ -1,0 +1,13 @@
+{
+  "name": "CP/M-86",
+  "aliases": [],
+  "trap": false,
+  "desc": "CP/M-86 is the Intel 8086 port of Digital Research's CP/M operating system.",
+  "wiki": "CP/M-86",
+  "url": "https://en.wikipedia.org/wiki/CP/M-86",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-161"
+}

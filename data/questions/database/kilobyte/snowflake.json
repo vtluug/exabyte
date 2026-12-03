@@ -1,0 +1,15 @@
+{
+  "name": "Snowflake",
+  "aliases": [
+    "Snowflake Data Cloud"
+  ],
+  "trap": false,
+  "desc": "Snowflake is a cloud data warehouse platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-22"
+}

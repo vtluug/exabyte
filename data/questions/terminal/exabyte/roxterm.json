@@ -1,0 +1,15 @@
+{
+  "name": "ROXTerm",
+  "aliases": [
+    "ROX Term"
+  ],
+  "trap": false,
+  "desc": "ROXTerm is a GTK terminal emulator designed for the ROX desktop.",
+  "wiki": null,
+  "url": "https://roxterm.sourceforge.net",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "terminal-92"
+}

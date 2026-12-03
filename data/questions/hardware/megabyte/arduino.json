@@ -1,0 +1,15 @@
+{
+  "name": "Arduino",
+  "aliases": [
+    "Arduino SA"
+  ],
+  "trap": false,
+  "desc": "Arduino designs open-source microcontroller boards and related electronics hardware.",
+  "wiki": "Arduino",
+  "url": "https://www.arduino.cc/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-44"
+}

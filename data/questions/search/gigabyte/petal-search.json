@@ -1,0 +1,16 @@
+{
+  "name": "Petal Search",
+  "aliases": [
+    "Petal Search engine",
+    "Huawei Petal Search"
+  ],
+  "trap": false,
+  "desc": "A mobile search engine developed by Huawei that provides web, app, and shopping search results.",
+  "wiki": "Petal Search",
+  "url": "https://en.wikipedia.org/wiki/Petal_Search",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-64"
+}

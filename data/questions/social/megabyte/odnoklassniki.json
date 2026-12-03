@@ -1,0 +1,16 @@
+{
+  "name": "Odnoklassniki",
+  "aliases": [
+    "OK.ru",
+    "Odnoklassniki.ru"
+  ],
+  "trap": false,
+  "desc": "Odnoklassniki is a Russian social network for classmates and friends.",
+  "wiki": null,
+  "url": "https://ok.ru/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "social-27"
+}

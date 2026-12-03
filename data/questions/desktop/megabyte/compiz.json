@@ -1,0 +1,15 @@
+{
+  "name": "Compiz",
+  "aliases": [
+    "compiz fusion"
+  ],
+  "trap": false,
+  "desc": "Compiz is a compositing window manager for X11, famous for its desktop effects and the 3D cube.",
+  "wiki": "Compiz",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "desktop-10"
+}

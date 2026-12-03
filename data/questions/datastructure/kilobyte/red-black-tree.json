@@ -1,0 +1,15 @@
+{
+  "name": "Red-black tree",
+  "aliases": [
+    "RB tree"
+  ],
+  "trap": false,
+  "desc": "A red-black tree is a self-balancing binary search tree.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-23"
+}

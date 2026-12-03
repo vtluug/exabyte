@@ -1,0 +1,12 @@
+{
+  "name": "Agar",
+  "aliases": [],
+  "trap": false,
+  "desc": "Agar is a cross-platform GUI toolkit written in C, used by projects such as the FreeBSD installer and various simulation tools.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-110"
+}

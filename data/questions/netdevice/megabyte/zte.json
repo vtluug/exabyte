@@ -1,0 +1,15 @@
+{
+  "name": "ZTE",
+  "aliases": [
+    "Zhongxing Telecommunication Equipment"
+  ],
+  "trap": false,
+  "desc": "ZTE is a Chinese telecommunications equipment and smartphone manufacturer.",
+  "wiki": null,
+  "url": "https://www.zte.com.cn/global/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-38"
+}

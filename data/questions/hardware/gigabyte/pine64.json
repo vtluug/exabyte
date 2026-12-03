@@ -1,0 +1,14 @@
+{
+  "id": "hardware-209",
+  "name": "Pine64",
+  "aliases": [
+    "pine 64"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Pine64 designs affordable ARM boards, PinePhone, PineTab, and other open-hardware devices.",
+  "wiki": "Pine64",
+  "url": "https://pine64.org",
+  "trap": false
+}

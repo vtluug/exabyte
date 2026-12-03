@@ -1,0 +1,12 @@
+{
+  "name": "Hedgewars",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free and open-source turn-based artillery game featuring teams of hedgehogs, destructible terrain, and a wide variety of weapons.",
+  "wiki": null,
+  "url": "https://hedgewars.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-12"
+}

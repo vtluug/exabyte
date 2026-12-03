@@ -1,0 +1,13 @@
+{
+  "name": "Skew heap",
+  "aliases": [],
+  "trap": false,
+  "desc": "Self-adjusting mergeable heap with no balance constraints.",
+  "wiki": "Skew heap",
+  "url": "https://en.wikipedia.org/wiki/Skew_heap",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-80"
+}

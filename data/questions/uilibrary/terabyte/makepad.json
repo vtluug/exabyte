@@ -1,0 +1,12 @@
+{
+  "id": "uilibrary-96",
+  "name": "Makepad",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Makepad is a Rust UI framework with a shader-based rendering approach.",
+  "wiki": null,
+  "url": "https://makepad.dev",
+  "trap": false
+}

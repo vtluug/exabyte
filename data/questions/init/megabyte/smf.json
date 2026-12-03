@@ -1,0 +1,15 @@
+{
+  "name": "SMF",
+  "aliases": [
+    "service management facility",
+    "solaris smf"
+  ],
+  "trap": false,
+  "desc": "Service Management Facility (SMF) is Solaris's dependency-aware service manager, replacing traditional SysV init scripts.",
+  "wiki": "Service Management Facility",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-8"
+}

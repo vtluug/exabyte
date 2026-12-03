@@ -1,0 +1,12 @@
+{
+  "id": "language-251",
+  "name": "CUDA",
+  "wiki": null,
+  "aliases": [],
+  "source": "curated",
+  "views": 0,
+  "desc": "CUDA is Nvidia's parallel computing platform and programming model, with C/C++-like language extensions for GPUs.",
+  "page_title": null,
+  "url": null,
+  "trap": false
+}

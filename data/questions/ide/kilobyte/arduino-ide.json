@@ -1,0 +1,15 @@
+{
+  "name": "Arduino IDE",
+  "aliases": [
+    "Arduino"
+  ],
+  "trap": false,
+  "desc": "Arduino IDE is the official development environment for Arduino boards.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-9"
+}

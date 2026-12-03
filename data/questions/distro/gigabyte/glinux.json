@@ -1,0 +1,11 @@
+{
+  "id": "distro-125",
+  "name": "gLinux",
+  "wiki": "gLinux",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 1348,
+  "desc": "gLinux is a Debian Testing-based Linux distribution used at Google as a workstation operating system. The Google gLinux team builds the system from source code, introducing their own changes. gLinux replaced the previously used Ubuntu-based distribution, Goobuntu.",
+  "page_title": "GLinux",
+  "trap": false
+}

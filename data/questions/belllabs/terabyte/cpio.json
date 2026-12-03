@@ -1,0 +1,15 @@
+{
+  "name": "cpio",
+  "aliases": [
+    "cpio archiver"
+  ],
+  "trap": false,
+  "desc": "cpio is a Unix archiver that originated in Bell Labs' PWB/UNIX.",
+  "wiki": "Cpio",
+  "url": "https://en.wikipedia.org/wiki/Cpio",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "belllabs-47"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Prototype pollution",
+  "aliases": [
+    "prototype poisoning",
+    "prototype pollution attack"
+  ],
+  "trap": false,
+  "desc": "Prototype pollution modifies JavaScript object prototypes through untrusted input, altering application behavior or enabling escalation.",
+  "wiki": "Prototype pollution",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-65"
+}

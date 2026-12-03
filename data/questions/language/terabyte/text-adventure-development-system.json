@@ -1,0 +1,13 @@
+{
+  "id": "language-607",
+  "name": "Text Adventure Development System",
+  "wiki": "Text Adventure Development System",
+  "aliases": [
+    "tads"
+  ],
+  "source": "List of programming languages",
+  "views": 233,
+  "desc": "Text Adventure Development System (TADS) is a prototype-based domain-specific programming language and set of standard libraries for creating interactive fiction (IF) games.",
+  "page_title": "Text Adventure Development System",
+  "trap": false
+}

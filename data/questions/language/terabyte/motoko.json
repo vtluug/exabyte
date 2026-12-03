@@ -1,0 +1,15 @@
+{
+  "name": "Motoko",
+  "aliases": [
+    "Motoko language"
+  ],
+  "trap": false,
+  "desc": "Motoko is a programming language developed by DFINITY for building canisters on the Internet Computer.",
+  "wiki": null,
+  "url": "https://docs.internetcomputer.org/languages/motoko/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-548"
+}

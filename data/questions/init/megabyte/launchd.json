@@ -1,0 +1,12 @@
+{
+  "name": "launchd",
+  "aliases": [],
+  "trap": false,
+  "desc": "launchd is Apple's init and service management system for macOS and iOS, replacing traditional init, cron and inetd duties.",
+  "wiki": "Launchd",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-4"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Trizen",
+  "aliases": [
+    "Trizen AUR"
+  ],
+  "trap": false,
+  "desc": "Trizen is an AUR helper and package manager for Arch Linux.",
+  "wiki": null,
+  "url": "https://github.com/trizen/trizen",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-87"
+}

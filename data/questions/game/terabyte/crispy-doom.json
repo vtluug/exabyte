@@ -1,0 +1,15 @@
+{
+  "name": "Crispy Doom",
+  "aliases": [
+    "CrispyDoom"
+  ],
+  "trap": false,
+  "desc": "Crispy Doom is a limit-removing Doom source port with optional visual enhancements.",
+  "wiki": null,
+  "url": "https://github.com/fabiangreffrath/crispy-doom",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "game-76"
+}

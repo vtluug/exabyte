@@ -1,0 +1,14 @@
+{
+  "name": "Shellinabox",
+  "aliases": [
+    "Shell In A Box"
+  ],
+  "trap": false,
+  "desc": "Shellinabox is a web-based terminal emulator that exposes a shell over HTTPS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-93"
+}

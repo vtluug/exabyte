@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-78",
+  "name": "Wt",
+  "aliases": [
+    "witty"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Wt is a C++ library for developing web applications with widget-based UI code.",
+  "wiki": "Wt (web toolkit)",
+  "url": "https://www.webtoolkit.eu/wt",
+  "trap": false
+}

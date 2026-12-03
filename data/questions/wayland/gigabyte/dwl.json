@@ -1,0 +1,14 @@
+{
+  "name": "dwl",
+  "aliases": [
+    "dwl compositor"
+  ],
+  "trap": false,
+  "desc": "dwl is a dwm-inspired tiling Wayland compositor built on wlroots and configured by editing its C source.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-12"
+}

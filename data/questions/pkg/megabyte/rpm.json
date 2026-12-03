@@ -1,0 +1,15 @@
+{
+  "name": "RPM",
+  "aliases": [
+    "red hat package manager",
+    "rpm package manager"
+  ],
+  "trap": false,
+  "desc": "RPM is a low-level package manager and package format used by Red Hat-family distributions and others.",
+  "wiki": "RPM Package Manager",
+  "url": "https://rpm.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-19"
+}

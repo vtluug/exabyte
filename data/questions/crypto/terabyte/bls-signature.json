@@ -1,0 +1,16 @@
+{
+  "name": "BLS signature",
+  "aliases": [
+    "BLS signatures",
+    "Boneh-Lynn-Shacham"
+  ],
+  "trap": false,
+  "desc": "A pairing-based digital signature scheme that supports short signatures and signature aggregation.",
+  "wiki": "BLS digital signature",
+  "url": "https://en.wikipedia.org/wiki/BLS_digital_signature",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-68"
+}

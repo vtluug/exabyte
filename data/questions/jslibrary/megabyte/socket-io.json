@@ -1,0 +1,14 @@
+{
+  "name": "Socket.IO",
+  "aliases": [
+    "socketio"
+  ],
+  "trap": false,
+  "desc": "Socket.IO is a JavaScript library enabling low-latency, bidirectional event-based communication between clients and a Node.js server, with fallback transports.",
+  "wiki": "Socket.IO",
+  "url": "https://socket.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-39"
+}

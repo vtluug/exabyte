@@ -1,0 +1,12 @@
+{
+  "id": "wayland-30",
+  "name": "Greenfield",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Greenfield is a Wayland compositor that runs in the browser and supports remote applications.",
+  "wiki": null,
+  "url": "https://github.com/udevbe/greenfield",
+  "trap": false
+}

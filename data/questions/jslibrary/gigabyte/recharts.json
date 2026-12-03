@@ -1,0 +1,15 @@
+{
+  "name": "Recharts",
+  "aliases": [
+    "recharts.org"
+  ],
+  "trap": false,
+  "desc": "Recharts is a charting library for React built on D3 and composable SVG components.",
+  "wiki": null,
+  "url": "https://recharts.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-95"
+}

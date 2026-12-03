@@ -1,0 +1,12 @@
+{
+  "name": "KDE.news",
+  "aliases": [],
+  "trap": false,
+  "desc": "KDE.news is the KDE community's news site for releases and desktop development.",
+  "wiki": null,
+  "url": "https://kde.org/announcements/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-84"
+}

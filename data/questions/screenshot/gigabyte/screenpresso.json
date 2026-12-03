@@ -1,0 +1,13 @@
+{
+  "name": "Screenpresso",
+  "aliases": [],
+  "trap": false,
+  "desc": "Windows screenshot and screen recording tool with editing features.",
+  "wiki": null,
+  "url": "https://www.screenpresso.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "screenshot-65"
+}

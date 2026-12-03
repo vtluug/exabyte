@@ -1,0 +1,15 @@
+{
+  "name": "Flax Engine",
+  "aliases": [
+    "Flax"
+  ],
+  "trap": false,
+  "desc": "C++ and C# game engine with a modern editor and source-available code.",
+  "wiki": null,
+  "url": "https://flaxengine.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-78"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Paket",
+  "aliases": [],
+  "trap": false,
+  "desc": "Paket is a dependency manager for .NET projects.",
+  "wiki": null,
+  "url": "https://fsprojects.github.io/Paket/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "pkg-63"
+}

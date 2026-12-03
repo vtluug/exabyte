@@ -1,0 +1,15 @@
+{
+  "name": "BlueJ",
+  "aliases": [
+    "Blue J"
+  ],
+  "trap": false,
+  "desc": "BlueJ is a Java IDE designed for education.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-39"
+}

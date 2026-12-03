@@ -1,0 +1,14 @@
+{
+  "name": "Budgie",
+  "aliases": [
+    "budgie desktop"
+  ],
+  "trap": false,
+  "desc": "Budgie is a desktop environment built with GTK, originally for Solus and also used by Ubuntu Budgie, known for its Raven sidebar.",
+  "wiki": "Budgie (desktop environment)",
+  "url": "https://buddiesofbudgie.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-24"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-79",
+  "name": "Dylan",
+  "wiki": "Dylan (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1586,
+  "desc": "Dylan is a multi-paradigm programming language that includes support for functional and object-oriented programming (OOP), and is dynamic and reflective while providing a programming model designed to support generating efficient machine code, including fine-grained control over dynamic and static behaviors.",
+  "page_title": "Dylan (programming language)",
+  "trap": false
+}

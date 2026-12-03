@@ -1,0 +1,15 @@
+{
+  "name": "Cinema 4D",
+  "aliases": [
+    "C4D"
+  ],
+  "trap": false,
+  "desc": "Cinema 4D is a professional 3D modeling and animation application.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-6"
+}

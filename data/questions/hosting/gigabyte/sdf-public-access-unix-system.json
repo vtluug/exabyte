@@ -1,0 +1,14 @@
+{
+  "id": "hosting-61",
+  "name": "SDF Public Access UNIX System",
+  "aliases": [
+    "sdf"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "SDF is a non-profit public-access Unix system and shell provider operating since 1987.",
+  "wiki": "SDF Public Access UNIX System",
+  "url": "https://sdf.org",
+  "trap": false
+}

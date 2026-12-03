@@ -1,0 +1,13 @@
+{
+  "id": "browser-9",
+  "name": "Brave",
+  "wiki": "Brave (web browser)",
+  "aliases": [
+    "brave browser"
+  ],
+  "source": "List of web browsers",
+  "views": 90038,
+  "desc": "Brave is a free and open-source web browser which was first released in 2016. It is developed by US-based Brave Software, Inc. and based on the Chromium web browser. Brave is marketed as a privacy-focused web browser and includes features such as built-in advertisement blocking,",
+  "page_title": "Brave (web browser)",
+  "trap": true
+}

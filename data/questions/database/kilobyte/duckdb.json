@@ -1,0 +1,13 @@
+{
+  "name": "DuckDB",
+  "aliases": [],
+  "trap": false,
+  "desc": "DuckDB is an in-process analytical SQL database.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-16"
+}

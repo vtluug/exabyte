@@ -1,0 +1,14 @@
+{
+  "id": "distro-41",
+  "name": "EndeavourOS",
+  "wiki": "EndeavourOS",
+  "aliases": [
+    "endeavour os",
+    "endeavour"
+  ],
+  "source": "List of Linux distributions",
+  "views": 6474,
+  "desc": "EndeavourOS is a free and open-source Arch-based Linux distribution. EndeavourOS began as a successor to Antergos, a discontinued distribution also based on Arch Linux. It uses the same rolling release schedule as Arch Linux, but periodically releases updated installation media (ISO files). As of March 16, 2026,",
+  "page_title": "EndeavourOS",
+  "trap": false
+}

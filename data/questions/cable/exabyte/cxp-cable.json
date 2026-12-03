@@ -1,0 +1,15 @@
+{
+  "name": "CXP cable",
+  "aliases": [
+    "CXP"
+  ],
+  "trap": false,
+  "desc": "CXP cable is a multi-lane copper or optical cable for high-speed links.",
+  "wiki": "CXP (connector)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-103"
+}

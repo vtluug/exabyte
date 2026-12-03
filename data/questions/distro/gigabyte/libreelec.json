@@ -1,0 +1,13 @@
+{
+  "name": "LibreELEC",
+  "aliases": [],
+  "trap": false,
+  "desc": "LibreELEC is a minimal Linux distribution built to run Kodi on media center devices.",
+  "wiki": null,
+  "url": "https://libreelec.tv/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-135"
+}

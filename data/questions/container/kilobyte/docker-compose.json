@@ -1,0 +1,15 @@
+{
+  "name": "Docker Compose",
+  "aliases": [
+    "Compose"
+  ],
+  "trap": false,
+  "desc": "Docker Compose is a tool for defining and running multi-container applications from a declarative YAML file.",
+  "wiki": null,
+  "url": "https://docs.docker.com/compose/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-9"
+}

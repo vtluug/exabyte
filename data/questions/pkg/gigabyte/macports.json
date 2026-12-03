@@ -1,0 +1,15 @@
+{
+  "name": "MacPorts",
+  "aliases": [
+    "port",
+    "macports port"
+  ],
+  "trap": false,
+  "desc": "MacPorts is a package manager for macOS that builds and installs software from source using Portfiles.",
+  "wiki": "MacPorts",
+  "url": "https://www.macports.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-41"
+}

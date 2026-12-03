@@ -1,0 +1,15 @@
+{
+  "name": "PostgreSQL License",
+  "aliases": [
+    "Postgres License"
+  ],
+  "trap": false,
+  "desc": "The PostgreSQL License is a permissive license similar to MIT used by PostgreSQL.",
+  "wiki": null,
+  "url": "https://www.postgresql.org/about/licence/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "license-81"
+}

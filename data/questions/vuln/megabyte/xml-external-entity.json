@@ -1,0 +1,15 @@
+{
+  "name": "XML external entity",
+  "aliases": [
+    "XXE",
+    "XML external entity attack"
+  ],
+  "trap": false,
+  "desc": "XML external entity attacks abuse XML parser features to read local files, make network requests, or cause denial of service.",
+  "wiki": "XML external entity attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-32"
+}

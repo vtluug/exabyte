@@ -1,0 +1,14 @@
+{
+  "name": "Poetry",
+  "aliases": [
+    "python poetry"
+  ],
+  "trap": false,
+  "desc": "Poetry is a Python dependency management and packaging tool that uses pyproject.toml and lock files.",
+  "wiki": "Poetry (software)",
+  "url": "https://python-poetry.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-47"
+}

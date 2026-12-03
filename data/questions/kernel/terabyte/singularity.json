@@ -1,0 +1,12 @@
+{
+  "id": "kernel-79",
+  "name": "Singularity",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Singularity is a Microsoft Research operating system built around a managed-code microkernel.",
+  "wiki": "Singularity (operating system)",
+  "url": null,
+  "trap": false
+}

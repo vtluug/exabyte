@@ -1,0 +1,14 @@
+{
+  "name": "C++",
+  "aliases": [
+    "C plus plus"
+  ],
+  "trap": true,
+  "desc": "Bjarne Stroustrup developed C++ at Bell Labs beginning in 1979 as an extension of C with classes.",
+  "wiki": "C++",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-4"
+}

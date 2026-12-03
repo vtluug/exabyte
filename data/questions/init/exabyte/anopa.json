@@ -1,0 +1,12 @@
+{
+  "name": "anopa",
+  "aliases": [],
+  "trap": false,
+  "desc": "anopa is a service manager built on s6, using a declarative set of service definitions and dependency ordering.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-36"
+}

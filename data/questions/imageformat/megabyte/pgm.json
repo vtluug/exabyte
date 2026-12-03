@@ -1,0 +1,15 @@
+{
+  "name": "PGM",
+  "aliases": [
+    "Portable Graymap"
+  ],
+  "trap": false,
+  "desc": "PGM is a simple grayscale image format from Netpbm.",
+  "wiki": "Netpbm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-29"
+}

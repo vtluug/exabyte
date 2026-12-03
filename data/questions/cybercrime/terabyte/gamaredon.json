@@ -1,0 +1,17 @@
+{
+  "name": "Gamaredon",
+  "aliases": [
+    "Primitive Bear",
+    "Shuckworm",
+    "ACTINIUM"
+  ],
+  "trap": false,
+  "desc": "A Russian-linked cyberespionage group that targets Ukrainian organizations.",
+  "wiki": "Gamaredon",
+  "url": "https://en.wikipedia.org/wiki/Gamaredon",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-55"
+}

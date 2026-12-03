@@ -1,0 +1,12 @@
+{
+  "name": "KWin",
+  "aliases": [],
+  "trap": false,
+  "desc": "KWin is KDE Plasma's window manager and Wayland compositor, offering compositing effects, scripting and tiling options.",
+  "wiki": "KWin",
+  "url": "https://kde.org/plasma-desktop/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-31"
+}

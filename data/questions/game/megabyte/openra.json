@@ -1,0 +1,12 @@
+{
+  "name": "OpenRA",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source real-time strategy engine and remake of Command & Conquer, Red Alert, and Dune 2000, with modern multiplayer and modding support.",
+  "wiki": null,
+  "url": "https://www.openra.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-15"
+}

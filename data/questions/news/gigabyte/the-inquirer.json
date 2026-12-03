@@ -1,0 +1,13 @@
+{
+  "name": "The Inquirer",
+  "aliases": [],
+  "trap": false,
+  "desc": "UK technology news website known for opinionated coverage.",
+  "wiki": "The Inquirer",
+  "url": "https://en.wikipedia.org/wiki/The_Inquirer",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-61"
+}

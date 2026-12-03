@@ -1,0 +1,15 @@
+{
+  "name": "Lakka",
+  "aliases": [
+    "Lakka Linux"
+  ],
+  "trap": false,
+  "desc": "Lakka is a lightweight Linux distribution that turns small computers into retro game consoles using RetroArch.",
+  "wiki": null,
+  "url": "https://www.lakka.tv/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "distro-134"
+}

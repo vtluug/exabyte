@@ -1,0 +1,15 @@
+{
+  "name": "DES",
+  "aliases": [
+    "Data Encryption Standard"
+  ],
+  "trap": false,
+  "desc": "DES is an early symmetric block cipher with a 56-bit key, now insecure.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-3"
+}

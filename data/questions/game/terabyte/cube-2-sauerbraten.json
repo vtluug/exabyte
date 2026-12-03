@@ -1,0 +1,15 @@
+{
+  "name": "Cube 2: Sauerbraten",
+  "aliases": [
+    "Sauerbraten",
+    "Cube 2"
+  ],
+  "trap": false,
+  "desc": "Open-source first-person shooter and game engine known for in-game level editing, fast movement, and community-made maps.",
+  "wiki": "Cube 2: Sauerbraten",
+  "url": "https://sauerbraten.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-77"
+}

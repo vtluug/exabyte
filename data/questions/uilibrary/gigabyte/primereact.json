@@ -1,0 +1,13 @@
+{
+  "name": "PrimeReact",
+  "aliases": [],
+  "trap": false,
+  "desc": "PrimeReact is a UI component library for React with a broad set of customizable components.",
+  "wiki": null,
+  "url": "https://primereact.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-67"
+}

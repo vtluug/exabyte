@@ -1,0 +1,15 @@
+{
+  "name": "OpenJK",
+  "aliases": [
+    "Open JK"
+  ],
+  "trap": false,
+  "desc": "OpenJK is an open-source engine for Star Wars Jedi Knight: Jedi Academy and Jedi Outcast.",
+  "wiki": null,
+  "url": "https://github.com/JACoders/OpenJK",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "game-54"
+}

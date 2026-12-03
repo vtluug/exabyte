@@ -1,0 +1,12 @@
+{
+  "name": "Calibre-Web",
+  "aliases": [],
+  "trap": false,
+  "desc": "Calibre-Web is a web interface for browsing, reading, and downloading ebooks from a Calibre library.",
+  "wiki": "Calibre-Web",
+  "url": "https://github.com/janeczku/calibre-web",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-42"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Flake8",
+  "aliases": [],
+  "trap": false,
+  "desc": "Flake8 is a Python linting tool combining pycodestyle, pyflakes, and mccabe.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-5"
+}

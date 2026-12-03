@@ -1,0 +1,15 @@
+{
+  "name": "ELILO",
+  "aliases": [
+    "efi lilo",
+    "elilo bootloader"
+  ],
+  "trap": false,
+  "desc": "ELILO is an EFI port of LILO used to boot Linux on IA-64 Itanium systems and early EFI machines.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-32"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Textadept",
+  "aliases": [],
+  "trap": false,
+  "desc": "Textadept is a fast, minimalist, and extensible text editor built on Lua and Scintilla.",
+  "wiki": null,
+  "url": "https://github.com/orbitalquark/textadept",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-71"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "HostGator",
+  "aliases": [
+    "Host Gator"
+  ],
+  "trap": false,
+  "desc": "HostGator is a web hosting provider that also sells domains.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-20"
+}

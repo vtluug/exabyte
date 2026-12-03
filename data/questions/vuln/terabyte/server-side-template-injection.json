@@ -1,0 +1,14 @@
+{
+  "name": "Server-side template injection",
+  "aliases": [
+    "SSTI"
+  ],
+  "trap": false,
+  "desc": "Server-side template injection feeds untrusted input into a template engine, often leading to code execution or data exposure.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-99"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Shiori",
+  "aliases": [
+    "Shiori bookmarks"
+  ],
+  "trap": false,
+  "desc": "Shiori is a self-hosted bookmark manager written in Go that stores readable copies of saved pages.",
+  "wiki": "Shiori (software)",
+  "url": "https://github.com/go-shiori/shiori",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-99"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GIF",
+  "aliases": [
+    "Graphics Interchange Format"
+  ],
+  "trap": false,
+  "desc": "GIF is an indexed-color image format that supports simple animation.",
+  "wiki": "GIF",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-2"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Black",
+  "aliases": [
+    "Black formatter"
+  ],
+  "trap": false,
+  "desc": "Black is a Python code formatter with a deterministic style.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-1"
+}

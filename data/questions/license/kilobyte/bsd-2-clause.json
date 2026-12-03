@@ -1,0 +1,15 @@
+{
+  "name": "BSD-2-Clause",
+  "aliases": [
+    "Simplified BSD"
+  ],
+  "trap": false,
+  "desc": "BSD-2-Clause is a permissive license with two clauses.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-11"
+}

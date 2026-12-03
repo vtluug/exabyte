@@ -1,0 +1,15 @@
+{
+  "name": "Chart.js",
+  "aliases": [
+    "chartjs",
+    "chart"
+  ],
+  "trap": false,
+  "desc": "Chart.js is an open-source JavaScript library for drawing responsive charts on an HTML canvas, supporting line, bar, pie, radar and other types.",
+  "wiki": "Chart.js",
+  "url": "https://www.chartjs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-2"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-31",
+  "name": "Cisco IOS",
+  "wiki": "Cisco IOS",
+  "aliases": [
+    "cisco internetwork operating system"
+  ],
+  "source": "List of operating systems",
+  "views": 3463,
+  "desc": "The Internetworking Operating System (IOS) is a family of proprietary network operating systems used on several router and network switch models manufactured by Cisco Systems. The system is a package of routing, switching, internetworking,",
+  "page_title": "Cisco IOS",
+  "trap": false
+}

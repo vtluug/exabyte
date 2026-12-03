@@ -1,0 +1,13 @@
+{
+  "name": "Straight-through cable",
+  "aliases": [],
+  "trap": false,
+  "desc": "Straight-through cable connects Ethernet devices with matching pinouts.",
+  "wiki": "Straight-through cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-54"
+}

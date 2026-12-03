@@ -1,0 +1,13 @@
+{
+  "name": "AVR32",
+  "aliases": [],
+  "trap": false,
+  "desc": "32-bit RISC microcontroller architecture from Atmel.",
+  "wiki": "AVR32",
+  "url": "https://en.wikipedia.org/wiki/AVR32",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-42"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "language-409",
+  "name": "UNITY",
+  "wiki": "UNITY (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 393,
+  "desc": "UNITY is a programming language constructed by K. Mani Chandy and Jayadev Misra for their book Parallel Program Design: A Foundation. It is a theoretical language which focuses on what, instead of where, when or how. The language contains no method of flow control,",
+  "page_title": "UNITY (programming language)",
+  "trap": false
+}

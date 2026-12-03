@@ -1,0 +1,16 @@
+{
+  "name": "Bit array",
+  "aliases": [
+    "Bitmap",
+    "Bitset"
+  ],
+  "trap": false,
+  "desc": "A bit array stores bits in a compact sequence.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-15"
+}

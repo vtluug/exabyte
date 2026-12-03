@@ -1,0 +1,14 @@
+{
+  "name": "Krebs on Security",
+  "aliases": [
+    "Krebs"
+  ],
+  "trap": true,
+  "desc": "Krebs on Security is Brian Krebs's investigative cybersecurity news site.",
+  "wiki": "Krebs on Security",
+  "url": "https://krebsonsecurity.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-14"
+}

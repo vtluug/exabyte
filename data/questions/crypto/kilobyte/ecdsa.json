@@ -1,0 +1,15 @@
+{
+  "name": "ECDSA",
+  "aliases": [
+    "Elliptic Curve Digital Signature Algorithm"
+  ],
+  "trap": false,
+  "desc": "ECDSA is a digital signature algorithm based on elliptic curves.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-17"
+}

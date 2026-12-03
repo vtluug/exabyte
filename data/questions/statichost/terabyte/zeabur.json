@@ -1,0 +1,13 @@
+{
+  "name": "Zeabur",
+  "aliases": [],
+  "trap": false,
+  "desc": "Zeabur is a deployment platform that hosts static sites, applications, and databases from Git repositories.",
+  "wiki": null,
+  "url": "https://zeabur.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-43"
+}

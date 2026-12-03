@@ -1,0 +1,15 @@
+{
+  "name": "Microphone cable",
+  "aliases": [
+    "mic cable"
+  ],
+  "trap": false,
+  "desc": "Microphone cable is a shielded balanced audio cable for microphones.",
+  "wiki": "Microphone",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-40"
+}

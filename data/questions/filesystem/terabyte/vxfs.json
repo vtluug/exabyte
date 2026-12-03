@@ -1,0 +1,15 @@
+{
+  "name": "VxFS",
+  "aliases": [
+    "veritas file system"
+  ],
+  "trap": false,
+  "desc": "VxFS is Veritas's journaling filesystem for Unix and Linux, used in enterprise and clustered storage.",
+  "wiki": "Veritas File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-71"
+}

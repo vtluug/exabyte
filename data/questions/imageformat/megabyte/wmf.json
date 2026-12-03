@@ -1,0 +1,15 @@
+{
+  "name": "WMF",
+  "aliases": [
+    "Windows Metafile"
+  ],
+  "trap": false,
+  "desc": "WMF is a Windows vector graphics and metafile format.",
+  "wiki": "Windows Metafile",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-33"
+}

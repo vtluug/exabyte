@@ -1,0 +1,15 @@
+{
+  "name": "Cinelerra",
+  "aliases": [
+    "Cinelerra GG"
+  ],
+  "trap": false,
+  "desc": "Cinelerra is a professional video editor for Linux.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-43"
+}

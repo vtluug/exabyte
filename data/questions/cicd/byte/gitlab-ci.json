@@ -1,0 +1,15 @@
+{
+  "name": "GitLab CI",
+  "aliases": [
+    "GitLab CI/CD"
+  ],
+  "trap": false,
+  "desc": "GitLab CI is the built-in continuous integration and delivery system in GitLab.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-3"
+}

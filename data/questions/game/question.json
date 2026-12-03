@@ -1,0 +1,43 @@
+{
+  "id": "game",
+  "prompt": "Name an open-source game",
+  "short": "Open-source game",
+  "invalid": [
+    {
+      "match": [
+        "minecraft"
+      ],
+      "message": "That is not an open-source game."
+    },
+    {
+      "match": [
+        "fortnite"
+      ],
+      "message": "That is not an open-source game."
+    },
+    {
+      "match": [
+        "dwarf fortress"
+      ],
+      "message": "That is not an open-source game."
+    },
+    {
+      "match": [
+        "counter-strike"
+      ],
+      "message": "That is not an open-source game."
+    },
+    {
+      "match": [
+        "among us"
+      ],
+      "message": "That is not an open-source game."
+    },
+    {
+      "match": [
+        "roblox"
+      ],
+      "message": "That is not an open-source game."
+    }
+  ]
+}

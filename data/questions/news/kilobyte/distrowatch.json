@@ -1,0 +1,14 @@
+{
+  "name": "DistroWatch",
+  "aliases": [
+    "Distro Watch"
+  ],
+  "trap": true,
+  "desc": "DistroWatch tracks Linux distributions, releases, and news for Linux enthusiasts.",
+  "wiki": "DistroWatch",
+  "url": "https://distrowatch.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-11"
+}

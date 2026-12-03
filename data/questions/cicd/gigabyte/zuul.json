@@ -1,0 +1,15 @@
+{
+  "name": "Zuul",
+  "aliases": [
+    "OpenStack Zuul"
+  ],
+  "trap": false,
+  "desc": "Zuul is a CI/CD system focused on gated changes and project pipelines.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-46"
+}

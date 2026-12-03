@@ -1,0 +1,15 @@
+{
+  "name": "jEdit",
+  "aliases": [
+    "jedit editor"
+  ],
+  "trap": false,
+  "desc": "jEdit is a mature, plugin-rich text editor written in Java.",
+  "wiki": null,
+  "url": "https://www.jedit.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "editor-12"
+}

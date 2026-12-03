@@ -1,0 +1,13 @@
+{
+  "name": "Telef\u00f3nica",
+  "aliases": [],
+  "trap": false,
+  "desc": "Telef\u00f3nica is a Spanish multinational telecommunications provider.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "isp-23"
+}

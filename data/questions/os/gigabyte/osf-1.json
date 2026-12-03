@@ -1,0 +1,13 @@
+{
+  "id": "os-224",
+  "name": "OSF/1",
+  "wiki": "OSF/1",
+  "aliases": [
+    "osf1"
+  ],
+  "source": "List of operating systems",
+  "views": 1128,
+  "desc": "OSF/1 is a variant of the Unix operating system developed by the Open Software Foundation during the late 1980s and early 1990s. OSF/1 is one of the first operating systems to have used the Mach kernel developed at Carnegie Mellon University,",
+  "page_title": "OSF/1",
+  "trap": false
+}

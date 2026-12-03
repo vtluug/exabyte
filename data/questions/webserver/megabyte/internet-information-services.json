@@ -1,0 +1,15 @@
+{
+  "name": "Internet Information Services",
+  "aliases": [
+    "IIS",
+    "Microsoft IIS"
+  ],
+  "trap": false,
+  "desc": "Microsoft IIS is a proprietary web server bundled with Windows Server, supporting HTTP, HTTPS, FTP and ASP.NET.",
+  "wiki": "Internet Information Services",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-10"
+}

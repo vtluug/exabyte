@@ -1,0 +1,14 @@
+{
+  "name": "Bluefish",
+  "aliases": [
+    "bluefish editor"
+  ],
+  "trap": false,
+  "desc": "Bluefish is a free, open-source text editor aimed at web development and programming, built with GTK.",
+  "wiki": "Bluefish (software)",
+  "url": "https://bluefish.openoffice.nl/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-23"
+}

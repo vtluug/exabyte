@@ -1,0 +1,15 @@
+{
+  "name": "PixPin",
+  "aliases": [
+    "Pix Pin"
+  ],
+  "trap": false,
+  "desc": "PixPin is a screenshot and annotation tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-61"
+}

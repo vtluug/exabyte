@@ -1,0 +1,16 @@
+{
+  "name": "Molly",
+  "aliases": [
+    "Molly IM",
+    "Molly Signal"
+  ],
+  "trap": false,
+  "desc": "Molly is a hardened open-source Signal fork for Android with encrypted local storage.",
+  "wiki": null,
+  "url": "https://molly.im/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-27"
+}

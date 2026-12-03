@@ -1,0 +1,13 @@
+{
+  "id": "language-364",
+  "name": "POP-2",
+  "wiki": "POP-2",
+  "aliases": [
+    "pop2"
+  ],
+  "source": "List of programming languages",
+  "views": 1016,
+  "desc": "POP-2 (also called POP2) is a programming language developed around 1970 from the earlier language POP-1 (developed by Robin Popplestone in 1968, originally named COWSEL) by Robin Popplestone and Rod Burstall at the University of Edinburgh. It drew roots from many sources: the languages Lisp and ALGOL 60,",
+  "page_title": "POP-2",
+  "trap": false
+}

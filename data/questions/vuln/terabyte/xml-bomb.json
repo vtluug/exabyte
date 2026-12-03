@@ -1,0 +1,15 @@
+{
+  "name": "XML bomb",
+  "aliases": [
+    "billion laughs",
+    "billion laughs attack"
+  ],
+  "trap": false,
+  "desc": "An XML bomb, such as billion laughs, uses nested entity expansion to exhaust memory or CPU in an XML parser.",
+  "wiki": "Billion laughs attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-110"
+}

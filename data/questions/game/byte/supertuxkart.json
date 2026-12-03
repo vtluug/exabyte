@@ -1,0 +1,17 @@
+{
+  "name": "SuperTuxKart",
+  "aliases": [
+    "STK",
+    "Tux Kart",
+    "TuxKart",
+    "Super Tux Kart"
+  ],
+  "trap": false,
+  "desc": "Free and open-source 3D kart racing game starring Tux and other open-source mascots, with multiple tracks, vehicles, and online multiplayer.",
+  "wiki": "SuperTuxKart",
+  "url": "https://supertuxkart.net",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-4"
+}

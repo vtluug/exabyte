@@ -1,0 +1,13 @@
+{
+  "name": "Cromite",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cromite is an open-source Chromium fork for Android with ad blocking and privacy enhancements.",
+  "wiki": null,
+  "url": "https://github.com/uazo/cromite",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-119"
+}

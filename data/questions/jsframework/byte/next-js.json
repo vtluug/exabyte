@@ -1,0 +1,14 @@
+{
+  "name": "Next.js",
+  "aliases": [
+    "nextjs"
+  ],
+  "trap": false,
+  "desc": "Next.js is an open-source React framework by Vercel providing server-side rendering, static generation, routing and API routes for web applications.",
+  "wiki": "Next.js",
+  "url": "https://nextjs.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-2"
+}

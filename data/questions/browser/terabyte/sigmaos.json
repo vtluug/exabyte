@@ -1,0 +1,13 @@
+{
+  "name": "SigmaOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "SigmaOS is a macOS web browser built around workspaces and keyboard-driven navigation.",
+  "wiki": null,
+  "url": "https://sigmaos.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-144"
+}

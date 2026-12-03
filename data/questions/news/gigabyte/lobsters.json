@@ -1,0 +1,15 @@
+{
+  "name": "Lobsters",
+  "aliases": [
+    "Lobste.rs"
+  ],
+  "trap": false,
+  "desc": "Lobsters is a computing-focused link aggregator and community.",
+  "wiki": null,
+  "url": "https://lobste.rs",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "news-48"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "UFO: Alien Invasion",
+  "aliases": [
+    "UFO AI",
+    "UFOAI"
+  ],
+  "trap": false,
+  "desc": "Free and open-source turn-based strategy game inspired by X-COM, where players defend Earth from an alien invasion.",
+  "wiki": "UFO: Alien Invasion",
+  "url": "https://ufoai.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-28"
+}

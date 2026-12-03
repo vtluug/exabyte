@@ -1,0 +1,15 @@
+{
+  "name": "Async.js",
+  "aliases": [
+    "Async"
+  ],
+  "trap": false,
+  "desc": "Async.js is a utility library for working with asynchronous JavaScript using callbacks and collections.",
+  "wiki": null,
+  "url": "https://caolan.github.io/async/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jslibrary-54"
+}

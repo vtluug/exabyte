@@ -1,0 +1,13 @@
+{
+  "name": "2-3 tree",
+  "aliases": [],
+  "trap": false,
+  "desc": "A 2-3 tree is a balanced search tree with two- and three-node children.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-26"
+}

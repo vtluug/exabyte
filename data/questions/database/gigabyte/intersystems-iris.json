@@ -1,0 +1,15 @@
+{
+  "name": "InterSystems IRIS",
+  "aliases": [
+    "IRIS Data Platform"
+  ],
+  "trap": false,
+  "desc": "InterSystems IRIS is a data platform that combines a multi-model database with application development and interoperability tools.",
+  "wiki": null,
+  "url": "https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-54"
+}

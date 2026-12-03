@@ -1,0 +1,16 @@
+{
+  "name": "Zenbleed",
+  "aliases": [
+    "CVE-2023-20593",
+    "Zenbleed vulnerability"
+  ],
+  "trap": false,
+  "desc": "A speculative execution vulnerability in AMD Zen 2 processors, tracked as CVE-2023-20593, that can leak sensitive data.",
+  "wiki": null,
+  "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-7008.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "vuln-111"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Graphite",
+  "aliases": [
+    "Graphite TSDB"
+  ],
+  "trap": false,
+  "desc": "Graphite is a monitoring tool with a time-series storage backend.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-50"
+}

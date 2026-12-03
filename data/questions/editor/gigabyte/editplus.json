@@ -1,0 +1,13 @@
+{
+  "name": "EditPlus",
+  "aliases": [],
+  "trap": false,
+  "desc": "EditPlus is a Windows text editor with syntax highlighting and FTP support.",
+  "wiki": null,
+  "url": "https://www.editplus.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "editor-26"
+}

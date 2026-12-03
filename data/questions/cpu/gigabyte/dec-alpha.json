@@ -1,0 +1,15 @@
+{
+  "name": "DEC Alpha",
+  "aliases": [
+    "alpha",
+    "dec alpha 21064"
+  ],
+  "trap": false,
+  "desc": "DEC Alpha is a 64-bit RISC instruction set architecture developed by Digital Equipment Corporation in the 1990s for workstations and servers.",
+  "wiki": "DEC Alpha",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-24"
+}

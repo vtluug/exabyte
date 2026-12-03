@@ -1,0 +1,15 @@
+{
+  "name": "Expression Language injection",
+  "aliases": [
+    "EL injection"
+  ],
+  "trap": false,
+  "desc": "Expression Language injection abuses EL evaluation in Java web frameworks to execute code.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-91"
+}

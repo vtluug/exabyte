@@ -1,0 +1,15 @@
+{
+  "name": "Multimode fiber",
+  "aliases": [
+    "MMF"
+  ],
+  "trap": false,
+  "desc": "Multimode fiber carries multiple light paths for shorter links.",
+  "wiki": "Multi-mode optical fiber",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-41"
+}

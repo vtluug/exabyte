@@ -1,0 +1,14 @@
+{
+  "name": "Apache Allura",
+  "aliases": [
+    "Allura"
+  ],
+  "trap": false,
+  "desc": "Apache Allura is an open-source forge platform that can host Git repositories along with tickets, wikis and discussions.",
+  "wiki": "Apache Allura",
+  "url": "https://allura.apache.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-44"
+}

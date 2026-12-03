@@ -1,0 +1,15 @@
+{
+  "name": "Visual Studio Code",
+  "aliases": [
+    "vs code",
+    "vscode"
+  ],
+  "trap": false,
+  "desc": "Visual Studio Code is Microsoft's free, cross-platform source-code editor, built on Electron and extended through a large marketplace.",
+  "wiki": "Visual Studio Code",
+  "url": "https://code.visualstudio.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-4"
+}

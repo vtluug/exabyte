@@ -1,0 +1,13 @@
+{
+  "name": "s6-linux-init",
+  "aliases": [],
+  "trap": false,
+  "desc": "s6-linux-init is a small init implementation built on the s6 supervision suite.",
+  "wiki": null,
+  "url": "https://skarnet.org/software/s6-linux-init/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "init-32"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "HotBot",
+  "aliases": [],
+  "trap": false,
+  "desc": "A search engine launched in 1996 that was once among the most popular on the web and now uses metasearch results.",
+  "wiki": "HotBot",
+  "url": "https://en.wikipedia.org/wiki/HotBot",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-85"
+}

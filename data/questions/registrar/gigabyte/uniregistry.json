@@ -1,0 +1,15 @@
+{
+  "name": "Uniregistry",
+  "aliases": [
+    "Uni Registry"
+  ],
+  "trap": false,
+  "desc": "Uniregistry was a domain registrar and marketplace acquired by GoDaddy.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-48"
+}

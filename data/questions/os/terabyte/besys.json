@@ -1,0 +1,13 @@
+{
+  "id": "os-307",
+  "name": "BESYS",
+  "wiki": "BESYS",
+  "aliases": [
+    "bell operating system"
+  ],
+  "source": "List of operating systems",
+  "views": 297,
+  "desc": "BESYS (Bell Operating System) was an early computing environment originally implemented as a batch processing operating system in 1957 at Bell Labs for the IBM 704 computer.",
+  "page_title": "BESYS",
+  "trap": false
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Aspera",
+  "aliases": [
+    "FASP",
+    "fasp protocol"
+  ],
+  "trap": false,
+  "desc": "Aspera is a high-speed file transfer product that uses the FASP protocol over UDP.",
+  "wiki": "Aspera",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "protocol-19"
+}

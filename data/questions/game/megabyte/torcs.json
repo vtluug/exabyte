@@ -1,0 +1,14 @@
+{
+  "name": "TORCS",
+  "aliases": [
+    "The Open Racing Car Simulator"
+  ],
+  "trap": false,
+  "desc": "Open-source 3D racing car simulator with realistic physics, AI opponents, and support for many platforms and mods.",
+  "wiki": "TORCS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-27"
+}

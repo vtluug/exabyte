@@ -1,0 +1,13 @@
+{
+  "name": "CMake",
+  "aliases": [],
+  "trap": false,
+  "desc": "CMake is a cross-platform build system generator.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-3"
+}

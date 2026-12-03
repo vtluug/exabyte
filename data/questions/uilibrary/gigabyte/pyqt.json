@@ -1,0 +1,15 @@
+{
+  "name": "PyQt",
+  "aliases": [
+    "pyqt5",
+    "pyqt6"
+  ],
+  "trap": false,
+  "desc": "PyQt is a set of Python bindings for the Qt toolkit, maintained by Riverbank Computing and widely used for Python desktop applications.",
+  "wiki": "PyQt",
+  "url": "https://riverbankcomputing.com/software/pyqt/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-70"
+}

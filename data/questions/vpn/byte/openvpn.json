@@ -1,0 +1,15 @@
+{
+  "name": "OpenVPN",
+  "aliases": [
+    "Open VPN"
+  ],
+  "trap": false,
+  "desc": "OpenVPN is a widely used open-source VPN protocol and implementation.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-3"
+}

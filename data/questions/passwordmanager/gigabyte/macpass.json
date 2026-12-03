@@ -1,0 +1,15 @@
+{
+  "name": "MacPass",
+  "aliases": [
+    "Mac Pass"
+  ],
+  "trap": false,
+  "desc": "MacPass is a KeePass-compatible password manager for macOS.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-40"
+}

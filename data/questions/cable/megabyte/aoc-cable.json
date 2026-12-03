@@ -1,0 +1,16 @@
+{
+  "name": "AOC cable",
+  "aliases": [
+    "AOC",
+    "Active optical cable"
+  ],
+  "trap": false,
+  "desc": "AOC cable is an active optical cable for longer high-speed network runs.",
+  "wiki": "Active optical cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-26"
+}

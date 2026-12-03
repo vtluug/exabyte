@@ -1,0 +1,14 @@
+{
+  "name": "Hive",
+  "aliases": [
+    "Hive ransomware group"
+  ],
+  "trap": false,
+  "desc": "Hive was a ransomware group that operated a ransomware-as-a-service program and leaked stolen data.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-34"
+}

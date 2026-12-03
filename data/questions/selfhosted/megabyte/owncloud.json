@@ -1,0 +1,14 @@
+{
+  "name": "ownCloud",
+  "aliases": [
+    "ownCloud Server"
+  ],
+  "trap": false,
+  "desc": "ownCloud is an open-source file sync and collaboration platform, the project from which Nextcloud forked.",
+  "wiki": "OwnCloud",
+  "url": "https://owncloud.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-27"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "distro-64",
+  "name": "Omarchy",
+  "wiki": "Omarchy",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 50562,
+  "desc": "Omarchy is an open-source Linux distribution created by David Heinemeier Hansson. It is an opinionated distro made for onboarding Windows and Mac users unfamiliar with the Linux environment. It is based on Arch Linux and uses the Hyprland tiling Wayland compositor and Quickshell desktop shell.",
+  "page_title": "Omarchy",
+  "trap": false
+}

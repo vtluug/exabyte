@@ -1,0 +1,13 @@
+{
+  "name": "MongoDB",
+  "aliases": [],
+  "trap": false,
+  "desc": "MongoDB is a document-oriented NoSQL database.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "database-5"
+}

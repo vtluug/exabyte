@@ -1,0 +1,14 @@
+{
+  "name": "Toybox init",
+  "aliases": [
+    "toybox"
+  ],
+  "trap": false,
+  "desc": "Toybox init is the minimal init applet in Toybox, a permissively licensed BusyBox alternative used on Android.",
+  "wiki": "Toybox",
+  "url": "https://landley.net/toybox/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-11"
+}

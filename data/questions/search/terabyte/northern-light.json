@@ -1,0 +1,15 @@
+{
+  "name": "Northern Light",
+  "aliases": [
+    "Northern Light search"
+  ],
+  "trap": false,
+  "desc": "A business research search engine founded in 1996 that specializes in enterprise content and market intelligence.",
+  "wiki": null,
+  "url": "https://northernlight.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-87"
+}

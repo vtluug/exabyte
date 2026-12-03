@@ -1,0 +1,16 @@
+{
+  "name": "Zope Page Templates",
+  "aliases": [
+    "ZPT",
+    "Zope templates"
+  ],
+  "trap": false,
+  "desc": "Zope Page Templates is an XML-based templating system from the Zope web framework.",
+  "wiki": "Zope Page Templates",
+  "url": "https://pagetemplates.readthedocs.io/en/latest/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-54"
+}

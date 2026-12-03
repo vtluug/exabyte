@@ -1,0 +1,13 @@
+{
+  "name": "Haiku Inc.",
+  "aliases": [],
+  "trap": false,
+  "desc": "Haiku Inc. is the nonprofit that supports the Haiku operating system.",
+  "wiki": null,
+  "url": "https://www.haiku-inc.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "org-64"
+}

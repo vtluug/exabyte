@@ -1,0 +1,13 @@
+{
+  "name": "Total.js",
+  "aliases": [],
+  "trap": false,
+  "desc": "Total.js is a Node.js framework for building web applications and services with a modular architecture.",
+  "wiki": null,
+  "url": "https://www.totaljs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-35"
+}

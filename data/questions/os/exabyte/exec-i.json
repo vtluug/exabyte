@@ -1,0 +1,11 @@
+{
+  "id": "os-438",
+  "name": "EXEC I",
+  "wiki": "UNIVAC EXEC I",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 56,
+  "desc": "EXEC I is UNIVAC's original operating system developed for the UNIVAC 1107 in 1962. EXEC I is a batch processing operating system that supports multiprogramming.",
+  "page_title": "UNIVAC EXEC I",
+  "trap": false
+}

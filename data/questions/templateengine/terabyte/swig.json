@@ -1,0 +1,15 @@
+{
+  "name": "Swig",
+  "aliases": [
+    "Swig template engine"
+  ],
+  "trap": false,
+  "desc": "Swig is a JavaScript template engine inspired by Django and Jinja.",
+  "wiki": null,
+  "url": "https://github.com/paularmstrong/swig",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-51"
+}

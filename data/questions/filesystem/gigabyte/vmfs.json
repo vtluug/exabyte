@@ -1,0 +1,14 @@
+{
+  "name": "VMFS",
+  "aliases": [
+    "Virtual Machine File System"
+  ],
+  "trap": false,
+  "desc": "VMFS is VMware's clustered filesystem for datastores shared by ESXi hosts.",
+  "wiki": "VMware VMFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-43"
+}

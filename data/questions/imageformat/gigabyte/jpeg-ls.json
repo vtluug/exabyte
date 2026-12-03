@@ -1,0 +1,13 @@
+{
+  "name": "JPEG-LS",
+  "aliases": [],
+  "trap": false,
+  "desc": "JPEG-LS is a lossless and near-lossless image compression standard.",
+  "wiki": "JPEG-LS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-48"
+}

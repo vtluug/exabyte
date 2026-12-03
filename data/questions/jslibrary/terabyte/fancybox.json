@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-129",
+  "name": "Fancybox",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Fancybox is a library for displaying images, videos, and HTML content in a lightbox.",
+  "wiki": null,
+  "url": "https://fancyapps.com/fancybox/",
+  "trap": false
+}

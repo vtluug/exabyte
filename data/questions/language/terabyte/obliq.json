@@ -1,0 +1,11 @@
+{
+  "id": "language-562",
+  "name": "Obliq",
+  "wiki": "Obliq",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 151,
+  "desc": "Obliq is an interpreted, object-oriented programming language designed to make distributed, and locally multithreaded, computing simpler and easier to program, while providing program safety and an implicit type system. The interpreter is written in Modula-3,",
+  "page_title": "Obliq",
+  "trap": false
+}

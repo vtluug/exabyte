@@ -1,0 +1,13 @@
+{
+  "id": "os-276",
+  "name": "Windows Embedded CE 6.0",
+  "wiki": "Windows Embedded CE 6.0",
+  "aliases": [
+    "wince 6.0"
+  ],
+  "source": "List of operating systems",
+  "views": 1479,
+  "desc": "Windows Embedded CE 6.0 (codenamed \"Yamazaki\") is the sixth major release of the Microsoft Windows CE embedded operating system targeted to enterprise-specific tools such as industrial controllers and consumer electronics devices like digital cameras. CE 6.0 features a kernel that supports 32,768 processes,",
+  "page_title": "Windows Embedded CE 6.0",
+  "trap": false
+}

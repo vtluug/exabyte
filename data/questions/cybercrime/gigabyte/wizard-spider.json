@@ -1,0 +1,14 @@
+{
+  "name": "Wizard Spider",
+  "aliases": [
+    "UNC1878"
+  ],
+  "trap": false,
+  "desc": "Wizard Spider is a Russian cybercrime group associated with TrickBot and Ryuk ransomware operations.",
+  "wiki": "Wizard Spider",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-46"
+}

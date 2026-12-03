@@ -1,0 +1,15 @@
+{
+  "name": "SCART",
+  "aliases": [
+    "SCART cable"
+  ],
+  "trap": false,
+  "desc": "SCART is a European analog audio and video cable standard.",
+  "wiki": "SCART",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-49"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "webserver-64",
+  "name": "Crow",
+  "aliases": [
+    "crow cpp"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Crow is a small C++ microframework for building HTTP APIs and web services.",
+  "wiki": "Crow (C++ framework)",
+  "url": null,
+  "trap": false
+}

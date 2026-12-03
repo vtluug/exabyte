@@ -1,0 +1,12 @@
+{
+  "name": "Fluxbox",
+  "aliases": [],
+  "trap": false,
+  "desc": "Fluxbox is a lightweight stacking window manager for X11 derived from Blackbox, configured through plain-text files and known for its tabs.",
+  "wiki": "Fluxbox",
+  "url": "http://fluxbox.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-28"
+}

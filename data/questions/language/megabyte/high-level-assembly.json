@@ -1,0 +1,11 @@
+{
+  "id": "language-103",
+  "name": "High Level Assembly",
+  "wiki": "High Level Assembly",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 1138,
+  "desc": "High-Level Assembly (HLA) is a language developed by Randall Hyde that enables the use of higher-level language constructs to aid both novice and experienced assembly developers. It supports advanced data types and object-oriented programming.",
+  "page_title": "High Level Assembly",
+  "trap": false
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Cloudflare Tunnel",
+  "aliases": [
+    "cloudflared",
+    "Argo Tunnel"
+  ],
+  "trap": false,
+  "desc": "Cloudflare Tunnel exposes services without opening inbound ports.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-5"
+}

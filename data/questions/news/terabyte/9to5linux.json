@@ -1,0 +1,14 @@
+{
+  "name": "9to5Linux",
+  "aliases": [
+    "9 to 5 Linux"
+  ],
+  "trap": false,
+  "desc": "9to5Linux is a Linux news site covering distributions, releases, and desktop software.",
+  "wiki": null,
+  "url": "https://9to5linux.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-63"
+}

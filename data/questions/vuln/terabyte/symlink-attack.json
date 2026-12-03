@@ -1,0 +1,15 @@
+{
+  "name": "Symlink attack",
+  "aliases": [
+    "symlink race",
+    "link following attack"
+  ],
+  "trap": false,
+  "desc": "A symlink attack substitutes a symbolic link for an expected file so a privileged process reads, writes, or deletes another target.",
+  "wiki": "Symlink attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-105"
+}

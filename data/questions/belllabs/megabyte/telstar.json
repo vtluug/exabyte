@@ -1,0 +1,14 @@
+{
+  "name": "Telstar",
+  "aliases": [
+    "Telstar 1"
+  ],
+  "trap": false,
+  "desc": "Telstar 1, a communications satellite built by Bell Labs for AT&T, relayed the first live transatlantic television signals in 1962.",
+  "wiki": "Telstar",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-19"
+}

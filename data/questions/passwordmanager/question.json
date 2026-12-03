@@ -1,0 +1,19 @@
+{
+  "id": "passwordmanager",
+  "prompt": "Name a password manager",
+  "short": "Password manager",
+  "invalid": [
+    {
+      "match": [
+        "password",
+        "manager",
+        "secrets",
+        "keychain",
+        "browser",
+        "login",
+        "account"
+      ],
+      "message": "That is not a specific password manager."
+    }
+  ]
+}

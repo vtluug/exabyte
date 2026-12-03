@@ -1,0 +1,15 @@
+{
+  "name": "PXELINUX",
+  "aliases": [
+    "pxelinux bootloader"
+  ],
+  "trap": false,
+  "desc": "PXELINUX is the SYSLINUX variant that boots over the network using PXE.",
+  "wiki": "SYSLINUX",
+  "url": "https://wiki.syslinux.org/wiki/index.php?title=PXELINUX",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-41"
+}

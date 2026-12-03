@@ -1,0 +1,13 @@
+{
+  "name": "CyberScoop",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cybersecurity news outlet covering policy and threats.",
+  "wiki": null,
+  "url": "https://cyberscoop.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "news-38"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Moment.js",
+  "aliases": [
+    "moment",
+    "momentjs"
+  ],
+  "trap": false,
+  "desc": "Moment.js is a legacy JavaScript date and time library for parsing, validating, formatting and manipulating dates; it is now in maintenance mode.",
+  "wiki": "Moment.js",
+  "url": "https://momentjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-6"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cpu-41",
+  "name": "Xtensa",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Xtensa is a configurable RISC architecture from Tensilica.",
+  "wiki": "Xtensa",
+  "url": null,
+  "trap": false
+}

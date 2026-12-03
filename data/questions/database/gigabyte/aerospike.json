@@ -1,0 +1,15 @@
+{
+  "name": "Aerospike",
+  "aliases": [
+    "Aerospike Database"
+  ],
+  "trap": false,
+  "desc": "Aerospike is a distributed NoSQL key-value database designed for high-throughput, low-latency workloads.",
+  "wiki": "Aerospike (database)",
+  "url": "https://aerospike.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-40"
+}

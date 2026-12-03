@@ -1,0 +1,13 @@
+{
+  "name": "ansible-lint",
+  "aliases": [],
+  "trap": false,
+  "desc": "ansible-lint checks Ansible playbooks and roles for best practices and potential errors.",
+  "wiki": null,
+  "url": "https://ansible-lint.readthedocs.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-64"
+}

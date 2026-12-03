@@ -1,0 +1,14 @@
+{
+  "name": "Open Networking Foundation",
+  "aliases": [
+    "ONF"
+  ],
+  "trap": false,
+  "desc": "The Open Networking Foundation is a nonprofit promoting open standards and software for software-defined networking.",
+  "wiki": "Open Networking Foundation",
+  "url": "https://opennetworking.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-70"
+}

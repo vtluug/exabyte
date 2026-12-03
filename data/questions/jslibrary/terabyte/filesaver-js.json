@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-132",
+  "name": "FileSaver.js",
+  "aliases": [
+    "filesaver"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "FileSaver.js implements client-side file saving in browsers.",
+  "wiki": null,
+  "url": "https://github.com/eligrey/FileSaver.js",
+  "trap": false
+}

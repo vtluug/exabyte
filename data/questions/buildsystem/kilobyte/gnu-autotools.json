@@ -1,0 +1,15 @@
+{
+  "name": "GNU Autotools",
+  "aliases": [
+    "Autotools"
+  ],
+  "trap": false,
+  "desc": "GNU Autotools is the longstanding build system for portable C and C++ projects.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-16"
+}

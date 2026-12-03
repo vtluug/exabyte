@@ -1,0 +1,15 @@
+{
+  "name": "Google Cloud Build",
+  "aliases": [
+    "Cloud Build"
+  ],
+  "trap": false,
+  "desc": "Google Cloud Build is a managed CI/CD service on Google Cloud.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-13"
+}

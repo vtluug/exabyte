@@ -1,0 +1,13 @@
+{
+  "name": "Cloud Foundry",
+  "aliases": [],
+  "trap": false,
+  "desc": "Cloud Foundry is an open source platform as a service that deploys and manages applications in containers across clouds.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Cloud_Foundry",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-21"
+}

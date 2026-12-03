@@ -1,0 +1,15 @@
+{
+  "name": "Ed448",
+  "aliases": [
+    "EdDSA Ed448"
+  ],
+  "trap": false,
+  "desc": "A digital signature algorithm using the Edwards curve Ed448, defined in RFC 8032 for high-security applications.",
+  "wiki": null,
+  "url": "https://datatracker.ietf.org/doc/rfc8032/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-69"
+}

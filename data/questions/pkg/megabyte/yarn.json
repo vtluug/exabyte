@@ -1,0 +1,14 @@
+{
+  "name": "Yarn",
+  "aliases": [
+    "yarn package manager"
+  ],
+  "trap": false,
+  "desc": "Yarn is a JavaScript package manager developed by Meta, offering lockfiles and workspaces alongside npm compatibility.",
+  "wiki": "Yarn (package manager)",
+  "url": "https://yarnpkg.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-23"
+}

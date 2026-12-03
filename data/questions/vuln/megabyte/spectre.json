@@ -1,0 +1,15 @@
+{
+  "name": "Spectre",
+  "aliases": [
+    "Spectre vulnerability",
+    "CVE-2017-5753"
+  ],
+  "trap": false,
+  "desc": "Spectre is a class of speculative-execution attacks that leak memory through CPU side channels; it affects many processors.",
+  "wiki": "Spectre (security vulnerability)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-29"
+}

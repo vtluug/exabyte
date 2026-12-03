@@ -1,0 +1,15 @@
+{
+  "name": "Thompson shell",
+  "aliases": [
+    "V6 shell",
+    "Thompson sh"
+  ],
+  "trap": false,
+  "desc": "The Thompson shell was the original Unix shell, written by Ken Thompson for Version 6 Unix, and supported pipes and redirection.",
+  "wiki": "Thompson shell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-11"
+}

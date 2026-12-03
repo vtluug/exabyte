@@ -1,0 +1,14 @@
+{
+  "name": "BusyBox init",
+  "aliases": [
+    "busybox"
+  ],
+  "trap": false,
+  "desc": "BusyBox init is the minimal init implementation in BusyBox, widely used in embedded Linux, routers and initramfs images.",
+  "wiki": "BusyBox",
+  "url": "https://busybox.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-14"
+}

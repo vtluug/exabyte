@@ -1,0 +1,15 @@
+{
+  "name": "Spyder",
+  "aliases": [
+    "Spyder IDE"
+  ],
+  "trap": false,
+  "desc": "Spyder is a scientific Python IDE with data exploration tools.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-35"
+}

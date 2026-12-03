@@ -1,0 +1,13 @@
+{
+  "id": "distro-94",
+  "name": "ALT Linux",
+  "wiki": "ALT Linux",
+  "aliases": [
+    "ALT"
+  ],
+  "source": "List of Linux distributions",
+  "views": 1678,
+  "desc": "ALT Linux is a set of Russian operating systems based on RPM Package Manager (RPM) and built on a Linux kernel and Sisyphus package repository. ALT Linux has been developed collectively by ALT Linux Team developers community and ALT Linux Ltd.",
+  "page_title": "ALT Linux",
+  "trap": false
+}

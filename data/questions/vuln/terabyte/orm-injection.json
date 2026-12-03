@@ -1,0 +1,15 @@
+{
+  "name": "ORM injection",
+  "aliases": [
+    "ORM query injection"
+  ],
+  "trap": false,
+  "desc": "ORM injection abuses unsafe query construction in object-relational mapping layers.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-96"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "GitLab",
+  "aliases": [
+    "GitLab.com"
+  ],
+  "trap": false,
+  "desc": "GitLab is a Git hosting and DevOps platform available as self-managed software and SaaS, with built-in CI/CD.",
+  "wiki": "GitLab",
+  "url": "https://gitlab.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-2"
+}

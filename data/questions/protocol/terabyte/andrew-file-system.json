@@ -1,0 +1,14 @@
+{
+  "name": "Andrew File System",
+  "aliases": [
+    "AFS"
+  ],
+  "trap": false,
+  "desc": "Andrew File System (AFS) is a distributed file system protocol offering location-independent, cached file access.",
+  "wiki": "Andrew File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-37"
+}

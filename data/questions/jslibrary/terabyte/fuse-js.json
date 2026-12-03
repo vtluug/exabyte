@@ -1,0 +1,15 @@
+{
+  "name": "Fuse.js",
+  "aliases": [
+    "fuse",
+    "fusejs"
+  ],
+  "trap": false,
+  "desc": "Fuse.js is a lightweight fuzzy-search library for JavaScript, supporting weighted keys, tokenization and relevance scoring.",
+  "wiki": null,
+  "url": "https://fusejs.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-135"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Stack",
+  "aliases": [
+    "Haskell Stack"
+  ],
+  "trap": false,
+  "desc": "Stack is a build tool and package manager for Haskell projects.",
+  "wiki": null,
+  "url": "https://docs.haskellstack.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-51"
+}

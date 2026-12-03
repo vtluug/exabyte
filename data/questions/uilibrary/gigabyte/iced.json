@@ -1,0 +1,12 @@
+{
+  "name": "Iced",
+  "aliases": [],
+  "trap": false,
+  "desc": "Iced is a cross-platform GUI library for Rust inspired by Elm, using a declarative message-update architecture.",
+  "wiki": null,
+  "url": "https://iced.rs",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-56"
+}

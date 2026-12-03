@@ -1,0 +1,15 @@
+{
+  "name": "Codebook",
+  "aliases": [
+    "Codebook Password Manager"
+  ],
+  "trap": false,
+  "desc": "Codebook is a password manager for Windows, macOS, iOS, and Android.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-34"
+}

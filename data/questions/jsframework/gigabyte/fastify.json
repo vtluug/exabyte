@@ -1,0 +1,14 @@
+{
+  "name": "Fastify",
+  "aliases": [
+    "fastifyjs"
+  ],
+  "trap": false,
+  "desc": "Fastify is a low-overhead Node.js web framework focused on speed, with schema-based validation, logging and a plugin system.",
+  "wiki": "Fastify",
+  "url": "https://fastify.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-22"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Fibre Channel cable",
+  "aliases": [
+    "Fibre Channel",
+    "FC cable"
+  ],
+  "trap": false,
+  "desc": "Fibre Channel cable connects storage networks and SAN equipment.",
+  "wiki": "Fibre Channel",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-36"
+}

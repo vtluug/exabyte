@@ -1,0 +1,15 @@
+{
+  "name": "RecordRTC",
+  "aliases": [
+    "record rtc",
+    "recordrtc.js"
+  ],
+  "trap": false,
+  "desc": "RecordRTC is a JavaScript library for recording audio, video, screen and canvas streams in the browser using MediaRecorder.",
+  "wiki": null,
+  "url": "https://recordrtc.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-172"
+}

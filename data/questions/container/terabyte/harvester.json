@@ -1,0 +1,15 @@
+{
+  "name": "Harvester",
+  "aliases": [
+    "Harvester HCI"
+  ],
+  "trap": false,
+  "desc": "Harvester is an open-source hyperconverged infrastructure platform built on Kubernetes.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-63"
+}

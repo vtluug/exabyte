@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-10",
+  "name": "ncurses",
+  "aliases": [
+    "new curses"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "ncurses is a classic C library for text-based terminal user interfaces.",
+  "wiki": "Ncurses",
+  "url": "https://invisible-island.net/ncurses/",
+  "trap": true
+}

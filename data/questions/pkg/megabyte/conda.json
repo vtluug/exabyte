@@ -1,0 +1,14 @@
+{
+  "name": "Conda",
+  "aliases": [
+    "conda package manager"
+  ],
+  "trap": false,
+  "desc": "Conda is a cross-language, cross-platform package and environment manager, popular for Python and data-science tooling.",
+  "wiki": "Conda (package manager)",
+  "url": "https://conda.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-11"
+}

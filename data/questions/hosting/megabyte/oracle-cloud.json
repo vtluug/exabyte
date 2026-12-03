@@ -1,0 +1,15 @@
+{
+  "id": "hosting-27",
+  "name": "Oracle Cloud",
+  "wiki": "Oracle Cloud",
+  "aliases": [
+    "oci",
+    "oracle cloud infrastructure",
+    "Oracle"
+  ],
+  "source": "curated web hosting provider list",
+  "views": 3344,
+  "desc": "Oracle Cloud is a cloud computing service offered by Oracle Corporation providing servers, storage, network, applications and services through a global network of Oracle Corporation managed data centers. The company allows these services to be provisioned on demand over the Internet.",
+  "page_title": "Oracle Cloud",
+  "trap": false
+}

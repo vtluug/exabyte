@@ -1,0 +1,13 @@
+{
+  "name": "Dynix/ptx",
+  "aliases": [],
+  "trap": false,
+  "desc": "Dynix/ptx is a System V Unix variant developed by Sequent Computer Systems.",
+  "wiki": "Dynix",
+  "url": "https://en.wikipedia.org/wiki/Dynix",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-331"
+}

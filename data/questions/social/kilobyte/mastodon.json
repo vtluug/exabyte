@@ -1,0 +1,14 @@
+{
+  "name": "Mastodon",
+  "aliases": [
+    "mastodon social"
+  ],
+  "trap": true,
+  "desc": "Mastodon is a free, open-source, decentralized social network built on the ActivityPub protocol.",
+  "wiki": "Mastodon (social network)",
+  "url": "https://joinmastodon.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-13"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "WinUI",
+  "aliases": [
+    "windows ui library"
+  ],
+  "trap": false,
+  "desc": "WinUI is Microsoft's modern native UI framework for Windows apps, used with the Windows App SDK and based on XAML.",
+  "wiki": "WinUI",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-34"
+}

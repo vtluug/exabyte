@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-117",
+  "name": "Newt",
+  "aliases": [
+    "newt library"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Newt is a C library for creating text-mode user interfaces.",
+  "wiki": "Newt (programming library)",
+  "url": "https://pagure.io/newt",
+  "trap": false
+}

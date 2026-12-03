@@ -1,0 +1,15 @@
+{
+  "name": "BIND",
+  "aliases": [
+    "Berkeley Internet Name Domain"
+  ],
+  "trap": false,
+  "desc": "BIND is the most widely used DNS server software.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dns-2"
+}

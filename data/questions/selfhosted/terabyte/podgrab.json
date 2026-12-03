@@ -1,0 +1,14 @@
+{
+  "name": "Podgrab",
+  "aliases": [
+    "Podgrab podcast archiver"
+  ],
+  "trap": false,
+  "desc": "Podgrab is a self-hosted podcast manager and archiver that automatically downloads new episodes.",
+  "wiki": "Podgrab",
+  "url": "https://github.com/akhilrex/podgrab",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-87"
+}

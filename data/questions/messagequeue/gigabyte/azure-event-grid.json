@@ -1,0 +1,15 @@
+{
+  "name": "Azure Event Grid",
+  "aliases": [
+    "Event Grid"
+  ],
+  "trap": false,
+  "desc": "A managed event routing service from Microsoft Azure for publishing and subscribing to events at scale.",
+  "wiki": null,
+  "url": "https://azure.microsoft.com/en-us/products/event-grid",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messagequeue-44"
+}

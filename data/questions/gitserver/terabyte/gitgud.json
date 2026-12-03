@@ -1,0 +1,15 @@
+{
+  "name": "GitGud",
+  "aliases": [
+    "gitgud.io"
+  ],
+  "trap": false,
+  "desc": "GitGud is a Git hosting service running a GitLab instance for open-source projects.",
+  "wiki": null,
+  "url": "https://gitgud.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-38"
+}

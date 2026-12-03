@@ -1,0 +1,11 @@
+{
+  "id": "os-356",
+  "name": "leJOS",
+  "wiki": "leJOS",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 234,
+  "desc": "leJOS is a firmware replacement for Lego Mindstorms programmable bricks. Different variants of the software support the original Robotics Invention System, the NXT, and the EV3. It includes a Java virtual machine, which allows Lego Mindstorms robots to be programmed in the Java programming language.",
+  "page_title": "LeJOS",
+  "trap": false
+}

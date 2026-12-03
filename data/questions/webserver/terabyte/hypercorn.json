@@ -1,0 +1,15 @@
+{
+  "name": "Hypercorn",
+  "aliases": [
+    "hypercorn server"
+  ],
+  "trap": false,
+  "desc": "Hypercorn is an ASGI and WSGI server for Python with HTTP/2 and WebSocket support.",
+  "wiki": null,
+  "url": "https://pgjones.gitlab.io/hypercorn/",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "webserver-53"
+}

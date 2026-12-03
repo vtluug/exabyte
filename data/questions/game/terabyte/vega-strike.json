@@ -1,0 +1,13 @@
+{
+  "name": "Vega Strike",
+  "aliases": [],
+  "trap": false,
+  "desc": "Open-source 3D space trading and combat simulator.",
+  "wiki": "Vega Strike",
+  "url": "https://en.wikipedia.org/wiki/Vega_Strike",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "game-109"
+}

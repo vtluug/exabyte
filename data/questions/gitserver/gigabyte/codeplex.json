@@ -1,0 +1,15 @@
+{
+  "name": "CodePlex",
+  "aliases": [
+    "codeplex.com"
+  ],
+  "trap": false,
+  "desc": "CodePlex was Microsoft's open-source project hosting site, supporting Git and other version control systems, and closed in 2017.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/CodePlex",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-19"
+}

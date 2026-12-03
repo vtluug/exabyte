@@ -1,0 +1,14 @@
+{
+  "name": "Vaultwarden",
+  "aliases": [
+    "Bitwarden RS"
+  ],
+  "trap": false,
+  "desc": "Vaultwarden is a lightweight, open-source Bitwarden-compatible password manager server written in Rust.",
+  "wiki": "Vaultwarden",
+  "url": "https://github.com/dani-garcia/vaultwarden",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-36"
+}

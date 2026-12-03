@@ -1,0 +1,15 @@
+{
+  "name": "React Native",
+  "aliases": [
+    "reactnative",
+    "rn"
+  ],
+  "trap": false,
+  "desc": "React Native is a framework for building native mobile apps with React components and JavaScript, rendering to platform-native UI.",
+  "wiki": "React Native",
+  "url": "https://reactnative.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-29"
+}

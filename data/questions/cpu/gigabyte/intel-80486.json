@@ -1,0 +1,16 @@
+{
+  "name": "Intel 80486",
+  "aliases": [
+    "80486",
+    "486"
+  ],
+  "trap": false,
+  "desc": "The Intel 80486 is a 32-bit x86 microprocessor with an integrated FPU and cache.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "cpu-27"
+}

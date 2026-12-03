@@ -1,0 +1,13 @@
+{
+  "name": "FM-index",
+  "aliases": [],
+  "trap": false,
+  "desc": "Compressed full-text index based on the Burrows-Wheeler transform.",
+  "wiki": "FM-index",
+  "url": "https://en.wikipedia.org/wiki/FM-index",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-75"
+}

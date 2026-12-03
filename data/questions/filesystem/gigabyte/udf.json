@@ -1,0 +1,14 @@
+{
+  "name": "UDF",
+  "aliases": [
+    "Universal Disk Format"
+  ],
+  "trap": false,
+  "desc": "UDF is a filesystem for optical media and packet-written discs, used on DVDs and Blu-rays.",
+  "wiki": "Universal Disk Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-40"
+}

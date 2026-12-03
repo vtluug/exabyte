@@ -1,0 +1,13 @@
+{
+  "id": "language-267",
+  "name": "FOCAL",
+  "wiki": "FOCAL (programming language)",
+  "aliases": [
+    "FOCAL (Formulating On-Line Calculations in Algebraic Language/FOrmula CALculator)"
+  ],
+  "source": "List of programming languages",
+  "views": 997,
+  "desc": "FOCAL (acronym for Formulating On-line Calculations in Algebraic Language, or FOrmula CALculator) is an interactive interpreted programming language based on JOSS and mostly used on Digital Equipment Corporation (DEC) PDP series machines.",
+  "page_title": "FOCAL (programming language)",
+  "trap": false
+}

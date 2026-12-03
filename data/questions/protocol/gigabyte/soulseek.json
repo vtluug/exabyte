@@ -1,0 +1,14 @@
+{
+  "name": "Soulseek",
+  "aliases": [
+    "Soulseek protocol"
+  ],
+  "trap": false,
+  "desc": "Soulseek is a peer-to-peer file-sharing protocol and network, long associated with music sharing.",
+  "wiki": "Soulseek",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-32"
+}

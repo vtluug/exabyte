@@ -1,0 +1,16 @@
+{
+  "name": "Commodore",
+  "aliases": [
+    "Commodore International",
+    "Commodore Business Machines"
+  ],
+  "trap": false,
+  "desc": "Commodore International made home computers such as the PET, VIC-20, and Amiga.",
+  "wiki": "Commodore International",
+  "url": "https://en.wikipedia.org/wiki/Commodore_International",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-53"
+}

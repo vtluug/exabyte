@@ -1,0 +1,13 @@
+{
+  "name": "\u00c9toil\u00e9",
+  "aliases": [],
+  "trap": false,
+  "desc": "\u00c9toil\u00e9 is a GNUstep-based desktop environment focused on document-centric workflows.",
+  "wiki": null,
+  "url": "https://etoileos.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "desktop-80"
+}

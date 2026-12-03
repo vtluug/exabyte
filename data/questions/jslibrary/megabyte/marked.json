@@ -1,0 +1,15 @@
+{
+  "name": "Marked",
+  "aliases": [
+    "markedjs",
+    "marked.js"
+  ],
+  "trap": false,
+  "desc": "Marked is a fast JavaScript Markdown parser and compiler that converts Markdown into HTML in browsers and Node.js.",
+  "wiki": null,
+  "url": "https://marked.js.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-28"
+}

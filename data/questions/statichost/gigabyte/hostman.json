@@ -1,0 +1,13 @@
+{
+  "name": "Hostman",
+  "aliases": [],
+  "trap": false,
+  "desc": "Hostman is a cloud hosting platform that offers static site hosting with automatic builds and a global CDN.",
+  "wiki": null,
+  "url": "https://hostman.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-23"
+}

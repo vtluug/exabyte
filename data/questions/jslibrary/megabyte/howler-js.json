@@ -1,0 +1,15 @@
+{
+  "name": "Howler.js",
+  "aliases": [
+    "howler",
+    "howlerjs"
+  ],
+  "trap": false,
+  "desc": "Howler.js is an audio library for the web, simplifying playback of audio sprites, spatial sound and multiple codecs across browsers.",
+  "wiki": null,
+  "url": "https://howlerjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-21"
+}

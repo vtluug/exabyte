@@ -1,0 +1,15 @@
+{
+  "name": "SNK",
+  "aliases": [
+    "SNK Corporation"
+  ],
+  "trap": false,
+  "desc": "SNK is a Japanese company known for Neo Geo consoles and arcade hardware.",
+  "wiki": "SNK",
+  "url": "https://www.snk-corp.co.jp/us/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-231"
+}

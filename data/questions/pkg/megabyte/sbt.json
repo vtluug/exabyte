@@ -1,0 +1,15 @@
+{
+  "name": "sbt",
+  "aliases": [
+    "Scala Build Tool"
+  ],
+  "trap": false,
+  "desc": "sbt is the Scala build tool and dependency manager.",
+  "wiki": null,
+  "url": "https://www.scala-sbt.org",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "pkg-21"
+}

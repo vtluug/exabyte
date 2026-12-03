@@ -1,0 +1,16 @@
+{
+  "name": "Deepin Desktop Environment",
+  "aliases": [
+    "deepin",
+    "dde",
+    "deepin de"
+  ],
+  "trap": false,
+  "desc": "Deepin Desktop Environment (DDE) is a Qt-based desktop environment developed by Deepin Technology for the Deepin Linux distribution.",
+  "wiki": "Deepin Desktop Environment",
+  "url": "https://www.deepin.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-26"
+}

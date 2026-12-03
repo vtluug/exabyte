@@ -1,0 +1,13 @@
+{
+  "id": "os-43",
+  "name": "GEOS",
+  "wiki": "GEOS (8-bit operating system)",
+  "aliases": [
+    "graphic environment operating system"
+  ],
+  "source": "List of operating systems",
+  "views": 3443,
+  "desc": "GEOS (Graphic Environment Operating System) is a discontinued operating system from Berkeley Softworks (later GeoWorks). Originally designed for the Commodore 64 with its version being released in 1986, enhanced versions of GEOS later became available in 1987 for the Commodore 128 and in 1988 for the Apple II.",
+  "page_title": "GEOS (8-bit operating system)",
+  "trap": false
+}

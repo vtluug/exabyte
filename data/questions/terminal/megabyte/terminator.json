@@ -1,0 +1,12 @@
+{
+  "name": "Terminator",
+  "aliases": [],
+  "trap": false,
+  "desc": "Terminator is a GTK terminal emulator for Linux that arranges multiple terminals in a grid.",
+  "wiki": "Terminator (terminal emulator)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-17"
+}

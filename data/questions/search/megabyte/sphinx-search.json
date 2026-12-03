@@ -1,0 +1,15 @@
+{
+  "name": "Sphinx Search",
+  "aliases": [
+    "Sphinx"
+  ],
+  "trap": false,
+  "desc": "Sphinx is an open-source full-text search server.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-41"
+}

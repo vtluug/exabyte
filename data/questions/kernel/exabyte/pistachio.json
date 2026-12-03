@@ -1,0 +1,15 @@
+{
+  "name": "Pistachio",
+  "aliases": [
+    "L4Ka Pistachio"
+  ],
+  "trap": false,
+  "desc": "Pistachio is an L4 microkernel implementation formerly known as L4Ka::Pistachio.",
+  "wiki": "Pistachio (microkernel)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-93"
+}

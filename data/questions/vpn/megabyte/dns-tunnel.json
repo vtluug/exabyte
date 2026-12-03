@@ -1,0 +1,15 @@
+{
+  "name": "DNS tunnel",
+  "aliases": [
+    "DNS tunneling"
+  ],
+  "trap": false,
+  "desc": "DNS tunneling carries data through DNS queries and responses.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-14"
+}

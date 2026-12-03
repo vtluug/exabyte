@@ -1,0 +1,15 @@
+{
+  "name": "Teredo",
+  "aliases": [
+    "Teredo tunneling"
+  ],
+  "trap": false,
+  "desc": "Teredo tunnels IPv6 over IPv4 through NAT.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-26"
+}

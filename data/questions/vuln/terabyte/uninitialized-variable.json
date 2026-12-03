@@ -1,0 +1,15 @@
+{
+  "name": "Uninitialized variable",
+  "aliases": [
+    "uninitialized memory",
+    "use of uninitialized variable"
+  ],
+  "trap": false,
+  "desc": "An uninitialized variable is read before being assigned, exposing stale memory contents or causing unpredictable behavior.",
+  "wiki": "Uninitialized variable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-108"
+}

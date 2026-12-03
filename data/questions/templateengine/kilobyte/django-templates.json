@@ -1,0 +1,16 @@
+{
+  "name": "Django templates",
+  "aliases": [
+    "Django Template Language",
+    "DTL"
+  ],
+  "trap": false,
+  "desc": "Django templates are the built-in templating language of the Django web framework.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-10"
+}

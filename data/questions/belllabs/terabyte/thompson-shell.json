@@ -1,0 +1,14 @@
+{
+  "id": "belllabs-61",
+  "name": "Thompson shell",
+  "aliases": [
+    "thompson shell"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "The Thompson shell was the first Unix shell, written by Ken Thompson at Bell Labs in 1971.",
+  "wiki": "Thompson shell",
+  "url": null,
+  "trap": false
+}

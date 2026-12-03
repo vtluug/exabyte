@@ -1,0 +1,11 @@
+{
+  "id": "distro-262",
+  "name": "Ubuntu JeOS",
+  "wiki": "Ubuntu JeOS",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 302,
+  "desc": "Ubuntu JeOS (acronym pronounced \"juice\"; short for just enough operating system) is a discontinued variant of Ubuntu Linux that is described as \"an efficient variant ... configured specifically for virtual appliances.\" It is a concept for what an operating system should look like in the context of a virtual appliance.",
+  "page_title": "Ubuntu JeOS",
+  "trap": false
+}

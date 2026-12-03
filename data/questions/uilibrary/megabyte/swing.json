@@ -1,0 +1,14 @@
+{
+  "name": "Swing",
+  "aliases": [
+    "java swing"
+  ],
+  "trap": false,
+  "desc": "Swing is Java's built-in GUI toolkit, part of the JDK, providing widgets such as JFrame and JButton with a pluggable look and feel.",
+  "wiki": "Swing (Java)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-23"
+}

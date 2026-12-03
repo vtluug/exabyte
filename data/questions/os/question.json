@@ -1,0 +1,73 @@
+{
+  "id": "os",
+  "prompt": "Name a non-Linux-based OS",
+  "short": "Non-Linux OS",
+  "invalid": [
+    {
+      "match": [
+        "linux",
+        "gnu",
+        "unix"
+      ],
+      "message": "That is not a non-Linux-based operating system."
+    },
+    {
+      "match": [
+        "ubuntu",
+        "debian",
+        "fedora",
+        "arch linux",
+        "linux mint",
+        "gentoo",
+        "opensuse",
+        "kali linux",
+        "android",
+        "chromeos",
+        "steamos",
+        "tails",
+        "alpine linux",
+        "nixos",
+        "manjaro",
+        "raspberry pi os",
+        "centos",
+        "rocky linux",
+        "alma linux",
+        "elementary os",
+        "pop os",
+        "zorin os"
+      ],
+      "message": "That is not a non-Linux-based operating system."
+    },
+    {
+      "match": [
+        "chrome os"
+      ],
+      "message": "That is not a non-Linux-based operating system."
+    },
+    {
+      "match": [
+        "apple ii"
+      ],
+      "message": "That is not a non-Linux-based operating system."
+    },
+    {
+      "match": [
+        "ibm as/400",
+        "as/400"
+      ],
+      "message": "That is not a non-Linux-based operating system."
+    },
+    {
+      "match": [
+        "bios"
+      ],
+      "message": "That is not a non-Linux-based operating system."
+    },
+    {
+      "match": [
+        "arch"
+      ],
+      "message": "That is not a non-Linux-based operating system."
+    }
+  ]
+}

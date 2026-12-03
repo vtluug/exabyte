@@ -1,0 +1,14 @@
+{
+  "name": "Synaptic",
+  "aliases": [
+    "synaptic package manager"
+  ],
+  "trap": false,
+  "desc": "Synaptic is a graphical package manager for APT-based systems, popular on Debian and Ubuntu desktops.",
+  "wiki": "Synaptic (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-53"
+}

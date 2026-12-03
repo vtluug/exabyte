@@ -1,0 +1,15 @@
+{
+  "name": "Sony Movie Studio",
+  "aliases": [
+    "Movie Studio"
+  ],
+  "trap": false,
+  "desc": "Sony Movie Studio was a consumer video editor based on Vegas.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-55"
+}

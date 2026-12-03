@@ -1,0 +1,16 @@
+{
+  "name": "macOS Keychain",
+  "aliases": [
+    "Keychain Access",
+    "Apple Keychain"
+  ],
+  "trap": false,
+  "desc": "Apple's password and credential management system built into macOS.",
+  "wiki": "Keychain (software)",
+  "url": "https://support.apple.com/guide/security/intro-to-keychain-sec00e1b3c4f/web",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "passwordmanager-28"
+}

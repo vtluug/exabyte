@@ -1,0 +1,13 @@
+{
+  "name": "OpenUK",
+  "aliases": [],
+  "trap": false,
+  "desc": "OpenUK is a UK nonprofit that advocates for open technology, including open-source software, hardware, and data.",
+  "wiki": null,
+  "url": "https://openuk.uk/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-81"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "USB",
+  "aliases": [
+    "USB cable"
+  ],
+  "trap": false,
+  "desc": "USB is a widely used serial bus and cable standard for peripherals and charging.",
+  "wiki": "USB",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-9"
+}

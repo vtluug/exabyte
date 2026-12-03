@@ -1,0 +1,15 @@
+{
+  "name": "PBM",
+  "aliases": [
+    "Portable Bitmap"
+  ],
+  "trap": false,
+  "desc": "PBM is a simple black-and-white image format from Netpbm.",
+  "wiki": "Netpbm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-28"
+}

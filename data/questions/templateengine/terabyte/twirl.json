@@ -1,0 +1,15 @@
+{
+  "name": "Twirl",
+  "aliases": [
+    "Twirl templates"
+  ],
+  "trap": false,
+  "desc": "Twirl is the Scala template engine used by the Play Framework.",
+  "wiki": null,
+  "url": "https://www.playframework.com/documentation/3.0.x/ScalaTemplates",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "templateengine-53"
+}

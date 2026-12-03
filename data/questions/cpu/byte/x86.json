@@ -1,0 +1,17 @@
+{
+  "name": "x86",
+  "aliases": [
+    "i386",
+    "ia-32",
+    "80386",
+    "x86 32-bit"
+  ],
+  "trap": false,
+  "desc": "x86 is the family of instruction set architectures for Intel's 8086 and its successors, covering 16-bit and 32-bit processors such as the 386 and Pentium.",
+  "wiki": "X86",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-4"
+}

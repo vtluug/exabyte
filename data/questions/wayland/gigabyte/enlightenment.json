@@ -1,0 +1,15 @@
+{
+  "name": "Enlightenment",
+  "aliases": [
+    "Enlightenment DE",
+    "Enlightenment desktop"
+  ],
+  "trap": false,
+  "desc": "Enlightenment is a long-running lightweight desktop shell whose compositor gained Wayland support in version 0.25.",
+  "wiki": "Enlightenment (window manager)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-13"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "os-433",
+  "name": "DPCX",
+  "wiki": "IBM 8100 DPCX",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 76,
+  "desc": "DPCX (Distributed Processing Control eXecutive) was an operating system for the IBM 8100 small computer system. IBM hoped it would help its installed base of IBM 3790 customers migrate to the 8100 and the DPPX operating system. It was mainly deployed to support a word-processing system,",
+  "page_title": "IBM 8100 DPCX",
+  "trap": false
+}

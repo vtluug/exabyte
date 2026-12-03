@@ -1,0 +1,15 @@
+{
+  "name": "PySide",
+  "aliases": [
+    "pyside2",
+    "pyside6"
+  ],
+  "trap": false,
+  "desc": "PySide is the official set of Python bindings for Qt, maintained by the Qt Company and available under the LGPL.",
+  "wiki": "PySide",
+  "url": "https://doc.qt.io/qtforpython/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-101"
+}

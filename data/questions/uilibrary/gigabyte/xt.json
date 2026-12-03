@@ -1,0 +1,15 @@
+{
+  "name": "Xt",
+  "aliases": [
+    "x toolkit intrinsics",
+    "x toolkit"
+  ],
+  "trap": false,
+  "desc": "Xt (X Toolkit Intrinsics) is the low-level X11 toolkit that provides the object and widget foundation for Motif, Xaw and other sets.",
+  "wiki": "X Toolkit Intrinsics",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-80"
+}

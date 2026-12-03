@@ -1,0 +1,15 @@
+{
+  "name": "Roku",
+  "aliases": [
+    "Roku Inc."
+  ],
+  "trap": false,
+  "desc": "Roku is an American company that makes streaming players and smart TV hardware.",
+  "wiki": "Roku",
+  "url": "https://www.roku.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-109"
+}

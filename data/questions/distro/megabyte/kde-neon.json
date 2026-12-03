@@ -1,0 +1,13 @@
+{
+  "id": "distro-49",
+  "name": "KDE neon",
+  "wiki": "KDE neon",
+  "aliases": [
+    "neon"
+  ],
+  "source": "List of Linux distributions",
+  "views": 3709,
+  "desc": "KDE neon is a Linux distribution developed by KDE based on Ubuntu long-term support (LTS) releases, bundled with a set of additional software repositories containing the latest versions of the Plasma 6 desktop environment/framework, Qt 6 toolkit and other compatible KDE software.",
+  "page_title": "KDE neon",
+  "trap": false
+}

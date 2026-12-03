@@ -1,0 +1,13 @@
+{
+  "id": "os-332",
+  "name": "Fabric OS",
+  "wiki": "Fabric OS",
+  "aliases": [
+    "Fabric"
+  ],
+  "source": "List of operating systems",
+  "views": 441,
+  "desc": "In storage area networking, Fabric OS (FOS) is the firmware for Brocade's Fibre Channel switches and directors.",
+  "page_title": "Fabric OS",
+  "trap": false
+}

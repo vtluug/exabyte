@@ -1,0 +1,16 @@
+{
+  "id": "jslibrary-36",
+  "name": "reveal.js",
+  "aliases": [
+    "reveal",
+    "revealjs",
+    "reveal js"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "reveal.js is an open-source HTML presentation framework for building slide decks in the browser.",
+  "wiki": "Reveal.js",
+  "url": "https://revealjs.com",
+  "trap": false
+}

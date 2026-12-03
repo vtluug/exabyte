@@ -1,0 +1,15 @@
+{
+  "name": "Mason",
+  "aliases": [
+    "HTML::Mason"
+  ],
+  "trap": false,
+  "desc": "Mason is a Perl templating and component system.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "templateengine-44"
+}

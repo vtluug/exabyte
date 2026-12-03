@@ -1,0 +1,15 @@
+{
+  "name": "Perl Artistic License",
+  "aliases": [
+    "Perl Artistic"
+  ],
+  "trap": false,
+  "desc": "The Perl Artistic License is the license used by Perl.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-62"
+}

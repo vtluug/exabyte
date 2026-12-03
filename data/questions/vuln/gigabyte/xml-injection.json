@@ -1,0 +1,15 @@
+{
+  "name": "XML injection",
+  "aliases": [
+    "XMLi"
+  ],
+  "trap": false,
+  "desc": "XML injection manipulates XML documents or queries by injecting markup into input.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-78"
+}

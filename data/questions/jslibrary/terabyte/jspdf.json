@@ -1,0 +1,14 @@
+{
+  "name": "jsPDF",
+  "aliases": [
+    "js pdf"
+  ],
+  "trap": false,
+  "desc": "jsPDF is a client-side JavaScript library for generating PDF documents in the browser, with text, images and vector drawing.",
+  "wiki": null,
+  "url": "https://github.com/parallax/jsPDF",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-144"
+}

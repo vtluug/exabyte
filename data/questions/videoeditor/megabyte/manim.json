@@ -1,0 +1,15 @@
+{
+  "name": "Manim",
+  "aliases": [
+    "Manim Community"
+  ],
+  "trap": false,
+  "desc": "Manim is a Python library for mathematical animation.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-31"
+}

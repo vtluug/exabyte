@@ -1,0 +1,12 @@
+{
+  "name": "uWSGI",
+  "aliases": [],
+  "trap": false,
+  "desc": "uWSGI is a Python-focused application server and WSGI/ASGI gateway that can also serve HTTP and speak its own protocol.",
+  "wiki": "UWSGI",
+  "url": "https://uwsgi-docs.readthedocs.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-17"
+}

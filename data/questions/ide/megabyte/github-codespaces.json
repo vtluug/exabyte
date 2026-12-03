@@ -1,0 +1,15 @@
+{
+  "name": "GitHub Codespaces",
+  "aliases": [
+    "Codespaces"
+  ],
+  "trap": false,
+  "desc": "GitHub Codespaces provides cloud-hosted development environments.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ide-27"
+}

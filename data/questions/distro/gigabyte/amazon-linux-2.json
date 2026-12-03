@@ -1,0 +1,11 @@
+{
+  "id": "distro-95",
+  "name": "Amazon Linux 2",
+  "wiki": "Amazon Linux AMI",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 0,
+  "desc": "",
+  "page_title": "Amazon Machine Image",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Render",
+  "aliases": [
+    "render.com"
+  ],
+  "trap": false,
+  "desc": "Render is a PaaS with first-class static site hosting, Git deploys, previews and a global CDN.",
+  "wiki": null,
+  "url": "https://render.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-11"
+}

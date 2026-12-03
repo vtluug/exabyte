@@ -1,0 +1,11 @@
+{
+  "id": "os-58",
+  "name": "NeXTSTEP",
+  "wiki": "NeXTSTEP",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 16205,
+  "desc": "NeXTSTEP is a discontinued object-oriented, multitasking operating system developed by NeXT, the technology company founded by Steve Jobs. Based on the Mach kernel and the UNIX-derived BSD, it was introduced in 1989 for the company's computers before being ported to several other computer architectures.",
+  "page_title": "NeXTSTEP",
+  "trap": false
+}

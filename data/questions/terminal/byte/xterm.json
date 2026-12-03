@@ -1,0 +1,12 @@
+{
+  "name": "xterm",
+  "aliases": [],
+  "trap": false,
+  "desc": "xterm is the classic X11 terminal emulator and a reference implementation for many terminal escape sequences.",
+  "wiki": "Xterm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-6"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Lightworks",
+  "aliases": [
+    "Light Works"
+  ],
+  "trap": false,
+  "desc": "Lightworks is a professional video editor with a long film history.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-8"
+}

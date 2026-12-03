@@ -1,0 +1,13 @@
+{
+  "name": "Keptn",
+  "aliases": [],
+  "trap": false,
+  "desc": "Keptn is a CNCF project for automated lifecycle orchestration of cloud-native applications.",
+  "wiki": null,
+  "url": "https://keptn.sh/stable/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cicd-54"
+}

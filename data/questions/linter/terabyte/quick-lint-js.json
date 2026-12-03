@@ -1,0 +1,13 @@
+{
+  "name": "quick-lint-js",
+  "aliases": [],
+  "trap": false,
+  "desc": "quick-lint-js is a fast JavaScript and TypeScript linter written in C++.",
+  "wiki": null,
+  "url": "https://quick-lint-js.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-102"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "statichost-22",
+  "name": "Google Cloud Storage",
+  "aliases": [
+    "gcs static hosting"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Google Cloud Storage can serve static websites from a public bucket.",
+  "wiki": "Google Cloud Storage",
+  "url": "https://cloud.google.com/storage",
+  "trap": false
+}

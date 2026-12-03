@@ -1,0 +1,14 @@
+{
+  "name": "Django Software Foundation",
+  "aliases": [
+    "DSF"
+  ],
+  "trap": false,
+  "desc": "The Django Software Foundation is a nonprofit that supports development and community around the Django web framework.",
+  "wiki": "Django Software Foundation",
+  "url": "https://www.djangoproject.com/foundation/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-58"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Single-mode fiber",
+  "aliases": [
+    "SMF"
+  ],
+  "trap": false,
+  "desc": "Single-mode fiber carries one light path for long-distance links.",
+  "wiki": "Single-mode optical fiber",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-52"
+}

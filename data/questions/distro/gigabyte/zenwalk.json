@@ -1,0 +1,11 @@
+{
+  "id": "distro-192",
+  "name": "Zenwalk",
+  "wiki": "Zenwalk",
+  "aliases": [],
+  "source": "List of Linux distributions",
+  "views": 704,
+  "desc": "Zenwalk GNU/Linux is a desktop-focused Linux distribution founded by Jean-Philippe Guillemin. It is based on Slackware with very few modifications at system level making it 100% compatible with Slackware. It aims to be a modern, multi-purpose Linux distribution by focusing on internet applications,",
+  "page_title": "Zenwalk",
+  "trap": false
+}

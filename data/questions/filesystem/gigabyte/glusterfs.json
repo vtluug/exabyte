@@ -1,0 +1,15 @@
+{
+  "name": "GlusterFS",
+  "aliases": [
+    "Gluster File System",
+    "Gluster"
+  ],
+  "trap": false,
+  "desc": "GlusterFS is a scale-out distributed filesystem that aggregates storage servers into a single namespace.",
+  "wiki": "Gluster",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-31"
+}

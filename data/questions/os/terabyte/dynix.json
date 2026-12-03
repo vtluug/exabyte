@@ -1,0 +1,11 @@
+{
+  "id": "os-330",
+  "name": "Dynix",
+  "wiki": "Dynix",
+  "aliases": [],
+  "source": "List of operating systems",
+  "views": 319,
+  "desc": "DYNIX (DYNamic UnIX) was a Unix-like operating system developed by Sequent Computer Systems, based on 4.2BSD and modified to run on Intel-based symmetric multiprocessor hardware. The third major (Dynix 3.0) version was released May, 1987; by 1992 DYNIX was succeeded by DYNIX/ptx, which was based on UNIX System V.",
+  "page_title": "DYNIX",
+  "trap": false
+}

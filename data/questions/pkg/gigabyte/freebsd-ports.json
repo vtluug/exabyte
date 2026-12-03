@@ -1,0 +1,15 @@
+{
+  "name": "FreeBSD Ports",
+  "aliases": [
+    "ports collection",
+    "freebsd ports collection"
+  ],
+  "trap": false,
+  "desc": "FreeBSD Ports is a source-based package management system of Makefiles and patches for building third-party software.",
+  "wiki": "FreeBSD Ports",
+  "url": "https://www.freebsd.org/ports/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-35"
+}

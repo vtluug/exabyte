@@ -1,0 +1,14 @@
+{
+  "name": "gPXE",
+  "aliases": [
+    "gpxe bootloader"
+  ],
+  "trap": false,
+  "desc": "gPXE is an open-source network bootloader derived from Etherboot and the direct predecessor of iPXE, adding HTTP, iSCSI and AoE.",
+  "wiki": "GPXE",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-17"
+}

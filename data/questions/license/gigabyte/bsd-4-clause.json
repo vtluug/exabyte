@@ -1,0 +1,15 @@
+{
+  "name": "BSD-4-Clause",
+  "aliases": [
+    "Original BSD"
+  ],
+  "trap": false,
+  "desc": "BSD-4-Clause is the original BSD license with an advertising clause.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-47"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Cage",
+  "aliases": [
+    "Cage kiosk",
+    "Cage compositor"
+  ],
+  "trap": false,
+  "desc": "Cage is a kiosk Wayland compositor that displays a single application full-screen, often on embedded devices.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-20"
+}

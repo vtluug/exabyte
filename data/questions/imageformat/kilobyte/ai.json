@@ -1,0 +1,15 @@
+{
+  "name": "AI",
+  "aliases": [
+    "Adobe Illustrator Artwork"
+  ],
+  "trap": false,
+  "desc": "AI is Adobe Illustrator's vector artwork format.",
+  "wiki": "Adobe Illustrator Artwork",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-8"
+}

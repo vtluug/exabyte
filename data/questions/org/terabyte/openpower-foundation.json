@@ -1,0 +1,14 @@
+{
+  "name": "OpenPOWER Foundation",
+  "aliases": [
+    "OpenPOWER"
+  ],
+  "trap": false,
+  "desc": "The OpenPOWER Foundation promotes open development around the Power instruction set architecture.",
+  "wiki": "OpenPOWER Foundation",
+  "url": "https://openpowerfoundation.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-79"
+}

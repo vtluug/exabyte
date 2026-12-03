@@ -1,0 +1,14 @@
+{
+  "name": "yum",
+  "aliases": [
+    "yellowdog updater"
+  ],
+  "trap": false,
+  "desc": "yum was the RPM package manager for Red Hat-family distributions before DNF; the name lives on as a dnf compatibility command.",
+  "wiki": "Yum (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-24"
+}

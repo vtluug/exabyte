@@ -1,0 +1,15 @@
+{
+  "name": "NocoDB",
+  "aliases": [
+    "Noco DB"
+  ],
+  "trap": false,
+  "desc": "NocoDB turns databases into spreadsheet-like web interfaces.",
+  "wiki": null,
+  "url": "https://nocodb.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-56"
+}

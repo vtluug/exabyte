@@ -1,0 +1,15 @@
+{
+  "name": "Alloy",
+  "aliases": [
+    "Alloy language"
+  ],
+  "trap": false,
+  "desc": "Alloy is a declarative specification language based on relational logic for modeling software designs.",
+  "wiki": null,
+  "url": "https://alloytools.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-436"
+}

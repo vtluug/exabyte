@@ -1,0 +1,15 @@
+{
+  "name": "PVFS",
+  "aliases": [
+    "parallel virtual file system"
+  ],
+  "trap": false,
+  "desc": "PVFS is an open-source parallel filesystem for high-performance computing clusters.",
+  "wiki": "Parallel Virtual File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-66"
+}

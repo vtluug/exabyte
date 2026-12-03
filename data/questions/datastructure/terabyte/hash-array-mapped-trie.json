@@ -1,0 +1,15 @@
+{
+  "name": "Hash array mapped trie",
+  "aliases": [
+    "HAMT"
+  ],
+  "trap": false,
+  "desc": "Persistent trie that uses hashes and bitmap-indexed arrays for compact lookup.",
+  "wiki": "Hash array mapped trie",
+  "url": "https://en.wikipedia.org/wiki/Hash_array_mapped_trie",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "datastructure-76"
+}

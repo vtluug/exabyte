@@ -1,0 +1,13 @@
+{
+  "name": "KubeVirt",
+  "aliases": [],
+  "trap": false,
+  "desc": "KubeVirt runs virtual machines alongside containers on Kubernetes.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "container-47"
+}

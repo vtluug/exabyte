@@ -1,0 +1,15 @@
+{
+  "name": "Instagram",
+  "aliases": [
+    "insta",
+    "ig"
+  ],
+  "trap": false,
+  "desc": "Instagram is Meta's photo- and video-sharing social network built around reels, stories, and feeds.",
+  "wiki": "Instagram",
+  "url": "https://instagram.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-2"
+}

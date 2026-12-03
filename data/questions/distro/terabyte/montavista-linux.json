@@ -1,0 +1,13 @@
+{
+  "id": "distro-238",
+  "name": "MontaVista Linux",
+  "wiki": "MontaVista Linux",
+  "aliases": [
+    "MontaVista"
+  ],
+  "source": "List of Linux distributions",
+  "views": 605,
+  "desc": "MontaVista Software, Inc. is a company that develops embedded Linux system software, development tools, and related software. Its products are made for other corporations developing embedded systems such as automotive electronics, communications equipment, mobile phones,",
+  "page_title": "MontaVista",
+  "trap": false
+}

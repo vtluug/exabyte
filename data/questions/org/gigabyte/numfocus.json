@@ -1,0 +1,14 @@
+{
+  "name": "NumFOCUS",
+  "aliases": [
+    "NumFOCUS Foundation"
+  ],
+  "trap": false,
+  "desc": "NumFOCUS is a nonprofit fiscal sponsor for open-source scientific computing projects such as NumPy, Jupyter, and pandas.",
+  "wiki": "NumFOCUS",
+  "url": "https://numfocus.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-37"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "EXTLINUX",
+  "aliases": [
+    "extlinux bootloader"
+  ],
+  "trap": false,
+  "desc": "EXTLINUX is the SYSLINUX bootloader variant for ext2, ext3, ext4, btrfs and XFS filesystems.",
+  "wiki": "SYSLINUX",
+  "url": "https://wiki.syslinux.org/wiki/index.php?title=EXTLINUX",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "bootloader-33"
+}

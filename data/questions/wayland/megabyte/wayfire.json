@@ -1,0 +1,14 @@
+{
+  "name": "Wayfire",
+  "aliases": [
+    "Wayfire compositor"
+  ],
+  "trap": false,
+  "desc": "Wayfire is a wlroots-based stacking compositor with a plugin system and 3D desktop effects.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-10"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "CGM",
+  "aliases": [
+    "Computer Graphics Metafile"
+  ],
+  "trap": false,
+  "desc": "CGM is a vector graphics metafile standard.",
+  "wiki": "Computer Graphics Metafile",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-39"
+}

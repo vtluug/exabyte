@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-130",
+  "name": "fflate",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "fflate is a high-performance JavaScript library for compression and decompression.",
+  "wiki": null,
+  "url": "https://101arrowz.github.io/fflate/",
+  "trap": false
+}

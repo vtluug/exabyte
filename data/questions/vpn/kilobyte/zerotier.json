@@ -1,0 +1,15 @@
+{
+  "name": "ZeroTier",
+  "aliases": [
+    "Zero Tier"
+  ],
+  "trap": false,
+  "desc": "ZeroTier is a software-defined networking and mesh VPN platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-12"
+}

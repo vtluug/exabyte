@@ -1,0 +1,15 @@
+{
+  "name": "XChaCha20",
+  "aliases": [
+    "extended-nonce ChaCha20"
+  ],
+  "trap": false,
+  "desc": "An extended-nonce variant of ChaCha20 that uses a 192-bit nonce for safer random nonce generation.",
+  "wiki": null,
+  "url": "https://libsodium.gitbook.io/doc/advanced/stream_ciphers/xchacha20",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-82"
+}

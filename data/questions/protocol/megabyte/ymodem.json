@@ -1,0 +1,12 @@
+{
+  "name": "YMODEM",
+  "aliases": [],
+  "trap": false,
+  "desc": "YMODEM is a variant of XMODEM with larger 1024-byte blocks and batch file transfer.",
+  "wiki": "YMODEM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-15"
+}

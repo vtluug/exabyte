@@ -1,0 +1,14 @@
+{
+  "name": "Boa",
+  "aliases": [
+    "Boa web server"
+  ],
+  "trap": false,
+  "desc": "Boa was a single-tasking, lightweight open-source web server popular in embedded Linux systems in the 2000s.",
+  "wiki": "Boa (web server)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-45"
+}

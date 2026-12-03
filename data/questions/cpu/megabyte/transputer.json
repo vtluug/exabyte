@@ -1,0 +1,14 @@
+{
+  "name": "Transputer",
+  "aliases": [
+    "inmos transputer"
+  ],
+  "trap": false,
+  "desc": "Transputer is a family of microprocessors and instruction set architectures from INMOS designed for parallel computing in the 1980s.",
+  "wiki": "Transputer",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-18"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ShinyHunters",
+  "aliases": [
+    "Shiny Hunters"
+  ],
+  "trap": true,
+  "desc": "ShinyHunters is a cybercrime collective known for large-scale data breaches and the sale of stolen databases.",
+  "wiki": "ShinyHunters",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-7"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Petitboot",
+  "aliases": [
+    "petitboot bootloader"
+  ],
+  "trap": false,
+  "desc": "Petitboot is a kexec-based bootloader used on PlayStation 3 Linux and OpenPOWER systems, offering a menu of kernels, installers and boot devices.",
+  "wiki": null,
+  "url": "https://github.com/open-power/petitboot",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-9"
+}

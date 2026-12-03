@@ -1,0 +1,14 @@
+{
+  "name": "BitBalloon",
+  "aliases": [
+    "bitballoon.com"
+  ],
+  "trap": false,
+  "desc": "BitBalloon was an early drag-and-drop static hosting service launched in 2013; its domain now redirects to Netlify.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "statichost-32"
+}

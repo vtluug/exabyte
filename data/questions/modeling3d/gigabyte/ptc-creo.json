@@ -1,0 +1,16 @@
+{
+  "name": "PTC Creo",
+  "aliases": [
+    "Creo",
+    "Pro/ENGINEER"
+  ],
+  "trap": false,
+  "desc": "PTC parametric 3D CAD software suite.",
+  "wiki": "PTC Creo",
+  "url": "https://www.ptc.com/en/products/creo",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "modeling3d-69"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "os-218",
+  "name": "NuttX",
+  "wiki": "NuttX",
+  "aliases": [
+    "apache nuttx"
+  ],
+  "source": "List of operating systems",
+  "views": 1378,
+  "desc": "Apache NuttX is a free and open-source real-time operating system (RTOS) with an emphasis on technical standards compliance and on having a small footprint. It is scalable from 8-bit to 64-bit microcontroller environments.",
+  "page_title": "NuttX",
+  "trap": false
+}

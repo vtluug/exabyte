@@ -1,0 +1,14 @@
+{
+  "name": "Android Authority",
+  "aliases": [
+    "AndroidAuthority"
+  ],
+  "trap": false,
+  "desc": "Android Authority is an Android-focused news, reviews, and tips site.",
+  "wiki": "Android Authority",
+  "url": "https://www.androidauthority.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-65"
+}

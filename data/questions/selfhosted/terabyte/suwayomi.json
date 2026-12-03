@@ -1,0 +1,16 @@
+{
+  "name": "Suwayomi",
+  "aliases": [
+    "Tachidesk",
+    "Suwayomi Server"
+  ],
+  "trap": false,
+  "desc": "Suwayomi is a self-hosted manga server and reader, formerly known as Tachidesk.",
+  "wiki": null,
+  "url": "https://github.com/Suwayomi/Suwayomi-Server",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-89"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "license",
+  "prompt": "Name a software license",
+  "short": "Software license",
+  "invalid": [
+    {
+      "match": [
+        "license",
+        "copyright",
+        "patent",
+        "trademark",
+        "software",
+        "open source",
+        "free software",
+        "public domain"
+      ],
+      "message": "That is not a specific software license."
+    }
+  ]
+}

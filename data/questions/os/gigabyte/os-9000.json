@@ -1,0 +1,13 @@
+{
+  "id": "os-220",
+  "name": "OS-9000",
+  "wiki": "OS-9000",
+  "aliases": [
+    "os9000"
+  ],
+  "source": "List of operating systems",
+  "views": 2417,
+  "desc": "OS-9 is a family of real-time, process-based, multitasking, multi-user operating systems, developed in the 1980s, originally by Microware Systems Corporation for the Motorola 6809 microprocessor. It was purchased by Radisys Corp in 2001, and was purchased again in 2013 by its current owner Microware LP.",
+  "page_title": "OS-9",
+  "trap": false
+}

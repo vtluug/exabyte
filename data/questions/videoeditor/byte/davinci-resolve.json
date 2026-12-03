@@ -1,0 +1,15 @@
+{
+  "name": "DaVinci Resolve",
+  "aliases": [
+    "Resolve"
+  ],
+  "trap": false,
+  "desc": "DaVinci Resolve is a professional video editing and color grading suite.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-4"
+}

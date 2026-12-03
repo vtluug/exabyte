@@ -1,0 +1,15 @@
+{
+  "name": "Mbed OS",
+  "aliases": [
+    "Mbed"
+  ],
+  "trap": false,
+  "desc": "Mbed OS is an open-source operating system for ARM Cortex-M IoT devices.",
+  "wiki": "Mbed",
+  "url": "https://os.mbed.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-200"
+}

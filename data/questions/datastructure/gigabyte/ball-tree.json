@@ -1,0 +1,13 @@
+{
+  "name": "Ball tree",
+  "aliases": [],
+  "trap": false,
+  "desc": "A ball tree indexes points using nested hyperspheres.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "datastructure-52"
+}

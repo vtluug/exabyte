@@ -1,0 +1,15 @@
+{
+  "name": "yamllint",
+  "aliases": [
+    "YAML lint"
+  ],
+  "trap": false,
+  "desc": "yamllint is a linter for YAML files.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-31"
+}

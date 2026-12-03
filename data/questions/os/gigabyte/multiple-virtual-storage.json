@@ -1,0 +1,13 @@
+{
+  "id": "os-211",
+  "name": "Multiple Virtual Storage",
+  "wiki": "Multiple Virtual Storage",
+  "aliases": [
+    "mvs"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "MVS",
+  "trap": false
+}

@@ -1,0 +1,54 @@
+{
+  "id": "jsframework",
+  "prompt": "Name a JavaScript framework",
+  "short": "JavaScript framework",
+  "invalid": [
+    {
+      "match": [
+        "jquery",
+        "jquery ui"
+      ],
+      "message": "That is not a JavaScript framework."
+    },
+    {
+      "match": [
+        "node",
+        "nodejs",
+        "node.js"
+      ],
+      "message": "That is not a JavaScript framework."
+    },
+    {
+      "match": [
+        "bootstrap"
+      ],
+      "message": "That is not a JavaScript framework."
+    },
+    {
+      "match": [
+        "typescript"
+      ],
+      "message": "That is not a JavaScript framework."
+    },
+    {
+      "match": [
+        "htmx"
+      ],
+      "message": "That is not a JavaScript framework."
+    },
+    {
+      "match": [
+        "vanilla js",
+        "vanilla javascript",
+        "vanilla"
+      ],
+      "message": "That is not a JavaScript framework."
+    },
+    {
+      "match": [
+        "django"
+      ],
+      "message": "That is not a JavaScript framework."
+    }
+  ]
+}

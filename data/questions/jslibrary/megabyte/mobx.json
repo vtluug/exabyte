@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-29",
+  "name": "MobX",
+  "aliases": [
+    "mob x"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "MobX is a reactive state-management library for JavaScript applications.",
+  "wiki": "MobX",
+  "url": "https://mobx.js.org",
+  "trap": false
+}

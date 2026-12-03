@@ -1,0 +1,14 @@
+{
+  "name": "Fedora Magazine",
+  "aliases": [
+    "Fedora Mag"
+  ],
+  "trap": false,
+  "desc": "Fedora Magazine is the official news and tutorial site for the Fedora Linux community.",
+  "wiki": null,
+  "url": "https://fedoramagazine.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-82"
+}

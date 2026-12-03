@@ -1,0 +1,15 @@
+{
+  "name": "Apache Kafka",
+  "aliases": [
+    "Kafka"
+  ],
+  "trap": false,
+  "desc": "Apache Kafka is a distributed event streaming platform.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-4"
+}

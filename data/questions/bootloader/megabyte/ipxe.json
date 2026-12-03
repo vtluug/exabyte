@@ -1,0 +1,15 @@
+{
+  "name": "iPXE",
+  "aliases": [
+    "ipxe bootloader",
+    "ipxe boot"
+  ],
+  "trap": false,
+  "desc": "iPXE is an open-source network boot firmware and bootloader that extends PXE with HTTP, iSCSI, AoE and other protocols.",
+  "wiki": "IPXE",
+  "url": "https://ipxe.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-5"
+}

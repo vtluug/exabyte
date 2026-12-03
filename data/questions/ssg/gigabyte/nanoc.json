@@ -1,0 +1,13 @@
+{
+  "name": "Nanoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "Nanoc is a Ruby static site generator for sites of any size.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-30"
+}

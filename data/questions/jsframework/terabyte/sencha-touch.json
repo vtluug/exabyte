@@ -1,0 +1,14 @@
+{
+  "name": "Sencha Touch",
+  "aliases": [
+    "senchatouch"
+  ],
+  "trap": false,
+  "desc": "Sencha Touch was a mobile web application framework from Sencha for building touch interfaces with HTML5 and CSS3; it was discontinued in favor of Ext JS.",
+  "wiki": "Sencha Touch",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-59"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Teenage Engineering",
+  "aliases": [
+    "Teenage Engineering AB"
+  ],
+  "trap": false,
+  "desc": "Teenage Engineering is a Swedish maker of synthesizers and portable audio hardware.",
+  "wiki": "Teenage Engineering",
+  "url": "https://teenage.engineering/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-242"
+}

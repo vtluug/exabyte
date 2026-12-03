@@ -1,0 +1,14 @@
+{
+  "id": "kernel-50",
+  "name": "VMkernel",
+  "wiki": "VMware ESXi",
+  "aliases": [
+    "ESXi kernel",
+    "VMkernel kernel"
+  ],
+  "source": "Comparison of operating system kernels",
+  "views": 0,
+  "desc": "",
+  "page_title": "VMware ESX",
+  "trap": false
+}

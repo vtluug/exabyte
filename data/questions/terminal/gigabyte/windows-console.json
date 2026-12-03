@@ -1,0 +1,15 @@
+{
+  "name": "Windows Console",
+  "aliases": [
+    "conhost",
+    "Console Host"
+  ],
+  "trap": false,
+  "desc": "Windows Console (conhost) is the classic Windows terminal host that renders Command Prompt and PowerShell windows.",
+  "wiki": "Windows Console",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-48"
+}

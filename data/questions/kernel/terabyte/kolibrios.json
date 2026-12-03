@@ -1,0 +1,15 @@
+{
+  "name": "KolibriOS",
+  "aliases": [
+    "kolibri os"
+  ],
+  "trap": false,
+  "desc": "KolibriOS is a tiny, fast operating system written in assembly, forked from MenuetOS.",
+  "wiki": "KolibriOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-66"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "tcsh",
+  "aliases": [
+    "TENEX C shell"
+  ],
+  "trap": false,
+  "desc": "tcsh is an enhanced, compatible successor to the C shell with command-line editing and completion; it was long the default on FreeBSD.",
+  "wiki": "Tcsh",
+  "url": "https://www.tcsh.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "shell-10"
+}

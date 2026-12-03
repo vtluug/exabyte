@@ -1,0 +1,14 @@
+{
+  "name": "AS2",
+  "aliases": [
+    "Applicability Statement 2"
+  ],
+  "trap": false,
+  "desc": "AS2 (Applicability Statement 2) is an EDI protocol for securely transferring business documents over HTTP.",
+  "wiki": "AS2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-58"
+}

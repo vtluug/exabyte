@@ -1,0 +1,14 @@
+{
+  "name": "Yay",
+  "aliases": [
+    "yay aur"
+  ],
+  "trap": false,
+  "desc": "yay is a popular AUR helper for Arch Linux, wrapping pacman and building packages from the Arch User Repository.",
+  "wiki": "Yay (software)",
+  "url": "https://github.com/Jguer/yay",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-75"
+}

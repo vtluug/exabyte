@@ -1,0 +1,15 @@
+{
+  "name": "Mosquitto",
+  "aliases": [
+    "Eclipse Mosquitto"
+  ],
+  "trap": false,
+  "desc": "Mosquitto is an open-source MQTT broker.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-7"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "CapROS",
+  "aliases": [
+    "cap ros"
+  ],
+  "trap": false,
+  "desc": "CapROS is an open-source capability-based OS derived from EROS.",
+  "wiki": "CapROS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-85"
+}

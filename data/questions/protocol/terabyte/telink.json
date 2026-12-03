@@ -1,0 +1,12 @@
+{
+  "id": "protocol-54",
+  "name": "Telink",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "Telink is a file transfer protocol used on bulletin board systems.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Telink",
+  "trap": false
+}

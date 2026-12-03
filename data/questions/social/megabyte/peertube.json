@@ -1,0 +1,12 @@
+{
+  "name": "PeerTube",
+  "aliases": [],
+  "trap": false,
+  "desc": "PeerTube is a free, open-source, federated video-sharing platform using peer-to-peer delivery.",
+  "wiki": "PeerTube",
+  "url": "https://joinpeertube.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "social-29"
+}

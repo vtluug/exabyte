@@ -1,0 +1,15 @@
+{
+  "name": "RubyGems",
+  "aliases": [
+    "gem",
+    "ruby gem"
+  ],
+  "trap": false,
+  "desc": "RubyGems is the package manager for Ruby, distributing gems and providing the gem command-line tool.",
+  "wiki": "RubyGems",
+  "url": "https://rubygems.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "pkg-20"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Plotly.js",
+  "aliases": [
+    "plotly",
+    "plotlyjs"
+  ],
+  "trap": false,
+  "desc": "Plotly.js is a JavaScript graphing library for interactive charts, built on D3 and stack.gl, supporting many scientific chart types.",
+  "wiki": "Plotly",
+  "url": "https://plotly.com/javascript",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-90"
+}

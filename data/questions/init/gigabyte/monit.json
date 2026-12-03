@@ -1,0 +1,15 @@
+{
+  "name": "monit",
+  "aliases": [
+    "monit supervisor"
+  ],
+  "trap": false,
+  "desc": "Monit is a small utility that monitors and automatically restarts Unix services and processes.",
+  "wiki": "Monit",
+  "url": "https://mmonit.com/monit/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "init-17"
+}

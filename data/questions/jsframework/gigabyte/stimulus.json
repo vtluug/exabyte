@@ -1,0 +1,15 @@
+{
+  "name": "Stimulus",
+  "aliases": [
+    "stimulusjs",
+    "stimulus.js"
+  ],
+  "trap": false,
+  "desc": "Stimulus is a modest JavaScript framework from Basecamp that augments server-rendered HTML by connecting controllers to DOM elements.",
+  "wiki": null,
+  "url": "https://stimulus.hotwired.dev",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-34"
+}

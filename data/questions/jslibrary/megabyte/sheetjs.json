@@ -1,0 +1,15 @@
+{
+  "id": "jslibrary-38",
+  "name": "SheetJS",
+  "aliases": [
+    "sheet js",
+    "xlsx"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "SheetJS is a JavaScript library for reading and writing spreadsheet files.",
+  "wiki": null,
+  "url": "https://sheetjs.com",
+  "trap": false
+}

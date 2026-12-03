@@ -1,0 +1,15 @@
+{
+  "name": "GEMDOS",
+  "aliases": [
+    "Atari GEMDOS"
+  ],
+  "trap": false,
+  "desc": "GEMDOS is the DOS-compatible kernel used by Atari TOS on the Atari ST.",
+  "wiki": "GEMDOS",
+  "url": "https://en.wikipedia.org/wiki/GEMDOS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "kernel-62"
+}

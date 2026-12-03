@@ -1,0 +1,15 @@
+{
+  "name": "Syllable",
+  "aliases": [
+    "Syllable Desktop"
+  ],
+  "trap": false,
+  "desc": "Syllable is a lightweight desktop operating system forked from AtheOS.",
+  "wiki": "Syllable Desktop",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-81"
+}

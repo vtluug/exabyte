@@ -1,0 +1,15 @@
+{
+  "name": "Kyoo",
+  "aliases": [
+    "Kyoo media server"
+  ],
+  "trap": false,
+  "desc": "Kyoo is a self-hosted media server for movies, TV series, and anime.",
+  "wiki": null,
+  "url": "https://github.com/zoriya/Kyoo",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-97"
+}

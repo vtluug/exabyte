@@ -1,0 +1,14 @@
+{
+  "name": "xfce4-terminal",
+  "aliases": [
+    "Xfce Terminal"
+  ],
+  "trap": false,
+  "desc": "xfce4-terminal is Xfce's default terminal emulator, with tabs and a drop-down mode.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-24"
+}

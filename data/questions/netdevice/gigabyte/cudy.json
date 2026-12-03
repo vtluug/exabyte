@@ -1,0 +1,15 @@
+{
+  "name": "Cudy",
+  "aliases": [
+    "Cudy Technology"
+  ],
+  "trap": false,
+  "desc": "Cudy is a Chinese networking brand known for affordable routers, switches, and Wi-Fi adapters.",
+  "wiki": null,
+  "url": "https://www.cudy.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-47"
+}

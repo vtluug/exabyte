@@ -1,0 +1,16 @@
+{
+  "name": "Chroma",
+  "aliases": [
+    "ChromaDB",
+    "Chroma vector database"
+  ],
+  "trap": false,
+  "desc": "An open-source embedding database and vector search library for building AI applications.",
+  "wiki": "ChromaDB",
+  "url": "https://www.trychroma.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "search-81"
+}

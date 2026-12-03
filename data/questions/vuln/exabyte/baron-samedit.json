@@ -1,0 +1,15 @@
+{
+  "name": "Baron Samedit",
+  "aliases": [
+    "Baron Samedit sudo bug",
+    "CVE-2021-3156"
+  ],
+  "trap": false,
+  "desc": "Baron Samedit was a heap-based buffer overflow in sudo that could let local users escalate to root on many Unix systems.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-113"
+}

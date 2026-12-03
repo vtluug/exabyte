@@ -1,0 +1,14 @@
+{
+  "id": "shell-38",
+  "name": "rbash",
+  "aliases": [
+    "restricted bash"
+  ],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "rbash is a restricted mode of Bash that limits commands, paths, and redirections.",
+  "wiki": "Bash (Unix shell)",
+  "url": null,
+  "trap": false
+}

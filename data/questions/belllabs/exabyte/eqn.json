@@ -1,0 +1,14 @@
+{
+  "name": "eqn",
+  "aliases": [
+    "eqn preprocessor"
+  ],
+  "trap": false,
+  "desc": "eqn is a troff preprocessor for mathematical equations, created at Bell Labs by Brian Kernighan and Lorinda Cherry.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-71"
+}

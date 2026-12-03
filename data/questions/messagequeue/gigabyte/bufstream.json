@@ -1,0 +1,15 @@
+{
+  "name": "Bufstream",
+  "aliases": [
+    "Buf Stream"
+  ],
+  "trap": false,
+  "desc": "Bufstream is a Kafka-compatible streaming system from Buf.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-45"
+}

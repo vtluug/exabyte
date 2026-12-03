@@ -1,0 +1,15 @@
+{
+  "name": "Chakra UI",
+  "aliases": [
+    "Chakra"
+  ],
+  "trap": false,
+  "desc": "Chakra UI is an accessible React component library with themeable primitives.",
+  "wiki": null,
+  "url": "https://chakra-ui.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "uilibrary-13"
+}

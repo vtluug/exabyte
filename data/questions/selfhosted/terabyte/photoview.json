@@ -1,0 +1,15 @@
+{
+  "name": "Photoview",
+  "aliases": [
+    "Photoview gallery"
+  ],
+  "trap": false,
+  "desc": "Photoview is a self-hosted photo gallery that scans local folders and serves them in a web interface.",
+  "wiki": null,
+  "url": "https://photoview.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "selfhosted-86"
+}

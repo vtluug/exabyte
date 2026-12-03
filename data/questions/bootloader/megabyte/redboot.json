@@ -1,0 +1,14 @@
+{
+  "name": "RedBoot",
+  "aliases": [
+    "redboot bootloader"
+  ],
+  "trap": false,
+  "desc": "RedBoot is Red Hat's embedded bootloader and debug environment, long used on ARM, MIPS and PowerPC development boards.",
+  "wiki": "RedBoot",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "bootloader-10"
+}

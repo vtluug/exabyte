@@ -1,0 +1,13 @@
+{
+  "name": "Railcar",
+  "aliases": [],
+  "trap": false,
+  "desc": "Railcar is an experimental OCI container runtime written in Rust by Oracle.",
+  "wiki": null,
+  "url": "https://github.com/oracle/railcar",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "container-69"
+}

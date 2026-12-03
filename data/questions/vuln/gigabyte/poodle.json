@@ -1,0 +1,15 @@
+{
+  "name": "POODLE",
+  "aliases": [
+    "Padding Oracle On Downgraded Legacy Encryption",
+    "CVE-2014-3566"
+  ],
+  "trap": false,
+  "desc": "POODLE was an SSL 3.0 padding-oracle attack that let an attacker recover encrypted bytes from TLS connections that fell back to SSL 3.0.",
+  "wiki": "POODLE",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-63"
+}

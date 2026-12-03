@@ -1,0 +1,14 @@
+{
+  "name": "Xi",
+  "aliases": [
+    "xi editor"
+  ],
+  "trap": false,
+  "desc": "Xi is a modern text editor project by Raph Levien, with a Rust core and a separate frontend architecture.",
+  "wiki": "Xi (text editor)",
+  "url": "https://xi-editor.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-76"
+}

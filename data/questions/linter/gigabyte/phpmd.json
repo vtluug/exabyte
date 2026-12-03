@@ -1,0 +1,15 @@
+{
+  "name": "PHPMD",
+  "aliases": [
+    "PHP Mess Detector"
+  ],
+  "trap": false,
+  "desc": "PHP Mess Detector is a PHP static analysis tool that flags complexity, unused code, and other code smells.",
+  "wiki": null,
+  "url": "https://phpmd.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "linter-82"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Loom",
+  "aliases": [
+    "Loom Video"
+  ],
+  "trap": false,
+  "desc": "Loom is a screen recording and video messaging tool.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "screenshot-32"
+}

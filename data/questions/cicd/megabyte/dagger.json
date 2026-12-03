@@ -1,0 +1,15 @@
+{
+  "name": "Dagger",
+  "aliases": [
+    "Dagger.io"
+  ],
+  "trap": false,
+  "desc": "Dagger is a portable devkit for building CI/CD pipelines as code.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cicd-22"
+}

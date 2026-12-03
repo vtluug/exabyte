@@ -1,0 +1,13 @@
+{
+  "id": "os-236",
+  "name": "RSX-11",
+  "wiki": "RSX-11",
+  "aliases": [
+    "rsx11"
+  ],
+  "source": "List of operating systems",
+  "views": 1276,
+  "desc": "RSX-11 is a discontinued family of multi-user real-time operating systems for PDP-11 computers created by Digital Equipment Corporation. In widespread use through the late 1970s and early 1980s, RSX-11 was influential in the development of later operating systems such as VMS and Windows NT.",
+  "page_title": "RSX-11",
+  "trap": false
+}

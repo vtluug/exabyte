@@ -1,0 +1,14 @@
+{
+  "name": "labwc",
+  "aliases": [
+    "labwc compositor"
+  ],
+  "trap": false,
+  "desc": "labwc is a lightweight, Openbox-inspired stacking compositor built on wlroots.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-15"
+}

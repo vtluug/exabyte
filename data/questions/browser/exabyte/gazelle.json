@@ -1,0 +1,13 @@
+{
+  "id": "browser-166",
+  "name": "Gazelle",
+  "wiki": "Gazelle (web browser)",
+  "aliases": [
+    "gazelle browser"
+  ],
+  "source": "List of web browsers",
+  "views": 143,
+  "desc": "Gazelle was a research web browser project by Microsoft Research, first announced in early 2009. The central notion of the project was to apply operating system (OS) principles to browser construction. In particular, the browser had a secure kernel, modeled after an OS kernel,",
+  "page_title": "Gazelle (web browser)",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "OneDev",
+  "aliases": [
+    "OneDev Git server"
+  ],
+  "trap": false,
+  "desc": "OneDev is a self-hosted Git server with integrated code search, pull requests, and CI/CD.",
+  "wiki": null,
+  "url": "https://github.com/theonedev/onedev",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-28"
+}

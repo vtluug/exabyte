@@ -1,0 +1,12 @@
+{
+  "id": "hosting-46",
+  "name": "GitLab Pages",
+  "aliases": [],
+  "source": "deep cut",
+  "views": 0,
+  "page_title": null,
+  "desc": "GitLab Pages hosts static websites directly from GitLab repositories.",
+  "wiki": null,
+  "url": "https://docs.gitlab.com/ee/user/project/pages/",
+  "trap": false
+}

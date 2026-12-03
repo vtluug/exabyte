@@ -1,0 +1,12 @@
+{
+  "id": "jslibrary-107",
+  "name": "Tabulator",
+  "aliases": [],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Tabulator is a JavaScript library for building interactive tables and data grids.",
+  "wiki": null,
+  "url": "https://tabulator.info",
+  "trap": false
+}

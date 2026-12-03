@@ -1,0 +1,15 @@
+{
+  "name": "CA IDMS",
+  "aliases": [
+    "IDMS"
+  ],
+  "trap": false,
+  "desc": "CA IDMS is a network-model database management system for mainframes, now maintained by Broadcom.",
+  "wiki": "IDMS",
+  "url": "https://en.wikipedia.org/wiki/IDMS",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-84"
+}

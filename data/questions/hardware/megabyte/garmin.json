@@ -1,0 +1,15 @@
+{
+  "name": "Garmin",
+  "aliases": [
+    "Garmin Ltd."
+  ],
+  "trap": false,
+  "desc": "Garmin is a Swiss-American manufacturer of GPS navigation and wearable devices.",
+  "wiki": "Garmin",
+  "url": "https://www.garmin.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-60"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "KeyKOS",
+  "aliases": [
+    "KeyKOS os"
+  ],
+  "trap": false,
+  "desc": "KeyKOS was an early capability-based microkernel operating system.",
+  "wiki": "KeyKOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "kernel-89"
+}

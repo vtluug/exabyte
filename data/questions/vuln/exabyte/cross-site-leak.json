@@ -1,0 +1,15 @@
+{
+  "name": "Cross-site leak",
+  "aliases": [
+    "XS-Leak",
+    "XS leak"
+  ],
+  "trap": false,
+  "desc": "Cross-site leaks infer sensitive information across origins using browser side channels such as cache, timing, or frame counting.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-115"
+}

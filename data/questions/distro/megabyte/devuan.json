@@ -1,0 +1,13 @@
+{
+  "id": "distro-38",
+  "name": "Devuan",
+  "wiki": "Devuan",
+  "aliases": [
+    "devuan gnu/linux"
+  ],
+  "source": "List of Linux distributions",
+  "views": 6289,
+  "desc": "Devuan is an open source Linux distribution based on Debian that aims to maintain compatibility and usability with other alternative init systems to avoid lock-in by systemd. Devuan offers sysvinit, runit and OpenRC as alternatives to systemd.",
+  "page_title": "Devuan",
+  "trap": false
+}

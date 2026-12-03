@@ -1,0 +1,15 @@
+{
+  "name": "clang-format",
+  "aliases": [
+    "ClangFormat"
+  ],
+  "trap": false,
+  "desc": "clang-format is a formatter for C, C++, Java, JavaScript, and other languages.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-2"
+}

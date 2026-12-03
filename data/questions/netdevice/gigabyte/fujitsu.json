@@ -1,0 +1,15 @@
+{
+  "name": "Fujitsu",
+  "aliases": [
+    "Fujitsu Limited"
+  ],
+  "trap": false,
+  "desc": "Fujitsu is a Japanese technology company that produces network and telecommunications equipment.",
+  "wiki": "Fujitsu",
+  "url": "https://www.fujitsu.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-51"
+}

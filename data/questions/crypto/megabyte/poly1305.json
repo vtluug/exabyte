@@ -1,0 +1,13 @@
+{
+  "name": "Poly1305",
+  "aliases": [],
+  "trap": false,
+  "desc": "Poly1305 is a fast message authentication code designed by Daniel J. Bernstein.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-40"
+}

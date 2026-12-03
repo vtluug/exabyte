@@ -1,0 +1,16 @@
+{
+  "name": "Parallel cable",
+  "aliases": [
+    "IEEE 1284",
+    "parallel port cable"
+  ],
+  "trap": false,
+  "desc": "Parallel cable carries parallel data, historically for printers and drives.",
+  "wiki": "IEEE 1284",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-43"
+}

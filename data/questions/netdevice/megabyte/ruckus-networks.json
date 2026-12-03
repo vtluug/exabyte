@@ -1,0 +1,15 @@
+{
+  "name": "Ruckus Networks",
+  "aliases": [
+    "Ruckus"
+  ],
+  "trap": false,
+  "desc": "Ruckus Networks, part of CommScope, makes enterprise Wi-Fi access points and switches.",
+  "wiki": null,
+  "url": "https://www.ruckusnetworks.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-33"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "FileMaker",
+  "aliases": [
+    "FileMaker Pro",
+    "Claris FileMaker"
+  ],
+  "trap": false,
+  "desc": "FileMaker is a low-code database application platform from Claris, a subsidiary of Apple.",
+  "wiki": "FileMaker",
+  "url": "https://www.claris.com/filemaker/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "database-48"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "emWin",
+  "aliases": [
+    "segger emwin"
+  ],
+  "trap": false,
+  "desc": "emWin is SEGGER's embedded GUI library for microcontrollers, offering widgets, windows and graphics on small displays.",
+  "wiki": null,
+  "url": "https://www.segger.com/products/user-interface/emwin/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-87"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Movavi Video Editor",
+  "aliases": [
+    "Movavi"
+  ],
+  "trap": false,
+  "desc": "Movavi Video Editor is a consumer video editing application.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-32"
+}

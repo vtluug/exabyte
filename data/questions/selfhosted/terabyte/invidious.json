@@ -1,0 +1,14 @@
+{
+  "name": "Invidious",
+  "aliases": [
+    "Invidious frontend"
+  ],
+  "trap": false,
+  "desc": "Invidious is a self-hostable, privacy-focused frontend for YouTube with no ads or Google tracking.",
+  "wiki": "Invidious",
+  "url": "https://invidious.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-76"
+}

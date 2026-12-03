@@ -1,0 +1,15 @@
+{
+  "name": "Handlebars.js",
+  "aliases": [
+    "handlebars",
+    "handlebarsjs"
+  ],
+  "trap": false,
+  "desc": "Handlebars.js is a logic-less templating library that compiles templates into JavaScript functions, with helpers and partials.",
+  "wiki": "Handlebars (template engine)",
+  "url": "https://handlebarsjs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-19"
+}

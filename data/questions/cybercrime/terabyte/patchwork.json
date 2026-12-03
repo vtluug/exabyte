@@ -1,0 +1,16 @@
+{
+  "name": "Patchwork",
+  "aliases": [
+    "Dropping Elephant",
+    "Patchwork APT"
+  ],
+  "trap": false,
+  "desc": "A cyberespionage group, also tracked as Dropping Elephant, that targets government and military organizations in South Asia.",
+  "wiki": null,
+  "url": "https://attack.mitre.org/groups/G0040/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-61"
+}

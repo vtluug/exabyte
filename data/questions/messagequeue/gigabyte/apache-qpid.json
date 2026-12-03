@@ -1,0 +1,15 @@
+{
+  "name": "Apache Qpid",
+  "aliases": [
+    "Qpid"
+  ],
+  "trap": false,
+  "desc": "Apache Qpid is a messaging framework implementing AMQP.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-41"
+}

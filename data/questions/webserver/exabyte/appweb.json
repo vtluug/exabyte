@@ -1,0 +1,14 @@
+{
+  "name": "Appweb",
+  "aliases": [
+    "Appweb Web Server"
+  ],
+  "trap": false,
+  "desc": "Appweb is an embeddable web server and application framework from Embedthis, used in embedded devices and IoT.",
+  "wiki": null,
+  "url": "https://www.embedthis.com/appweb/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-63"
+}

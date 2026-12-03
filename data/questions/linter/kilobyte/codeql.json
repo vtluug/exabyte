@@ -1,0 +1,15 @@
+{
+  "name": "CodeQL",
+  "aliases": [
+    "Code QL"
+  ],
+  "trap": false,
+  "desc": "CodeQL is GitHub's semantic code analysis engine.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-17"
+}

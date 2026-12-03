@@ -1,0 +1,13 @@
+{
+  "name": "qTox",
+  "aliases": [],
+  "trap": false,
+  "desc": "qTox is an open-source Tox client built with Qt.",
+  "wiki": null,
+  "url": "https://qtox.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "messaging-33"
+}

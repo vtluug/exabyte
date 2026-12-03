@@ -1,0 +1,14 @@
+{
+  "name": "yacc",
+  "aliases": [
+    "yet another compiler compiler"
+  ],
+  "trap": false,
+  "desc": "Stephen C. Johnson developed yacc, a LALR parser generator, at Bell Labs in the 1970s.",
+  "wiki": "Yacc",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "belllabs-20"
+}

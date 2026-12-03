@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-112",
+  "name": "Tom Select",
+  "aliases": [
+    "tom-select"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Tom Select is a flexible, dependency-free select and autocomplete library.",
+  "wiki": null,
+  "url": "https://tom-select.js.org",
+  "trap": false
+}

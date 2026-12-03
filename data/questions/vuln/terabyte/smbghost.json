@@ -1,0 +1,15 @@
+{
+  "name": "SMBGhost",
+  "aliases": [
+    "SMBGhost vulnerability",
+    "CVE-2020-0796"
+  ],
+  "trap": false,
+  "desc": "SMBGhost was a Windows SMBv3 compression vulnerability that allowed remote code execution against unpatched systems.",
+  "wiki": "SMBGhost",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-101"
+}

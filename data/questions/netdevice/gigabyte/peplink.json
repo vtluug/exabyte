@@ -1,0 +1,15 @@
+{
+  "name": "Peplink",
+  "aliases": [
+    "Peplink Holdings"
+  ],
+  "trap": false,
+  "desc": "Peplink is a networking company known for multi-WAN routers and SD-WAN gear.",
+  "wiki": null,
+  "url": "https://www.peplink.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-57"
+}

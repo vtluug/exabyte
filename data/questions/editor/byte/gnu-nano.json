@@ -1,0 +1,14 @@
+{
+  "name": "GNU nano",
+  "aliases": [
+    "nano"
+  ],
+  "trap": false,
+  "desc": "GNU nano is a simple, modeless terminal text editor, created as a free replacement for the Pico editor.",
+  "wiki": "GNU nano",
+  "url": "https://www.nano-editor.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-2"
+}

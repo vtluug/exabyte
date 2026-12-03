@@ -1,0 +1,13 @@
+{
+  "id": "language-149",
+  "name": "OCaml",
+  "wiki": "OCaml",
+  "aliases": [
+    "objective caml"
+  ],
+  "source": "List of programming languages",
+  "views": 22595,
+  "desc": "OCaml ( oh-KAM-\u0259l, formerly Objective Caml) is a general-purpose, high-level, multi-paradigm programming language which extends the Caml dialect of ML with object-oriented features. OCaml was created in 1996 by Xavier Leroy, J\u00e9r\u00f4me Vouillon, Damien Doligez, Didier R\u00e9my, Asc\u00e1nder Su\u00e1rez, and others.",
+  "page_title": "OCaml",
+  "trap": false
+}

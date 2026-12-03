@@ -1,0 +1,15 @@
+{
+  "name": "CLIP",
+  "aliases": [
+    "Clip Studio Paint"
+  ],
+  "trap": false,
+  "desc": "CLIP is Clip Studio Paint's layered image format.",
+  "wiki": "Clip Studio Paint",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "imageformat-41"
+}

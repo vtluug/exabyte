@@ -1,0 +1,14 @@
+{
+  "id": "os-216",
+  "name": "Novell DOS",
+  "wiki": "Novell DOS",
+  "aliases": [
+    "opendos",
+    "caldera opendos"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "DR-DOS",
+  "trap": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "FreeJ",
+  "aliases": [
+    "FreeJ Video Mixer"
+  ],
+  "trap": false,
+  "desc": "Open-source realtime video mixer and compositor for Linux.",
+  "wiki": "FreeJ",
+  "url": "https://freej.dyne.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-68"
+}

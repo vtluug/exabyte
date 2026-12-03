@@ -1,0 +1,13 @@
+{
+  "name": "Console2",
+  "aliases": [],
+  "trap": false,
+  "desc": "Console2 is a Windows console window enhancement that adds tabs and customizable appearance.",
+  "wiki": null,
+  "url": "https://sourceforge.net/projects/console/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-54"
+}

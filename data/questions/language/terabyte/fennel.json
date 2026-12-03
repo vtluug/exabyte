@@ -1,0 +1,15 @@
+{
+  "name": "Fennel",
+  "aliases": [
+    "Fennel language"
+  ],
+  "trap": false,
+  "desc": "Fennel is a Lisp dialect that compiles to Lua and runs on the Lua runtime.",
+  "wiki": null,
+  "url": "https://fennel-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "language-489"
+}

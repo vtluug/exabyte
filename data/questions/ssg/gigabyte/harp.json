@@ -1,0 +1,15 @@
+{
+  "name": "Harp",
+  "aliases": [
+    "HarpJS"
+  ],
+  "trap": false,
+  "desc": "Harp is a Node.js static web server and site generator.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ssg-28"
+}

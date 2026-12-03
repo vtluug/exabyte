@@ -1,0 +1,15 @@
+{
+  "name": "Regular expression denial of service",
+  "aliases": [
+    "ReDoS",
+    "regex DoS"
+  ],
+  "trap": false,
+  "desc": "Regular expression denial of service uses crafted input that triggers catastrophic backtracking in a regex, consuming CPU.",
+  "wiki": "ReDoS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-69"
+}

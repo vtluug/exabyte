@@ -1,0 +1,15 @@
+{
+  "name": "Gitea",
+  "aliases": [
+    "Gitea server"
+  ],
+  "trap": false,
+  "desc": "Gitea is a lightweight self-hosted Git service with issues, pull requests, and CI integrations.",
+  "wiki": null,
+  "url": "https://about.gitea.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "selfhosted-7"
+}

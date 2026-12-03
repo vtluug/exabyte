@@ -1,0 +1,15 @@
+{
+  "name": "Sculptris",
+  "aliases": [
+    "Sculptris Alpha"
+  ],
+  "trap": false,
+  "desc": "Sculptris is a free digital sculpting tool from Pixologic.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "modeling3d-46"
+}

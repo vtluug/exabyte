@@ -1,0 +1,12 @@
+{
+  "name": "GNUstep",
+  "aliases": [],
+  "trap": false,
+  "desc": "GNUstep is a free implementation of the OpenStep/Cocoa frameworks, including the AppKit-like GUI toolkit for Unix-like systems.",
+  "wiki": "GNUstep",
+  "url": "https://gnustep.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "uilibrary-90"
+}

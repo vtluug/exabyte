@@ -1,0 +1,15 @@
+{
+  "name": "Crossover cable",
+  "aliases": [
+    "Ethernet crossover cable"
+  ],
+  "trap": false,
+  "desc": "Crossover cable swaps Ethernet transmit and receive pairs.",
+  "wiki": "Ethernet crossover cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-32"
+}

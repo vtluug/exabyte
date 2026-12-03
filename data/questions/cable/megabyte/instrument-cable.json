@@ -1,0 +1,15 @@
+{
+  "name": "Instrument cable",
+  "aliases": [
+    "guitar cable"
+  ],
+  "trap": false,
+  "desc": "Instrument cable is an unbalanced audio cable for guitars and similar sources.",
+  "wiki": "Instrument cable",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-39"
+}

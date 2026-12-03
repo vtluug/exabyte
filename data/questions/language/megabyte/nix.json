@@ -1,0 +1,14 @@
+{
+  "id": "language-145",
+  "name": "Nix",
+  "wiki": "Nix (package manager)",
+  "aliases": [
+    "nix language",
+    "nix expression language"
+  ],
+  "source": "List of programming languages",
+  "views": 9772,
+  "desc": "Nix is a cross-platform package manager for Unix and Unix-like systems, with its own functional programming language used to configure those systems. Nix was developed in 2003 by Eelco Dolstra.",
+  "page_title": "Nix (package manager)",
+  "trap": false
+}

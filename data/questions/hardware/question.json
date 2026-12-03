@@ -1,0 +1,54 @@
+{
+  "id": "hardware",
+  "prompt": "Name a device manufacturer",
+  "short": "Device manufacturer",
+  "invalid": [
+    {
+      "match": [
+        "linux",
+        "windows",
+        "macos",
+        "ubuntu",
+        "debian",
+        "android"
+      ],
+      "message": "That is not a device manufacturer."
+    },
+    {
+      "match": [
+        "nvidia drivers",
+        "amd drivers",
+        "intel drivers"
+      ],
+      "message": "That is not a device manufacturer."
+    },
+    {
+      "match": [
+        "nvidia geforce",
+        "geforce"
+      ],
+      "message": "That is not a device manufacturer."
+    },
+    {
+      "match": [
+        "intel core",
+        "core i7"
+      ],
+      "message": "That is not a device manufacturer."
+    },
+    {
+      "match": [
+        "apple macbook",
+        "macbook"
+      ],
+      "message": "That is not a device manufacturer."
+    },
+    {
+      "match": [
+        "amd ryzen",
+        "ryzen"
+      ],
+      "message": "That is not a device manufacturer."
+    }
+  ]
+}

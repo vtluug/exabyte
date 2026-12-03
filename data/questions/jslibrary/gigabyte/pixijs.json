@@ -1,0 +1,15 @@
+{
+  "name": "PixiJS",
+  "aliases": [
+    "pixi",
+    "pixi.js"
+  ],
+  "trap": false,
+  "desc": "PixiJS is a 2D WebGL rendering library for interactive graphics, games and rich media, with a fast scene graph.",
+  "wiki": null,
+  "url": "https://pixijs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-89"
+}

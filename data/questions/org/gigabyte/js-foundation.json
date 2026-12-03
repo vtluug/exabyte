@@ -1,0 +1,15 @@
+{
+  "name": "JS Foundation",
+  "aliases": [
+    "JavaScript Foundation"
+  ],
+  "trap": false,
+  "desc": "The JS Foundation was a nonprofit that hosted JavaScript projects before merging into the OpenJS Foundation in 2019.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/JS_Foundation",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "org-32"
+}

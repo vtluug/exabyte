@@ -1,0 +1,14 @@
+{
+  "name": "Zed",
+  "aliases": [
+    "zed editor"
+  ],
+  "trap": false,
+  "desc": "Zed is a high-performance, collaborative code editor written in Rust by Zed Industries, with a GPU-accelerated UI.",
+  "wiki": "Zed (text editor)",
+  "url": "https://zed.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-20"
+}

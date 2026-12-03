@@ -1,0 +1,14 @@
+{
+  "name": "Invidious",
+  "aliases": [
+    "invidio.us"
+  ],
+  "trap": false,
+  "desc": "Invidious is an open-source, privacy-friendly frontend for YouTube that proxies videos without Google tracking.",
+  "wiki": "Invidious",
+  "url": "https://invidious.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "privacy-1"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ConsoleZ",
+  "aliases": [],
+  "trap": false,
+  "desc": "ConsoleZ is a fork of Console2 that adds more customization and taskbar features.",
+  "wiki": null,
+  "url": "https://github.com/cbucher/console",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "terminal-84"
+}

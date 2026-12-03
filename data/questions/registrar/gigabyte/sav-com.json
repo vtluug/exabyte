@@ -1,0 +1,15 @@
+{
+  "name": "Sav.com",
+  "aliases": [
+    "Sav"
+  ],
+  "trap": false,
+  "desc": "Sav.com is a domain registrar and marketplace.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "registrar-43"
+}

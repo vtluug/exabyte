@@ -1,0 +1,14 @@
+{
+  "name": "Quassel",
+  "aliases": [
+    "quassel irc"
+  ],
+  "trap": false,
+  "desc": "Quassel IRC is an open-source, distributed IRC client with a separate core and frontends.",
+  "wiki": "Quassel IRC",
+  "url": "https://quassel-irc.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-48"
+}

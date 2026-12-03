@@ -1,0 +1,15 @@
+{
+  "name": "Frostbite",
+  "aliases": [
+    "Frostbite Engine"
+  ],
+  "trap": false,
+  "desc": "EA DICE game engine used by the Battlefield and FIFA series.",
+  "wiki": "Frostbite (game engine)",
+  "url": "https://www.ea.com/frostbite",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gameengine-45"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "VSCodium",
+  "aliases": [],
+  "trap": false,
+  "desc": "VSCodium is a community-built, telemetry-free binary distribution of Visual Studio Code.",
+  "wiki": null,
+  "url": "https://vscodium.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "editor-18"
+}

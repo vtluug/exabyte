@@ -1,0 +1,13 @@
+{
+  "id": "distro-30",
+  "name": "Chimera Linux",
+  "wiki": "Chimera Linux",
+  "aliases": [
+    "chimera"
+  ],
+  "source": "List of Linux distributions",
+  "views": 4473,
+  "desc": "Chimera Linux is an independent (i.e. has no upstream), general-purpose, rolling-release Linux distribution. Its core feature is a system design approach based on alternative, modular software. It also aims for reproducible system configuration.",
+  "page_title": "Chimera Linux",
+  "trap": false
+}

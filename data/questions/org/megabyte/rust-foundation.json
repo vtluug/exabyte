@@ -1,0 +1,12 @@
+{
+  "name": "Rust Foundation",
+  "aliases": [],
+  "trap": false,
+  "desc": "The Rust Foundation, incorporated in 2021, is a nonprofit that supports the Rust programming language and its ecosystem.",
+  "wiki": "Rust Foundation",
+  "url": "https://foundation.rust-lang.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-21"
+}

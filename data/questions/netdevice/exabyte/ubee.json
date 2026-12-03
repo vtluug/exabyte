@@ -1,0 +1,15 @@
+{
+  "name": "Ubee",
+  "aliases": [
+    "Ubee Interactive"
+  ],
+  "trap": false,
+  "desc": "Ubee Interactive makes cable modems, gateways, and wireless networking equipment.",
+  "wiki": null,
+  "url": "https://www.ubeeinteractive.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "netdevice-80"
+}

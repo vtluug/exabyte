@@ -1,0 +1,16 @@
+{
+  "name": "Phusion Passenger",
+  "aliases": [
+    "Passenger",
+    "mod_passenger"
+  ],
+  "trap": false,
+  "desc": "Phusion Passenger is an application server that integrates with Apache and nginx to run Ruby, Python, and Node.js applications.",
+  "wiki": null,
+  "url": "https://www.phusionpassenger.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "webserver-34"
+}

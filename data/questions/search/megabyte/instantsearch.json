@@ -1,0 +1,15 @@
+{
+  "name": "InstantSearch",
+  "aliases": [
+    "Algolia InstantSearch"
+  ],
+  "trap": false,
+  "desc": "InstantSearch is Algolia's library for building instant search interfaces.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "search-29"
+}

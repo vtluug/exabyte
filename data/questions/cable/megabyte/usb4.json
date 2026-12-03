@@ -1,0 +1,15 @@
+{
+  "name": "USB4",
+  "aliases": [
+    "USB 4"
+  ],
+  "trap": false,
+  "desc": "USB4 is a high-speed USB standard that can carry data, video, and power.",
+  "wiki": "USB4",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-59"
+}

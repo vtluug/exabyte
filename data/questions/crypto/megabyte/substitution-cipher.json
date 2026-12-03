@@ -1,0 +1,15 @@
+{
+  "name": "Substitution cipher",
+  "aliases": [
+    "Simple substitution"
+  ],
+  "trap": false,
+  "desc": "A substitution cipher replaces each symbol with another according to a fixed mapping.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-45"
+}

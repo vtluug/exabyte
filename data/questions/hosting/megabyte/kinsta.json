@@ -1,0 +1,15 @@
+{
+  "name": "Kinsta",
+  "aliases": [
+    "Kinsta Hosting"
+  ],
+  "trap": false,
+  "desc": "Kinsta is a managed WordPress hosting provider.",
+  "wiki": null,
+  "url": "https://kinsta.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "hosting-24"
+}

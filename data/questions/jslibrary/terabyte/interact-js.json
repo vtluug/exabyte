@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-143",
+  "name": "Interact.js",
+  "aliases": [
+    "interactjs"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Interact.js provides drag, drop, and resize interactions for web apps.",
+  "wiki": null,
+  "url": "https://interactjs.io",
+  "trap": false
+}

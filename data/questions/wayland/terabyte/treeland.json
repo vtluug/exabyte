@@ -1,0 +1,15 @@
+{
+  "name": "Treeland",
+  "aliases": [
+    "Deepin Treeland",
+    "Treeland compositor"
+  ],
+  "trap": false,
+  "desc": "Treeland is the Wayland compositor developed for Deepin's DDE desktop environment.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-25"
+}

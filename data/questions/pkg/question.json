@@ -1,0 +1,54 @@
+{
+  "id": "pkg",
+  "prompt": "Name a package manager",
+  "short": "Package manager",
+  "invalid": [
+    {
+      "match": [
+        "linux",
+        "gnu/linux"
+      ],
+      "message": "That is not a package manager."
+    },
+    {
+      "match": [
+        "appimage"
+      ],
+      "message": "That is not a package manager."
+    },
+    {
+      "match": [
+        "docker",
+        "docker engine"
+      ],
+      "message": "That is not a package manager."
+    },
+    {
+      "match": [
+        "gnu stow",
+        "stow"
+      ],
+      "message": "That is not a package manager."
+    },
+    {
+      "match": [
+        "make",
+        "gmake",
+        "gnumake"
+      ],
+      "message": "That is not a package manager."
+    },
+    {
+      "match": [
+        "npx"
+      ],
+      "message": "That is not a package manager."
+    },
+    {
+      "match": [
+        "nixos"
+      ],
+      "message": "That is not a package manager."
+    }
+  ]
+}

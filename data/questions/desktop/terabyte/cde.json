@@ -1,0 +1,14 @@
+{
+  "name": "CDE",
+  "aliases": [
+    "common desktop environment"
+  ],
+  "trap": false,
+  "desc": "The Common Desktop Environment (CDE) is a Motif-based desktop environment for Unix workstations, standardized in the 1990s by major vendors.",
+  "wiki": "Common Desktop Environment",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-43"
+}

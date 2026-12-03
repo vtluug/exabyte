@@ -1,0 +1,16 @@
+{
+  "name": "FAST",
+  "aliases": [
+    "FAST Element",
+    "FAST design system"
+  ],
+  "trap": false,
+  "desc": "FAST is Microsoft's open-source library for building web components and design systems.",
+  "wiki": null,
+  "url": "https://www.fast.design/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-48"
+}

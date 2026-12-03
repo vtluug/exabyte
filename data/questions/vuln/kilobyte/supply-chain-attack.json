@@ -1,0 +1,14 @@
+{
+  "name": "Supply chain attack",
+  "aliases": [
+    "software supply chain attack"
+  ],
+  "trap": true,
+  "desc": "A supply chain attack compromises software, dependencies, or build systems upstream so downstream users install malicious or vulnerable code.",
+  "wiki": "Supply chain attack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-9"
+}

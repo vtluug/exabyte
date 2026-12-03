@@ -1,0 +1,12 @@
+{
+  "name": "OpenArena",
+  "aliases": [],
+  "trap": false,
+  "desc": "Free and open-source first-person shooter based on the Quake III Arena engine, with free assets and multiplayer arena combat.",
+  "wiki": "OpenArena",
+  "url": "https://openarena.ws",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-52"
+}

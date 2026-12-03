@@ -1,0 +1,15 @@
+{
+  "name": "SysVinit",
+  "aliases": [
+    "system v init",
+    "system v"
+  ],
+  "trap": true,
+  "desc": "SysVinit is the traditional System V-style Unix init, using runlevels and /etc/init.d scripts; it was long the default on Linux distributions.",
+  "wiki": "Init",
+  "url": "https://github.com/slicer69/sysvinit",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "init-2"
+}

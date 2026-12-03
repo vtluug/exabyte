@@ -1,0 +1,15 @@
+{
+  "name": "mKCP",
+  "aliases": [
+    "mKCP transport"
+  ],
+  "trap": false,
+  "desc": "mKCP is a reliable UDP transport used by v2ray.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "vpn-62"
+}

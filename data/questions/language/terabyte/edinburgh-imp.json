@@ -1,0 +1,11 @@
+{
+  "id": "language-477",
+  "name": "Edinburgh IMP",
+  "wiki": "Edinburgh IMP",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 192,
+  "desc": "Edinburgh IMP is a development of Atlas Autocode, initially developed around 1966-1969 at the University of Edinburgh, Scotland. It is a general-purpose programming language which was used heavily for systems programming. Expressively, IMP is highly similar to ALGOL and includes all the ALGOL-style block structure,",
+  "page_title": "Edinburgh IMP",
+  "trap": false
+}

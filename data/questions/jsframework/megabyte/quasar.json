@@ -1,0 +1,15 @@
+{
+  "name": "Quasar",
+  "aliases": [
+    "Quasar Framework"
+  ],
+  "trap": false,
+  "desc": "Quasar is a Vue.js framework for building responsive websites, PWAs, and cross-platform mobile and desktop apps.",
+  "wiki": null,
+  "url": "https://quasar.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-15"
+}

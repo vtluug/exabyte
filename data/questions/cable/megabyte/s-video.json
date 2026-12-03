@@ -1,0 +1,13 @@
+{
+  "name": "S-Video",
+  "aliases": [],
+  "trap": false,
+  "desc": "S-Video carries analog video with separate luminance and chrominance.",
+  "wiki": "S-Video",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-47"
+}

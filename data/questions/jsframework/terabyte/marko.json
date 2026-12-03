@@ -1,0 +1,15 @@
+{
+  "name": "Marko",
+  "aliases": [
+    "markojs",
+    "marko.js"
+  ],
+  "trap": false,
+  "desc": "Marko is an open-source, eBay-developed JavaScript framework for building fast server-rendered and streaming web applications with reactive components.",
+  "wiki": null,
+  "url": "https://markojs.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jsframework-54"
+}

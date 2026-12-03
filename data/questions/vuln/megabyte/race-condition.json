@@ -1,0 +1,15 @@
+{
+  "name": "Race condition",
+  "aliases": [
+    "race hazard",
+    "race condition vulnerability"
+  ],
+  "trap": false,
+  "desc": "A race condition lets concurrent operations interleave unpredictably, producing incorrect or insecure results.",
+  "wiki": "Race condition",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "vuln-25"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "AdvFS",
+  "aliases": [
+    "advanced file system"
+  ],
+  "trap": false,
+  "desc": "AdvFS was Digital's advanced filesystem for Tru64 UNIX, known for its domain-based volume management.",
+  "wiki": "AdvFS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-46"
+}

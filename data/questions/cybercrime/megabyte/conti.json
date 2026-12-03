@@ -1,0 +1,14 @@
+{
+  "name": "Conti",
+  "aliases": [
+    "Conti ransomware group"
+  ],
+  "trap": false,
+  "desc": "Conti was a Russian-speaking ransomware group that operated a ransomware-as-a-service model and leaked victim data.",
+  "wiki": "Conti (ransomware)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-11"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "game-34",
+  "name": "Antimatter Dimensions",
+  "aliases": [
+    "Antimatter",
+    "AD"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Antimatter Dimensions is an open-source incremental game about producing antimatter and unlocking dimensions.",
+  "wiki": null,
+  "url": "https://ivark.github.io/",
+  "trap": false
+}

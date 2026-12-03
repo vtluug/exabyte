@@ -1,0 +1,13 @@
+{
+  "id": "os-213",
+  "name": "MVT",
+  "wiki": "Multiprogramming with a Variable number of Tasks",
+  "aliases": [
+    "multiple variable tasks"
+  ],
+  "source": "List of operating systems",
+  "views": 0,
+  "desc": "",
+  "page_title": "OS/360 and successors",
+  "trap": false
+}

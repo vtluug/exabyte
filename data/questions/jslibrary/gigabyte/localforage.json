@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-70",
+  "name": "localForage",
+  "aliases": [
+    "localforage"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "localForage is a fast, simple storage library with an async IndexedDB-backed API.",
+  "wiki": null,
+  "url": "https://localforage.github.io/localForage",
+  "trap": false
+}

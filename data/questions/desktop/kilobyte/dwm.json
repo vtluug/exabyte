@@ -1,0 +1,14 @@
+{
+  "name": "dwm",
+  "aliases": [
+    "dynamic window manager"
+  ],
+  "trap": true,
+  "desc": "dwm is a minimalist dynamic tiling window manager for X11 by suckless.org; it is configured by editing C source and recompiling.",
+  "wiki": "Dwm",
+  "url": "https://dwm.suckless.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-7"
+}

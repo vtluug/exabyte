@@ -1,0 +1,15 @@
+{
+  "name": "Aloha Browser",
+  "aliases": [
+    "Aloha"
+  ],
+  "trap": false,
+  "desc": "Aloha Browser is a mobile web browser known for its built-in VPN and privacy features.",
+  "wiki": null,
+  "url": "https://alohabrowser.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-52"
+}

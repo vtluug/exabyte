@@ -1,0 +1,14 @@
+{
+  "name": "OpenJS Foundation",
+  "aliases": [
+    "OpenJS"
+  ],
+  "trap": false,
+  "desc": "The OpenJS Foundation, formed in 2019, is a Linux Foundation umbrella for JavaScript projects including Node.js and jQuery.",
+  "wiki": "OpenJS Foundation",
+  "url": "https://openjsf.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-48"
+}

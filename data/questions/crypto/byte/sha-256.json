@@ -1,0 +1,15 @@
+{
+  "name": "SHA-256",
+  "aliases": [
+    "SHA256"
+  ],
+  "trap": false,
+  "desc": "SHA-256 is a widely used cryptographic hash function from the SHA-2 family.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "crypto-10"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Redo",
+  "aliases": [
+    "redo build"
+  ],
+  "trap": false,
+  "desc": "Redo is a recursive build system inspired by djb's redo.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-70"
+}

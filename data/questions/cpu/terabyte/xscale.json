@@ -1,0 +1,15 @@
+{
+  "name": "XScale",
+  "aliases": [
+    "Intel XScale"
+  ],
+  "trap": false,
+  "desc": "ARM-based microprocessor family developed by Intel.",
+  "wiki": "XScale",
+  "url": "https://en.wikipedia.org/wiki/XScale",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cpu-70"
+}

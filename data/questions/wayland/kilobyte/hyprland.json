@@ -1,0 +1,14 @@
+{
+  "name": "Hyprland",
+  "aliases": [
+    "Hyprland compositor"
+  ],
+  "trap": true,
+  "desc": "Hyprland is a dynamic tiling compositor known for smooth animations, rounded corners, and extensive customization.",
+  "wiki": "Hyprland",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "wayland-5"
+}

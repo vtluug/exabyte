@@ -1,0 +1,13 @@
+{
+  "name": "HardenedBSD",
+  "aliases": [],
+  "trap": false,
+  "desc": "HardenedBSD is a FreeBSD-derived operating system focused on security hardening.",
+  "wiki": "HardenedBSD",
+  "url": "https://hardenedbsd.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "os-184"
+}

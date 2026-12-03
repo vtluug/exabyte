@@ -1,0 +1,15 @@
+{
+  "name": "Calix",
+  "aliases": [
+    "Calix Networks"
+  ],
+  "trap": false,
+  "desc": "Calix is an American company providing broadband access equipment and cloud software.",
+  "wiki": null,
+  "url": "https://www.calix.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-44"
+}

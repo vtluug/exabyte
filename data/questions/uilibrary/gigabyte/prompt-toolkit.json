@@ -1,0 +1,14 @@
+{
+  "id": "uilibrary-69",
+  "name": "prompt_toolkit",
+  "aliases": [
+    "prompt toolkit"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "prompt_toolkit is a Python library for interactive command lines and terminal UIs.",
+  "wiki": "Prompt Toolkit",
+  "url": "https://python-prompt-toolkit.readthedocs.io",
+  "trap": false
+}

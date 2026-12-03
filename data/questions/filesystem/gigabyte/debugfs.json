@@ -1,0 +1,15 @@
+{
+  "name": "debugfs",
+  "aliases": [
+    "debug fs"
+  ],
+  "trap": false,
+  "desc": "debugfs is a Linux pseudo-filesystem exposing kernel debugging information.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "filesystem-25"
+}

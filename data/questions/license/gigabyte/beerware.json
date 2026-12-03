@@ -1,0 +1,15 @@
+{
+  "name": "Beerware",
+  "aliases": [
+    "Beerware License"
+  ],
+  "trap": false,
+  "desc": "Beerware asks users to buy the author a beer if they find the software useful.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "license-46"
+}

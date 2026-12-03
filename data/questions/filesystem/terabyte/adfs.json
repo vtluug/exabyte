@@ -1,0 +1,15 @@
+{
+  "name": "ADFS",
+  "aliases": [
+    "advanced disc filing system"
+  ],
+  "trap": false,
+  "desc": "ADFS is Acorn's hierarchical filesystem for RISC OS and BBC Micro systems.",
+  "wiki": "Advanced Disc Filing System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "filesystem-45"
+}

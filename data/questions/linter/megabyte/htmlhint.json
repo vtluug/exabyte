@@ -1,0 +1,15 @@
+{
+  "name": "HTMLHint",
+  "aliases": [
+    "HTML Hint"
+  ],
+  "trap": false,
+  "desc": "HTMLHint is a static analysis tool for HTML.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-39"
+}

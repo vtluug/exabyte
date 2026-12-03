@@ -1,0 +1,14 @@
+{
+  "name": "9to5Mac",
+  "aliases": [
+    "9 to 5 Mac"
+  ],
+  "trap": false,
+  "desc": "9to5Mac is an Apple news site covering hardware, software, and the Apple ecosystem.",
+  "wiki": "9to5Mac",
+  "url": "https://9to5mac.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "news-64"
+}

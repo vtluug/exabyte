@@ -1,0 +1,14 @@
+{
+  "name": "Rio",
+  "aliases": [
+    "Rio Terminal"
+  ],
+  "trap": false,
+  "desc": "Rio is a GPU-accelerated terminal emulator written in Rust, using WebGPU for rendering.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "terminal-41"
+}

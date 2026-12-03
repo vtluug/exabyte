@@ -1,0 +1,15 @@
+{
+  "name": "Task",
+  "aliases": [
+    "Taskfile"
+  ],
+  "trap": false,
+  "desc": "Task is a task runner and build tool with YAML task definitions.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "buildsystem-53"
+}

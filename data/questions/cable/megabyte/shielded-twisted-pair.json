@@ -1,0 +1,15 @@
+{
+  "name": "Shielded twisted pair",
+  "aliases": [
+    "STP"
+  ],
+  "trap": false,
+  "desc": "Shielded twisted pair is Ethernet cable with shielding around the pairs.",
+  "wiki": "Twisted pair",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-51"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "GEM",
+  "aliases": [
+    "graphical environment manager"
+  ],
+  "trap": false,
+  "desc": "GEM (Graphical Environment Manager) was a windowed desktop environment from Digital Research for DOS, Atari ST and other systems.",
+  "wiki": "Graphical Environment Manager",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-72"
+}

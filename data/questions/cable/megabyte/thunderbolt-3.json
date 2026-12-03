@@ -1,0 +1,15 @@
+{
+  "name": "Thunderbolt 3",
+  "aliases": [
+    "TB3"
+  ],
+  "trap": false,
+  "desc": "Thunderbolt 3 uses USB-C connectors and carries up to 40 Gbit/s.",
+  "wiki": "Thunderbolt (interface)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cable-55"
+}

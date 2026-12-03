@@ -1,0 +1,16 @@
+{
+  "name": "ZeroMQ",
+  "aliases": [
+    "\u00d8MQ",
+    "ZMQ"
+  ],
+  "trap": false,
+  "desc": "ZeroMQ is a high-performance asynchronous messaging library.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-10"
+}

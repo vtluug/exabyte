@@ -1,0 +1,28 @@
+{
+  "id": "imageformat",
+  "prompt": "Name an image format",
+  "short": "Image format",
+  "invalid": [
+    {
+      "match": [
+        "image",
+        "format",
+        "file",
+        "file format",
+        "picture",
+        "photo",
+        "graphic",
+        "raster",
+        "vector",
+        "compression",
+        "codec",
+        "metadata",
+        "exif",
+        "icc",
+        "color profile",
+        "extension"
+      ],
+      "message": "That is not a specific image format."
+    }
+  ]
+}

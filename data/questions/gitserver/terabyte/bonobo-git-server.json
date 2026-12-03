@@ -1,0 +1,14 @@
+{
+  "name": "Bonobo Git Server",
+  "aliases": [
+    "Bonobo"
+  ],
+  "trap": false,
+  "desc": "Bonobo Git Server is an open-source self-hosted Git server for Windows with a web management interface.",
+  "wiki": null,
+  "url": "https://bonobogitserver.com",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "gitserver-32"
+}

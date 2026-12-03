@@ -1,0 +1,14 @@
+{
+  "name": "Dino",
+  "aliases": [
+    "dino xmpp"
+  ],
+  "trap": false,
+  "desc": "Dino is an open-source XMPP client for Linux with a modern GTK interface.",
+  "wiki": null,
+  "url": "https://dino.im",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "messaging-20"
+}

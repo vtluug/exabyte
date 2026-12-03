@@ -1,0 +1,15 @@
+{
+  "name": "OpenSBI",
+  "aliases": [
+    "open sbi"
+  ],
+  "trap": false,
+  "desc": "OpenSBI is the reference RISC-V Supervisor Binary Interface firmware used to boot rich operating systems on RISC-V platforms.",
+  "wiki": null,
+  "url": "https://github.com/riscv-software-src/opensbi",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "bootloader-39"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Ernie",
+  "aliases": [
+    "Baidu Ernie"
+  ],
+  "trap": false,
+  "desc": "Ernie is Baidu's family of language models.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-37"
+}

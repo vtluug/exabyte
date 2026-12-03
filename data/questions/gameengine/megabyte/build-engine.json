@@ -1,0 +1,13 @@
+{
+  "name": "Build engine",
+  "aliases": [],
+  "trap": false,
+  "desc": "The Build engine powered Duke Nukem 3D and other 1990s shooters.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "gameengine-43"
+}

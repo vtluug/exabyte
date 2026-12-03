@@ -1,0 +1,14 @@
+{
+  "name": "Lychee",
+  "aliases": [
+    "Lychee photo manager"
+  ],
+  "trap": false,
+  "desc": "Lychee is a self-hosted photo management tool with albums, sharing, and a clean web interface.",
+  "wiki": "Lychee (software)",
+  "url": "https://lycheeorg.github.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-52"
+}

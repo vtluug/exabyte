@@ -1,0 +1,14 @@
+{
+  "name": "Jetty",
+  "aliases": [
+    "Eclipse Jetty"
+  ],
+  "trap": false,
+  "desc": "Jetty is an open-source Java HTTP server and servlet container, often embedded directly in applications and frameworks.",
+  "wiki": "Jetty (web server)",
+  "url": "https://jetty.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-11"
+}

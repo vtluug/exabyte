@@ -1,0 +1,15 @@
+{
+  "name": "Shotcut",
+  "aliases": [
+    "Shot Cut"
+  ],
+  "trap": false,
+  "desc": "Shotcut is a free, cross-platform video editor.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videoeditor-11"
+}

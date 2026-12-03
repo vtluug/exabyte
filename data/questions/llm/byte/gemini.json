@@ -1,0 +1,15 @@
+{
+  "name": "Gemini",
+  "aliases": [
+    "Google Gemini"
+  ],
+  "trap": false,
+  "desc": "Gemini is Google's family of multimodal large language models.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "llm-3"
+}

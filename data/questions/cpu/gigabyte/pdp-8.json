@@ -1,0 +1,14 @@
+{
+  "name": "PDP-8",
+  "aliases": [
+    "pdp8"
+  ],
+  "trap": false,
+  "desc": "The PDP-8 is Digital Equipment Corporation's 12-bit minicomputer instruction set architecture from 1965, an early mass-market minicomputer.",
+  "wiki": "PDP-8",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cpu-34"
+}

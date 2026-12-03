@@ -1,0 +1,14 @@
+{
+  "name": "GandCrab",
+  "aliases": [
+    "Gand Crab"
+  ],
+  "trap": false,
+  "desc": "GandCrab was a ransomware group that operated a ransomware-as-a-service program before retiring in 2019.",
+  "wiki": "GandCrab",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "cybercrime-56"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Autodesk Smoke",
+  "aliases": [
+    "Smoke"
+  ],
+  "trap": false,
+  "desc": "Discontinued Autodesk video editing and compositing system.",
+  "wiki": "Autodesk Smoke",
+  "url": "https://en.wikipedia.org/wiki/Autodesk_Smoke",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videoeditor-61"
+}

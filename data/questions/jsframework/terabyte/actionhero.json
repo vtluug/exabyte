@@ -1,0 +1,13 @@
+{
+  "name": "ActionHero",
+  "aliases": [],
+  "trap": false,
+  "desc": "ActionHero is a Node.js API framework for building scalable APIs, servers, and background tasks.",
+  "wiki": null,
+  "url": "https://www.actionherojs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "jsframework-36"
+}

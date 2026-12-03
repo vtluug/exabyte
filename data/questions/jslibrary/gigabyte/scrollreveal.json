@@ -1,0 +1,14 @@
+{
+  "id": "jslibrary-99",
+  "name": "ScrollReveal",
+  "aliases": [
+    "scroll reveal"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "ScrollReveal is a library for revealing elements with animations as the page scrolls.",
+  "wiki": null,
+  "url": "https://scrollrevealjs.org",
+  "trap": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rdist",
+  "aliases": [
+    "remote distribution"
+  ],
+  "trap": false,
+  "desc": "rdist is an old Unix utility and protocol for distributing and synchronizing files across multiple hosts.",
+  "wiki": "Rdist",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "protocol-30"
+}

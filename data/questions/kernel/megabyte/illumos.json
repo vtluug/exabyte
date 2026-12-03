@@ -1,0 +1,13 @@
+{
+  "id": "kernel-10",
+  "name": "illumos",
+  "wiki": "Illumos",
+  "aliases": [
+    "illumos kernel"
+  ],
+  "source": "curated kernel list",
+  "views": 8716,
+  "desc": "Illumos (stylized as \"illumos\") is a partly free and open-source Unix operating system. It has been developed since 2010 and is based on OpenSolaris, after the discontinuation of that product by Oracle. It comprises a kernel, device drivers, system libraries, and utility software for system administration.",
+  "page_title": "Illumos",
+  "trap": false
+}

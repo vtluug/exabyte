@@ -1,0 +1,13 @@
+{
+  "id": "os-7",
+  "name": "NetBSD",
+  "wiki": "NetBSD",
+  "aliases": [
+    "net bsd"
+  ],
+  "source": "List of operating systems",
+  "views": 14320,
+  "desc": "NetBSD is a free and open-source Unix-like operating system based on the Berkeley Software Distribution (BSD). It was the first open-source BSD descendant officially released after 386BSD was forked. It continues to be actively developed and is available for many platforms, including servers, desktops,",
+  "page_title": "NetBSD",
+  "trap": false
+}

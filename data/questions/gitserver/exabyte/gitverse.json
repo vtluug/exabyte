@@ -1,0 +1,15 @@
+{
+  "name": "GitVerse",
+  "aliases": [
+    "gitverse.ru"
+  ],
+  "trap": false,
+  "desc": "GitVerse is a Russian Git hosting platform with CI/CD and collaboration features.",
+  "wiki": null,
+  "url": "https://gitverse.ru/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "gitserver-47"
+}

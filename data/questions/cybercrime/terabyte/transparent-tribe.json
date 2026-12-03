@@ -1,0 +1,16 @@
+{
+  "name": "Transparent Tribe",
+  "aliases": [
+    "APT36",
+    "Transparent Tribe APT"
+  ],
+  "trap": false,
+  "desc": "A Pakistan-linked cyberespionage group, tracked as APT36, that targets Indian government and military entities.",
+  "wiki": null,
+  "url": "https://attack.mitre.org/groups/G0134/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cybercrime-68"
+}

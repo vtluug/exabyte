@@ -1,0 +1,13 @@
+{
+  "name": "Sevalla",
+  "aliases": [],
+  "trap": false,
+  "desc": "Sevalla is an application hosting platform launched by the Kinsta team that also offers static site hosting.",
+  "wiki": null,
+  "url": "https://sevalla.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "statichost-38"
+}

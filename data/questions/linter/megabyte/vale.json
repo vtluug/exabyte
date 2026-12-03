@@ -1,0 +1,15 @@
+{
+  "name": "Vale",
+  "aliases": [
+    "Vale prose linter"
+  ],
+  "trap": false,
+  "desc": "Vale is a syntax-aware prose linter for documentation.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "linter-62"
+}

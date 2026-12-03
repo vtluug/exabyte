@@ -1,0 +1,15 @@
+{
+  "name": "Celery",
+  "aliases": [
+    "Celery queue"
+  ],
+  "trap": false,
+  "desc": "Celery is a distributed task queue for Python.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "messagequeue-25"
+}

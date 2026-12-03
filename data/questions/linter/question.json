@@ -1,0 +1,21 @@
+{
+  "id": "linter",
+  "prompt": "Name a linter or formatter",
+  "short": "Linter or formatter",
+  "invalid": [
+    {
+      "match": [
+        "linter",
+        "formatter",
+        "lint",
+        "format",
+        "compiler",
+        "debugger",
+        "style",
+        "code quality",
+        "static analysis"
+      ],
+      "message": "That is not a specific linter or formatter."
+    }
+  ]
+}

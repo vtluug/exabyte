@@ -1,0 +1,15 @@
+{
+  "name": "Matter.js",
+  "aliases": [
+    "matter",
+    "matterjs"
+  ],
+  "trap": false,
+  "desc": "Matter.js is a 2D rigid-body physics engine library for the web, offering bodies, constraints, collisions and composite shapes.",
+  "wiki": null,
+  "url": "https://brm.io/matter-js",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "jslibrary-77"
+}

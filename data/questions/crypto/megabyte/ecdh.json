@@ -1,0 +1,15 @@
+{
+  "name": "ECDH",
+  "aliases": [
+    "Elliptic Curve Diffie-Hellman"
+  ],
+  "trap": false,
+  "desc": "A key agreement protocol that derives a shared secret from elliptic-curve public and private keys.",
+  "wiki": null,
+  "url": "https://en.wikipedia.org/wiki/Elliptic-curve_Diffie%E2%80%93Hellman",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "crypto-32"
+}

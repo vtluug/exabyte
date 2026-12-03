@@ -1,0 +1,14 @@
+{
+  "name": "Mongoose",
+  "aliases": [
+    "Mongoose Web Server"
+  ],
+  "trap": false,
+  "desc": "Mongoose is a small embeddable open-source web server and networking library used in embedded and IoT products.",
+  "wiki": "Mongoose (web server)",
+  "url": "https://mongoose.ws",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "webserver-27"
+}

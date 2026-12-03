@@ -1,0 +1,14 @@
+{
+  "name": "Miniflux",
+  "aliases": [
+    "Miniflux RSS"
+  ],
+  "trap": false,
+  "desc": "Miniflux is a minimalist, self-hosted RSS and Atom feed reader with a simple web interface and API.",
+  "wiki": "Miniflux",
+  "url": "https://miniflux.app",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "selfhosted-24"
+}

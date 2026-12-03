@@ -1,0 +1,14 @@
+{
+  "name": "NFS",
+  "aliases": [
+    "Network File System"
+  ],
+  "trap": false,
+  "desc": "NFS is a network filesystem protocol for sharing directories between Unix-like systems.",
+  "wiki": "Network File System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "new pack",
+  "id": "filesystem-13"
+}

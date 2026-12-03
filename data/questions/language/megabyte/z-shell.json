@@ -1,0 +1,13 @@
+{
+  "id": "language-209",
+  "name": "Z shell",
+  "wiki": "Z shell",
+  "aliases": [
+    "zsh"
+  ],
+  "source": "List of programming languages",
+  "views": 8683,
+  "desc": "The Z shell (Zsh) is a shell and a command-line interpreter for shell scripts. Zsh mostly maintains the Bourne shell's syntax and behavior,",
+  "page_title": "Z shell",
+  "trap": false
+}

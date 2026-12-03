@@ -1,0 +1,11 @@
+{
+  "id": "language-469",
+  "name": "Cuneiform",
+  "wiki": "Cuneiform (programming language)",
+  "aliases": [],
+  "source": "List of programming languages",
+  "views": 530,
+  "desc": "Cuneiform is an open-source workflow language for large-scale scientific data analysis. It is a statically typed functional programming language promoting parallel computing. It features a versatile foreign function interface allowing users to integrate software from many external programming languages.",
+  "page_title": "Cuneiform (programming language)",
+  "trap": false
+}

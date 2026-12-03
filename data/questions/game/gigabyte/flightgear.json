@@ -1,0 +1,14 @@
+{
+  "name": "FlightGear",
+  "aliases": [
+    "FGFS"
+  ],
+  "trap": false,
+  "desc": "Free and open-source flight simulator project started in 1997, offering realistic aircraft, scenery, and multiplayer flight.",
+  "wiki": "FlightGear",
+  "url": "https://www.flightgear.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "game-43"
+}

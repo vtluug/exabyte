@@ -1,0 +1,16 @@
+{
+  "name": "BeagleBoard",
+  "aliases": [
+    "BeagleBoard.org",
+    "BeagleBone"
+  ],
+  "trap": false,
+  "desc": "BeagleBoard.org designs open-source single-board computers such as the BeagleBone.",
+  "wiki": "BeagleBoard",
+  "url": "https://beagleboard.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hardware-143"
+}

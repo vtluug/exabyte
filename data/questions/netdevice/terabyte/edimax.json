@@ -1,0 +1,15 @@
+{
+  "name": "Edimax",
+  "aliases": [
+    "Edimax Technology"
+  ],
+  "trap": false,
+  "desc": "Edimax is a Taiwanese networking equipment manufacturer.",
+  "wiki": null,
+  "url": "https://www.edimax.com",
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "netdevice-66"
+}

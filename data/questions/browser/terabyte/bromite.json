@@ -1,0 +1,13 @@
+{
+  "name": "Bromite",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bromite was an open-source Chromium fork for Android with built-in ad blocking and privacy enhancements.",
+  "wiki": null,
+  "url": "https://www.bromite.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "browser-111"
+}

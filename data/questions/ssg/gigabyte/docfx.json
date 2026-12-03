@@ -1,0 +1,15 @@
+{
+  "name": "DocFX",
+  "aliases": [
+    "DocFX CLI"
+  ],
+  "trap": false,
+  "desc": "DocFX is a .NET documentation generator that produces static documentation sites.",
+  "wiki": null,
+  "url": "https://dotnet.github.io/docfx/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ssg-24"
+}

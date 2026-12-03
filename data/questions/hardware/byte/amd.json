@@ -1,0 +1,14 @@
+{
+  "id": "hardware-2",
+  "name": "AMD",
+  "wiki": "Advanced Micro Devices",
+  "aliases": [
+    "Advanced Micro Devices",
+    "ati"
+  ],
+  "source": "List of computer hardware manufacturers",
+  "views": 202531,
+  "desc": "Advanced Micro Devices, Inc. (AMD) is an American multinational semiconductor company headquartered in Santa Clara, California. It develops central processing units (CPUs), graphics processing units (GPUs), field-programmable gate arrays (FPGAs), system-on-chips (SoCs), and high-performance computer components.",
+  "page_title": "AMD",
+  "trap": false
+}

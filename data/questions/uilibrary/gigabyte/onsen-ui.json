@@ -1,0 +1,15 @@
+{
+  "name": "Onsen UI",
+  "aliases": [
+    "Onsen"
+  ],
+  "trap": false,
+  "desc": "Onsen UI is a UI framework for building hybrid and progressive web apps with Angular, React, or Vue.",
+  "wiki": null,
+  "url": "https://onsen.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "uilibrary-65"
+}

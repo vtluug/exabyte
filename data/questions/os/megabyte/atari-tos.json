@@ -1,0 +1,14 @@
+{
+  "id": "os-26",
+  "name": "Atari TOS",
+  "wiki": "Atari TOS",
+  "aliases": [
+    "tos",
+    "the operating system"
+  ],
+  "source": "List of operating systems",
+  "views": 2149,
+  "desc": "TOS (The Operating System) is the operating system of the Atari ST range of computers. This range includes the 520ST and 1040ST, their STF/M/FM and STE variants and the Mega ST/STE. Later, 32-bit machines (TT, Falcon030) were developed using a new version of TOS, called MultiTOS, which allowed multitasking.",
+  "page_title": "Atari TOS",
+  "trap": false
+}

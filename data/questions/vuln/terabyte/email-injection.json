@@ -1,0 +1,15 @@
+{
+  "name": "Email injection",
+  "aliases": [
+    "mail injection"
+  ],
+  "trap": false,
+  "desc": "Email injection abuses mail headers or SMTP commands through unsanitized form input.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "options expansion",
+  "manual_tier": true,
+  "id": "vuln-89"
+}

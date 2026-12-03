@@ -1,0 +1,15 @@
+{
+  "name": "RememBear",
+  "aliases": [
+    "Remem Bear"
+  ],
+  "trap": false,
+  "desc": "RememBear is a password manager from TunnelBear.",
+  "wiki": null,
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "passwordmanager-60"
+}

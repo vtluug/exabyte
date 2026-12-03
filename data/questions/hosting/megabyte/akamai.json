@@ -1,0 +1,16 @@
+{
+  "name": "Akamai",
+  "aliases": [
+    "Akamai Technologies",
+    "Akamai Connected Cloud"
+  ],
+  "trap": false,
+  "desc": "Akamai is a content delivery and cloud hosting company with a large edge network.",
+  "wiki": "Akamai Technologies",
+  "url": "https://www.akamai.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hosting-10"
+}

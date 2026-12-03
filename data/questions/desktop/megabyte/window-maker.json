@@ -1,0 +1,14 @@
+{
+  "name": "Window Maker",
+  "aliases": [
+    "windowmaker"
+  ],
+  "trap": false,
+  "desc": "Window Maker is a NeXTSTEP-inspired window manager for X11 and part of GNUstep, known for its dock and application icons.",
+  "wiki": "Window Maker",
+  "url": "https://www.windowmaker.org",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "desktop-19"
+}

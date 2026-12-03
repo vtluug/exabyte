@@ -1,0 +1,14 @@
+{
+  "name": "Cloud Native Computing Foundation",
+  "aliases": [
+    "CNCF"
+  ],
+  "trap": false,
+  "desc": "The Cloud Native Computing Foundation, founded in 2015 under the Linux Foundation, hosts Kubernetes, Prometheus, and other cloud-native projects.",
+  "wiki": "Cloud Native Computing Foundation",
+  "url": "https://www.cncf.io",
+  "views": 0,
+  "page_title": null,
+  "source": "extra pack",
+  "id": "org-13"
+}
