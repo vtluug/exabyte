@@ -1,0 +1,752 @@
+{
+  "categories": {
+    "templateengine": [
+      {
+        "name": "Jakarta Server Pages",
+        "aliases": ["JSP", "JavaServer Pages"],
+        "tier": 3,
+        "desc": "Jakarta Server Pages, formerly JavaServer Pages, is a Java technology for generating dynamic web pages on the server.",
+        "url": "https://jakarta.ee/specifications/pages/",
+        "wiki": "Jakarta Server Pages"
+      },
+      {
+        "name": "StringTemplate",
+        "aliases": [],
+        "tier": 4,
+        "desc": "StringTemplate is a Java template engine by Terence Parr designed for generating source code and structured text.",
+        "url": "https://www.stringtemplate.org/",
+        "wiki": null
+      },
+      {
+        "name": "Closure Templates",
+        "aliases": ["Soy", "Soy templates"],
+        "tier": 4,
+        "desc": "Closure Templates, also known as Soy, is Google's template system for Java and JavaScript.",
+        "url": "https://github.com/google/closure-templates",
+        "wiki": null
+      },
+      {
+        "name": "Tornado templates",
+        "aliases": ["Tornado template engine"],
+        "tier": 4,
+        "desc": "Tornado templates are the Python templating system built into the Tornado web framework.",
+        "url": "https://www.tornadoweb.org/en/stable/template.html",
+        "wiki": null
+      },
+      {
+        "name": "Kajiki",
+        "aliases": ["Kajiki templates"],
+        "tier": 6,
+        "desc": "Kajiki is a fast XML-based Python template engine that compiles templates to Python code.",
+        "url": "https://pypi.org/project/Kajiki/",
+        "wiki": null
+      },
+      {
+        "name": "Scalate",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Scalate is a Scala template engine that supports several template syntaxes.",
+        "url": "https://scalate.github.io/scalate/",
+        "wiki": null
+      },
+      {
+        "name": "Twirl",
+        "aliases": ["Twirl templates"],
+        "tier": 5,
+        "desc": "Twirl is the Scala template engine used by the Play Framework.",
+        "url": "https://www.playframework.com/documentation/3.0.x/ScalaTemplates",
+        "wiki": null
+      },
+      {
+        "name": "T4",
+        "aliases": ["T4 templates", "Text Template Transformation Toolkit"],
+        "tier": 5,
+        "desc": "T4 is Microsoft's text template transformation toolkit for generating code and other text in .NET.",
+        "url": "https://learn.microsoft.com/en-us/visualstudio/modeling/code-generation-and-t4-text-templates",
+        "wiki": "Text Template Transformation Toolkit"
+      },
+      {
+        "name": "DotLiquid",
+        "aliases": [],
+        "tier": 5,
+        "desc": "DotLiquid is a .NET port of the Liquid template language.",
+        "url": "https://github.com/dotliquid/dotliquid",
+        "wiki": null
+      },
+      {
+        "name": "Scriban",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Scriban is a .NET template engine and scripting language.",
+        "url": "https://github.com/scriban/scriban",
+        "wiki": null
+      },
+      {
+        "name": "Plates",
+        "aliases": ["PlatesPHP"],
+        "tier": 5,
+        "desc": "Plates is a native PHP templating system that uses plain PHP templates.",
+        "url": "https://platesphp.com/",
+        "wiki": null
+      },
+      {
+        "name": "Swig",
+        "aliases": ["Swig template engine"],
+        "tier": 5,
+        "desc": "Swig is a JavaScript template engine inspired by Django and Jinja.",
+        "url": "https://github.com/paularmstrong/swig",
+        "wiki": null
+      },
+      {
+        "name": "Zope Page Templates",
+        "aliases": ["ZPT", "Zope templates"],
+        "tier": 5,
+        "desc": "Zope Page Templates is an XML-based templating system from the Zope web framework.",
+        "url": "https://pagetemplates.readthedocs.io/en/latest/",
+        "wiki": "Zope Page Templates"
+      },
+      {
+        "name": "Facelets",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Facelets is the view description and templating technology for Jakarta Faces.",
+        "url": "https://jakarta.ee/specifications/faces/",
+        "wiki": "Facelets"
+      },
+      {
+        "name": "Apache Tiles",
+        "aliases": ["Tiles"],
+        "tier": 5,
+        "desc": "Apache Tiles is a templating framework for composing web pages from reusable fragments.",
+        "url": "https://tiles.apache.org/",
+        "wiki": "Apache Tiles"
+      }
+    ],
+    "database": [
+      {
+        "name": "MaxDB",
+        "aliases": ["SAP MaxDB", "SAP DB"],
+        "tier": 5,
+        "desc": "MaxDB is a relational database management system from SAP, formerly known as SAP DB and based on the Adabas D codebase.",
+        "url": "https://maxdb.sap.com/",
+        "wiki": "MaxDB"
+      },
+      {
+        "name": "Amazon Aurora",
+        "aliases": ["Aurora"],
+        "tier": 3,
+        "desc": "Amazon Aurora is a MySQL- and PostgreSQL-compatible relational database service from AWS.",
+        "url": "https://aws.amazon.com/rds/aurora/",
+        "wiki": "Amazon Aurora"
+      },
+      {
+        "name": "Google Spanner",
+        "aliases": ["Spanner"],
+        "tier": 3,
+        "desc": "Google Spanner is a globally distributed, horizontally scalable relational database service.",
+        "url": "https://cloud.google.com/spanner",
+        "wiki": "Spanner (database)"
+      },
+      {
+        "name": "SingleStore",
+        "aliases": ["MemSQL"],
+        "tier": 4,
+        "desc": "SingleStore is a distributed SQL database designed for real-time analytics and transactional workloads, formerly known as MemSQL.",
+        "url": "https://www.singlestore.com/",
+        "wiki": "SingleStore"
+      },
+      {
+        "name": "Oracle TimesTen",
+        "aliases": ["TimesTen"],
+        "tier": 5,
+        "desc": "Oracle TimesTen is an in-memory relational database designed for low-latency applications.",
+        "url": "https://en.wikipedia.org/wiki/TimesTen",
+        "wiki": "TimesTen"
+      },
+      {
+        "name": "SAP SQL Anywhere",
+        "aliases": ["SQL Anywhere", "Sybase SQL Anywhere"],
+        "tier": 5,
+        "desc": "SAP SQL Anywhere is an embedded relational database management system originally developed by Sybase.",
+        "url": "https://en.wikipedia.org/wiki/SQL_Anywhere",
+        "wiki": "SQL Anywhere"
+      },
+      {
+        "name": "Adabas",
+        "aliases": ["Software AG Adabas"],
+        "tier": 5,
+        "desc": "Adabas is a mainframe database management system from Software AG.",
+        "url": "https://en.wikipedia.org/wiki/ADABAS",
+        "wiki": "ADABAS"
+      },
+      {
+        "name": "IBM IMS",
+        "aliases": ["IMS", "Information Management System"],
+        "tier": 4,
+        "desc": "IBM IMS is a hierarchical database and transaction management system for mainframes.",
+        "url": "https://www.ibm.com/products/ims",
+        "wiki": "IBM Information Management System"
+      },
+      {
+        "name": "CA IDMS",
+        "aliases": ["IDMS"],
+        "tier": 6,
+        "desc": "CA IDMS is a network-model database management system for mainframes, now maintained by Broadcom.",
+        "url": "https://en.wikipedia.org/wiki/IDMS",
+        "wiki": "IDMS"
+      },
+      {
+        "name": "CA Datacom",
+        "aliases": ["Datacom"],
+        "tier": 6,
+        "desc": "CA Datacom is a mainframe relational database management system from Broadcom.",
+        "url": "https://en.wikipedia.org/wiki/CA_Datacom",
+        "wiki": "CA Datacom"
+      },
+      {
+        "name": "Riak",
+        "aliases": ["Riak KV"],
+        "tier": 5,
+        "desc": "Riak is a distributed NoSQL key-value database designed for high availability and scalability.",
+        "url": "https://riak.com/",
+        "wiki": null
+      },
+      {
+        "name": "InterSystems IRIS",
+        "aliases": ["IRIS Data Platform"],
+        "tier": 4,
+        "desc": "InterSystems IRIS is a data platform that combines a multi-model database with application development and interoperability tools.",
+        "url": "https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls",
+        "wiki": null
+      },
+      {
+        "name": "Microsoft Jet Database Engine",
+        "aliases": ["Microsoft Jet", "Jet Database Engine"],
+        "tier": 5,
+        "desc": "The Microsoft Jet Database Engine is the database engine behind Microsoft Access and several legacy Windows applications.",
+        "url": "https://en.wikipedia.org/wiki/Microsoft_Jet_Database_Engine",
+        "wiki": "Microsoft Jet Database Engine"
+      },
+      {
+        "name": "4D",
+        "aliases": ["4th Dimension"],
+        "tier": 5,
+        "desc": "4D is an integrated relational database and application development platform.",
+        "url": "https://www.4d.com/",
+        "wiki": "4th Dimension (software)"
+      },
+      {
+        "name": "FileMaker",
+        "aliases": ["FileMaker Pro", "Claris FileMaker"],
+        "tier": 4,
+        "desc": "FileMaker is a low-code database application platform from Claris, a subsidiary of Apple.",
+        "url": "https://www.claris.com/filemaker/",
+        "wiki": "FileMaker"
+      },
+      {
+        "name": "Aerospike",
+        "aliases": ["Aerospike Database"],
+        "tier": 4,
+        "desc": "Aerospike is a distributed NoSQL key-value database designed for high-throughput, low-latency workloads.",
+        "url": "https://aerospike.com/",
+        "wiki": "Aerospike (database)"
+      },
+      {
+        "name": "ScyllaDB",
+        "aliases": ["Scylla"],
+        "tier": 4,
+        "desc": "ScyllaDB is a Cassandra-compatible distributed NoSQL database written in C++.",
+        "url": "https://www.scylladb.com/",
+        "wiki": "ScyllaDB"
+      },
+      {
+        "name": "Apache Doris",
+        "aliases": ["Doris"],
+        "tier": 4,
+        "desc": "Apache Doris is a real-time analytical database for high-performance SQL queries.",
+        "url": "https://doris.apache.org/",
+        "wiki": null
+      },
+      {
+        "name": "Apache Impala",
+        "aliases": ["Impala"],
+        "tier": 4,
+        "desc": "Apache Impala is a massively parallel SQL query engine for data stored in Hadoop.",
+        "url": "https://impala.apache.org/",
+        "wiki": "Apache Impala"
+      },
+      {
+        "name": "Trino",
+        "aliases": ["TrinoDB", "PrestoSQL"],
+        "tier": 4,
+        "desc": "Trino is a distributed SQL query engine for querying large data sources.",
+        "url": "https://trino.io/",
+        "wiki": "Trino (SQL query engine)"
+      }
+    ],
+    "ssg": [
+      {
+        "name": "Gridsome",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Gridsome is a Vue-powered static site generator for building fast websites and apps.",
+        "url": "https://gridsome.org/",
+        "wiki": null
+      },
+      {
+        "name": "DocFX",
+        "aliases": ["DocFX CLI"],
+        "tier": 4,
+        "desc": "DocFX is a .NET documentation generator that produces static documentation sites.",
+        "url": "https://dotnet.github.io/docfx/",
+        "wiki": null
+      },
+      {
+        "name": "Antora",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Antora is a static site generator for AsciiDoc documentation sites.",
+        "url": "https://antora.org/",
+        "wiki": "Antora"
+      },
+      {
+        "name": "Statiq",
+        "aliases": ["Statiq Web"],
+        "tier": 5,
+        "desc": "Statiq is a .NET static site generation framework and the successor to Wyam.",
+        "url": "https://www.statiq.dev/web",
+        "wiki": null
+      },
+      {
+        "name": "Franklin",
+        "aliases": ["Franklin.jl"],
+        "tier": 5,
+        "desc": "Franklin is a static site generator for Julia, aimed at technical blogs and documentation.",
+        "url": "https://franklinjl.org/",
+        "wiki": null
+      },
+      {
+        "name": "Hyde",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Hyde is a Python static site generator built on the Jinja2 template engine.",
+        "url": "https://hyde.github.io/",
+        "wiki": null
+      },
+      {
+        "name": "Octopress",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Octopress is a blogging framework built on top of Jekyll.",
+        "url": "https://octopress.org/",
+        "wiki": null
+      },
+      {
+        "name": "Org publish",
+        "aliases": ["Org mode publishing"],
+        "tier": 5,
+        "desc": "Org publish is Org mode's built-in system for exporting notes to static HTML pages.",
+        "url": "https://orgmode.org/manual/Publishing.html",
+        "wiki": "Org-mode"
+      },
+      {
+        "name": "Cryogen",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Cryogen is a static site generator written in Clojure.",
+        "url": "https://cryogenweb.org/",
+        "wiki": null
+      },
+      {
+        "name": "Soupault",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Soupault is an HTML-focused static site generator with Lua-based plugins.",
+        "url": "https://soupault.net/",
+        "wiki": null
+      },
+      {
+        "name": "Publish",
+        "aliases": ["Publish static site generator"],
+        "tier": 6,
+        "desc": "Publish is a Swift static site generator that uses a Swift DSL for site definitions.",
+        "url": "https://github.com/JohnSundell/Publish",
+        "wiki": null
+      },
+      {
+        "name": "Coleslaw",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Coleslaw is a static site generator written in Common Lisp.",
+        "url": "https://github.com/coleslaw-org/coleslaw",
+        "wiki": null
+      },
+      {
+        "name": "Frog",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Frog is a static site generator for Racket.",
+        "url": "https://github.com/greghendershott/frog",
+        "wiki": null
+      },
+      {
+        "name": "Wyam",
+        "aliases": ["Wyam static site generator"],
+        "tier": 5,
+        "desc": "Wyam is a .NET static site generator and the predecessor to Statiq.",
+        "url": "https://en.wikipedia.org/wiki/Wyam",
+        "wiki": "Wyam"
+      },
+      {
+        "name": "Cactus",
+        "aliases": ["Cactus static site generator"],
+        "tier": 6,
+        "desc": "Cactus is a Python static site generator for simple websites.",
+        "url": "https://github.com/eudicots/Cactus",
+        "wiki": null
+      }
+    ],
+    "cicd": [
+      {
+        "name": "AWS CodeDeploy",
+        "aliases": ["CodeDeploy"],
+        "tier": 4,
+        "desc": "AWS CodeDeploy is a deployment automation service for applications running on EC2, Lambda, and ECS.",
+        "url": "https://aws.amazon.com/codedeploy/",
+        "wiki": null
+      },
+      {
+        "name": "Google Cloud Deploy",
+        "aliases": ["Cloud Deploy"],
+        "tier": 5,
+        "desc": "Google Cloud Deploy is a managed continuous delivery service for GKE and Cloud Run.",
+        "url": "https://cloud.google.com/deploy",
+        "wiki": null
+      },
+      {
+        "name": "BuildMaster",
+        "aliases": [],
+        "tier": 5,
+        "desc": "BuildMaster is a CI/CD and release automation tool from Inedo.",
+        "url": "https://inedo.com/buildmaster",
+        "wiki": null
+      },
+      {
+        "name": "FinalBuilder",
+        "aliases": [],
+        "tier": 5,
+        "desc": "FinalBuilder is a Windows build and release automation tool from VSoft Technologies.",
+        "url": "https://www.finalbuilder.com/",
+        "wiki": null
+      },
+      {
+        "name": "Skaffold",
+        "aliases": ["Skaffold CLI"],
+        "tier": 5,
+        "desc": "Skaffold is a command-line tool from Google for continuous development and deployment of Kubernetes applications.",
+        "url": "https://skaffold.dev/",
+        "wiki": null
+      },
+      {
+        "name": "UrbanCode Deploy",
+        "aliases": ["IBM UrbanCode Deploy", "uDeploy"],
+        "tier": 5,
+        "desc": "IBM UrbanCode Deploy is an application deployment automation tool for multi-tier environments.",
+        "url": "https://en.wikipedia.org/wiki/UrbanCode",
+        "wiki": "UrbanCode"
+      },
+      {
+        "name": "Keptn",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Keptn is a CNCF project for automated lifecycle orchestration of cloud-native applications.",
+        "url": "https://keptn.sh/stable/",
+        "wiki": null
+      },
+      {
+        "name": "Kargo",
+        "aliases": ["Kargo CD"],
+        "tier": 5,
+        "desc": "Kargo is a Kubernetes application promotion and GitOps continuous delivery tool from Akuity.",
+        "url": "https://kargo.io/",
+        "wiki": null
+      },
+      {
+        "name": "PipeCD",
+        "aliases": ["PipeCD GitOps"],
+        "tier": 6,
+        "desc": "PipeCD is a GitOps continuous delivery platform for Kubernetes and other deployment targets.",
+        "url": "https://pipecd.dev/",
+        "wiki": null
+      },
+      {
+        "name": "Argo Rollouts",
+        "aliases": ["Rollouts"],
+        "tier": 5,
+        "desc": "Argo Rollouts is a Kubernetes controller for progressive delivery strategies such as canary and blue-green deployments.",
+        "url": "https://argoproj.github.io/rollouts/",
+        "wiki": null
+      },
+      {
+        "name": "Screwdriver",
+        "aliases": ["Screwdriver CI"],
+        "tier": 5,
+        "desc": "Screwdriver is an open-source CI/CD platform originally developed at Yahoo.",
+        "url": "https://screwdriver.cd/",
+        "wiki": null
+      },
+      {
+        "name": "Apache Continuum",
+        "aliases": ["Continuum"],
+        "tier": 6,
+        "desc": "Apache Continuum is a discontinued continuous integration server for Apache projects.",
+        "url": "https://continuum.apache.org/",
+        "wiki": null
+      },
+      {
+        "name": "Prow",
+        "aliases": ["Prow CI"],
+        "tier": 5,
+        "desc": "Prow is a Kubernetes-based CI/CD system for GitHub repositories.",
+        "url": "https://prow.k8s.io/",
+        "wiki": null
+      },
+      {
+        "name": "Apache Gump",
+        "aliases": ["Gump"],
+        "tier": 6,
+        "desc": "Apache Gump is a continuous integration tool used to build and test Apache projects.",
+        "url": "https://gump.apache.org/",
+        "wiki": null
+      },
+      {
+        "name": "CruiseControl.NET",
+        "aliases": ["CCNet"],
+        "tier": 6,
+        "desc": "CruiseControl.NET is a .NET continuous integration server.",
+        "url": "https://cruisecontrolnet.org/",
+        "wiki": "CruiseControl"
+      }
+    ],
+    "pkg": [
+      {
+        "name": "Bundler",
+        "aliases": [],
+        "tier": 3,
+        "desc": "Bundler is the dependency manager for Ruby projects.",
+        "url": "https://bundler.io/",
+        "wiki": null
+      },
+      {
+        "name": "CocoaPods",
+        "aliases": ["CocoaPods dependency manager"],
+        "tier": 4,
+        "desc": "CocoaPods is a dependency manager for Swift and Objective-C Xcode projects.",
+        "url": "https://cocoapods.org/",
+        "wiki": "CocoaPods"
+      },
+      {
+        "name": "Carthage",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Carthage is a decentralized dependency manager for Cocoa applications.",
+        "url": "https://github.com/Carthage/Carthage",
+        "wiki": null
+      },
+      {
+        "name": "Swift Package Manager",
+        "aliases": ["SwiftPM", "SPM"],
+        "tier": 4,
+        "desc": "Swift Package Manager is the official package manager for the Swift programming language.",
+        "url": "https://www.swift.org/package-manager/",
+        "wiki": null
+      },
+      {
+        "name": "Pub",
+        "aliases": ["Dart Pub"],
+        "tier": 4,
+        "desc": "Pub is the package manager for the Dart programming language.",
+        "url": "https://pub.dev/",
+        "wiki": null
+      },
+      {
+        "name": "Helm",
+        "aliases": ["Helm package manager"],
+        "tier": 4,
+        "desc": "Helm is the package manager for Kubernetes applications.",
+        "url": "https://helm.sh/",
+        "wiki": "Helm (software)"
+      },
+      {
+        "name": "Bower",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Bower is a deprecated package manager for front-end web dependencies.",
+        "url": "https://bower.io/",
+        "wiki": null
+      },
+      {
+        "name": "JSPM",
+        "aliases": ["JavaScript Package Manager"],
+        "tier": 5,
+        "desc": "JSPM is a JavaScript package manager and module loader.",
+        "url": "https://jspm.org/",
+        "wiki": null
+      },
+      {
+        "name": "Paket",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Paket is a dependency manager for .NET projects.",
+        "url": "https://fsprojects.github.io/Paket/",
+        "wiki": null
+      },
+      {
+        "name": "Mamba",
+        "aliases": ["Mamba package manager"],
+        "tier": 5,
+        "desc": "Mamba is a fast, Conda-compatible package manager.",
+        "url": "https://mamba.readthedocs.io/en/latest/",
+        "wiki": null
+      },
+      {
+        "name": "OneGet",
+        "aliases": ["PackageManagement", "Windows PackageManagement"],
+        "tier": 5,
+        "desc": "OneGet, also known as PackageManagement, is a Windows package management framework.",
+        "url": "https://github.com/oneget/oneget",
+        "wiki": "PackageManagement"
+      },
+      {
+        "name": "Krew",
+        "aliases": ["Krew plugin manager"],
+        "tier": 6,
+        "desc": "Krew is a package manager for kubectl plugins.",
+        "url": "https://krew.sigs.k8s.io/",
+        "wiki": null
+      },
+      {
+        "name": "Hunter",
+        "aliases": ["Hunter package manager"],
+        "tier": 6,
+        "desc": "Hunter is a C++ package manager built on CMake.",
+        "url": "https://github.com/cpp-pm/hunter",
+        "wiki": null
+      },
+      {
+        "name": "Pkgcore",
+        "aliases": ["pkgcore package manager"],
+        "tier": 6,
+        "desc": "Pkgcore is an alternative package manager for Gentoo Linux.",
+        "url": "https://github.com/pkgcore/pkgcore",
+        "wiki": null
+      },
+      {
+        "name": "Trizen",
+        "aliases": ["Trizen AUR"],
+        "tier": 6,
+        "desc": "Trizen is an AUR helper and package manager for Arch Linux.",
+        "url": "https://github.com/trizen/trizen",
+        "wiki": null
+      }
+    ],
+    "belllabs": [
+      {
+        "name": "Radio astronomy",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Radio astronomy began when Karl Jansky detected radio waves from the Milky Way at Bell Labs in 1932.",
+        "url": "https://en.wikipedia.org/wiki/Radio_astronomy",
+        "wiki": "Radio astronomy"
+      },
+      {
+        "name": "Cosmic microwave background",
+        "aliases": ["CMB", "cosmic microwave background radiation"],
+        "tier": 3,
+        "desc": "The cosmic microwave background was discovered by Arno Penzias and Robert Wilson at Bell Labs in 1964.",
+        "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+        "wiki": "Cosmic microwave background"
+      },
+      {
+        "name": "Graphviz",
+        "aliases": ["DOT language", "Graphviz dot"],
+        "tier": 4,
+        "desc": "Graphviz is graph visualization software that originated at AT&T Bell Laboratories.",
+        "url": "https://graphviz.org/",
+        "wiki": "Graphviz"
+      },
+      {
+        "name": "Vocoder",
+        "aliases": ["voice encoder"],
+        "tier": 5,
+        "desc": "The vocoder was invented by Homer Dudley at Bell Labs in the 1930s for speech analysis and synthesis.",
+        "url": "https://en.wikipedia.org/wiki/Vocoder",
+        "wiki": "Vocoder"
+      },
+      {
+        "name": "MUSIC-N",
+        "aliases": ["MUSIC"],
+        "tier": 6,
+        "desc": "MUSIC-N is a family of computer music programs begun by Max Mathews at Bell Labs in 1957.",
+        "url": "https://en.wikipedia.org/wiki/MUSIC-N",
+        "wiki": "MUSIC-N"
+      },
+      {
+        "name": "STREAMS",
+        "aliases": ["Unix STREAMS"],
+        "tier": 5,
+        "desc": "STREAMS is a System V interprocess communication framework developed at AT&T Bell Laboratories.",
+        "url": "https://en.wikipedia.org/wiki/STREAMS",
+        "wiki": "STREAMS"
+      },
+      {
+        "name": "OFDM",
+        "aliases": ["orthogonal frequency-division multiplexing"],
+        "tier": 4,
+        "desc": "OFDM is a multicarrier modulation technique introduced by Robert W. Chang at Bell Labs in 1966.",
+        "url": "https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing",
+        "wiki": "Orthogonal frequency-division multiplexing"
+      },
+      {
+        "name": "find",
+        "aliases": ["find command", "Unix find"],
+        "tier": 5,
+        "desc": "find is the Unix file search utility written by Dick Haight at Bell Labs.",
+        "url": "https://en.wikipedia.org/wiki/Find_(Unix)",
+        "wiki": "Find (Unix)"
+      },
+      {
+        "name": "cpio",
+        "aliases": ["cpio archiver"],
+        "tier": 5,
+        "desc": "cpio is a Unix archiver that originated in Bell Labs' PWB/UNIX.",
+        "url": "https://en.wikipedia.org/wiki/Cpio",
+        "wiki": "Cpio"
+      },
+      {
+        "name": "tar",
+        "aliases": ["tape archive", "tarball"],
+        "tier": 4,
+        "desc": "tar is the Unix tape archiver, originally developed at Bell Laboratories.",
+        "url": "https://en.wikipedia.org/wiki/Tar_(computing)",
+        "wiki": "Tar (computing)"
+      },
+      {
+        "name": "dd",
+        "aliases": ["dd command"],
+        "tier": 5,
+        "desc": "dd is a Unix command for converting and copying raw data, written by Ken Thompson at Bell Labs.",
+        "url": "https://en.wikipedia.org/wiki/Dd_(Unix)",
+        "wiki": "dd (Unix)"
+      },
+      {
+        "name": "crypt",
+        "aliases": ["crypt command", "Unix crypt"],
+        "tier": 6,
+        "desc": "crypt is a Unix password hashing and file encryption utility written by Robert Morris at Bell Labs.",
+        "url": "https://en.wikipedia.org/wiki/Crypt_(Unix)",
+        "wiki": "crypt (Unix)"
+      }
+    ]
+  }
+}

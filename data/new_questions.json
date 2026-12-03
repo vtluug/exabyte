@@ -1,0 +1,4277 @@
+{
+  "meta": {
+    "answerCount": 248,
+    "promptCount": 6,
+    "source": "new prompt packs"
+  },
+  "questions": [
+    {
+      "id": "filesystem",
+      "prompt": "Name a filesystem",
+      "short": "Filesystem",
+      "answers": [
+        {
+          "name": "APFS",
+          "aliases": [
+            "Apple File System"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "APFS is Apple's copy-on-write filesystem for macOS, iOS, and other Apple platforms, replacing HFS+.",
+          "wiki": "Apple File System",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "filesystem-1"
+        },
+        {
+          "name": "ext4",
+          "aliases": [
+            "ext4 filesystem",
+            "Fourth Extended Filesystem"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "ext4 is the default journaling filesystem for many Linux distributions and the successor to ext3.",
+          "wiki": "Ext4",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "filesystem-2"
+        },
+        {
+          "name": "FAT32",
+          "aliases": [
+            "FAT",
+            "VFAT"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "FAT32 is the 32-bit File Allocation Table filesystem, widely used on removable media despite its 4 GB file-size limit.",
+          "wiki": "File Allocation Table",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "filesystem-3"
+        },
+        {
+          "name": "NTFS",
+          "aliases": [
+            "New Technology File System"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "NTFS is Microsoft's default journaling filesystem for Windows, with ACLs, compression, and journaling.",
+          "wiki": "NTFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "filesystem-4"
+        },
+        {
+          "name": "Btrfs",
+          "aliases": [],
+          "tier": 2,
+          "trap": true,
+          "desc": "Btrfs is a copy-on-write Linux filesystem with snapshots, subvolumes, checksums, and built-in RAID.",
+          "wiki": "Btrfs",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "filesystem-5"
+        },
+        {
+          "name": "ReiserFS",
+          "aliases": [],
+          "tier": 2,
+          "trap": true,
+          "desc": "ReiserFS was an early Linux journaling filesystem known for efficient small-file handling; it has been removed from the mainline kernel.",
+          "wiki": "ReiserFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "filesystem-6"
+        },
+        {
+          "name": "ZFS",
+          "aliases": [],
+          "tier": 2,
+          "trap": true,
+          "desc": "ZFS is a copy-on-write filesystem and volume manager known for pooled storage, checksums, snapshots, and RAID-Z.",
+          "wiki": "ZFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "filesystem-7"
+        },
+        {
+          "name": "ext3",
+          "aliases": [
+            "Third Extended Filesystem"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "ext3 added journaling to ext2 and was the default filesystem on many Linux distributions in the 2000s.",
+          "wiki": "Ext3",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-8"
+        },
+        {
+          "name": "F2FS",
+          "aliases": [
+            "Flash-Friendly File System"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "F2FS is a flash-friendly filesystem for NAND storage, designed by Samsung for Android and Linux.",
+          "wiki": "F2FS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-9"
+        },
+        {
+          "name": "HFS Plus",
+          "aliases": [
+            "Mac OS Extended"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "HFS+ was Apple's primary filesystem from Mac OS 8.1 until APFS replaced it.",
+          "wiki": "HFS Plus",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-10"
+        },
+        {
+          "name": "ISO 9660",
+          "aliases": [
+            "ISO9660"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "ISO 9660 is the standard filesystem for CD-ROM media, with Joliet and Rock Ridge extensions.",
+          "wiki": "ISO 9660",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-11"
+        },
+        {
+          "name": "NFS",
+          "aliases": [
+            "Network File System"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "NFS is a network filesystem protocol for sharing directories between Unix-like systems.",
+          "wiki": "Network File System",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-12"
+        },
+        {
+          "name": "procfs",
+          "aliases": [
+            "proc file system"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "procfs is a pseudo-filesystem that exposes kernel and process information, usually mounted at /proc.",
+          "wiki": "Procfs",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-13"
+        },
+        {
+          "name": "SMB",
+          "aliases": [
+            "CIFS",
+            "SMB/CIFS"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "SMB is the network file-sharing protocol used by Windows, Samba, and most NAS devices.",
+          "wiki": "Server Message Block",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-14"
+        },
+        {
+          "name": "SquashFS",
+          "aliases": [
+            "Squash FS"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "SquashFS is a compressed read-only filesystem commonly used for live Linux images and embedded systems.",
+          "wiki": "SquashFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-15"
+        },
+        {
+          "name": "SSHFS",
+          "aliases": [
+            "SSH File System"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "SSHFS mounts a remote directory over SSH using FUSE, with no special server-side filesystem support needed.",
+          "wiki": "SSHFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-16"
+        },
+        {
+          "name": "sysfs",
+          "aliases": [
+            "sys file system"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "sysfs is a pseudo-filesystem that exports kernel device and driver information, usually mounted at /sys.",
+          "wiki": "Sysfs",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-17"
+        },
+        {
+          "name": "tmpfs",
+          "aliases": [
+            "Temporary File System"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "tmpfs is a RAM-backed Linux filesystem used for /tmp, /run, and other volatile data.",
+          "wiki": "Tmpfs",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-18"
+        },
+        {
+          "name": "XFS",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "XFS is a high-performance 64-bit journaling filesystem from SGI, and the default on Red Hat Enterprise Linux.",
+          "wiki": "XFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "filesystem-19"
+        },
+        {
+          "name": "AFP",
+          "aliases": [
+            "Apple Filing Protocol"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "AFP is Apple's legacy network file-sharing protocol, replaced by SMB on macOS.",
+          "wiki": "Apple Filing Protocol",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-20"
+        },
+        {
+          "name": "AFS",
+          "aliases": [
+            "Andrew File System"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "AFS is the Andrew File System, a distributed filesystem known for caching and Kerberos authentication.",
+          "wiki": "Andrew File System",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-21"
+        },
+        {
+          "name": "bcachefs",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "bcachefs is a copy-on-write Linux filesystem with checksums, compression, snapshots, and storage tiering.",
+          "wiki": "Bcachefs",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-22"
+        },
+        {
+          "name": "CephFS",
+          "aliases": [
+            "Ceph File System"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "CephFS is the POSIX-compliant distributed filesystem layer of the Ceph storage platform.",
+          "wiki": "Ceph (software)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-23"
+        },
+        {
+          "name": "exFAT",
+          "aliases": [
+            "Extended File Allocation Table"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "exFAT is a Microsoft filesystem for flash drives and SD cards, designed to overcome FAT32's size limits.",
+          "wiki": "ExFAT",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-24"
+        },
+        {
+          "name": "ext2",
+          "aliases": [
+            "Second Extended Filesystem"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "ext2 is a classic non-journaling Linux filesystem, still used for small or flash-based volumes.",
+          "wiki": "Ext2",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-25"
+        },
+        {
+          "name": "GFS2",
+          "aliases": [
+            "Global File System 2"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "GFS2 is Red Hat's shared-disk cluster filesystem for high-availability Linux clusters.",
+          "wiki": "GFS2",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-26"
+        },
+        {
+          "name": "GlusterFS",
+          "aliases": [
+            "Gluster File System",
+            "Gluster"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "GlusterFS is a scale-out distributed filesystem that aggregates storage servers into a single namespace.",
+          "wiki": "Gluster",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-27"
+        },
+        {
+          "name": "HDFS",
+          "aliases": [
+            "Hadoop Distributed File System"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "HDFS is the Hadoop Distributed File System, designed for large batch workloads on commodity servers.",
+          "wiki": "Apache Hadoop",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-28"
+        },
+        {
+          "name": "IPFS",
+          "aliases": [
+            "InterPlanetary File System"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "IPFS is a peer-to-peer content-addressed distributed filesystem for sharing data by CID.",
+          "wiki": "InterPlanetary File System",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-29"
+        },
+        {
+          "name": "JFS",
+          "aliases": [
+            "IBM Journaled File System"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "JFS is IBM's journaling filesystem, originally from OS/2 and later ported to Linux and AIX.",
+          "wiki": "JFS (file system)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-30"
+        },
+        {
+          "name": "Lustre",
+          "aliases": [
+            "Lustre file system"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Lustre is a high-performance parallel distributed filesystem used in many supercomputers.",
+          "wiki": "Lustre",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-31"
+        },
+        {
+          "name": "OCFS2",
+          "aliases": [
+            "Oracle Cluster File System 2"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "OCFS2 is Oracle's cluster filesystem for shared storage in Linux environments.",
+          "wiki": "OCFS2",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-32"
+        },
+        {
+          "name": "overlayfs",
+          "aliases": [
+            "Overlay File System"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "OverlayFS is a union filesystem that layers a writable directory over read-only lower layers, widely used by containers.",
+          "wiki": "OverlayFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-33"
+        },
+        {
+          "name": "ReFS",
+          "aliases": [
+            "Resilient File System"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "ReFS is Microsoft's resilient filesystem for Windows Server, focused on integrity and large volumes.",
+          "wiki": "ReFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-34"
+        },
+        {
+          "name": "UDF",
+          "aliases": [
+            "Universal Disk Format"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "UDF is a filesystem for optical media and packet-written discs, used on DVDs and Blu-rays.",
+          "wiki": "Universal Disk Format",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-35"
+        },
+        {
+          "name": "UFS",
+          "aliases": [
+            "Unix File System",
+            "Berkeley Fast File System"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "UFS is the Unix File System used by BSD and Solaris, derived from the Berkeley Fast File System.",
+          "wiki": "Unix File System",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-36"
+        },
+        {
+          "name": "VMFS",
+          "aliases": [
+            "Virtual Machine File System"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "VMFS is VMware's clustered filesystem for datastores shared by ESXi hosts.",
+          "wiki": "VMware VMFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "filesystem-37"
+        },
+        {
+          "name": "9P",
+          "aliases": [
+            "Plan 9 File Protocol",
+            "9P2000"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "9P is the Plan 9 file protocol, also used to share files with Linux, QEMU, and WSL.",
+          "wiki": "9P (protocol)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-38"
+        },
+        {
+          "name": "Be File System",
+          "aliases": [
+            "BFS",
+            "BeOS file system"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Be File System is BeOS's 64-bit journaling filesystem, known for its database-like attributes.",
+          "wiki": "Be File System",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-39"
+        },
+        {
+          "name": "BeeGFS",
+          "aliases": [
+            "BeeGFS parallel file system",
+            "Fraunhofer BeeGFS"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "BeeGFS is a parallel cluster filesystem from Fraunhofer for HPC and AI workloads.",
+          "wiki": "BeeGFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-40"
+        },
+        {
+          "name": "Coda",
+          "aliases": [
+            "Coda file system"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Coda is a distributed filesystem descended from AFS, designed for disconnected operation.",
+          "wiki": "Coda (file system)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-41"
+        },
+        {
+          "name": "Fossil",
+          "aliases": [
+            "Fossil file system"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Fossil is Plan 9's archival filesystem, designed to work with the Venti content-addressed store.",
+          "wiki": "Fossil (file system)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-42"
+        },
+        {
+          "name": "Google File System",
+          "aliases": [
+            "GFS"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Google File System was Google's distributed filesystem for large-scale data processing, predecessor to Colossus.",
+          "wiki": "Google File System",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-43"
+        },
+        {
+          "name": "GPFS",
+          "aliases": [
+            "IBM General Parallel File System",
+            "IBM Spectrum Scale"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "GPFS is IBM's high-performance parallel filesystem for HPC and enterprise clusters, now called Spectrum Scale.",
+          "wiki": "GPFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-44"
+        },
+        {
+          "name": "HAMMER",
+          "aliases": [
+            "HAMMER file system"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "HAMMER is DragonFly BSD's log-structured filesystem with snapshots and deduplication.",
+          "wiki": "HAMMER (file system)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-45"
+        },
+        {
+          "name": "HFS",
+          "aliases": [
+            "Hierarchical File System",
+            "Mac OS Standard"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "HFS was Apple's original hierarchical filesystem, used from the early Macintosh until HFS+.",
+          "wiki": "Hierarchical File System (Apple)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-46"
+        },
+        {
+          "name": "HPFS",
+          "aliases": [
+            "High Performance File System"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "HPFS is IBM's high-performance filesystem from OS/2, later supported by Windows NT and Linux.",
+          "wiki": "HPFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-47"
+        },
+        {
+          "name": "JFFS2",
+          "aliases": [
+            "Journaling Flash File System 2"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "JFFS2 is a journaling flash filesystem for raw NAND and NOR flash in embedded Linux.",
+          "wiki": "JFFS2",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-48"
+        },
+        {
+          "name": "MINIX file system",
+          "aliases": [
+            "Minix fs"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "MINIX file system is the original Linux filesystem, a simple Unix-style design from MINIX.",
+          "wiki": "MINIX file system",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-49"
+        },
+        {
+          "name": "NILFS2",
+          "aliases": [
+            "NILFS",
+            "New Implementation of a Log-structured File System"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "NILFS2 is a log-structured Linux filesystem with continuous snapshots and fast recovery.",
+          "wiki": "NILFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-50"
+        },
+        {
+          "name": "UBIFS",
+          "aliases": [
+            "Unsorted Block Image File System"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "UBIFS is a flash filesystem for embedded Linux that works on top of the UBI wear-leveling layer.",
+          "wiki": "UBIFS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-51"
+        },
+        {
+          "name": "WAFL",
+          "aliases": [
+            "Write Anywhere File Layout"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "WAFL is NetApp's write-anywhere filesystem underlying ONTAP, known for snapshots and cloning.",
+          "wiki": "Write Anywhere File Layout",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "filesystem-52"
+        },
+        {
+          "name": "Amiga Fast File System",
+          "aliases": [
+            "Amiga FFS",
+            "AFFS"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Amiga Fast File System is the improved Amiga filesystem introduced with Kickstart 2.0.",
+          "wiki": "Amiga Fast File System",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "filesystem-53"
+        },
+        {
+          "name": "ext",
+          "aliases": [
+            "Extended file system"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "ext was the original Extended file system for Linux, quickly superseded by ext2.",
+          "wiki": "Extended file system",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "filesystem-54"
+        },
+        {
+          "name": "Files-11",
+          "aliases": [
+            "Files-11 On-Disk Structure",
+            "ODS-5"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Files-11 is the OpenVMS filesystem, with versioned files and an on-disk structure called ODS.",
+          "wiki": "Files-11",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "filesystem-55"
+        },
+        {
+          "name": "Macintosh File System",
+          "aliases": [
+            "MFS"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Macintosh File System was the flat, single-directory filesystem of the original Macintosh.",
+          "wiki": "Macintosh File System",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "filesystem-56"
+        },
+        {
+          "name": "QNX4FS",
+          "aliases": [
+            "QNX4 filesystem"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "QNX4FS is the filesystem used by QNX 4, a real-time Unix-like operating system.",
+          "wiki": "QNX4FS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "filesystem-57"
+        },
+        {
+          "name": "Xiafs",
+          "aliases": [],
+          "tier": 6,
+          "trap": false,
+          "desc": "Xiafs was an early Linux filesystem, simpler than ext and used briefly in the 1990s.",
+          "wiki": "Xiafs",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "filesystem-58"
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "gpt",
+            "guid partition table"
+          ],
+          "message": "GPT is a partition table scheme, not a filesystem."
+        },
+        {
+          "match": [
+            "mbr",
+            "master boot record"
+          ],
+          "message": "MBR is a boot sector and partition table, not a filesystem."
+        },
+        {
+          "match": [
+            "lvm",
+            "logical volume manager"
+          ],
+          "message": "LVM is a volume manager, not a filesystem; it sits below filesystems like ext4."
+        },
+        {
+          "match": [
+            "raid"
+          ],
+          "message": "RAID is a storage redundancy scheme, not a filesystem."
+        },
+        {
+          "match": [
+            "vmdk",
+            "virtual machine disk"
+          ],
+          "message": "VMDK is a virtual disk image format, not a filesystem."
+        },
+        {
+          "match": [
+            "fuse",
+            "filesystem in userspace"
+          ],
+          "message": "FUSE is a framework for filesystems in userspace, not a filesystem itself."
+        }
+      ]
+    },
+    {
+      "id": "bootloader",
+      "prompt": "Name a bootloader",
+      "short": "Bootloader",
+      "answers": [
+        {
+          "name": "GRUB",
+          "aliases": [
+            "grub2",
+            "grub legacy",
+            "gnu grub",
+            "grand unified bootloader"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "GRUB (the GRand Unified Bootloader) is the default bootloader on most Linux distributions, able to load Linux, other Unix-like systems and Windows from many filesystems.",
+          "wiki": "GNU GRUB",
+          "url": "https://www.gnu.org/software/grub/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "bootloader-1"
+        },
+        {
+          "name": "rEFInd",
+          "aliases": [
+            "rEFIt"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "rEFInd is a graphical UEFI boot manager forked from rEFIt, widely used for dual-booting macOS, Windows and Linux.",
+          "wiki": "REFInd",
+          "url": "https://www.rodsbooks.com/refind/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "bootloader-2"
+        },
+        {
+          "name": "systemd-boot",
+          "aliases": [
+            "gummiboot"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "systemd-boot is a minimalist UEFI boot manager from the systemd project, formerly known as gummiboot, that boots EFI executables such as Linux kernels and UKIs.",
+          "wiki": "Systemd-boot",
+          "url": "https://www.freedesktop.org/wiki/Software/systemd/systemd-boot/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "bootloader-3"
+        },
+        {
+          "name": "iPXE",
+          "aliases": [
+            "ipxe bootloader",
+            "ipxe boot"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "iPXE is an open-source network boot firmware and bootloader that extends PXE with HTTP, iSCSI, AoE and other protocols.",
+          "wiki": "IPXE",
+          "url": "https://ipxe.org/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "bootloader-4"
+        },
+        {
+          "name": "LILO",
+          "aliases": [
+            "lilo bootloader",
+            "linux loader"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "LILO (the LInux LOader) is a classic Linux bootloader that predates GRUB and relies on a map file written by the lilo command.",
+          "wiki": "LILO (bootloader)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "bootloader-5"
+        },
+        {
+          "name": "NTLDR",
+          "aliases": [
+            "nt loader",
+            "windows nt loader"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "NTLDR is the bootloader for Windows NT through Windows XP, infamous for the 'NTLDR is missing' boot error.",
+          "wiki": "NTLDR",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "bootloader-6"
+        },
+        {
+          "name": "OpenCore",
+          "aliases": [
+            "opencore bootloader"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "OpenCore is a modular bootloader from the Acidanthera project, used for Hackintosh builds and supported Macs as a replacement for Clover.",
+          "wiki": null,
+          "url": "https://github.com/acidanthera/OpenCorePkg",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "bootloader-7"
+        },
+        {
+          "name": "Petitboot",
+          "aliases": [
+            "petitboot bootloader"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Petitboot is a kexec-based bootloader used on PlayStation 3 Linux and OpenPOWER systems, offering a menu of kernels, installers and boot devices.",
+          "wiki": null,
+          "url": "https://github.com/open-power/petitboot",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "bootloader-8"
+        },
+        {
+          "name": "RedBoot",
+          "aliases": [
+            "redboot bootloader"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "RedBoot is Red Hat's embedded bootloader and debug environment, long used on ARM, MIPS and PowerPC development boards.",
+          "wiki": "RedBoot",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "bootloader-9"
+        },
+        {
+          "name": "SYSLINUX",
+          "aliases": [
+            "syslinux bootloader"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "SYSLINUX is a family of lightweight bootloaders for FAT, ext, ISO and PXE media, commonly used on live CDs and USB installers.",
+          "wiki": "SYSLINUX",
+          "url": "https://www.syslinux.org/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "bootloader-10"
+        },
+        {
+          "name": "U-Boot",
+          "aliases": [
+            "das u-boot",
+            "universal bootloader"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Das U-Boot is the dominant bootloader for embedded Linux and Android devices, supporting ARM, MIPS, PowerPC, RISC-V and other architectures.",
+          "wiki": "Das U-Boot",
+          "url": "https://www.denx.de/wiki/U-Boot",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "bootloader-11"
+        },
+        {
+          "name": "Windows Boot Manager",
+          "aliases": [
+            "bootmgr",
+            "windows bootloader"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Windows Boot Manager (BOOTMGR) is the boot manager for modern Windows, reading the BCD store to choose between installed operating systems.",
+          "wiki": "Windows Boot Manager",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "bootloader-12"
+        },
+        {
+          "name": "Barebox",
+          "aliases": [
+            "barebox bootloader"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Barebox is an embedded Linux bootloader that began as U-Boot v2 and is now an independent project with a device-tree-driven design.",
+          "wiki": "Barebox",
+          "url": "https://barebox.org/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-13"
+        },
+        {
+          "name": "Clover",
+          "aliases": [
+            "clover bootloader",
+            "clover efi"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Clover is a Hackintosh bootloader that emulates Mac firmware and applies kext and ACPI patches to boot macOS on generic PCs.",
+          "wiki": null,
+          "url": "https://github.com/CloverHackyColor/CloverBootloader",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-14"
+        },
+        {
+          "name": "GAG",
+          "aliases": [
+            "gag boot manager",
+            "gag bootloader"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "GAG (Graphical Boot Manager) is a small graphical boot menu that can chainload up to nine operating systems from different partitions.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-15"
+        },
+        {
+          "name": "gPXE",
+          "aliases": [
+            "gpxe bootloader"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "gPXE is an open-source network bootloader derived from Etherboot and the direct predecessor of iPXE, adding HTTP, iSCSI and AoE.",
+          "wiki": "GPXE",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-16"
+        },
+        {
+          "name": "GRUB4DOS",
+          "aliases": [
+            "grub for dos",
+            "grub4dos bootloader"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "GRUB4DOS is a GRUB-derived bootloader for DOS and Windows that is popular for booting from USB drives and legacy BIOS systems.",
+          "wiki": null,
+          "url": "https://github.com/chenall/grub4dos",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-17"
+        },
+        {
+          "name": "kexecboot",
+          "aliases": [
+            "kexecboot bootloader"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "kexecboot is a Linux bootloader that uses kexec to start another kernel directly, commonly used on embedded and handheld devices.",
+          "wiki": null,
+          "url": "https://github.com/antonblanchard/kexecboot",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-18"
+        },
+        {
+          "name": "Little Kernel",
+          "aliases": [
+            "lk",
+            "little kernel bootloader"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Little Kernel (LK) is a small embedded bootloader and kernel that became the basis of Qualcomm's Android boot chain and Google's Zircon.",
+          "wiki": null,
+          "url": "https://github.com/littlekernel/lk",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-19"
+        },
+        {
+          "name": "OS/2 Boot Manager",
+          "aliases": [
+            "ibm boot manager"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "OS/2 Boot Manager is IBM's partition-based boot menu for choosing between OS/2, DOS, Windows and other operating systems.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-20"
+        },
+        {
+          "name": "Plop Boot Manager",
+          "aliases": [
+            "plop",
+            "plop bootloader"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Plop Boot Manager is a compact boot manager that lets older PCs boot from USB, CD or network devices when the BIOS cannot.",
+          "wiki": "Plop Boot Manager",
+          "url": "https://www.plop.at/en/bootmanager/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-21"
+        },
+        {
+          "name": "SILO",
+          "aliases": [
+            "silo bootloader",
+            "sparc linux loader"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "SILO (SPARC Improved bootLOader) is the Linux bootloader for Sun SPARC systems and can also replace the standard Solaris loader.",
+          "wiki": "SILO (bootloader)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-22"
+        },
+        {
+          "name": "Yaboot",
+          "aliases": [
+            "yaboot bootloader"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Yaboot is the traditional Linux bootloader on New World Power Macs and other Open Firmware PowerPC systems.",
+          "wiki": "Yaboot",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "bootloader-23"
+        },
+        {
+          "name": "BURG",
+          "aliases": [
+            "burg bootloader",
+            "burg boot manager"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "BURG is a GRUB fork with a graphical, themeable boot menu that was popular in the late 2000s and early 2010s.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-24"
+        },
+        {
+          "name": "Chameleon",
+          "aliases": [
+            "chameleon bootloader",
+            "chameleon boot"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Chameleon is an older Hackintosh bootloader derived from Apple's boot.efi, used before Clover and OpenCore became common.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-25"
+        },
+        {
+          "name": "ELILO",
+          "aliases": [
+            "efi lilo",
+            "elilo bootloader"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "ELILO is an EFI port of LILO used to boot Linux on IA-64 Itanium systems and early EFI machines.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-26"
+        },
+        {
+          "name": "FreeBSD loader",
+          "aliases": [
+            "freebsd boot loader",
+            "loader(8)"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "The FreeBSD loader is the BTX-based bootloader that presents the beastie menu and loads the FreeBSD kernel and modules.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-27"
+        },
+        {
+          "name": "MILO",
+          "aliases": [
+            "milo bootloader"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "MILO is a Linux bootloader for DEC Alpha systems, loading the kernel from SRM or ARC firmware.",
+          "wiki": "MILO (bootloader)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-28"
+        },
+        {
+          "name": "PALO",
+          "aliases": [
+            "palo bootloader"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "PALO is the Linux bootloader for HP PA-RISC workstations and servers.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-29"
+        },
+        {
+          "name": "Quik",
+          "aliases": [
+            "quik bootloader"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Quik is a bootloader for PowerPC Linux on Apple Macintosh and CHRP systems, predating Yaboot.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-30"
+        },
+        {
+          "name": "Smart Boot Manager",
+          "aliases": [
+            "sbm"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Smart Boot Manager (SBM) is a tiny boot manager that can boot from floppy, CD or hard disk, often used to bootstrap machines with limited BIOS support.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-31"
+        },
+        {
+          "name": "Tow-Boot",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "Tow-Boot is an opinionated U-Boot distribution that provides a consistent bootloader experience across many ARM devices.",
+          "wiki": null,
+          "url": "https://tow-boot.org/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-32"
+        },
+        {
+          "name": "XOSL",
+          "aliases": [
+            "xosl boot manager",
+            "extended operating system loader"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "XOSL (Extended Operating System Loader) is a graphical x86 boot manager that can manage many operating systems and partitions.",
+          "wiki": "XOSL",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "bootloader-33"
+        },
+        {
+          "name": "AiR-BOOT",
+          "aliases": [],
+          "tier": 6,
+          "trap": false,
+          "desc": "AiR-BOOT is a compact x86 boot manager designed to fit in the master boot record while supporting many partitions and operating systems.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "bootloader-34"
+        },
+        {
+          "name": "BootX",
+          "aliases": [
+            "bootx bootloader"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "BootX is a Linux bootloader for Old World Power Macs that runs as a Mac OS application before starting Linux.",
+          "wiki": "BootX (Linux)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "bootloader-35"
+        },
+        {
+          "name": "Etherboot",
+          "aliases": [
+            "etherboot bootloader"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Etherboot is an early open-source network boot ROM that loads operating systems over a network and was later forked into gPXE.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "bootloader-36"
+        },
+        {
+          "name": "Gujin",
+          "aliases": [
+            "gujin bootloader"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Gujin is a graphical Linux bootloader with a mouse-driven menu that can boot from many filesystems and devices.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "bootloader-37"
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "uefi",
+            "bios",
+            "seabios",
+            "coreboot",
+            "libreboot"
+          ],
+          "message": "UEFI, BIOS, SeaBIOS, coreboot and Libreboot are firmware; they initialize hardware and then hand off to a bootloader such as GRUB."
+        },
+        {
+          "match": [
+            "linux",
+            "linux kernel",
+            "vmlinuz",
+            "vmlinux"
+          ],
+          "message": "Linux and its kernel image are the operating system being loaded, not a bootloader; a bootloader loads them."
+        },
+        {
+          "match": [
+            "systemd",
+            "init"
+          ],
+          "message": "systemd and init are init systems and service managers, not bootloaders; systemd-boot is the boot manager that ships with systemd."
+        },
+        {
+          "match": [
+            "efibootmgr",
+            "bootctl",
+            "easybcd",
+            "bcdedit"
+          ],
+          "message": "efibootmgr, bootctl, EasyBCD and bcdedit configure or manage boot entries; they are not bootloaders themselves."
+        },
+        {
+          "match": [
+            "kexec"
+          ],
+          "message": "kexec is a Linux kernel mechanism for loading another kernel at runtime, not a bootloader, though tools like kexecboot build on it."
+        },
+        {
+          "match": [
+            "fastboot"
+          ],
+          "message": "Fastboot is an Android flashing and debug protocol implemented by some bootloaders, not a bootloader itself."
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "prompt": "Name a terminal emulator",
+      "short": "Terminal emulator",
+      "answers": [
+        {
+          "name": "Alacritty",
+          "aliases": [],
+          "tier": 1,
+          "trap": false,
+          "desc": "Alacritty is a GPU-accelerated terminal emulator written in Rust and focused on speed and simplicity.",
+          "wiki": "Alacritty",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "terminal-1"
+        },
+        {
+          "name": "GNOME Terminal",
+          "aliases": [],
+          "tier": 1,
+          "trap": false,
+          "desc": "GNOME Terminal is the default terminal emulator of the GNOME desktop, built on the VTE library.",
+          "wiki": "GNOME Terminal",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "terminal-2"
+        },
+        {
+          "name": "iTerm2",
+          "aliases": [
+            "iTerm 2"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "iTerm2 is a feature-rich terminal emulator for macOS and the successor to the original iTerm.",
+          "wiki": "ITerm2",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "terminal-3"
+        },
+        {
+          "name": "Konsole",
+          "aliases": [
+            "KDE Konsole"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "Konsole is KDE's terminal emulator, known for tabs, split views, and profiles.",
+          "wiki": "Konsole",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "terminal-4"
+        },
+        {
+          "name": "Windows Terminal",
+          "aliases": [],
+          "tier": 1,
+          "trap": false,
+          "desc": "Windows Terminal is Microsoft's modern tabbed terminal host for PowerShell, Command Prompt, and WSL.",
+          "wiki": "Windows Terminal",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "terminal-5"
+        },
+        {
+          "name": "xterm",
+          "aliases": [],
+          "tier": 1,
+          "trap": false,
+          "desc": "xterm is the classic X11 terminal emulator and a reference implementation for many terminal escape sequences.",
+          "wiki": "Xterm",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "terminal-6"
+        },
+        {
+          "name": "cool-retro-term",
+          "aliases": [],
+          "tier": 2,
+          "trap": true,
+          "desc": "cool-retro-term is a terminal emulator that recreates the look of vintage CRT monitors.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "terminal-7"
+        },
+        {
+          "name": "kitty",
+          "aliases": [],
+          "tier": 2,
+          "trap": true,
+          "desc": "kitty is a GPU-accelerated terminal emulator with tabs, tiling, and graphics support, popular with keyboard-driven Linux users.",
+          "wiki": "Kitty (terminal emulator)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "terminal-8"
+        },
+        {
+          "name": "st",
+          "aliases": [
+            "suckless terminal"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "st is the suckless project's minimal terminal emulator for X11, configured by editing its C source.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "terminal-9"
+        },
+        {
+          "name": "WezTerm",
+          "aliases": [],
+          "tier": 2,
+          "trap": true,
+          "desc": "WezTerm is a GPU-accelerated, cross-platform terminal emulator and multiplexer written in Rust.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "terminal-10"
+        },
+        {
+          "name": "MATE Terminal",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "MATE Terminal is the GNOME Terminal fork maintained for the MATE desktop.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-11"
+        },
+        {
+          "name": "MinTTY",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "MinTTY is a terminal emulator for Cygwin, MSYS2, and Git for Windows with a native Windows interface.",
+          "wiki": "Mintty",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-12"
+        },
+        {
+          "name": "PuTTY",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "PuTTY is a long-standing free SSH and Telnet client whose Windows UI doubles as a terminal emulator.",
+          "wiki": "PuTTY",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-13"
+        },
+        {
+          "name": "Tabby",
+          "aliases": [
+            "Tabby Terminal"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Tabby is a modern Electron-based terminal emulator with tabs, split panes, and saved SSH profiles.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-14"
+        },
+        {
+          "name": "Terminal.app",
+          "aliases": [
+            "Terminal (macOS)",
+            "macOS Terminal"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Terminal.app is the default terminal emulator bundled with macOS.",
+          "wiki": "Terminal (macOS)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-15"
+        },
+        {
+          "name": "Terminator",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "Terminator is a GTK terminal emulator for Linux that arranges multiple terminals in a grid.",
+          "wiki": "Terminator (terminal emulator)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-16"
+        },
+        {
+          "name": "Termux",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "Termux is an Android terminal emulator that bundles a Linux userland and package manager.",
+          "wiki": "Termux",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-17"
+        },
+        {
+          "name": "Tilda",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "Tilda is a GTK drop-down terminal emulator for Linux, typically summoned with a hotkey.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-18"
+        },
+        {
+          "name": "Tilix",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "Tilix is a GTK3 tiling terminal emulator for GNOME with split panes and saved layouts.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-19"
+        },
+        {
+          "name": "urxvt",
+          "aliases": [
+            "rxvt-unicode"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "rxvt-unicode, usually called urxvt, is a lightweight and extensible fork of rxvt with Unicode and Perl support.",
+          "wiki": "Rxvt",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-20"
+        },
+        {
+          "name": "Warp",
+          "aliases": [
+            "Warp Terminal"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Warp is a Rust-based terminal emulator with AI command suggestions and a block-based interface.",
+          "wiki": "Warp (terminal)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-21"
+        },
+        {
+          "name": "xfce4-terminal",
+          "aliases": [
+            "Xfce Terminal"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "xfce4-terminal is Xfce's default terminal emulator, with tabs and a drop-down mode.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-22"
+        },
+        {
+          "name": "Yakuake",
+          "aliases": [],
+          "tier": 3,
+          "trap": false,
+          "desc": "Yakuake is KDE's drop-down terminal, modeled on the console in Quake.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "terminal-23"
+        },
+        {
+          "name": "Black Box",
+          "aliases": [
+            "blackbox-terminal"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Black Box is a GTK4 terminal emulator for GNOME with a focus on simplicity.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-24"
+        },
+        {
+          "name": "Cmder",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "Cmder is a portable Windows console emulator package built around ConEmu, with a bundled Unix-like toolset.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-25"
+        },
+        {
+          "name": "ConEmu",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "ConEmu is a Windows console emulator that can host multiple tabs and shells in one window.",
+          "wiki": "ConEmu",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-26"
+        },
+        {
+          "name": "Contour",
+          "aliases": [
+            "Contour Terminal"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Contour is a GPU-accelerated terminal emulator focused on modern terminal features and configurability.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-27"
+        },
+        {
+          "name": "foot",
+          "aliases": [
+            "foot terminal"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "foot is a lightweight, server-mode terminal emulator for Wayland, popular with sway and other wlroots compositors.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-28"
+        },
+        {
+          "name": "Ghostty",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "Ghostty is a fast, native terminal emulator created by Mitchell Hashimoto, with platform-native interfaces.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-29"
+        },
+        {
+          "name": "GNOME Console",
+          "aliases": [
+            "kgx"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "GNOME Console (kgx) is a simple terminal emulator for GNOME.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-30"
+        },
+        {
+          "name": "Guake",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "Guake is a drop-down terminal for GNOME that slides down from the top of the screen.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-31"
+        },
+        {
+          "name": "Hyper",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "Hyper is an Electron-based terminal emulator known for its JavaScript plugin ecosystem.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-32"
+        },
+        {
+          "name": "LXTerminal",
+          "aliases": [
+            "LXDE Terminal"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "LXTerminal is the lightweight VTE-based terminal emulator of the LXDE desktop.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-33"
+        },
+        {
+          "name": "MobaXterm",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "MobaXterm is a Windows terminal and SSH client that also bundles an X server and remote file browser.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-34"
+        },
+        {
+          "name": "Ptyxis",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "Ptyxis is a container-aware terminal emulator for GNOME with Podman and Toolbox integration.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-35"
+        },
+        {
+          "name": "Rio",
+          "aliases": [
+            "Rio Terminal"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Rio is a GPU-accelerated terminal emulator written in Rust, using WebGPU for rendering.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-36"
+        },
+        {
+          "name": "SecureCRT",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "SecureCRT is VanDyke Software's commercial terminal emulator and SSH/Telnet client for Windows, macOS, and Linux.",
+          "wiki": "SecureCRT",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-37"
+        },
+        {
+          "name": "Tera Term",
+          "aliases": [
+            "TeraTerm"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Tera Term is a free, open-source terminal emulator for Windows with SSH, Telnet, and serial support.",
+          "wiki": "Tera Term",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-38"
+        },
+        {
+          "name": "Terminology",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "Terminology is the Enlightenment project's terminal emulator, known for its unusual visual effects.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-39"
+        },
+        {
+          "name": "Wave",
+          "aliases": [
+            "Wave Terminal"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Wave Terminal is an open-source terminal with graphical blocks, AI assistance, and a built-in file browser.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-40"
+        },
+        {
+          "name": "Windows Console",
+          "aliases": [
+            "conhost",
+            "Console Host"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Windows Console (conhost) is the classic Windows terminal host that renders Command Prompt and PowerShell windows.",
+          "wiki": "Windows Console",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-41"
+        },
+        {
+          "name": "ZOC",
+          "aliases": [
+            "ZOC Terminal"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "ZOC is a commercial terminal emulator and SSH/Telnet client for Windows and macOS.",
+          "wiki": "ZOC (software)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-42"
+        },
+        {
+          "name": "ZTerm",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "ZTerm is a Macintosh terminal emulator introduced in 1992, named for its high-performance Zmodem support.",
+          "wiki": "ZTerm",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "terminal-43"
+        },
+        {
+          "name": "aterm",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "aterm is a lightweight terminal emulator for X11, developed for the AfterStep window manager.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-44"
+        },
+        {
+          "name": "Eterm",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "Eterm is a terminal emulator from the Enlightenment project, known for its themable, transparent window styling.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-45"
+        },
+        {
+          "name": "HyperTerminal",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "HyperTerminal is the terminal emulator bundled with older Windows versions for dial-up, serial, and Telnet connections.",
+          "wiki": "HyperACCESS",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-46"
+        },
+        {
+          "name": "Kermit 95",
+          "aliases": [
+            "K95"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Kermit 95 is a terminal emulator and communications client for Windows and OS/2 from the Kermit Project.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-47"
+        },
+        {
+          "name": "kterm",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "kterm is an X11 terminal emulator with support for Japanese text and character encodings.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-48"
+        },
+        {
+          "name": "MacTerm",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "MacTerm is a terminal emulator for macOS with roots in classic Mac OS terminal software.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-49"
+        },
+        {
+          "name": "mlterm",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "mlterm is a multilingual terminal emulator for X11 supporting a wide range of encodings and complex scripts.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-50"
+        },
+        {
+          "name": "mrxvt",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "mrxvt is a multi-tabbed fork of rxvt for the X Window System.",
+          "wiki": "Mrxvt",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-51"
+        },
+        {
+          "name": "NCSA Telnet",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "NCSA Telnet is a historical Telnet client with terminal emulation, developed at the University of Illinois in the 1980s.",
+          "wiki": "NCSA Telnet",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-52"
+        },
+        {
+          "name": "ProComm Plus",
+          "aliases": [
+            "ProComm"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "ProComm Plus is a classic DOS and Windows terminal emulator and communications program for BBS and serial use.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-53"
+        },
+        {
+          "name": "Qmodem",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "Qmodem is an MS-DOS shareware terminal emulator and telecommunications program widely used to call BBSes.",
+          "wiki": "Qmodem",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-54"
+        },
+        {
+          "name": "Red Ryder",
+          "aliases": [
+            "Red Ryder terminal"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Red Ryder is a classic Mac OS terminal emulator from the 1980s, used for BBS and serial connections.",
+          "wiki": "Red Ryder (software)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-55"
+        },
+        {
+          "name": "Telix",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "Telix is a DOS telecommunications program and terminal emulator popular for BBS access in the late 1980s and 1990s.",
+          "wiki": "Telix",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-56"
+        },
+        {
+          "name": "TN3270 Plus",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "TN3270 Plus is a Windows terminal emulator for IBM 3270 and 5250 mainframe sessions.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-57"
+        },
+        {
+          "name": "ttyd",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "ttyd is a command-line tool that shares a terminal session in a web browser using xterm.js.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-58"
+        },
+        {
+          "name": "wterm",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "wterm is a lightweight rxvt-derived terminal emulator for X11.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-59"
+        },
+        {
+          "name": "xiterm",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "xiterm is an X11 terminal emulator with CJK input and encoding support.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-60"
+        },
+        {
+          "name": "xterm.js",
+          "aliases": [],
+          "tier": 5,
+          "trap": false,
+          "desc": "xterm.js is a terminal emulator component for the web, used by VS Code's integrated terminal and many browser-based shells.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "terminal-61"
+        },
+        {
+          "name": "GoTTY",
+          "aliases": [],
+          "tier": 6,
+          "trap": false,
+          "desc": "GoTTY is a Go-based tool that turns a command-line program into a web terminal.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "terminal-62"
+        },
+        {
+          "name": "hanterm",
+          "aliases": [],
+          "tier": 6,
+          "trap": false,
+          "desc": "Hanterm is a Korean-language terminal emulator for X11, derived from xterm.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "terminal-63"
+        },
+        {
+          "name": "MacWise",
+          "aliases": [],
+          "tier": 6,
+          "trap": false,
+          "desc": "MacWise is a terminal emulator for the Macintosh first released in 1996, still used for serial and host connections.",
+          "wiki": "MacWise",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "terminal-64"
+        },
+        {
+          "name": "NComm",
+          "aliases": [],
+          "tier": 6,
+          "trap": false,
+          "desc": "NComm is a shareware terminal program for the Commodore Amiga, popular for BBS access.",
+          "wiki": "NComm",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "terminal-65"
+        },
+        {
+          "name": "Shellinabox",
+          "aliases": [
+            "Shell In A Box"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Shellinabox is a web-based terminal emulator that exposes a shell over HTTPS.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "terminal-66"
+        },
+        {
+          "name": "Terminate",
+          "aliases": [],
+          "tier": 6,
+          "trap": false,
+          "desc": "Terminate is a DOS terminal emulator from the early 1990s used for BBS and serial communications.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "terminal-67"
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "bash",
+            "gnu bash"
+          ],
+          "message": "Bash is a command shell, not a terminal emulator; it runs inside one."
+        },
+        {
+          "match": [
+            "zsh"
+          ],
+          "message": "zsh is a command shell, not a terminal emulator; it needs a terminal to run in."
+        },
+        {
+          "match": [
+            "tmux"
+          ],
+          "message": "tmux is a terminal multiplexer, not a terminal emulator."
+        },
+        {
+          "match": [
+            "screen",
+            "gnu screen"
+          ],
+          "message": "GNU Screen is a terminal multiplexer, not a terminal emulator."
+        },
+        {
+          "match": [
+            "tty",
+            "virtual console",
+            "virtual terminal"
+          ],
+          "message": "A TTY or virtual console is a kernel text console, not a terminal emulator."
+        },
+        {
+          "match": [
+            "ssh",
+            "secure shell"
+          ],
+          "message": "SSH is a remote-login protocol, not a terminal emulator."
+        }
+      ]
+    },
+    {
+      "id": "wayland",
+      "prompt": "Name a Wayland compositor",
+      "short": "Wayland compositor",
+      "answers": [
+        {
+          "name": "KWin",
+          "aliases": [
+            "KWin compositor",
+            "KWin WM"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "KWin is KDE Plasma's compositor, providing stacking and tiling layouts in Plasma's Wayland session.",
+          "wiki": "KWin",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "wayland-1"
+        },
+        {
+          "name": "Mutter",
+          "aliases": [
+            "Mutter compositor",
+            "GNOME Mutter"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "Mutter is GNOME's compositing window manager and the default Wayland compositor for GNOME sessions.",
+          "wiki": "Mutter (software)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "wayland-2"
+        },
+        {
+          "name": "Sway",
+          "aliases": [
+            "swaywm",
+            "Sway WM"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "Sway is an i3-compatible tiling compositor built on wlroots and configured with a plain-text file.",
+          "wiki": "Sway (window manager)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "wayland-3"
+        },
+        {
+          "name": "Gamescope",
+          "aliases": [
+            "Gamescope compositor"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "Gamescope is Valve's gaming micro-compositor, used by Steam Deck to handle scaling, resolution, and frame limiting.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "wayland-4"
+        },
+        {
+          "name": "Hyprland",
+          "aliases": [
+            "Hyprland compositor"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "Hyprland is a dynamic tiling compositor known for smooth animations, rounded corners, and extensive customization.",
+          "wiki": "Hyprland",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "wayland-5"
+        },
+        {
+          "name": "Weston",
+          "aliases": [
+            "Weston compositor"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "Weston is the reference Wayland compositor maintained by the Wayland project, used for testing, embedded systems, and kiosks.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "wayland-6"
+        },
+        {
+          "name": "Mir",
+          "aliases": [
+            "Mir compositor",
+            "Mir display server"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Mir is Canonical's Wayland compositor and display server, now used by Ubuntu Frame and other embedded products.",
+          "wiki": "Mir (software)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "wayland-7"
+        },
+        {
+          "name": "Niri",
+          "aliases": [
+            "niri compositor"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Niri is a scrollable-tiling Wayland compositor written in Rust, where windows flow along an infinite horizontal strip.",
+          "wiki": "Niri",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "wayland-8"
+        },
+        {
+          "name": "river",
+          "aliases": [
+            "River WM",
+            "riverwm"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "river is a dynamic tiling Wayland compositor written in Zig and built on wlroots.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "wayland-9"
+        },
+        {
+          "name": "Wayfire",
+          "aliases": [
+            "Wayfire compositor"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Wayfire is a wlroots-based stacking compositor with a plugin system and 3D desktop effects.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "wayland-10"
+        },
+        {
+          "name": "COSMIC",
+          "aliases": [
+            "COSMIC DE",
+            "cosmic-comp"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "COSMIC is System76's Rust-based desktop environment whose cosmic-comp compositor provides its Wayland session.",
+          "wiki": "COSMIC desktop",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "wayland-11"
+        },
+        {
+          "name": "dwl",
+          "aliases": [
+            "dwl compositor"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "dwl is a dwm-inspired tiling Wayland compositor built on wlroots and configured by editing its C source.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "wayland-12"
+        },
+        {
+          "name": "Enlightenment",
+          "aliases": [
+            "Enlightenment DE",
+            "Enlightenment desktop"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Enlightenment is a long-running lightweight desktop shell whose compositor gained Wayland support in version 0.25.",
+          "wiki": "Enlightenment (window manager)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "wayland-13"
+        },
+        {
+          "name": "Gala",
+          "aliases": [
+            "Gala window manager",
+            "Gala compositor"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Gala is the Mutter-based window manager and compositor for elementary OS, which made its Wayland session default in 8.1.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "wayland-14"
+        },
+        {
+          "name": "labwc",
+          "aliases": [
+            "labwc compositor"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "labwc is a lightweight, Openbox-inspired stacking compositor built on wlroots.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "wayland-15"
+        },
+        {
+          "name": "Miracle WM",
+          "aliases": [
+            "MiracleWM"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Miracle WM is a tiling Wayland compositor built on Mir and aimed at traditional desktop workflows.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "wayland-16"
+        },
+        {
+          "name": "Muffin",
+          "aliases": [
+            "Muffin window manager",
+            "Muffin compositor"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Muffin is Cinnamon's Mutter fork and compositor; Cinnamon added an experimental Wayland session on top of it.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "wayland-17"
+        },
+        {
+          "name": "SwayFX",
+          "aliases": [
+            "Sway FX"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "SwayFX is a fork of Sway that adds visual effects such as blur, rounded corners, and shadows.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "wayland-18"
+        },
+        {
+          "name": "Cage",
+          "aliases": [
+            "Cage kiosk",
+            "Cage compositor"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Cage is a kiosk Wayland compositor that displays a single application full-screen, often on embedded devices.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "wayland-19"
+        },
+        {
+          "name": "hikari",
+          "aliases": [
+            "Hikari compositor"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Hikari is a stacking Wayland compositor with workspaces and optional tiling, built on wlroots.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "wayland-20"
+        },
+        {
+          "name": "Lipstick",
+          "aliases": [
+            "Lipstick compositor",
+            "Sailfish Lipstick"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Lipstick is Sailfish OS's mobile home screen and Wayland compositor, built with Qt Wayland Compositor.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "wayland-21"
+        },
+        {
+          "name": "Phoc",
+          "aliases": [
+            "Phoc compositor"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Phoc is the wlroots-based Wayland compositor that powers the Phosh mobile shell.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "wayland-22"
+        },
+        {
+          "name": "Treeland",
+          "aliases": [
+            "Deepin Treeland",
+            "Treeland compositor"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Treeland is the Wayland compositor developed for Deepin's DDE desktop environment.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "wayland-23"
+        },
+        {
+          "name": "velox",
+          "aliases": [
+            "Velox compositor"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Velox is a minimalist tiling Wayland compositor inspired by dwm and built on the swc library.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "wayland-24"
+        },
+        {
+          "name": "Way Cooler",
+          "aliases": [
+            "Way Cooler compositor"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Way Cooler was an early Rust-based Wayland compositor with a configurable tiling layout, later abandoned.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "wayland-25"
+        },
+        {
+          "name": "Cagebreak",
+          "aliases": [
+            "Cagebreak compositor"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Cagebreak is a tiling kiosk compositor for Wayland, inspired by Ratpoison and built on wlroots.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "wayland-26"
+        },
+        {
+          "name": "Vivarium",
+          "aliases": [
+            "Vivarium compositor"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Vivarium is a dynamic tiling Wayland compositor built on wlroots, used as a compositor testbed.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "wayland-27"
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "wlroots"
+          ],
+          "message": "wlroots is a compositor library/toolkit, not a compositor itself; it is used by Sway, labwc, river, and many others."
+        },
+        {
+          "match": [
+            "wayland",
+            "wayland protocol"
+          ],
+          "message": "Wayland is the display protocol; a Wayland compositor is the program that implements it."
+        },
+        {
+          "match": [
+            "x11",
+            "xorg",
+            "x server"
+          ],
+          "message": "X11/Xorg is a separate display protocol and server, not a Wayland compositor."
+        },
+        {
+          "match": [
+            "i3",
+            "i3wm"
+          ],
+          "message": "i3 is an X11 tiling window manager; Sway is its Wayland counterpart."
+        },
+        {
+          "match": [
+            "picom",
+            "compton"
+          ],
+          "message": "Picom (formerly Compton) is an X11 compositor, not a Wayland compositor."
+        },
+        {
+          "match": [
+            "xwayland"
+          ],
+          "message": "XWayland is an X11 compatibility layer for Wayland compositors, not a compositor."
+        }
+      ]
+    },
+    {
+      "id": "statichost",
+      "prompt": "Name a static site host",
+      "short": "Static site host",
+      "answers": [
+        {
+          "name": "GitHub Pages",
+          "aliases": [
+            "gh pages",
+            "github.io"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "GitHub Pages serves static sites straight from a GitHub repository, with free hosting, custom domains and optional Jekyll builds.",
+          "wiki": "GitHub",
+          "url": "https://pages.github.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "statichost-1"
+        },
+        {
+          "name": "Netlify",
+          "aliases": [
+            "netlify.com"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "Netlify is a JAMstack hosting platform with Git-based deploys, previews, forms and serverless functions alongside static files.",
+          "wiki": "Netlify",
+          "url": "https://www.netlify.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "statichost-2"
+        },
+        {
+          "name": "Vercel",
+          "aliases": [
+            "vercel.com",
+            "zeit now"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "Vercel is a frontend cloud that deploys static sites and frameworks from Git, adding edge functions and previews.",
+          "wiki": "Vercel",
+          "url": "https://vercel.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "statichost-3"
+        },
+        {
+          "name": "Cloudflare Pages",
+          "aliases": [
+            "cf pages",
+            "pages.dev"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "Cloudflare Pages hosts static sites built from Git, with preview deployments, custom domains and Workers integration.",
+          "wiki": "Cloudflare",
+          "url": "https://pages.cloudflare.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "statichost-4"
+        },
+        {
+          "name": "Neocities",
+          "aliases": [
+            "neocities.org"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "Neocities is a Geocities-inspired, ad-free host for personal static websites, with a strong indie-web community.",
+          "wiki": "Neocities",
+          "url": "https://neocities.org/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "statichost-5"
+        },
+        {
+          "name": "Surge",
+          "aliases": [
+            "surge.sh"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "Surge is a CLI-first static publishing service that uploads a folder and serves it over HTTPS on a surge.sh subdomain or custom domain.",
+          "wiki": null,
+          "url": "https://surge.sh/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "statichost-6"
+        },
+        {
+          "name": "Deno Deploy",
+          "aliases": [
+            "deno.com/deploy"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Deno Deploy is an edge platform for static assets and TypeScript/JavaScript, with global distribution and Git deploys.",
+          "wiki": null,
+          "url": "https://deno.com/deploy",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "statichost-7"
+        },
+        {
+          "name": "Firebase Hosting",
+          "aliases": [
+            "firebase"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Firebase Hosting is Google's static hosting service with a global CDN, SSL, URL rewrites and Cloud Functions integration.",
+          "wiki": "Firebase",
+          "url": "https://firebase.google.com/products/hosting",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "statichost-8"
+        },
+        {
+          "name": "GitLab Pages",
+          "aliases": [
+            "gitlab.io"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "GitLab Pages publishes static sites from GitLab repositories and CI pipelines, with custom domains and access control.",
+          "wiki": "GitLab",
+          "url": "https://docs.gitlab.com/ee/user/project/pages/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "statichost-9"
+        },
+        {
+          "name": "Railway",
+          "aliases": [
+            "railway.app",
+            "railway.com"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Railway is a deployment platform that can serve static sites from a Git repo or CLI, alongside managed services.",
+          "wiki": null,
+          "url": "https://railway.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "statichost-10"
+        },
+        {
+          "name": "Render",
+          "aliases": [
+            "render.com"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "Render is a PaaS with first-class static site hosting, Git deploys, previews and a global CDN.",
+          "wiki": null,
+          "url": "https://render.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "statichost-11"
+        },
+        {
+          "name": "AWS Amplify Hosting",
+          "aliases": [
+            "amplify hosting",
+            "aws amplify"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "AWS Amplify Hosting deploys static and server-rendered front ends from Git, with a global CDN, previews and custom domains.",
+          "wiki": null,
+          "url": "https://aws.amazon.com/amplify/hosting/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "statichost-12"
+        },
+        {
+          "name": "Azure Static Web Apps",
+          "aliases": [
+            "azure static apps"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Azure Static Web Apps hosts static front ends from GitHub or Azure DevOps and adds serverless API functions and authentication.",
+          "wiki": null,
+          "url": "https://azure.microsoft.com/en-us/products/app-service/static",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "statichost-13"
+        },
+        {
+          "name": "Codeberg Pages",
+          "aliases": [
+            "codeberg.page"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Codeberg Pages serves static sites from Codeberg repositories at codeberg.page, run by the nonprofit Codeberg e.V.",
+          "wiki": "Codeberg",
+          "url": "https://codeberg.page/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "statichost-14"
+        },
+        {
+          "name": "Koyeb",
+          "aliases": [
+            "koyeb.com"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Koyeb is a developer-focused PaaS that can deploy static sites and containerized apps across its global edge.",
+          "wiki": null,
+          "url": "https://www.koyeb.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "statichost-15"
+        },
+        {
+          "name": "Nekoweb",
+          "aliases": [
+            "nekoweb.org"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Nekoweb is a free, donation-run static host for personal websites, with FTP, WebDAV, Git support and custom domains.",
+          "wiki": null,
+          "url": "https://nekoweb.org/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "statichost-16"
+        },
+        {
+          "name": "SourceHut Pages",
+          "aliases": [
+            "srht.site"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "SourceHut Pages is a minimalist static hosting service for SourceHut users, published at srht.site.",
+          "wiki": null,
+          "url": "https://srht.site/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "statichost-17"
+        },
+        {
+          "name": "Static.app",
+          "aliases": [
+            "staticapp"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Static.app is a drag-and-drop static hosting service with a browser editor, SSL, forms and custom domains.",
+          "wiki": null,
+          "url": "https://static.app/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "statichost-18"
+        },
+        {
+          "name": "Tiiny.host",
+          "aliases": [
+            "tiinyhost"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Tiiny.host is a simple static host: upload a ZIP or HTML file and get a live link, with custom domains on paid plans.",
+          "wiki": null,
+          "url": "https://tiiny.host/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "statichost-19"
+        },
+        {
+          "name": "BitBalloon",
+          "aliases": [
+            "bitballoon.com"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "BitBalloon was an early drag-and-drop static hosting service launched in 2013; its domain now redirects to Netlify.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "statichost-20"
+        },
+        {
+          "name": "Bitbucket Pages",
+          "aliases": [
+            "bitbucket.io",
+            "bitbucket static websites"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Bitbucket Pages publishes a static site from a repository named workspace.bitbucket.io on Bitbucket Cloud.",
+          "wiki": "Bitbucket",
+          "url": "https://support.atlassian.com/bitbucket-cloud/docs/publishing-a-website-on-bitbucket-cloud/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "statichost-21"
+        },
+        {
+          "name": "Divshot",
+          "aliases": [
+            "divshot.com"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Divshot was a static hosting platform for front-end apps, acquired by Google for Firebase in 2015 and shut down that December.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "statichost-22"
+        },
+        {
+          "name": "DropPages",
+          "aliases": [
+            "droppages.com",
+            "drop pages"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "DropPages turns a Dropbox folder into a static website, syncing file changes without a separate deploy step.",
+          "wiki": null,
+          "url": "https://droppages.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "statichost-23"
+        },
+        {
+          "name": "Fleek",
+          "aliases": [
+            "fleek.xyz",
+            "fleek.co"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Fleek was a Web3 hosting platform that deployed static sites to IPFS; it discontinued its hosting service on 31 January 2026.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "statichost-24"
+        },
+        {
+          "name": "Site44",
+          "aliases": [
+            "site44.com",
+            "site 44"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Site44 publishes a Dropbox folder as a website, with custom domains and automatic updates when files change.",
+          "wiki": null,
+          "url": "https://www.site44.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "statichost-25"
+        },
+        {
+          "name": "Stormkit",
+          "aliases": [
+            "stormkit.io"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Stormkit is an open-source, self-hostable static and JAMstack hosting platform with Git deploys and preview environments.",
+          "wiki": null,
+          "url": "https://www.stormkit.io/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "statichost-26"
+        },
+        {
+          "name": "Aerobatic",
+          "aliases": [
+            "aerobatic.io"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Aerobatic was a static hosting add-on for Bitbucket, offering Git deploys, custom domains and wildcard SSL; it is now discontinued.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "statichost-27"
+        },
+        {
+          "name": "Cloudflare Workers Sites",
+          "aliases": [
+            "workers sites"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Workers Sites was Cloudflare's pre-Pages way to deploy static sites to Workers, built on Workers KV and now deprecated.",
+          "wiki": null,
+          "url": "https://developers.cloudflare.com/workers/configuration/sites/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "statichost-28"
+        },
+        {
+          "name": "Pancake.io",
+          "aliases": [
+            "pancake"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Pancake.io was an early service that published static sites from a Dropbox folder or Git repository.",
+          "wiki": null,
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "statichost-29"
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "github"
+          ],
+          "message": "GitHub is a code host; GitHub Pages is its static-site hosting product."
+        },
+        {
+          "match": [
+            "cloudflare"
+          ],
+          "message": "Cloudflare is a CDN and security company; Cloudflare Pages is its static hosting product."
+        },
+        {
+          "match": [
+            "nginx",
+            "apache",
+            "apache http server",
+            "caddy"
+          ],
+          "message": "These are web servers, not static-site hosting services."
+        },
+        {
+          "match": [
+            "wordpress",
+            "wix",
+            "squarespace",
+            "google sites"
+          ],
+          "message": "These are CMS or website-builder platforms, not static-site hosts."
+        },
+        {
+          "match": [
+            "hugo",
+            "jekyll",
+            "gatsby",
+            "hexo"
+          ],
+          "message": "These are static-site generators: they build a site but do not host it."
+        },
+        {
+          "match": [
+            "digitalocean",
+            "linode",
+            "vultr"
+          ],
+          "message": "These are VPS and cloud providers, not dedicated static-site hosting services."
+        }
+      ]
+    },
+    {
+      "id": "shell",
+      "prompt": "Name a Linux shell",
+      "short": "Linux shell",
+      "answers": [
+        {
+          "name": "bash",
+          "aliases": [
+            "Bourne Again Shell",
+            "GNU Bash"
+          ],
+          "tier": 1,
+          "trap": false,
+          "desc": "Bash (Bourne Again SHell) is the default interactive shell on most Linux distributions and the long-standing standard for shell scripting.",
+          "wiki": "Bash (Unix shell)",
+          "url": "https://www.gnu.org/software/bash/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 10,
+          "id": "shell-1"
+        },
+        {
+          "name": "fish",
+          "aliases": [
+            "Friendly Interactive Shell"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "fish is a user-friendly interactive shell with syntax highlighting, autosuggestions and sensible defaults out of the box.",
+          "wiki": "Fish (Unix shell)",
+          "url": "https://fishshell.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "shell-2"
+        },
+        {
+          "name": "sh",
+          "aliases": [
+            "Bourne shell",
+            "Bourne",
+            "bsh"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "sh is the original Bourne shell and the name of the POSIX shell standard; on Linux, /bin/sh is usually dash or bash.",
+          "wiki": "Bourne shell",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "shell-3"
+        },
+        {
+          "name": "zsh",
+          "aliases": [
+            "Z shell"
+          ],
+          "tier": 2,
+          "trap": true,
+          "desc": "Zsh is an extended Bourne-style shell with powerful completion, globbing and theming; it is the default login shell on macOS.",
+          "wiki": "Z shell",
+          "url": "https://www.zsh.org/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 15,
+          "id": "shell-4"
+        },
+        {
+          "name": "ash",
+          "aliases": [
+            "Almquist shell"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "ash (Almquist shell) is a lightweight Bourne-compatible shell used in BSD systems and embedded Linux; dash is a descendant.",
+          "wiki": "Almquist shell",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "shell-5"
+        },
+        {
+          "name": "csh",
+          "aliases": [
+            "C shell"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "csh (C shell) is Bill Joy's BSD shell with C-like syntax and history; it introduced many interactive conveniences but is rarely used for scripting.",
+          "wiki": "C shell",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "shell-6"
+        },
+        {
+          "name": "dash",
+          "aliases": [
+            "Debian Almquist shell"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "dash is a small, fast POSIX shell (the Debian Almquist shell) used as /bin/sh on Debian and Ubuntu for boot scripts.",
+          "wiki": "Almquist shell",
+          "url": "http://gondor.apana.org.au/~herbert/dash/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "shell-7"
+        },
+        {
+          "name": "ksh",
+          "aliases": [
+            "KornShell",
+            "Korn shell",
+            "ksh93"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "ksh (KornShell) is a Bourne-compatible shell from Bell Labs with associative arrays, arithmetic and job control; ksh93 is its modern variant.",
+          "wiki": "KornShell",
+          "url": "https://www.kornshell.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "shell-8"
+        },
+        {
+          "name": "PowerShell",
+          "aliases": [
+            "pwsh",
+            "PowerShell Core"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "PowerShell is Microsoft's cross-platform task-automation shell and scripting language, available on Linux as pwsh.",
+          "wiki": "PowerShell",
+          "url": "https://github.com/PowerShell/PowerShell",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "shell-9"
+        },
+        {
+          "name": "tcsh",
+          "aliases": [
+            "TENEX C shell"
+          ],
+          "tier": 3,
+          "trap": false,
+          "desc": "tcsh is an enhanced, compatible successor to the C shell with command-line editing and completion; it was long the default on FreeBSD.",
+          "wiki": "Tcsh",
+          "url": "https://www.tcsh.org/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 30,
+          "id": "shell-10"
+        },
+        {
+          "name": "elvish",
+          "aliases": [
+            "Elvish shell"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Elvish is a modern shell and scripting language with structured values, closures and a cross-platform interactive interface.",
+          "wiki": null,
+          "url": "https://elv.sh/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "shell-11"
+        },
+        {
+          "name": "mksh",
+          "aliases": [
+            "MirBSD Korn shell",
+            "MirBSD ksh"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "mksh is the MirBSD Korn shell, a compact, actively maintained pdksh descendant used as the Android shell and on some BSDs.",
+          "wiki": "KornShell",
+          "url": "http://www.mirbsd.org/mksh.htm",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "shell-12"
+        },
+        {
+          "name": "nushell",
+          "aliases": [
+            "Nu shell",
+            "nu"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Nushell is a modern structured-data shell that treats command output as tables and supports many data formats in pipelines.",
+          "wiki": null,
+          "url": "https://www.nushell.sh/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "shell-13"
+        },
+        {
+          "name": "oils",
+          "aliases": [
+            "Oil shell",
+            "Oil",
+            "OSH",
+            "YSH"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Oils (formerly Oil shell) pairs OSH, a Bash-compatible shell, with YSH, its newer structured shell language.",
+          "wiki": null,
+          "url": "https://oils.pub/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "shell-14"
+        },
+        {
+          "name": "rc",
+          "aliases": [
+            "Plan 9 shell",
+            "Plan 9 rc"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "rc is the minimalist shell of Plan 9 from Bell Labs, with a clean syntax, first-class lists and a Unix port via plan9port.",
+          "wiki": "Rc (Unix shell)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "shell-15"
+        },
+        {
+          "name": "scsh",
+          "aliases": [
+            "Scheme shell"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "scsh (Scheme shell) is a Unix shell embedded in Scheme, exposing POSIX process and file-system operations as Scheme APIs.",
+          "wiki": "Scsh",
+          "url": "https://scsh.net/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "shell-16"
+        },
+        {
+          "name": "Thompson shell",
+          "aliases": [
+            "V6 shell",
+            "Thompson sh"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "The Thompson shell was the original Unix shell, written by Ken Thompson for Version 6 Unix, and supported pipes and redirection.",
+          "wiki": "Thompson shell",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "shell-17"
+        },
+        {
+          "name": "xonsh",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "Xonsh is a Python-powered shell that mixes Python expressions with shell syntax on Linux, macOS and Windows.",
+          "wiki": null,
+          "url": "https://xon.sh/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "shell-18"
+        },
+        {
+          "name": "yash",
+          "aliases": [
+            "Yet Another Shell"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "yash (Yet Another Shell) is a POSIX-compliant shell that emphasizes strict standards conformance and portability.",
+          "wiki": null,
+          "url": "https://github.com/magicant/yash",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 60,
+          "id": "shell-19"
+        },
+        {
+          "name": "es",
+          "aliases": [
+            "es shell"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "es is an extensible Unix shell from the early 1990s that added first-class functions and functional programming to rc-style syntax.",
+          "wiki": "Rc (Unix shell)",
+          "url": "https://wryun.github.io/es-shell/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "shell-20"
+        },
+        {
+          "name": "ion",
+          "aliases": [
+            "Ion shell"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Ion is the shell of Redox OS, written in Rust, with a concise syntax and structured pipelines.",
+          "wiki": null,
+          "url": "https://github.com/redox-os/ion",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "shell-21"
+        },
+        {
+          "name": "loksh",
+          "aliases": [
+            "Linux port of OpenBSD ksh"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "loksh is a Linux port of OpenBSD's ksh, packaged as a lightweight alternative to bash for interactive and script use.",
+          "wiki": null,
+          "url": "https://github.com/dimkr/loksh",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "shell-22"
+        },
+        {
+          "name": "murex",
+          "aliases": [
+            "Murex shell"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Murex is a modern, typed shell with smart pipelines, structured data and built-in support for many file formats.",
+          "wiki": null,
+          "url": "https://murex.rocks/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "shell-23"
+        },
+        {
+          "name": "oksh",
+          "aliases": [
+            "OpenBSD Korn shell"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "oksh is the portable version of OpenBSD's ksh, a lean pdksh-derived shell used on BSD and Linux systems.",
+          "wiki": null,
+          "url": "https://github.com/ibara/oksh",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "shell-24"
+        },
+        {
+          "name": "pdksh",
+          "aliases": [
+            "Public Domain Korn shell"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "pdksh is the Public Domain Korn Shell, a freely redistributable ksh clone that spawned mksh and other variants.",
+          "wiki": "KornShell",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "shell-25"
+        },
+        {
+          "name": "PWB shell",
+          "aliases": [
+            "Mashey shell",
+            "PWB/UNIX shell"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "The PWB shell, or Mashey shell, was an early Unix shell from PWB/UNIX that added shell variables and control flow before the Bourne shell.",
+          "wiki": "PWB shell",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "shell-26"
+        },
+        {
+          "name": "sash",
+          "aliases": [
+            "Stand-alone shell"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "sash (stand-alone shell) is a statically linked rescue shell with many utilities built in, useful when system libraries are broken.",
+          "wiki": "Stand-alone shell",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 85,
+          "id": "shell-27"
+        },
+        {
+          "name": "bosh",
+          "aliases": [
+            "Schily Bourne shell"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "bosh is the Schily Bourne shell, a maintained port of the original Bourne shell included in the schilytools collection.",
+          "wiki": null,
+          "url": "https://sourceforge.net/projects/schilytools/",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "shell-28"
+        },
+        {
+          "name": "closh",
+          "aliases": [
+            "Clojure shell"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Closh is a shell that uses Clojure for scripting, combining a REPL-like environment with traditional command execution.",
+          "wiki": null,
+          "url": "https://github.com/dundalek/closh",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "shell-29"
+        },
+        {
+          "name": "hilbish",
+          "aliases": [
+            "Hilbish shell"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Hilbish is a modern Linux shell written in Go, configured and extended with Lua.",
+          "wiki": null,
+          "url": "https://github.com/sammy-ette/Hilbish",
+          "views": 0,
+          "page_title": null,
+          "source": "new pack",
+          "points": 100,
+          "id": "shell-30"
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "xterm",
+            "urxvt",
+            "rxvt",
+            "kitty",
+            "alacritty",
+            "konsole",
+            "gnome-terminal",
+            "wezterm",
+            "iterm2",
+            "windows terminal",
+            "terminal",
+            "console"
+          ],
+          "message": "That's a terminal emulator, not a shell. It hosts a shell inside a terminal window but does not interpret commands itself."
+        },
+        {
+          "match": [
+            "tmux",
+            "screen",
+            "byobu",
+            "zellij"
+          ],
+          "message": "tmux and screen are terminal multiplexers; they manage sessions and panes but do not interpret shell commands."
+        },
+        {
+          "match": [
+            "python",
+            "perl",
+            "ruby",
+            "node",
+            "nodejs",
+            "javascript",
+            "lua",
+            "php"
+          ],
+          "message": "Python, Perl and similar entries are general-purpose programming languages, not command shells. Language-based shells such as Xonsh are separate projects."
+        },
+        {
+          "match": [
+            "cmd",
+            "cmd.exe",
+            "command prompt",
+            "command.com"
+          ],
+          "message": "cmd.exe is the Windows command interpreter, not a Linux shell. PowerShell (pwsh) is the cross-platform exception."
+        },
+        {
+          "match": [
+            "ssh",
+            "telnet",
+            "sudo",
+            "su",
+            "doas"
+          ],
+          "message": "ssh, sudo and su may start or change a shell, but they are login or privilege tools, not shells themselves."
+        },
+        {
+          "match": [
+            "vim",
+            "vi",
+            "emacs",
+            "nano",
+            "ed"
+          ],
+          "message": "vim and emacs are text editors, not command shells, even though they can run shell commands."
+        }
+      ]
+    }
+  ]
+}

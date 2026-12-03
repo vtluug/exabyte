@@ -1,0 +1,63 @@
+{
+  "language": [
+    {"name": "Iota", "aliases": [], "tier": 6, "desc": "Iota is a tiny esoteric programming language based on combinatory logic.", "wiki": "Iota and Jot"},
+    {"name": "Jot", "aliases": [], "tier": 6, "desc": "Jot is a minimal esoteric programming language related to Iota and combinatory logic.", "wiki": "Iota and Jot"},
+    {"name": "JSFuck", "aliases": ["jsfuck"], "tier": 6, "desc": "JSFuck is an esoteric JavaScript subset written using only six characters.", "wiki": "JSFuck"},
+    {"name": "Leet", "aliases": ["l33t"], "tier": 6, "desc": "Leet is an esoteric programming language written in leetspeak.", "wiki": "Leet (programming language)"},
+    {"name": "Rockstar", "aliases": [], "tier": 6, "desc": "Rockstar is an esoteric language designed so programs look like power ballad lyrics.", "url": "https://github.com/RockstarLang/rockstar"},
+    {"name": "ArnoldC", "aliases": ["arnold c"], "tier": 6, "desc": "ArnoldC is an esoteric language whose keywords are Arnold Schwarzenegger quotes.", "url": "https://github.com/lhartikk/ArnoldC"},
+    {"name": "Emojicode", "aliases": [], "tier": 6, "desc": "Emojicode is an esoteric object-oriented language written with emoji.", "url": "https://www.emojicode.org"},
+    {"name": "GolfScript", "aliases": [], "tier": 6, "desc": "GolfScript is a stack-based esoteric language designed for code golf.", "url": "https://golfscript.com"},
+    {"name": "Pyth", "aliases": [], "tier": 6, "desc": "Pyth is a Python-inspired code-golf language.", "url": "https://github.com/isaacg1/pyth"},
+    {"name": "CJam", "aliases": ["cjam"], "tier": 6, "desc": "CJam is a stack-based code-golf language derived from GolfScript.", "url": "https://sourceforge.net/projects/cjam/"}
+  ],
+  "browser": [
+    {"name": "Grail", "aliases": [], "tier": 6, "desc": "Grail was an early web browser written in Python.", "wiki": "Grail (web browser)"},
+    {"name": "Charon", "aliases": [], "tier": 6, "desc": "Charon was a web browser for Inferno and Plan 9.", "wiki": "Charon (web browser)"},
+    {"name": "tkWWW", "aliases": ["tk www"], "tier": 6, "desc": "tkWWW was an early Tcl/Tk-based web browser and editor.", "wiki": "TkWWW"},
+    {"name": "Edbrowse", "aliases": [], "tier": 6, "desc": "Edbrowse is a text-based browser and editor for Unix.", "wiki": "Edbrowse"},
+    {"name": "Arena", "aliases": [], "tier": 6, "desc": "Arena was an early graphical web browser for X11.", "wiki": "Arena (web browser)"},
+    {"name": "Argo", "aliases": [], "tier": 6, "desc": "Argo was an early web browser for Windows.", "wiki": "Argo (web browser)"},
+    {"name": "Chimera", "aliases": [], "tier": 6, "desc": "Chimera was an early graphical web browser for X11.", "wiki": "Chimera (web browser)"}
+  ],
+  "kernel": [
+    {"name": "Vanguard", "aliases": [], "tier": 6, "desc": "Vanguard is a microkernel developed at the University of California, Irvine.", "wiki": "Vanguard (microkernel)"},
+    {"name": "REX OS", "aliases": ["rex"], "tier": 6, "desc": "REX OS is a microkernel-based real-time operating system.", "wiki": "REX OS"},
+    {"name": "Lites", "aliases": [], "tier": 6, "desc": "Lites is a microkernel-based operating system derived from Mach.", "wiki": "Lites"},
+    {"name": "RC 4000", "aliases": ["rc4000"], "tier": 6, "desc": "The RC 4000 multiprogramming system introduced an early microkernel design.", "wiki": "RC 4000 multiprogramming system"},
+    {"name": "JX", "aliases": [], "tier": 6, "desc": "JX is a Java-based microkernel operating system.", "wiki": "JX (operating system)"},
+    {"name": "Spring", "aliases": [], "tier": 6, "desc": "Spring is a research microkernel operating system from Sun Microsystems.", "wiki": "Spring (operating system)"},
+    {"name": "Verve", "aliases": [], "tier": 6, "desc": "Verve is a verified microkernel operating system from Microsoft Research.", "wiki": "Verve (operating system)"},
+    {"name": "Singularity", "aliases": [], "tier": 6, "desc": "Singularity is a Microsoft Research operating system built around a managed-code microkernel.", "wiki": "Singularity (operating system)"}
+  ],
+  "distro": [
+    {"name": "Kaisen Linux", "aliases": ["kaisen"], "tier": 5, "desc": "Kaisen Linux is a Debian-based distribution aimed at IT professionals.", "wiki": "Kaisen Linux"},
+    {"name": "AnduinOS", "aliases": ["anduin os"], "tier": 5, "desc": "AnduinOS is an Ubuntu-based Linux distribution focused on a simple desktop experience.", "wiki": "AnduinOS"},
+    {"name": "Proxmox VE", "aliases": ["proxmox"], "tier": 4, "desc": "Proxmox VE is a Debian-based virtualization platform with KVM and LXC.", "wiki": "Proxmox Virtual Environment", "url": "https://www.proxmox.com"},
+    {"name": "Unraid", "aliases": ["unraid os"], "tier": 4, "desc": "Unraid is a Slackware-based NAS and virtualization operating system.", "wiki": "Unraid", "url": "https://unraid.net"},
+    {"name": "OpenMediaVault", "aliases": ["omv"], "tier": 5, "desc": "OpenMediaVault is a Debian-based NAS operating system.", "wiki": "OpenMediaVault", "url": "https://www.openmediavault.org"},
+    {"name": "LibreCMC", "aliases": ["libre cmc"], "tier": 6, "desc": "LibreCMC is a fully free GNU/Linux distribution for embedded devices and routers.", "wiki": "LibreCMC", "url": "https://librecmc.org"}
+  ],
+  "hardware": [
+    {"name": "Entroware", "aliases": [], "tier": 6, "desc": "Entroware is a UK-based manufacturer of Linux laptops, desktops, and servers.", "wiki": "Entroware", "url": "https://www.entroware.com"},
+    {"name": "Juno Computers", "aliases": ["juno"], "tier": 6, "desc": "Juno Computers is a UK-based manufacturer of Linux laptops and desktops.", "url": "https://junocomputers.com"},
+    {"name": "ThinkPenguin", "aliases": ["think penguin"], "tier": 6, "desc": "ThinkPenguin sells Linux-friendly hardware with free-software-friendly wireless and firmware.", "wiki": "ThinkPenguin", "url": "https://www.thinkpenguin.com"},
+    {"name": "Nitrokey", "aliases": [], "tier": 5, "desc": "Nitrokey makes open-source USB security tokens and privacy hardware.", "wiki": "Nitrokey", "url": "https://www.nitrokey.com"},
+    {"name": "Radxa", "aliases": [], "tier": 5, "desc": "Radxa designs single-board computers and modules, including Rockchip-based boards.", "wiki": "Radxa", "url": "https://radxa.com"},
+    {"name": "Khadas", "aliases": [], "tier": 6, "desc": "Khadas makes single-board computers and modular ARM devices.", "wiki": "Khadas", "url": "https://www.khadas.com"}
+  ],
+  "hosting": [
+    {"name": "GitLab Pages", "aliases": ["gitlab pages"], "tier": 4, "desc": "GitLab Pages hosts static websites directly from GitLab repositories.", "url": "https://docs.gitlab.com/ee/user/project/pages/"},
+    {"name": "SourceHut Pages", "aliases": ["sourcehut pages", "srht pages"], "tier": 5, "desc": "SourceHut Pages is a static site hosting service for SourceHut projects.", "url": "https://sr.ht"},
+    {"name": "Deno Deploy", "aliases": ["deno deploy"], "tier": 4, "desc": "Deno Deploy is a serverless edge hosting platform for JavaScript and TypeScript.", "url": "https://deno.com/deploy"},
+    {"name": "Koyeb", "aliases": [], "tier": 5, "desc": "Koyeb is a serverless platform for deploying web apps and APIs globally.", "url": "https://www.koyeb.com"},
+    {"name": "Netcup", "aliases": [], "tier": 5, "desc": "Netcup is a German hosting provider offering shared, VPS, and dedicated servers.", "wiki": "Netcup", "url": "https://www.netcup.com"},
+    {"name": "Contabo", "aliases": [], "tier": 5, "desc": "Contabo is a German cloud and VPS hosting provider known for low-cost servers.", "wiki": "Contabo", "url": "https://contabo.com"}
+  ],
+  "os": [
+    {"name": "Pedigree", "aliases": [], "tier": 6, "desc": "Pedigree is an open-source operating system focused on a POSIX-compatible API.", "wiki": "Pedigree (operating system)"},
+    {"name": "Jehanne", "aliases": [], "tier": 6, "desc": "Jehanne is a Unix-like operating system derived from Plan 9 and 9front.", "wiki": "Jehanne (operating system)"},
+    {"name": "Akaros", "aliases": [], "tier": 6, "desc": "Akaros is a research operating system for many-core and datacenter computing.", "wiki": "Akaros"},
+    {"name": "CuriOS", "aliases": [], "tier": 6, "desc": "CuriOS is a small research operating system written in Rust.", "url": "https://github.com/CuriOS-Project/CuriOS"}
+  ]
+}

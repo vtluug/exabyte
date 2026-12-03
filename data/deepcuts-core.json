@@ -1,0 +1,65 @@
+{
+  "kernel": [
+    {"name": "HelenOS", "aliases": ["helenos kernel"], "tier": 6, "desc": "HelenOS is a portable microkernel-based multiserver operating system written in C++.", "wiki": "HelenOS", "url": "https://www.helenos.org/"},
+    {"name": "ChorusOS", "aliases": ["chorus"], "tier": 6, "desc": "ChorusOS is a microkernel-based distributed real-time operating system developed by Chorus Systèmes.", "wiki": "ChorusOS"},
+    {"name": "EROS", "aliases": ["eros microkernel"], "tier": 6, "desc": "EROS is a capability-based microkernel operating system developed at Johns Hopkins University.", "wiki": "EROS (microkernel)"},
+    {"name": "GNOSIS", "aliases": ["gnosis kernel"], "tier": 6, "desc": "GNOSIS is a microkernel-based operating system developed at Stanford University.", "wiki": "GNOSIS"},
+    {"name": "K42", "aliases": ["k42 kernel"], "tier": 6, "desc": "K42 is an open-source research kernel for cache-coherent multiprocessors, developed at IBM Research.", "wiki": "K42"},
+    {"name": "KasperskyOS", "aliases": ["kaspersky os"], "tier": 6, "desc": "KasperskyOS is a microkernel-based secure operating system for embedded and enterprise systems.", "wiki": "KasperskyOS"},
+    {"name": "PikeOS", "aliases": ["pike os"], "tier": 5, "desc": "PikeOS is a real-time operating system and separation microkernel from SYSGO.", "wiki": "PikeOS", "url": "https://www.sysgo.com/pikeos"},
+    {"name": "Quark", "aliases": ["quark kernel"], "tier": 6, "desc": "Quark is a microkernel developed at the University of Erlangen-Nuremberg.", "wiki": "Quark (kernel)"}
+  ],
+  "language": [
+    {"name": "Befunge", "aliases": [], "tier": 6, "desc": "Befunge is an esoteric programming language whose programs are two-dimensional grids of instructions.", "wiki": "Befunge"},
+    {"name": "INTERCAL", "aliases": ["intercal"], "tier": 5, "desc": "INTERCAL is an intentionally obscure esoteric programming language created in 1972.", "wiki": "INTERCAL"},
+    {"name": "Malbolge", "aliases": [], "tier": 6, "desc": "Malbolge is an esoteric programming language designed to be nearly impossible to program in.", "wiki": "Malbolge"},
+    {"name": "Whitespace", "aliases": [], "tier": 6, "desc": "Whitespace is an esoteric language where only spaces, tabs, and line feeds are significant.", "wiki": "Whitespace (programming language)"},
+    {"name": "Shakespeare", "aliases": ["shakespeare programming language"], "tier": 6, "desc": "The Shakespeare Programming Language makes programs look like Shakespearean plays.", "wiki": "Shakespeare Programming Language"},
+    {"name": "LOLCODE", "aliases": ["lolcode"], "tier": 5, "desc": "LOLCODE is an esoteric language based on the lolcat internet meme.", "wiki": "LOLCODE"},
+    {"name": "Piet", "aliases": [], "tier": 6, "desc": "Piet is an esoteric language whose programs are abstract paintings; the instruction pointer follows colour blocks.", "wiki": "Piet (programming language)"},
+    {"name": "Chef", "aliases": [], "tier": 6, "desc": "Chef is an esoteric language where programs are recipes with ingredients and mixing bowls.", "wiki": "Chef (programming language)"},
+    {"name": "FRACTRAN", "aliases": [], "tier": 6, "desc": "FRACTRAN is a Turing-complete esoteric language based on iterated multiplication by fractions, invented by John Conway.", "wiki": "FRACTRAN"},
+    {"name": "Unlambda", "aliases": [], "tier": 6, "desc": "Unlambda is an esoteric functional language based on combinatory logic.", "wiki": "Unlambda"}
+  ],
+  "browser": [
+    {"name": "WorldWideWeb", "aliases": ["nexus browser", "world wide web browser"], "tier": 6, "desc": "WorldWideWeb was the first web browser, written by Tim Berners-Lee in 1990 and later renamed Nexus.", "wiki": "WorldWideWeb"},
+    {"name": "Erwise", "aliases": [], "tier": 6, "desc": "Erwise was an early graphical web browser for X11, developed at Helsinki University of Technology.", "wiki": "Erwise"},
+    {"name": "ViolaWWW", "aliases": ["viola"], "tier": 6, "desc": "ViolaWWW was an early graphical web browser for X11, influential in the early web.", "wiki": "ViolaWWW"},
+    {"name": "Cello", "aliases": [], "tier": 6, "desc": "Cello was an early web browser for Windows, released in 1993.", "wiki": "Cello (web browser)"},
+    {"name": "MidasWWW", "aliases": ["midas"], "tier": 6, "desc": "MidasWWW was an early Unix web browser that supported inline images.", "wiki": "MidasWWW"},
+    {"name": "Cyberdog", "aliases": [], "tier": 6, "desc": "Cyberdog was Apple's OpenDoc-based internet suite and web browser in the 1990s.", "wiki": "Cyberdog"}
+  ],
+  "distro": [
+    {"name": "Vanilla OS", "aliases": ["vanilla os"], "tier": 5, "desc": "Vanilla OS is an Ubuntu-based Linux distribution focused on transactional updates and a clean GNOME experience.", "wiki": "Vanilla OS", "url": "https://vanillaos.org"},
+    {"name": "blendOS", "aliases": ["blend os"], "tier": 5, "desc": "blendOS is an Arch-based Linux distribution that blends multiple package managers and containerised environments.", "wiki": "BlendOS", "url": "https://blendos.co"},
+    {"name": "Regolith Linux", "aliases": ["regolith"], "tier": 5, "desc": "Regolith Linux is an Ubuntu-based distro built around the i3 tiling window manager.", "wiki": "Regolith Linux", "url": "https://regolith-linux.org"},
+    {"name": "Nitrux", "aliases": [], "tier": 5, "desc": "Nitrux is a Debian-based Linux distribution using the NX Desktop and AppImages.", "wiki": "Nitrux", "url": "https://nxos.org"},
+    {"name": "postmarketOS", "aliases": ["postmarket os", "pmos"], "tier": 5, "desc": "postmarketOS is a Linux distribution for mobile devices, based on Alpine Linux.", "wiki": "PostmarketOS", "url": "https://postmarketos.org"},
+    {"name": "Mobian", "aliases": [], "tier": 5, "desc": "Mobian is a Debian-based Linux distribution for mobile devices.", "wiki": "Mobian", "url": "https://mobian-project.org"}
+  ],
+  "os": [
+    {"name": "Sortix", "aliases": [], "tier": 6, "desc": "Sortix is a small self-hosting Unix-like operating system written from scratch.", "wiki": "Sortix", "url": "https://sortix.org"},
+    {"name": "KnightOS", "aliases": ["knight os"], "tier": 6, "desc": "KnightOS is a Unix-like operating system for TI graphing calculators.", "wiki": "KnightOS", "url": "https://knightos.org"},
+    {"name": "Collapse OS", "aliases": ["collapse os"], "tier": 6, "desc": "Collapse OS is a minimalist operating system designed for post-collapse computing on scavenged hardware.", "wiki": "Collapse OS", "url": "https://collapseos.org"},
+    {"name": "Dusk OS", "aliases": ["dusk os"], "tier": 6, "desc": "Dusk OS is a Forth-based operating system for low-resource and collapsed-infrastructure computing.", "wiki": "Dusk OS", "url": "https://duskos.org"},
+    {"name": "Harvey OS", "aliases": ["harvey"], "tier": 6, "desc": "Harvey OS is a Plan 9 derivative that runs on x86-64 and uses GCC.", "wiki": "Harvey OS", "url": "https://harvey-os.org"}
+  ],
+  "hardware": [
+    {"name": "Purism", "aliases": [], "tier": 4, "desc": "Purism is a social-purpose company making privacy-focused Linux laptops and phones under the Librem brand.", "wiki": "Purism", "url": "https://puri.sm"},
+    {"name": "Pine64", "aliases": ["pine 64"], "tier": 4, "desc": "Pine64 designs affordable ARM boards, PinePhone, PineTab, and other open-hardware devices.", "wiki": "Pine64", "url": "https://pine64.org"},
+    {"name": "Star Labs", "aliases": ["starlabs"], "tier": 5, "desc": "Star Labs is a UK-based manufacturer of Linux laptops and mini PCs.", "wiki": "Star Labs", "url": "https://starlabs.systems"},
+    {"name": "Tuxedo Computers", "aliases": ["tuxedo"], "tier": 5, "desc": "Tuxedo Computers is a German manufacturer of Linux laptops, desktops, and servers.", "wiki": "Tuxedo Computers", "url": "https://www.tuxedocomputers.com"},
+    {"name": "Slimbook", "aliases": [], "tier": 5, "desc": "Slimbook is a Spanish manufacturer of Linux laptops and desktops.", "wiki": "Slimbook", "url": "https://slimbook.es"},
+    {"name": "Framework", "aliases": ["framework computer"], "tier": 4, "desc": "Framework Computer makes modular, repairable laptops with user-replaceable mainboards and ports.", "wiki": "Framework Computer", "url": "https://frame.work"},
+    {"name": "MNT Research", "aliases": ["mnt"], "tier": 6, "desc": "MNT Research makes open-hardware, repairable computers such as the MNT Reform.", "wiki": "MNT Research", "url": "https://mntre.com"},
+    {"name": "Raptor Computing Systems", "aliases": ["raptor", "talos"], "tier": 6, "desc": "Raptor Computing Systems makes POWER9-based open-firmware workstations and servers under the Talos brand.", "wiki": "Raptor Computing Systems", "url": "https://raptorcs.com"}
+  ],
+  "hosting": [
+    {"name": "SDF Public Access UNIX System", "aliases": ["sdf"], "tier": 5, "desc": "SDF is a non-profit public-access Unix system and shell provider operating since 1987.", "wiki": "SDF Public Access UNIX System", "url": "https://sdf.org"},
+    {"name": "Panix", "aliases": [], "tier": 6, "desc": "Panix is one of the oldest commercial ISPs and Unix shell providers, founded in 1989.", "wiki": "Panix", "url": "https://www.panix.com"},
+    {"name": "Tilde.town", "aliases": ["tilde town"], "tier": 6, "desc": "Tilde.town is a small public-access Unix community offering shell accounts and web hosting.", "url": "https://tilde.town"},
+    {"name": "Ctrl-C Club", "aliases": ["ctrl c club"], "tier": 6, "desc": "Ctrl-C Club is a public-access Unix system and tilde community.", "url": "https://ctrl-c.club"},
+    {"name": "Nekoweb", "aliases": ["nekoweb"], "tier": 6, "desc": "Nekoweb is a free static web hosting service for personal homepages.", "url": "https://nekoweb.org"},
+    {"name": "Codeberg Pages", "aliases": ["codeberg pages"], "tier": 5, "desc": "Codeberg Pages is a static site hosting service for Codeberg repositories.", "url": "https://codeberg.page"}
+  ]
+}

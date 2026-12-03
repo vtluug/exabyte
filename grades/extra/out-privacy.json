@@ -1,0 +1,340 @@
+{
+  "category": "privacy",
+  "prompt": "Name a privacy frontend",
+  "short": "Privacy frontend",
+  "answers": [
+    {
+      "name": "Invidious",
+      "aliases": [
+        "invidio.us"
+      ],
+      "tier": 1,
+      "desc": "Invidious is an open-source, privacy-friendly frontend for YouTube that proxies videos without Google tracking.",
+      "wiki": "Invidious",
+      "url": "https://invidious.io/"
+    },
+    {
+      "name": "Nitter",
+      "aliases": [
+        "nitter instances"
+      ],
+      "tier": 1,
+      "desc": "Nitter is an open-source frontend for Twitter/X that strips ads and tracking; many public instances have shut down.",
+      "wiki": "Nitter",
+      "url": "https://github.com/zedeus/nitter"
+    },
+    {
+      "name": "SearXNG",
+      "aliases": [
+        "searx-ng"
+      ],
+      "tier": 1,
+      "desc": "SearXNG is a self-hostable metasearch engine that aggregates results from many sources without profiling users.",
+      "wiki": "SearXNG",
+      "url": "https://docs.searxng.org/"
+    },
+    {
+      "name": "Redlib",
+      "aliases": [
+        "libreddit"
+      ],
+      "tier": 2,
+      "desc": "Redlib, formerly Libreddit, is an open-source frontend for Reddit that avoids ads, tracking, and client-side JavaScript.",
+      "wiki": null,
+      "url": "https://github.com/redlib-org/redlib"
+    },
+    {
+      "name": "Whoogle",
+      "aliases": [
+        "whoogle search",
+        "whoogle-search"
+      ],
+      "tier": 2,
+      "desc": "Whoogle Search is a self-hosted, ad-free proxy frontend for Google Search that removes tracking and JavaScript.",
+      "wiki": null,
+      "url": "https://github.com/benbusby/whoogle-search"
+    },
+    {
+      "name": "ProxiTok",
+      "tier": 3,
+      "desc": "ProxiTok is an open-source proxy frontend for TikTok that lets you browse videos without the app or tracking.",
+      "wiki": null,
+      "url": "https://github.com/pablouser1/ProxiTok"
+    },
+    {
+      "name": "Wikiless",
+      "aliases": [
+        "wikiless.org"
+      ],
+      "tier": 3,
+      "desc": "Wikiless is a privacy-focused frontend for Wikipedia that removes tracking and much of the surrounding clutter.",
+      "wiki": null,
+      "url": "https://wikiless.org"
+    },
+    {
+      "name": "BreezeWiki",
+      "tier": 3,
+      "desc": "BreezeWiki is an open-source frontend for Fandom wikis that strips ads, trackers, and excessive scripts.",
+      "wiki": null,
+      "url": "https://breezewiki.com"
+    },
+    {
+      "name": "Libremdb",
+      "tier": 4,
+      "desc": "libremdb is a free, ad-free frontend for IMDb that provides movie and TV information without tracking.",
+      "wiki": null,
+      "url": "https://github.com/zyachel/libremdb"
+    },
+    {
+      "name": "Quetre",
+      "tier": 4,
+      "desc": "Quetre is an open-source frontend for Quora that blocks ads and trackers and requires no account.",
+      "wiki": null,
+      "url": "https://github.com/zyachel/quetre"
+    },
+    {
+      "name": "AnonymousOverflow",
+      "aliases": [
+        "anonymous overflow"
+      ],
+      "tier": 4,
+      "desc": "AnonymousOverflow is a privacy-friendly frontend for Stack Overflow and Stack Exchange sites.",
+      "wiki": null,
+      "url": "https://github.com/httpjamesm/AnonymousOverflow"
+    },
+    {
+      "name": "Rimgo",
+      "tier": 4,
+      "desc": "Rimgo is an open-source frontend for Imgur that serves images without ads or tracking.",
+      "wiki": null,
+      "url": "https://codeberg.org/video-prize-ranch/rimgo"
+    },
+    {
+      "name": "Priviblur",
+      "tier": 4,
+      "desc": "Priviblur is a privacy-focused frontend for Tumblr that avoids ads and tracking scripts.",
+      "wiki": null,
+      "url": "https://github.com/syeopite/priviblur"
+    },
+    {
+      "name": "Scribe",
+      "aliases": [
+        "scribe.rip"
+      ],
+      "tier": 4,
+      "desc": "Scribe is an open-source, privacy-friendly frontend for Medium that provides a cleaner reading experience.",
+      "wiki": null,
+      "url": "https://sr.ht/~edwardloveall/Scribe"
+    },
+    {
+      "name": "SimplyTranslate",
+      "aliases": [
+        "simply translate"
+      ],
+      "tier": 4,
+      "desc": "SimplyTranslate is an open-source frontend for Google Translate and other engines that avoids tracking.",
+      "wiki": null,
+      "url": "https://codeberg.org/ManeraKai/simplytranslate"
+    },
+    {
+      "name": "Binternet",
+      "tier": 5,
+      "desc": "Binternet is a privacy-friendly frontend for Pinterest that lets you browse pins without an account or ads.",
+      "wiki": null,
+      "url": "https://github.com/Ahwxorg/Binternet"
+    },
+    {
+      "name": "SafeTwitch",
+      "tier": 5,
+      "desc": "SafeTwitch is an open-source frontend for Twitch that removes ads and trackers and works without an account.",
+      "wiki": null,
+      "url": "https://codeberg.org/dragongoose/safetwitch"
+    },
+    {
+      "name": "Shoelace",
+      "aliases": [
+        "shoelace threads"
+      ],
+      "tier": 5,
+      "desc": "Shoelace is a privacy-friendly frontend for Meta's Threads that provides a cleaner, tracker-free view.",
+      "wiki": null,
+      "url": "https://git.sr.ht/~nixgoat/shoelace"
+    },
+    {
+      "name": "Neuters",
+      "tier": 5,
+      "desc": "Neuters is a lightweight, privacy-focused frontend for Reuters news articles.",
+      "wiki": null,
+      "url": "https://github.com/HookedBehemoth/neuters"
+    },
+    {
+      "name": "Gothub",
+      "tier": 5,
+      "desc": "Gothub is an open-source frontend for GitHub that aims to provide a lighter, tracker-free browsing experience.",
+      "wiki": null,
+      "url": "https://codeberg.org/gothub/gothub"
+    },
+    {
+      "name": "Dumb",
+      "aliases": [
+        "dumb genius"
+      ],
+      "tier": 5,
+      "desc": "Dumb is an open-source frontend for Genius lyrics that removes ads, trackers, and heavy scripts.",
+      "wiki": null,
+      "url": "https://github.com/rramiachraf/dumb"
+    },
+    {
+      "name": "PixivFE",
+      "tier": 5,
+      "desc": "PixivFE is an open-source frontend for Pixiv that provides a cleaner, privacy-respecting browsing experience.",
+      "wiki": null,
+      "url": "https://gitlab.com/pixivfe/PixivFE"
+    },
+    {
+      "name": "Wayback Classic",
+      "aliases": [
+        "wayback-classic"
+      ],
+      "tier": 5,
+      "desc": "Wayback Classic is an open-source frontend for the Wayback Machine that presents archived pages in a simpler interface.",
+      "wiki": null,
+      "url": "https://github.com/ticky/wayback-classic"
+    },
+    {
+      "name": "Bibliogram",
+      "tier": 5,
+      "desc": "Bibliogram was an open-source frontend for Instagram; the project was discontinued in 2022.",
+      "wiki": null,
+      "url": "https://github.com/cloudrac3r/bibliogram"
+    },
+    {
+      "name": "Soundcloak",
+      "tier": 5,
+      "desc": "Soundcloak is an open-source, privacy-friendly frontend for SoundCloud.",
+      "wiki": null,
+      "url": "https://git.maid.zone/stuff/soundcloak"
+    },
+    {
+      "name": "BiblioReads",
+      "aliases": [
+        "biblio reads"
+      ],
+      "tier": 5,
+      "desc": "BiblioReads is an open-source, privacy-friendly frontend for Goodreads book pages.",
+      "wiki": null,
+      "url": "https://github.com/nesaku/BiblioReads"
+    },
+    {
+      "name": "Tent",
+      "aliases": [
+        "tent bandcamp"
+      ],
+      "tier": 6,
+      "desc": "Tent is an open-source frontend for Bandcamp that provides a cleaner, tracker-free way to browse music.",
+      "wiki": null,
+      "url": "https://forgejo.sny.sh/sun/Tent"
+    },
+    {
+      "name": "Pasted",
+      "aliases": [
+        "pasted pastebin"
+      ],
+      "tier": 6,
+      "desc": "Pasted is an open-source frontend for Pastebin that serves pastes without ads or tracking.",
+      "wiki": null,
+      "url": "https://github.com/Dragynfruit/pasted"
+    },
+    {
+      "name": "rens",
+      "aliases": [
+        "rens lens"
+      ],
+      "tier": 6,
+      "desc": "rens is an open-source frontend for Google Lens that performs reverse image searches without Google tracking.",
+      "wiki": null,
+      "url": "https://git.maid.zone/stuff/rens"
+    },
+    {
+      "name": "MikuInvidious",
+      "aliases": [
+        "miku invidious"
+      ],
+      "tier": 6,
+      "desc": "MikuInvidious is an Invidious-based, open-source frontend for Bilibili, the Chinese video platform.",
+      "wiki": null,
+      "url": "https://0xacab.org/johnxina/mikuinvidious"
+    },
+    {
+      "name": "SkunkyArt",
+      "tier": 6,
+      "desc": "SkunkyArt is an open-source frontend for DeviantArt that removes ads and tracking.",
+      "wiki": null,
+      "url": "https://codeberg.org/skunky/skunkyart"
+    },
+    {
+      "name": "Suds",
+      "aliases": [
+        "suds snopes"
+      ],
+      "tier": 6,
+      "desc": "Suds is an open-source frontend for Snopes fact-checking articles that strips ads and trackers.",
+      "wiki": null,
+      "url": "https://codeberg.org/cobra/Suds"
+    },
+    {
+      "name": "Freetar",
+      "tier": 6,
+      "desc": "Freetar is an open-source frontend for Ultimate Guitar tabs that avoids ads and trackers.",
+      "wiki": null,
+      "url": "https://github.com/kmille/freetar"
+    }
+  ],
+  "invalid": [
+    {
+      "match": [
+        "duckduckgo",
+        "duck duck go"
+      ],
+      "message": "DuckDuckGo is a privacy-focused search engine, not a frontend or proxy for another service."
+    },
+    {
+      "match": [
+        "tor"
+      ],
+      "message": "Tor is an anonymity network, not a privacy frontend for a mainstream service."
+    },
+    {
+      "match": [
+        "vpn"
+      ],
+      "message": "A VPN hides your IP address but is not a frontend or proxy for a website."
+    },
+    {
+      "match": [
+        "ublock origin",
+        "ublock"
+      ],
+      "message": "uBlock Origin is an ad and tracker blocker, not a privacy frontend."
+    },
+    {
+      "match": [
+        "libredirect"
+      ],
+      "message": "LibRedirect is a browser extension that redirects to frontends; it is not itself a frontend."
+    },
+    {
+      "match": [
+        "firefox"
+      ],
+      "message": "Firefox is a web browser, not a privacy frontend for a specific service."
+    },
+    {
+      "match": [
+        "pi-hole",
+        "pihole"
+      ],
+      "message": "Pi-hole is a DNS sinkhole for blocking ads, not a privacy frontend."
+    }
+  ]
+}

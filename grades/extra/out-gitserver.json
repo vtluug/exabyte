@@ -1,0 +1,315 @@
+{
+  "category": "gitserver",
+  "prompt": "Name a Git server or hosting service",
+  "short": "Git server",
+  "answers": [
+    {
+      "name": "GitHub",
+      "aliases": [
+        "github.com"
+      ],
+      "tier": 1,
+      "desc": "GitHub is Microsoft's Git hosting platform for repositories, pull requests, issues, Actions CI and collaboration.",
+      "wiki": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "name": "GitLab",
+      "aliases": [
+        "GitLab.com"
+      ],
+      "tier": 1,
+      "desc": "GitLab is a Git hosting and DevOps platform available as self-managed software and SaaS, with built-in CI/CD.",
+      "wiki": "GitLab",
+      "url": "https://gitlab.com"
+    },
+    {
+      "name": "Bitbucket",
+      "aliases": [
+        "Atlassian Bitbucket"
+      ],
+      "tier": 2,
+      "desc": "Bitbucket is Atlassian's Git hosting service, integrated with Jira and available in cloud and self-hosted editions.",
+      "wiki": "Bitbucket",
+      "url": "https://bitbucket.org"
+    },
+    {
+      "name": "Codeberg",
+      "aliases": [
+        "codeberg.org"
+      ],
+      "tier": 2,
+      "desc": "Codeberg is a nonprofit, community-run Git hosting service based on Forgejo, focused on free software.",
+      "wiki": "Codeberg",
+      "url": "https://codeberg.org"
+    },
+    {
+      "name": "SourceHut",
+      "aliases": [
+        "sr.ht"
+      ],
+      "tier": 2,
+      "desc": "SourceHut is a minimalist Git hosting and collaboration platform built around mailing-list workflows, run by Drew DeVault.",
+      "wiki": "SourceHut",
+      "url": "https://sr.ht"
+    },
+    {
+      "name": "Gitea",
+      "aliases": [],
+      "tier": 2,
+      "desc": "Gitea is a lightweight self-hosted Git service written in Go, with a web UI, issues and pull requests.",
+      "wiki": "Gitea",
+      "url": "https://about.gitea.com"
+    },
+    {
+      "name": "Forgejo",
+      "aliases": [],
+      "tier": 3,
+      "desc": "Forgejo is a community-governed fork of Gitea, used by Codeberg and available for self-hosting.",
+      "wiki": "Forgejo",
+      "url": "https://forgejo.org"
+    },
+    {
+      "name": "Gogs",
+      "aliases": [
+        "Gogs Git"
+      ],
+      "tier": 3,
+      "desc": "Gogs is a lightweight self-hosted Git service written in Go, a predecessor of Gitea known for low resource use.",
+      "wiki": "Gogs",
+      "url": "https://gogs.io"
+    },
+    {
+      "name": "Gitee",
+      "aliases": [
+        "Gitee.com"
+      ],
+      "tier": 4,
+      "desc": "Gitee is a major Chinese Git hosting platform offering repositories, CI and enterprise editions.",
+      "wiki": "Gitee",
+      "url": "https://gitee.com"
+    },
+    {
+      "name": "Gerrit",
+      "aliases": [
+        "Gerrit Code Review"
+      ],
+      "tier": 4,
+      "desc": "Gerrit is a web-based code review and Git repository server built around change-based review, used by large projects.",
+      "wiki": "Gerrit (software)",
+      "url": "https://www.gerritcodereview.com"
+    },
+    {
+      "name": "RhodeCode",
+      "aliases": [
+        "RhodeCode Enterprise"
+      ],
+      "tier": 4,
+      "desc": "RhodeCode is a commercial self-hosted source-code management platform for Git and Mercurial with enterprise controls.",
+      "url": "https://rhodecode.com"
+    },
+    {
+      "name": "GNU Savannah",
+      "aliases": [
+        "Savannah"
+      ],
+      "tier": 4,
+      "desc": "GNU Savannah is the Free Software Foundation's Git and Mercurial hosting platform for GNU and free-software projects.",
+      "wiki": "GNU Savannah",
+      "url": "https://savannah.gnu.org"
+    },
+    {
+      "name": "cgit",
+      "aliases": [],
+      "tier": 4,
+      "desc": "cgit is a fast C-based web interface for Git repositories, commonly used to browse kernel.org and self-hosted repos.",
+      "url": "https://git.zx2c4.com/cgit/"
+    },
+    {
+      "name": "Gitolite",
+      "aliases": [],
+      "tier": 4,
+      "desc": "Gitolite is an SSH-based Git server that manages repository access with a config file and per-branch permissions.",
+      "wiki": "Gitolite",
+      "url": "https://gitolite.com"
+    },
+    {
+      "name": "Azure Repos",
+      "aliases": [
+        "Azure DevOps Repos"
+      ],
+      "tier": 4,
+      "desc": "Azure Repos is Microsoft's Git hosting service within Azure DevOps, offering pull requests and branch policies.",
+      "url": "https://azure.microsoft.com/products/devops/repos"
+    },
+    {
+      "name": "Phabricator",
+      "aliases": [],
+      "tier": 4,
+      "desc": "Phabricator was an open-source suite including Diffusion for Git hosting and Differential for code review; now discontinued.",
+      "wiki": "Phabricator"
+    },
+    {
+      "name": "Kallithea",
+      "aliases": [],
+      "tier": 5,
+      "desc": "Kallithea is a self-hosted source-code management system supporting Git and Mercurial, with a web UI and code review.",
+      "url": "https://kallithea-scm.org"
+    },
+    {
+      "name": "Pagure",
+      "aliases": [],
+      "tier": 5,
+      "desc": "Pagure is a Python-based Git forge used by Fedora, with issues, pull requests and dist-git support.",
+      "url": "https://pagure.io"
+    },
+    {
+      "name": "Gitweb",
+      "aliases": [],
+      "tier": 5,
+      "desc": "gitweb is the Perl-based web interface bundled with Git for browsing repositories, commits, diffs and trees.",
+      "wiki": "Gitweb"
+    },
+    {
+      "name": "Gitosis",
+      "aliases": [],
+      "tier": 5,
+      "desc": "Gitosis was an early SSH-based Git repository manager, later largely superseded by Gitolite.",
+      "wiki": "Gitosis"
+    },
+    {
+      "name": "git-daemon",
+      "aliases": [
+        "git daemon"
+      ],
+      "tier": 5,
+      "desc": "git-daemon is Git's built-in server for the unauthenticated git:// protocol, mainly for read-only public repositories."
+    },
+    {
+      "name": "Bonobo Git Server",
+      "aliases": [
+        "Bonobo"
+      ],
+      "tier": 5,
+      "desc": "Bonobo Git Server is an open-source self-hosted Git server for Windows with a web management interface.",
+      "url": "https://bonobogitserver.com"
+    },
+    {
+      "name": "Gitblit",
+      "aliases": [],
+      "tier": 5,
+      "desc": "Gitblit is a pure-Java open-source Git server and repository browser for Windows, Linux and macOS."
+    },
+    {
+      "name": "GitBucket",
+      "aliases": [],
+      "tier": 5,
+      "desc": "GitBucket is an open-source Scala-based Git hosting application with a GitHub-like UI, runnable from a single JAR.",
+      "url": "https://gitbucket.github.io"
+    },
+    {
+      "name": "AWS CodeCommit",
+      "aliases": [
+        "CodeCommit"
+      ],
+      "tier": 5,
+      "desc": "AWS CodeCommit is Amazon's managed Git repository service, integrated with IAM and other AWS developer tools.",
+      "url": "https://aws.amazon.com/codecommit/"
+    },
+    {
+      "name": "Radicle",
+      "aliases": [],
+      "tier": 5,
+      "desc": "Radicle is a peer-to-peer, decentralized code collaboration system built on Git, with no central hosting server.",
+      "url": "https://radicle.xyz"
+    },
+    {
+      "name": "GitCode",
+      "aliases": [
+        "gitcode.com"
+      ],
+      "tier": 5,
+      "desc": "GitCode is a Chinese Git hosting platform offering repositories, CI and collaboration, operated by CSDN.",
+      "url": "https://gitcode.com"
+    },
+    {
+      "name": "Soft Serve",
+      "aliases": [
+        "soft-serve"
+      ],
+      "tier": 6,
+      "desc": "Soft Serve is Charm's self-hostable Git server that serves repositories over SSH with a TUI and access control.",
+      "url": "https://github.com/charmbracelet/soft-serve"
+    },
+    {
+      "name": "Apache Allura",
+      "aliases": [
+        "Allura"
+      ],
+      "tier": 6,
+      "desc": "Apache Allura is an open-source forge platform that can host Git repositories along with tickets, wikis and discussions.",
+      "wiki": "Apache Allura",
+      "url": "https://allura.apache.org"
+    },
+    {
+      "name": "Kiln",
+      "aliases": [],
+      "tier": 6,
+      "desc": "Kiln was Fog Creek's commercial Git and Mercurial hosting and code review product, later discontinued."
+    },
+    {
+      "name": "NotABug",
+      "aliases": [
+        "notabug.org"
+      ],
+      "tier": 6,
+      "desc": "NotABug is a small, community-run Git hosting site focused on libre software, using a Gitea-based forge.",
+      "url": "https://notabug.org"
+    }
+  ],
+  "invalid": [
+    {
+      "match": [
+        "git"
+      ],
+      "message": "Git is the version control system itself, not a Git server or hosting service."
+    },
+    {
+      "match": [
+        "mercurial"
+      ],
+      "message": "Mercurial is a separate version control system, not a Git server."
+    },
+    {
+      "match": [
+        "subversion",
+        "svn"
+      ],
+      "message": "Subversion is a centralized version control system, not Git hosting."
+    },
+    {
+      "match": [
+        "fossil"
+      ],
+      "message": "Fossil is its own DVCS and hosting model, not a Git server."
+    },
+    {
+      "match": [
+        "perforce"
+      ],
+      "message": "Perforce is a proprietary version control system, not Git."
+    },
+    {
+      "match": [
+        "gitkraken"
+      ],
+      "message": "GitKraken is a Git client and GUI, not a server."
+    },
+    {
+      "match": [
+        "github desktop"
+      ],
+      "message": "GitHub Desktop is a Git client, not a hosting service."
+    }
+  ]
+}

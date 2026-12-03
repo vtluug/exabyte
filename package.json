@@ -1,0 +1,22 @@
+{
+  "name": "exabyte",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An open-ended tech/Linux rarity trivia game.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build:data": "python3 scripts/parse_lists.py && python3 scripts/apply_cache.py && python3 scripts/build_questions.py",
+    "build:inputs": "python3 scripts/make_grade_inputs.py",
+    "enrich": "python3 scripts/enrich_missing.py",
+    "validate": "python3 scripts/validate_data.py",
+    "build:extras": "python3 scripts/enrich_extra.py && python3 scripts/build_extra_questions.py && python3 scripts/build_questions.py",
+    "sanitize": "python3 scripts/sanitize_invalid_messages.py"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.4"
+  }
+}

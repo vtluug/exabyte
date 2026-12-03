@@ -1,0 +1,2251 @@
+{
+  "task": "a3",
+  "categories": [
+    {
+      "category": "language",
+      "prompt": "Name a programming language",
+      "items": [
+        {
+          "id": "language-335",
+          "name": "Machine code",
+          "views": 16934,
+          "tier": 1,
+          "desc": "In computing, machine code is data encoded and structured to control a computer's central processing unit (CPU) via its programmable interface. A computer program consists primarily of sequences of machine-code instructi"
+        },
+        {
+          "id": "language-343",
+          "name": "MATLAB",
+          "views": 20121,
+          "tier": 1,
+          "desc": "MATLAB (Matrix Laboratory) is a proprietary multi-paradigm programming language and numeric computing environment developed by MathWorks. MATLAB allows matrix manipulations, plotting of functions and data, implementation"
+        },
+        {
+          "id": "language-368",
+          "name": "Mojo",
+          "views": 9021,
+          "tier": 1,
+          "desc": "Mojo is a programming language for Linux and macOS. It is a system programming language with semantics inspired by Rust such as static typing and a borrow checker, but with syntax based on Python (like Nim, Julia). It wa"
+        },
+        {
+          "id": "language-392",
+          "name": "Nix",
+          "views": 9772,
+          "tier": 1,
+          "desc": "Nix is a cross-platform package manager for Unix and Unix-like systems, with its own functional programming language used to configure those systems. Nix was developed in 2003 by Eelco Dolstra."
+        },
+        {
+          "id": "language-395",
+          "name": "Not Quite C",
+          "views": 8980,
+          "tier": 1,
+          "desc": "Lego Mindstorms (sometimes stylized as LEGO MINDSTORMS) is a discontinued line of educational kits for building programmable robots based on Lego bricks. It was introduced on 1 September 1998 and discontinued on 31 Decem"
+        },
+        {
+          "id": "language-398",
+          "name": "NWScript",
+          "views": 22714,
+          "tier": 1,
+          "desc": "Neverwinter Nights is a role-playing video game developed by BioWare. Interplay Entertainment was originally set to publish the game, but financial difficulties led to it being taken over by Infogrames, who released the "
+        },
+        {
+          "id": "language-408",
+          "name": "Objective-C",
+          "views": 14102,
+          "tier": 1,
+          "desc": "Objective-C is a high-level general-purpose, object-oriented programming language that adds Smalltalk-style message passing (messaging) to the C programming language. Originally developed by Brad Cox and Tom Love in the "
+        },
+        {
+          "id": "language-405",
+          "name": "ObjectLOGO",
+          "views": 10166,
+          "tier": 1,
+          "desc": "Logo is an educational programming language, designed in 1967 by Wally Feurzeig, Seymour Papert, and Cynthia Solomon. The name was coined by Feurzeig while he was at Bolt, Beranek and Newman, and derives from the Greek l"
+        },
+        {
+          "id": "language-410",
+          "name": "OCaml",
+          "views": 22595,
+          "tier": 1,
+          "desc": "OCaml ( oh-KAM-\u0259l, formerly Objective Caml) is a general-purpose, high-level, multi-paradigm programming language which extends the Caml dialect of ML with object-oriented features. OCaml was created in 1996 by Xavier Le"
+        },
+        {
+          "id": "language-440",
+          "name": "PHP",
+          "views": 324758,
+          "tier": 1,
+          "desc": "PHP is a general-purpose scripting language geared toward web development. It was created by Danish-Canadian programmer Rasmus Lerdorf in 1993 and released in 1995. The PHP reference implementation is now produced by the"
+        },
+        {
+          "id": "language-509",
+          "name": "Rust",
+          "views": 0,
+          "tier": 2,
+          "desc": ""
+        },
+        {
+          "id": "language-646",
+          "name": "Zig",
+          "views": 0,
+          "tier": 2,
+          "desc": ""
+        },
+        {
+          "id": "language-333",
+          "name": "M Formula language",
+          "views": 2841,
+          "tier": 3,
+          "desc": "Power Query is an ETL tool created by Microsoft for data extraction, loading and transformation, and is used to retrieve data from sources, process it, and load them into one or more target systems. Power Query is availa"
+        },
+        {
+          "id": "language-334",
+          "name": "M4",
+          "views": 2454,
+          "tier": 3,
+          "desc": "m4 is a general-purpose macro processor included in most Unix-like operating systems, and is a component of the POSIX standard. The language was designed by Brian Kernighan and Dennis Ritchie for the original versions of"
+        },
+        {
+          "id": "language-338",
+          "name": "Maple",
+          "views": 3393,
+          "tier": 3,
+          "desc": "Maple is a symbolic and numeric computing environment as well as a multi-paradigm programming language. It covers several areas of technical computing, such as symbolic mathematics, numerical analysis, data processing, v"
+        },
+        {
+          "id": "language-346",
+          "name": "Max",
+          "views": 2956,
+          "tier": 3,
+          "desc": "Max, also known as Max/MSP/Jitter, is a visual programming language for music and multimedia developed and maintained by San Francisco-based software company Cycling '74. Over its more than thirty-year history, it has be"
+        },
+        {
+          "id": "language-347",
+          "name": "Maxima",
+          "views": 2282,
+          "tier": 3,
+          "desc": "Maxima () is a free and open source software software package for performing computer algebra calculations in mathematics and the physical sciences. It is written in Common Lisp and runs on all POSIX platforms such as ma"
+        },
+        {
+          "id": "language-348",
+          "name": "MaxScript",
+          "views": 6043,
+          "tier": 3,
+          "desc": "Autodesk 3ds Max, formerly 3D Studio and 3D Studio Max, is a professional 3D computer graphics program for making 3D animations, models, games and images. It is developed and produced by Autodesk Media and Entertainment."
+        },
+        {
+          "id": "language-361",
+          "name": "ML",
+          "views": 8891,
+          "tier": 3,
+          "desc": "ML (Meta Language) is the metalanguage developed for the Edinburgh LCF theorem prover in the 1970s. It is an early statically typed, functional language with polymorphic type inference in the Hindley\u2013Milner style, and ot"
+        },
+        {
+          "id": "language-365",
+          "name": "Modula-2",
+          "views": 2729,
+          "tier": 3,
+          "desc": "Modula-2 is a structured, procedural programming language developed between 1977 and 1985/8 by Niklaus Wirth at ETH Zurich. It was created as the language for the operating system and application software of the Lilith p"
+        },
+        {
+          "id": "language-367",
+          "name": "Mohol",
+          "views": 2215,
+          "tier": 3,
+          "desc": "A system programming language is a programming language used for system programming; such languages are designed for writing system software, which usually requires different development approaches when compared with app"
+        },
+        {
+          "id": "language-369",
+          "name": "MOO",
+          "views": 2507,
+          "tier": 3,
+          "desc": "A MOO (\"multi-user dungeon (MUD) object-oriented\") is a text-based online virtual reality system to where multiple users (players) are connected at the same time. The term MOO is used in two distinct, but related, senses"
+        },
+        {
+          "id": "language-374",
+          "name": "MUMPS",
+          "views": 5537,
+          "tier": 3,
+          "desc": "MUMPS (\"Massachusetts General Hospital Utility Multi-Programming System\"), or M, is an imperative, high-level programming language with an integrated transaction processing key\u2013value database."
+        },
+        {
+          "id": "language-378",
+          "name": "NASM",
+          "views": 2379,
+          "tier": 3,
+          "desc": "The Netwide Assembler (NASM) is an assembler and disassembler for the Intel x86 architecture. It can be used to write 16-bit, 32-bit (IA-32) and 64-bit (x86-64) programs. It is one of the most popular assemblers for Linu"
+        },
+        {
+          "id": "language-391",
+          "name": "Nim",
+          "views": 6429,
+          "tier": 3,
+          "desc": "Nim is a general-purpose, multi-paradigm, statically typed, compiled, high-level system programming language. It was designed and developed by a team led by Andreas Rumpf. Nim aims to be \"efficient, expressive, and elega"
+        },
+        {
+          "id": "language-397",
+          "name": "Nullsoft Scriptable Install System",
+          "views": 2635,
+          "tier": 3,
+          "desc": "Nullsoft, Inc. was an American software company founded in Sedona, Arizona in 1997 by programmer Justin Frankel. Its products included the Winamp media player and the SHOUTcast MP3 streaming media server."
+        },
+        {
+          "id": "language-402",
+          "name": "Oberon",
+          "views": 3757,
+          "tier": 3,
+          "desc": "Oberon is a general-purpose programming language first published in 1987 by Niklaus Wirth and the latest member of the Wirthian family of ALGOL-like languages (Euler, ALGOL W, Pascal, Modula, and Modula-2). Oberon was th"
+        },
+        {
+          "id": "language-407",
+          "name": "Object Pascal",
+          "views": 3487,
+          "tier": 3,
+          "desc": "Object Pascal is an extension to the programming language Pascal that provides object-oriented programming (OOP) features such as classes and methods. The language was originally developed by Apple Computer as Clascal fo"
+        },
+        {
+          "id": "language-416",
+          "name": "OpenCL",
+          "views": 8362,
+          "tier": 3,
+          "desc": "OpenCL (Open Computing Language) is a framework for writing programs that execute across heterogeneous platforms consisting of central processing units (CPUs), graphics processing units (GPUs), digital signal processors "
+        },
+        {
+          "id": "language-213",
+          "name": "OpenGL Shading Language",
+          "views": 4559,
+          "tier": 3,
+          "desc": "OpenGL Shading Language (GLSL) is a high-level shading language with a syntax based on the C programming language. It was created by the OpenGL ARB (OpenGL Architecture Review Board) to give developers more direct contro"
+        },
+        {
+          "id": "language-450",
+          "name": "PL/M",
+          "views": 2398,
+          "tier": 3,
+          "desc": "PL/M, an acronym for Programming Language for Microcomputers, is a high-level language conceived and developed by Gary Kildall in 1973 for Hank Smith at Intel for the Intel 8008. It was later expanded for the newer Intel"
+        },
+        {
+          "id": "language-453",
+          "name": "PL/SQL",
+          "views": 2790,
+          "tier": 3,
+          "desc": "PL/SQL (Procedural Language for SQL) is Oracle Corporation's procedural extension for SQL and the Oracle relational database. PL/SQL is available in Oracle Database (since version 6 - stored PL/SQL procedures/functions/p"
+        },
+        {
+          "id": "language-465",
+          "name": "POV-Ray SDL",
+          "views": 2256,
+          "tier": 3,
+          "desc": "The Persistence of Vision Ray Tracer, most commonly acronymed as POV-Ray, is a cross-platform ray-tracing program that generates images from a text-based scene description. It was originally based on DKBTrace, written by"
+        },
+        {
+          "id": "language-501",
+          "name": "Redcode",
+          "views": 3030,
+          "tier": 3,
+          "desc": "Core War is a 1984 programming game created by D. G. Jones and A. K. Dewdney. In the game, two or more battle programs, known as warriors, compete for control of a virtual computer. These programs are written in an abstr"
+        },
+        {
+          "id": "language-336",
+          "name": "Magik",
+          "views": 665,
+          "tier": 4,
+          "desc": "Magik is an object-oriented programming language that supports multiple inheritance and polymorphism, and it is dynamically typed. It was designed and implemented in 1989 by Arthur Chance of Smallworld Systems Ltd. as pa"
+        },
+        {
+          "id": "language-342",
+          "name": "MASM Microsoft Assembly x86",
+          "views": 1634,
+          "tier": 4,
+          "desc": "Microsoft Macro Assembler (often shortened to the original executable name of MASM) is an x86 assembler that uses the Intel syntax for MS-DOS and Windows. Beginning with MASM 8.0, there are two versions of the assembler:"
+        },
+        {
+          "id": "language-350",
+          "name": "MDL",
+          "views": 590,
+          "tier": 4,
+          "desc": "MDL (Model Development Language, or colloquially also referred to as More Datatypes than Lisp or MIT Design Language) is a programming language, a descendant of the language Lisp."
+        },
+        {
+          "id": "language-351",
+          "name": "Mercury",
+          "views": 1767,
+          "tier": 4,
+          "desc": "Mercury is a functional logic programming language made for real-world uses. The first version was developed at the University of Melbourne, Computer Science department, by Fergus Henderson, Thomas Conway, and Zoltan Som"
+        },
+        {
+          "id": "language-352",
+          "name": "Mesa",
+          "views": 1087,
+          "tier": 4,
+          "desc": "Mesa is a programming language developed in the mid 1970s at the Xerox Palo Alto Research Center in Palo Alto, California, United States. The language name was a pun based upon the programming language catchphrases of th"
+        },
+        {
+          "id": "language-355",
+          "name": "Microsoft Power Fx",
+          "views": 1036,
+          "tier": 4,
+          "desc": "Microsoft Power Fx is a free and open source low-code, general-purpose programming language for expressing logic across the Microsoft Power Platform. It was first announced at Ignite 2021 and the specification was releas"
+        },
+        {
+          "id": "language-359",
+          "name": "Miranda",
+          "views": 1500,
+          "tier": 4,
+          "desc": "Miranda is a lazy, purely functional programming language designed by David Turner as a successor to his earlier programming languages SASL and KRC, using some concepts from ML and Hope. It was produced by Research Softw"
+        },
+        {
+          "id": "language-363",
+          "name": "Modelica",
+          "views": 1535,
+          "tier": 4,
+          "desc": "Modelica is an object-oriented, declarative, multi-domain modeling language for component-oriented modeling of complex systems, e.g., systems containing mechanical, electrical, electronic, hydraulic, thermal, control, el"
+        },
+        {
+          "id": "language-364",
+          "name": "Modula",
+          "views": 693,
+          "tier": 4,
+          "desc": "The Modula programming language is a descendant of the Pascal language. It was developed in Switzerland, at ETH Zurich, in the mid-1970s by Niklaus Wirth, the same person who designed Pascal. The main innovation of Modul"
+        },
+        {
+          "id": "language-366",
+          "name": "Modula-3",
+          "views": 1435,
+          "tier": 4,
+          "desc": "Modula-3 is a programming language conceived as a successor to an upgraded version of Modula-2 known as Modula-2+. It has been influential in research circles (influencing the designs of languages such as Java, C#, Pytho"
+        },
+        {
+          "id": "language-384",
+          "name": "NetLogo",
+          "views": 1360,
+          "tier": 4,
+          "desc": "NetLogo is an open-source programming language and integrated development environment (IDE) for agent-based modeling. It is part of a family of agent-based modeling products, which includes NetLogo Web, NetLogo 3D, NetTa"
+        },
+        {
+          "id": "language-387",
+          "name": "NEWP",
+          "views": 1477,
+          "tier": 4,
+          "desc": "The Burroughs Large Systems Group produced a family of large 48-bit mainframes using stack machine instruction sets with dense syllables. The first machine in the family was the B5000 in 1961, which was optimized for com"
+        },
+        {
+          "id": "language-388",
+          "name": "Newspeak",
+          "views": 774,
+          "tier": 4,
+          "desc": "Newspeak is a programming language and platform in the tradition of Smalltalk and Self being developed by a team led by Gilad Bracha. The platform includes an integrated development environment (IDE), a graphical user in"
+        },
+        {
+          "id": "language-394",
+          "name": "Not eXactly C",
+          "views": 1737,
+          "tier": 4,
+          "desc": "Lego Mindstorms NXT is a programmable robotics kit released by Lego on August 2, 2006. It replaced the Robotics Invention System, the first-generation Lego Mindstorms kit. The base kit ships in two versions: the retail v"
+        },
+        {
+          "id": "language-399",
+          "name": "NXT-G",
+          "views": 1737,
+          "tier": 4,
+          "desc": "Lego Mindstorms NXT is a programmable robotics kit released by Lego on August 2, 2006. It replaced the Robotics Invention System, the first-generation Lego Mindstorms kit. The base kit ships in two versions: the retail v"
+        },
+        {
+          "id": "language-400",
+          "name": "o:XML",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-411",
+          "name": "occam",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-413",
+          "name": "Opa",
+          "views": 571,
+          "tier": 4,
+          "desc": "Opa is a programming language for developing scalable web applications. It is free and open-source software released under a GNU Affero General Public License (AGPLv3), and an MIT License. It can be used for both client-"
+        },
+        {
+          "id": "language-415",
+          "name": "Open Programming Language",
+          "views": 869,
+          "tier": 4,
+          "desc": "Open Programming Language (OPL) is a programming language for embedded systems and mobile devices that run the operating systems EPOC and Symbian. It was released by the British company Psion in 1984."
+        },
+        {
+          "id": "language-417",
+          "name": "OpenEdge Advanced Business Language",
+          "views": 1153,
+          "tier": 4,
+          "desc": "OpenEdge Advanced Business Language, or OpenEdge ABL for short, is a business application development language created and maintained by Progress Software Corporation. Typically classified as a fourth-generation programm"
+        },
+        {
+          "id": "language-418",
+          "name": "OpenQASM",
+          "views": 986,
+          "tier": 4,
+          "desc": "Open Quantum Assembly Language (OpenQASM; pronounced open kazm) is a programming language designed for describing quantum circuits and algorithms for execution on quantum computers."
+        },
+        {
+          "id": "language-425",
+          "name": "Oxygene",
+          "views": 727,
+          "tier": 4,
+          "desc": "Oxygene (formerly named Chrome) is a programming language developed by RemObjects Software for Microsoft's Common Language Infrastructure (CLI), the Java platform, and Cocoa. Oxygene is based on the language Delphi Objec"
+        },
+        {
+          "id": "language-426",
+          "name": "Oz",
+          "views": 977,
+          "tier": 4,
+          "desc": "Oz is a multiparadigm programming language, developed in the Programming Systems Lab at Universit\u00e9 catholique de Louvain, for programming-language education. It has a canonical textbook: Concepts, Techniques, and Models "
+        },
+        {
+          "id": "language-427",
+          "name": "P",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-428",
+          "name": "P4",
+          "views": 1145,
+          "tier": 4,
+          "desc": "P4 is a programming language for controlling packet forwarding planes in networking devices, such as routers and switches. In contrast to a general purpose language such as C or Python, P4 is a domain-specific language w"
+        },
+        {
+          "id": "language-429",
+          "name": "ParaSail",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-430",
+          "name": "PARI/GP",
+          "views": 770,
+          "tier": 4,
+          "desc": "PARI/GP is a computer algebra system with the main aim of facilitating number theory computations. Versions 2.1.0 and higher are distributed under the GNU General Public License. It runs on most common operating systems."
+        },
+        {
+          "id": "language-431",
+          "name": "Pascal",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-432",
+          "name": "Pascal Script",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-434",
+          "name": "PCF",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-435",
+          "name": "PDL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-436",
+          "name": "PEARL",
+          "views": 978,
+          "tier": 4,
+          "desc": "PEARL, or Process and experiment automation realtime language, is a computer programming language designed for multitasking and real-time programming. Being a high-level language, it is fairly cross-platform. Since 1977,"
+        },
+        {
+          "id": "language-437",
+          "name": "PeopleCode",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-438",
+          "name": "Perl",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-439",
+          "name": "Pharo",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-441",
+          "name": "Picolisp",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-442",
+          "name": "Pict",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-443",
+          "name": "Pike",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-445",
+          "name": "Pizza",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-447",
+          "name": "PL/0",
+          "views": 1710,
+          "tier": 4,
+          "desc": "PL/0 is a general-purpose programming language intended for use in education, that is similar to but much simpler than Pascal. Originally introduced in the book Algorithms + Data Structures = Programs by Niklaus Wirth in"
+        },
+        {
+          "id": "language-448",
+          "name": "PL/B",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-456",
+          "name": "Plankalk\u00fcl",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-457",
+          "name": "Planner",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-460",
+          "name": "Plus",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-469",
+          "name": "Polymorphic Programming Language",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-461",
+          "name": "Pony",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-463",
+          "name": "POP-2",
+          "views": 1016,
+          "tier": 4,
+          "desc": "POP-2 (also called POP2) is a programming language developed around 1970 from the earlier language POP-1 (developed by Robin Popplestone in 1968, originally named COWSEL) by Robin Popplestone and Rod Burstall at the Univ"
+        },
+        {
+          "id": "language-464",
+          "name": "PostScript",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-466",
+          "name": "PowerBuilder",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-467",
+          "name": "Powerhouse",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-468",
+          "name": "PowerShell",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-478",
+          "name": "Pro*C",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-470",
+          "name": "Processing",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-471",
+          "name": "Prograph",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-472",
+          "name": "Project Verona",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-473",
+          "name": "Prolog",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-475",
+          "name": "Promela",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-476",
+          "name": "PROSE modeling language",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-477",
+          "name": "PROTEL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-479",
+          "name": "Pure",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-480",
+          "name": "Pure Data",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-481",
+          "name": "PureScript",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-482",
+          "name": "Python",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-483",
+          "name": "Q",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-484",
+          "name": "Qalb",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-486",
+          "name": "QPL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-487",
+          "name": "QtScript",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-488",
+          "name": "QuakeC",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-489",
+          "name": "Quantum Computation Language",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-490",
+          "name": "R",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-491",
+          "name": "Racket",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-492",
+          "name": "Raku",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-493",
+          "name": "RAPID",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-494",
+          "name": "Rapira",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-495",
+          "name": "Ratfiv",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-496",
+          "name": "Ratfor",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-497",
+          "name": "rc",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-498",
+          "name": "Reason",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-499",
+          "name": "REBOL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-500",
+          "name": "Red",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-502",
+          "name": "REFAL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-503",
+          "name": "ReScript",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-504",
+          "name": "REXX",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-118",
+          "name": "Rocq",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-505",
+          "name": "RPL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-506",
+          "name": "RSL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-507",
+          "name": "RTL/2",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-508",
+          "name": "Ruby",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-510",
+          "name": "S",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-511",
+          "name": "S-Lang",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-512",
+          "name": "S-PLUS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-567",
+          "name": "S/SL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-513",
+          "name": "S2",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-514",
+          "name": "S3",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-515",
+          "name": "SA-C",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-516",
+          "name": "SabreTalk",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-517",
+          "name": "SAIL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-518",
+          "name": "SAKO",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-519",
+          "name": "SAS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-520",
+          "name": "SASL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-521",
+          "name": "Sather",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-522",
+          "name": "Sawzall",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-523",
+          "name": "SBL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-524",
+          "name": "Scala",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-525",
+          "name": "Scheme",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-526",
+          "name": "Scilab",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-527",
+          "name": "Scratch",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-528",
+          "name": "ScratchJr",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-529",
+          "name": "Script.NET",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-530",
+          "name": "Sed",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-531",
+          "name": "Seed7",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-532",
+          "name": "Self",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-533",
+          "name": "SenseTalk",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-534",
+          "name": "SequenceL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-535",
+          "name": "SETL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-536",
+          "name": "Short Code",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-537",
+          "name": "SIGNAL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-538",
+          "name": "SiMPLE",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-539",
+          "name": "SIMSCRIPT",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-540",
+          "name": "Simula",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-541",
+          "name": "Simulink",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-542",
+          "name": "SISAL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-543",
+          "name": "SKILL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-544",
+          "name": "SLIP",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-545",
+          "name": "SMALL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-546",
+          "name": "Smalltalk",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-547",
+          "name": "SML",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-548",
+          "name": "Snap!",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-549",
+          "name": "SNOBOL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-550",
+          "name": "Snowball",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-551",
+          "name": "SOL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-552",
+          "name": "Solidity",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-553",
+          "name": "SOPHAEROS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-554",
+          "name": "Source",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-559",
+          "name": "SP/k",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-555",
+          "name": "SPARK",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-556",
+          "name": "Speakeasy",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-557",
+          "name": "Speedcode",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-558",
+          "name": "SPIN",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-560",
+          "name": "SPL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-562",
+          "name": "SQL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-563",
+          "name": "SQR",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-564",
+          "name": "Squeak",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-565",
+          "name": "Squirrel",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-566",
+          "name": "SR",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-568",
+          "name": "Starlogo",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-569",
+          "name": "Stata",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-570",
+          "name": "Stateflow",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-571",
+          "name": "Strand",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-572",
+          "name": "Strongtalk",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-573",
+          "name": "Structured Text",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-574",
+          "name": "Subtext",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-575",
+          "name": "SuperCollider",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-576",
+          "name": "Superplan",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-577",
+          "name": "SuperTalk",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-578",
+          "name": "Swift",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-579",
+          "name": "SYCL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-580",
+          "name": "SYMPL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-581",
+          "name": "T",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-582",
+          "name": "TACL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-583",
+          "name": "Tcl",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-584",
+          "name": "Tea",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-585",
+          "name": "TELCOMP",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-586",
+          "name": "Tensilica",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-587",
+          "name": "TeX",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-588",
+          "name": "Text Adventure Development System",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-589",
+          "name": "Text Editor and Corrector",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-591",
+          "name": "TMG",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-592",
+          "name": "Tom",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-593",
+          "name": "TRAC",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-594",
+          "name": "Transact-SQL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-595",
+          "name": "Transaction Application Language",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-596",
+          "name": "Transcript",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-597",
+          "name": "TTCN",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-598",
+          "name": "TTM",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-599",
+          "name": "Turing",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-600",
+          "name": "TUTOR",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-601",
+          "name": "TXL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-603",
+          "name": "Tynker",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-602",
+          "name": "TypeScript",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-604",
+          "name": "Ubercode",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-605",
+          "name": "UCSD Pascal",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-606",
+          "name": "Umple",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-607",
+          "name": "Unicon",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-608",
+          "name": "Uniface",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-609",
+          "name": "UNITY",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-610",
+          "name": "UnrealScript",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-611",
+          "name": "V",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-612",
+          "name": "Vala",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-613",
+          "name": "Verse",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-614",
+          "name": "Vim script",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-651",
+          "name": "Visual Basic",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-652",
+          "name": "Visual Basic (classic)",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-615",
+          "name": "Visual DataFlex",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-616",
+          "name": "Visual DialogScript",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-617",
+          "name": "Visual FoxPro",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-618",
+          "name": "Visual Objects",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-619",
+          "name": "Visual Prolog",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-620",
+          "name": "WATFIV",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-621",
+          "name": "WebAssembly",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-622",
+          "name": "WebGPU Shading Language",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-623",
+          "name": "Whiley",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-624",
+          "name": "Wolfram Language",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-625",
+          "name": "Wyvern",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-626",
+          "name": "X++",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-627",
+          "name": "X10",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-628",
+          "name": "XBL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-629",
+          "name": "XC",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-630",
+          "name": "XL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-631",
+          "name": "Xod",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-632",
+          "name": "Xojo",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-633",
+          "name": "XOTcl",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-634",
+          "name": "XPL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-635",
+          "name": "XPL0",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-636",
+          "name": "XQuery",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-637",
+          "name": "XSB",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-638",
+          "name": "XSLT",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-639",
+          "name": "Xtend",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-640",
+          "name": "Yorick",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-641",
+          "name": "YQL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-643",
+          "name": "Z shell",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-642",
+          "name": "Z++",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-644",
+          "name": "Zebra, ZPL, ZPL2",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-645",
+          "name": "ZetaLisp",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-647",
+          "name": "Zonnon",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-648",
+          "name": "ZOPL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-649",
+          "name": "ZPL",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "language-337",
+          "name": "Magma",
+          "views": 547,
+          "tier": 5,
+          "desc": "Magma is a computer algebra system designed to solve problems in algebra, number theory, geometry and combinatorics. It is named after the algebraic structure magma. It runs on Unix-like operating systems, as well as Win"
+        },
+        {
+          "id": "language-339",
+          "name": "MAPPER",
+          "views": 392,
+          "tier": 5,
+          "desc": "MAPPER Systems, now known as Business Information Server, BIS, is a fourth-generation programming language originally from Sperry Univac. Now owned by Unisys Corporation. Mapper originated in the 1970s based on some work"
+        },
+        {
+          "id": "language-344",
+          "name": "MATH-MATIC",
+          "views": 277,
+          "tier": 5,
+          "desc": "MATH-MATIC is the marketing name for the AT-3 (Algebraic Translator 3) compiler, an early programming language for the UNIVAC I and UNIVAC II. MATH-MATIC was written beginning around 1955 by a team led by Charles Katz un"
+        },
+        {
+          "id": "language-345",
+          "name": "Maude system",
+          "views": 505,
+          "tier": 5,
+          "desc": "The Maude system is an implementation of rewriting logic. It is similar in its general approach to Joseph Goguen's OBJ3 implementation of equational logic, but based on rewriting logic rather than order-sorted equational"
+        },
+        {
+          "id": "language-349",
+          "name": "Maya",
+          "views": 434,
+          "tier": 5,
+          "desc": "The Maya Embedded Language (MEL) is a scripting language used to simplify tasks in the 3D graphics software Autodesk Maya. Most tasks that can be achieved through Maya's GUI can be achieved with MEL, as well as certain t"
+        },
+        {
+          "id": "language-353",
+          "name": "MHEG-5",
+          "views": 407,
+          "tier": 5,
+          "desc": "MHEG-5, or ISO/IEC 13522\u20135, is part of a set of international standards relating to the presentation of multimedia information, standardised by the Multimedia and Hypermedia Experts Group (MHEG). It is most commonly used"
+        },
+        {
+          "id": "language-354",
+          "name": "Microcode",
+          "views": 210,
+          "tier": 5,
+          "desc": "A microassembler is a computer program that helps prepare a microprogram, called firmware, to control the low level operation of a computer in much the same way an assembler helps prepare higher level code for a processo"
+        },
+        {
+          "id": "language-356",
+          "name": "MIIS",
+          "views": 214,
+          "tier": 5,
+          "desc": "MIIS (Meditech Integrated Information System) is a proprietary programming language, integrated database, and operating system environment derived from MUMPS (Massachusetts General Hospital Utility Multi-Programming Syst"
+        },
+        {
+          "id": "language-357",
+          "name": "MIMIC",
+          "views": 186,
+          "tier": 5,
+          "desc": "MIMIC, known in capitalized form only, is a former simulation computer language developed 1964 by H. E. Petersen, F. J. Sansom and L. M. Warshawsky of Systems Engineering Group within the Air Force Materiel Command at th"
+        },
+        {
+          "id": "language-362",
+          "name": "Model 204",
+          "views": 379,
+          "tier": 5,
+          "desc": "Model 204 (M204) is a database management system for IBM and compatible mainframe computers developed and commercialized by Computer Corporation of America. It was announced in 1965, and first deployed in 1972. It incorp"
+        },
+        {
+          "id": "language-371",
+          "name": "Mouse",
+          "views": 308,
+          "tier": 5,
+          "desc": "The Mouse (sometimes written as MOUSE) programming language is a small computer programming language developed by Dr. Peter Grogono in the late 1970s and early 1980s. It was developed as an extension of an earlier langua"
+        },
+        {
+          "id": "language-373",
+          "name": "MSL",
+          "views": 543,
+          "tier": 5,
+          "desc": "The mIRC scripting language (often unofficially abbreviated to \"mSL\") is the scripting language embedded in mIRC and Adiirc, IRC clients for Windows, and also through the WINE compatiblity layer for Linux."
+        },
+        {
+          "id": "language-375",
+          "name": "MuPAD",
+          "views": 334,
+          "tier": 5,
+          "desc": "MuPAD is a computer algebra system (CAS). Originally developed by the MuPAD research group at the University of Paderborn, Germany, development was taken over by the company SciFace Software GmbH & Co. KG in cooperation "
+        },
+        {
+          "id": "language-376",
+          "name": "Mystic Programming Language",
+          "views": 341,
+          "tier": 5,
+          "desc": "Mystic BBS is a bulletin board system software program that began in 1995 and was first released to the public in December 1997 for MS-DOS. It has been ported to Microsoft Windows, OS/2, OS X, and Linux (Intel and ARM ba"
+        },
+        {
+          "id": "language-377",
+          "name": "Napier88",
+          "views": 234,
+          "tier": 5,
+          "desc": "Napier88 is an orthogonally persistent programming language that was designed and implemented at the University of St Andrews, Scotland. The primary designer was Ron Morrison, whose initial designs were extended and impl"
+        },
+        {
+          "id": "language-379",
+          "name": "Neko",
+          "views": 344,
+          "tier": 5,
+          "desc": "NekoVM is a virtual machine developed by Nicolas Cannasse as part of research and development (R&D) efforts at two independent video game developers in Bordeaux, France: first at Motion Twin and then at Shiro Games."
+        },
+        {
+          "id": "language-381",
+          "name": "Nemerle",
+          "views": 546,
+          "tier": 5,
+          "desc": "Nemerle is a general-purpose, high-level, statically typed programming language designed for platforms using the Common Language Infrastructure (.NET/Mono). It supports multiple paradigms, including functional, object-or"
+        },
+        {
+          "id": "language-385",
+          "name": "NetRexx",
+          "views": 204,
+          "tier": 5,
+          "desc": "NetRexx is an open source, originally IBM's, variant of the REXX programming language to run on the Java virtual machine. It supports a classic REXX syntax, with no reserved keywords, along with considerable additions to"
+        },
+        {
+          "id": "language-386",
+          "name": "NewLISP",
+          "views": 496,
+          "tier": 5,
+          "desc": "newLISP is a scripting language, a dialect of the Lisp family of programming languages. It was designed and developed by Lutz Mueller. Because of its small resource requirements, newLISP can be used for embedded systems "
+        },
+        {
+          "id": "language-389",
+          "name": "NewtonScript",
+          "views": 362,
+          "tier": 5,
+          "desc": "NewtonScript is a prototype-based programming language created to write programs for the Newton platform. It is heavily influenced by the Self programming language, but modified to be more suited to needs of mobile and e"
+        },
+        {
+          "id": "language-390",
+          "name": "Nial",
+          "views": 280,
+          "tier": 5,
+          "desc": "Nial (from \"Nested Interactive Array Language\") is a high-level array programming language developed from about 1981 by Mike Jenkins of Queen's University, Kingston, Ontario, Canada. Jenkins co-created the Jenkins\u2013Traub "
+        },
+        {
+          "id": "language-396",
+          "name": "Nu",
+          "views": 472,
+          "tier": 5,
+          "desc": "Nu is an interpreted object-oriented programming language, with a Lisp-like syntax, created by Tim Burks as an alternative scripting language to program macOS through its Cocoa application programming interface (API). Im"
+        },
+        {
+          "id": "language-401",
+          "name": "Oak",
+          "views": 568,
+          "tier": 5,
+          "desc": "Oak is a discontinued programming language created by James Gosling in 1989, initially for Sun Microsystems' set-top box project. The language later evolved to become Java."
+        },
+        {
+          "id": "language-403",
+          "name": "OBJ2",
+          "views": 216,
+          "tier": 5,
+          "desc": "OBJ is a programming language family introduced by Joseph Goguen in 1976, and further worked on by Jose Meseguer."
+        },
+        {
+          "id": "language-406",
+          "name": "Object REXX",
+          "views": 524,
+          "tier": 5,
+          "desc": "Object REXX is a high-level, general-purpose, interpreted, object-oriented (class-based) programming language. Today it is generally referred to as ooRexx (short for Open Object Rexx), which is the maintained and direct "
+        },
+        {
+          "id": "language-414",
+          "name": "Opal",
+          "views": 219,
+          "tier": 5,
+          "desc": "OPAL (OPtimized Applicative Language) is a functional programming language first developed at Technische Universit\u00e4t Berlin. There is a later framework for static code analysis also called Opal."
+        },
+        {
+          "id": "language-419",
+          "name": "OPS5",
+          "views": 464,
+          "tier": 5,
+          "desc": "OPS5 is a rule-based or production system computer language, notable as the first such language to be used in a successful expert system, the R1/XCON system used to configure VAX computers."
+        },
+        {
+          "id": "language-424",
+          "name": "Orwell",
+          "views": 258,
+          "tier": 5,
+          "desc": "Orwell is a small, lazy evaluation, functional programming language implemented principally by Martin Raskovsky and first released in 1984 by Philip Wadler during his time as a Research Fellow in the Programming Research"
+        },
+        {
+          "id": "language-444",
+          "name": "PILOT",
+          "views": 351,
+          "tier": 5,
+          "desc": "Programmed Inquiry, Learning, or Teaching (PILOT) is a simple high-level programming language developed in the 1960s. Like its sibling LOGO, it was developed as an early foray into the technology of computer-assisted ins"
+        },
+        {
+          "id": "language-449",
+          "name": "PL/C",
+          "views": 529,
+          "tier": 5,
+          "desc": "PL/C is an instructional dialect of the programming language PL/I, developed at the Department of Computer Science of Cornell University in the early 1970s in an effort headed by Professor Richard W. Conway and graduate "
+        },
+        {
+          "id": "language-451",
+          "name": "PL/P",
+          "views": 471,
+          "tier": 5,
+          "desc": "PRIMOS is a discontinued operating system developed during the 1970s by Prime Computer for its minicomputer systems. It rapidly gained popularity and by the mid-1980s was a serious contender as a mainline minicomputer op"
+        },
+        {
+          "id": "language-452",
+          "name": "PL/S",
+          "views": 295,
+          "tier": 5,
+          "desc": "PL/S, short for Programming Language/Systems, is a \"machine-oriented\" programming language based on PL/I. It was developed by IBM in the late 1960s, under the name Basic Systems Language (BSL), as a replacement for assem"
+        },
+        {
+          "id": "language-454",
+          "name": "PL360",
+          "views": 294,
+          "tier": 5,
+          "desc": "PL360 (or PL/360) is a system programming language designed by Niklaus Wirth and written by Wirth, Joseph W. Wells Jr., and Edwin Satterthwaite Jr. for the IBM System/360 computer at Stanford University. A description of"
+        },
+        {
+          "id": "language-458",
+          "name": "PLEX",
+          "views": 420,
+          "tier": 5,
+          "desc": "PLEX (Programming Language for EXchanges) is a special-purpose, concurrent, real-time programming language. The proprietary PLEX language is closely tied to the architecture of Ericsson's AXE telephone exchanges which it"
+        },
+        {
+          "id": "language-459",
+          "name": "PLEXIL",
+          "views": 191,
+          "tier": 5,
+          "desc": "PLEXIL (Plan Execution Interchange Language) is an open source technology for automation, created and currently in development by NASA."
+        },
+        {
+          "id": "language-462",
+          "name": "POP-11",
+          "views": 494,
+          "tier": 5,
+          "desc": "POP-11 is a reflective, incrementally compiled programming language with many of the features of an interpreted language. It is the core language of the Poplog programming environment developed originally by the Universi"
+        },
+        {
+          "id": "language-340",
+          "name": "MARK-IV",
+          "views": 96,
+          "tier": 6,
+          "desc": "Mark IV is a fourth-generation programming language that was created by Informatics, Inc. in the 1960s. It automated the reading of input files and conversion of the data inside to produce one or more reports and updated"
+        },
+        {
+          "id": "language-341",
+          "name": "Mary",
+          "views": 130,
+          "tier": 6,
+          "desc": "Mary is a programming language designed and implemented by Mark Rain at RUNIT in Trondheim, Norway during the 1970s. It borrowed many features from ALGOL 68 but was designed for systems programming (machine-oriented prog"
+        },
+        {
+          "id": "language-358",
+          "name": "Mirah",
+          "views": 154,
+          "tier": 6,
+          "desc": "Mirah (formerly Duby) has been a programming language based on Ruby language syntax, local type inference, hybrid static\u2013dynamic type system, and a pluggable compiler toolchain. Mirah was created by Charles Oliver Nutter"
+        },
+        {
+          "id": "language-360",
+          "name": "MIVA Script",
+          "views": 73,
+          "tier": 6,
+          "desc": "Miva Script is a proprietary computer scripting language mainly used for internet applications such as e-commerce. As of 2015, it is developed, maintained and owned by Miva Merchant, Inc., based in San Diego, California."
+        },
+        {
+          "id": "language-370",
+          "name": "Mortran",
+          "views": 107,
+          "tier": 6,
+          "desc": "Mortran (More Fortran) is an extension of the Fortran programming language used for scientific computation. It introduces syntax changes, including the use of semicolons to end statements, in order to improve readability"
+        },
+        {
+          "id": "language-372",
+          "name": "MPD",
+          "views": 64,
+          "tier": 6,
+          "desc": "Multithreaded, Parallel, and Distributed Programming (MPD) is a concurrent programming language whose syntax is derived from the one used in the book Foundations of Multithreaded, Parallel, and Distributed Programming. T"
+        },
+        {
+          "id": "language-380",
+          "name": "NELIAC",
+          "views": 119,
+          "tier": 6,
+          "desc": "The Navy Electronics Laboratory International ALGOL Compiler (NELIAC) is a dialect and compiler implementation of the programming language ALGOL 58, developed by the Navy Electronics Laboratory (NEL) in 1958."
+        },
+        {
+          "id": "language-382",
+          "name": "NESL",
+          "views": 157,
+          "tier": 6,
+          "desc": "NESL is a parallel programming language developed at Carnegie Mellon by the SCandAL project and released in 1993. It integrates various ideas from parallel algorithms, functional programming, and array programming langua"
+        },
+        {
+          "id": "language-383",
+          "name": "Net.Data",
+          "views": 33,
+          "tier": 6,
+          "desc": "Net.Data is a programming language by IBM used largely for database-backed web applications. It is a server-side scripting language that extends Web servers by enabling the dynamic generation of Web pages using data from"
+        },
+        {
+          "id": "language-393",
+          "name": "Nord Programming Language",
+          "views": 83,
+          "tier": 6,
+          "desc": "Nord Programming Language (NPL), is a procedural programming language by the Norwegian minicomputer manufacturer Norsk Data. It shipped as a standard component of the operating system Sintran III. The language was also u"
+        },
+        {
+          "id": "language-404",
+          "name": "Object Lisp",
+          "views": 70,
+          "tier": 6,
+          "desc": "Object Lisp was a computer programming language, a dialect of the Lisp language. It was an object-oriented extension for the Lisp dialect Lisp Machine Lisp, designed by Lisp Machines, Inc. Object Lisp was also an early e"
+        },
+        {
+          "id": "language-409",
+          "name": "Obliq",
+          "views": 151,
+          "tier": 6,
+          "desc": "Obliq is an interpreted, object-oriented programming language designed to make distributed, and locally multithreaded, computing simpler and easier to program, while providing program safety and an implicit type system. "
+        },
+        {
+          "id": "language-412",
+          "name": "OmniMark",
+          "views": 120,
+          "tier": 6,
+          "desc": "OmniMark is a fourth-generation programming language used mostly in the publishing industry. It is currently a proprietary software product of Stilo International. As of July 2022, the most recent release of OmniMark was"
+        },
+        {
+          "id": "language-420",
+          "name": "OptimJ",
+          "views": 82,
+          "tier": 6,
+          "desc": "OptimJ is an extension for Java with language support for writing optimization models and abstractions for bulk data processing. The extensions and the proprietary product implementing the extensions were developed by At"
+        },
+        {
+          "id": "language-421",
+          "name": "Orc",
+          "views": 162,
+          "tier": 6,
+          "desc": "Orc is a concurrent, nondeterministic computer programming language created by Jayadev Misra at the University of Texas at Austin. Orc provides uniform access to computational services, including distributed communicatio"
+        },
+        {
+          "id": "language-422",
+          "name": "ORCA/Modula-2",
+          "views": 43,
+          "tier": 6,
+          "desc": "ORCA/Modula-2 is a Modula-2 compiler written in the Modula-2 programming language for the Apple IIGS computer. It was developed by Peter Easdown during 1993\u201394 and published by The Byte Works. Whilst originally developed"
+        },
+        {
+          "id": "language-423",
+          "name": "Oriel",
+          "views": 74,
+          "tier": 6,
+          "desc": "Oriel is a scripting language released with the Power Tools series of instructional books written by the LeBlond Group. Described in its documentation as a \"graphics-based batch language\", it was originally designed for "
+        },
+        {
+          "id": "language-433",
+          "name": "PCASTL",
+          "views": 84,
+          "tier": 6,
+          "desc": "The PCASTL (an acronym for by Parent and Childset Accessible Syntax Tree Language) is an interpreted high-level programming language. It was created in 2008 by Philippe Choquette. The PCASTL is designed to ease the writi"
+        },
+        {
+          "id": "language-446",
+          "name": "PL-11",
+          "views": 129,
+          "tier": 6,
+          "desc": "PL-11 is a high-level machine-oriented programming language for the PDP-11, developed by R.D. Russell of CERN in 1971. Written in Fortran IV, it is similar to PL360 and is cross-compiled on other machines. PL-11 was orig"
+        },
+        {
+          "id": "language-455",
+          "name": "PLANC",
+          "views": 80,
+          "tier": 6,
+          "desc": "PLANC (Programming LAnguage for Nd Computers, pronounced as plank) is a high-level programming language. Compilers were developed by Norsk Data for several architectures, including the Motorola 68000, 88000, Intel x86, a"
+        },
+        {
+          "id": "language-474",
+          "name": "PROMAL",
+          "views": 136,
+          "tier": 6,
+          "desc": "PROMAL (PROgrammer's Microapplication Language) is a structured programming language from Systems Management Associates for MS-DOS, Commodore 64, and Apple II. PROMAL features simple syntax, no line numbers, long variabl"
+        },
+        {
+          "id": "language-561",
+          "name": "SPS",
+          "views": 106,
+          "tier": 6,
+          "desc": "The IBM 1401 Symbolic Programming System (SPS) was an assembler that was developed by Gary Mokotoff, IBM Applied Programming Department, for the IBM 1401 computer, the first of the IBM 1400 series."
+        },
+        {
+          "id": "language-590",
+          "name": "Text Processing Utility",
+          "views": 74,
+          "tier": 6,
+          "desc": "The DEC Text Processing Utility (or DECTPU) is a dedicated programming language developed by Digital Equipment Corporation (DEC) to easily create multi-functional text editors. TPU is part of OpenVMS. It can be used on a"
+        }
+      ]
+    }
+  ]
+}

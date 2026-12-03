@@ -1,0 +1,474 @@
+{
+  "category": "uilibrary",
+  "prompt": "Name a UI library",
+  "short": "UI library",
+  "answers": [
+    {
+      "name": "Qt",
+      "aliases": [
+        "qt framework"
+      ],
+      "tier": 1,
+      "desc": "Qt is a cross-platform C++ application and UI toolkit developed by Trolltech and now maintained by the Qt Company, also usable from Python, Rust and other languages.",
+      "wiki": "Qt (software)",
+      "url": "https://www.qt.io"
+    },
+    {
+      "name": "GTK",
+      "aliases": [
+        "gimp toolkit",
+        "gtk+",
+        "gtk4"
+      ],
+      "tier": 1,
+      "desc": "GTK (formerly GTK+) is a free and open-source cross-platform widget toolkit, originally built for GIMP and used by GNOME and many Linux desktops.",
+      "wiki": "GTK",
+      "url": "https://www.gtk.org"
+    },
+    {
+      "name": "Tk",
+      "aliases": [
+        "tk toolkit"
+      ],
+      "tier": 1,
+      "desc": "Tk is a free and open-source cross-platform widget toolkit, most often used with Tcl and Python's Tkinter, known for its simple scripting interface.",
+      "wiki": "Tk (software)",
+      "url": "https://www.tcl.tk"
+    },
+    {
+      "name": "Flutter",
+      "tier": 1,
+      "desc": "Flutter is Google's open-source UI toolkit for building natively compiled apps across mobile, desktop and web from a single Dart codebase.",
+      "wiki": "Flutter (software)",
+      "url": "https://flutter.dev"
+    },
+    {
+      "name": "Dear ImGui",
+      "aliases": [
+        "imgui"
+      ],
+      "tier": 2,
+      "desc": "Dear ImGui is an immediate-mode GUI library for C++ aimed at tools and game engines; it renders through backends such as OpenGL, Vulkan or DirectX.",
+      "wiki": "Dear ImGui",
+      "url": "https://github.com/ocornut/imgui"
+    },
+    {
+      "name": "Tkinter",
+      "aliases": [
+        "python tkinter"
+      ],
+      "tier": 2,
+      "desc": "Tkinter is Python's standard GUI package, a binding to the Tcl/Tk toolkit included with most Python installations.",
+      "wiki": "Tkinter",
+      "url": "https://docs.python.org/3/library/tkinter.html"
+    },
+    {
+      "name": "egui",
+      "tier": 2,
+      "desc": "egui is an immediate-mode GUI library for Rust, designed for simplicity and portability and often used for developer tools and game editors.",
+      "wiki": null,
+      "url": "https://github.com/emilk/egui"
+    },
+    {
+      "name": "wxWidgets",
+      "aliases": [
+        "wx widgets"
+      ],
+      "tier": 3,
+      "desc": "wxWidgets is a cross-platform C++ GUI toolkit that uses native widgets on each platform, used by applications such as Audacity and FileZilla.",
+      "wiki": "wxWidgets",
+      "url": "https://www.wxwidgets.org"
+    },
+    {
+      "name": "Swing",
+      "aliases": [
+        "java swing"
+      ],
+      "tier": 3,
+      "desc": "Swing is Java's built-in GUI toolkit, part of the JDK, providing widgets such as JFrame and JButton with a pluggable look and feel.",
+      "wiki": "Swing (Java)"
+    },
+    {
+      "name": "JavaFX",
+      "aliases": [
+        "openjfx"
+      ],
+      "tier": 3,
+      "desc": "JavaFX is a Java UI toolkit for rich client applications, offering scene graphs, FXML and CSS styling; it replaced Swing for many new Java desktop apps.",
+      "wiki": "JavaFX",
+      "url": "https://openjfx.io"
+    },
+    {
+      "name": "Windows Forms",
+      "aliases": [
+        "winforms"
+      ],
+      "tier": 3,
+      "desc": "Windows Forms (WinForms) is a GUI class library in .NET for building Windows desktop applications with drag-and-drop designers.",
+      "wiki": "Windows Forms"
+    },
+    {
+      "name": "WPF",
+      "aliases": [
+        "windows presentation foundation"
+      ],
+      "tier": 3,
+      "desc": "Windows Presentation Foundation (WPF) is Microsoft's .NET UI framework for Windows, using XAML and vector-based rendering.",
+      "wiki": "Windows Presentation Foundation"
+    },
+    {
+      "name": "SwiftUI",
+      "tier": 3,
+      "desc": "SwiftUI is Apple's declarative UI framework for building apps across iOS, macOS, watchOS and tvOS using Swift.",
+      "wiki": "SwiftUI",
+      "url": "https://developer.apple.com/swiftui/"
+    },
+    {
+      "name": "Jetpack Compose",
+      "aliases": [
+        "android compose"
+      ],
+      "tier": 3,
+      "desc": "Jetpack Compose is Google's modern declarative UI toolkit for Android, written in Kotlin and based on composable functions.",
+      "wiki": "Jetpack Compose",
+      "url": "https://developer.android.com/jetpack/compose"
+    },
+    {
+      "name": "UIKit",
+      "tier": 3,
+      "desc": "UIKit is Apple's imperative UI framework for iOS and tvOS, providing windows, views, view controllers and touch handling.",
+      "wiki": "UIKit"
+    },
+    {
+      "name": "FLTK",
+      "aliases": [
+        "fast light toolkit"
+      ],
+      "tier": 4,
+      "desc": "FLTK (Fast Light Toolkit) is a small, cross-platform C++ GUI toolkit known for lightweight static builds and use in simple desktop apps.",
+      "wiki": "FLTK",
+      "url": "https://www.fltk.org"
+    },
+    {
+      "name": "Avalonia",
+      "tier": 4,
+      "desc": "Avalonia is an open-source cross-platform .NET UI framework, using XAML and supporting Windows, macOS, Linux and mobile.",
+      "wiki": "Avalonia (software framework)",
+      "url": "https://avaloniaui.net"
+    },
+    {
+      "name": "WinUI",
+      "aliases": [
+        "windows ui library"
+      ],
+      "tier": 4,
+      "desc": "WinUI is Microsoft's modern native UI framework for Windows apps, used with the Windows App SDK and based on XAML.",
+      "wiki": "WinUI"
+    },
+    {
+      "name": ".NET MAUI",
+      "aliases": [
+        "maui",
+        "dotnet maui"
+      ],
+      "tier": 4,
+      "desc": ".NET MAUI is Microsoft's cross-platform UI framework for building Android, iOS, macOS and Windows apps from C# and XAML.",
+      "wiki": ".NET MAUI",
+      "url": "https://dotnet.microsoft.com/apps/maui"
+    },
+    {
+      "name": "Xamarin.Forms",
+      "aliases": [
+        "xamarin forms"
+      ],
+      "tier": 4,
+      "desc": "Xamarin.Forms was a cross-platform UI framework for .NET, using XAML to target Android, iOS and Windows; it was succeeded by .NET MAUI.",
+      "wiki": "Xamarin.Forms"
+    },
+    {
+      "name": "AppKit",
+      "tier": 4,
+      "desc": "AppKit is Apple's native macOS UI framework, providing windows, menus, controls and the event loop for desktop applications.",
+      "wiki": "AppKit"
+    },
+    {
+      "name": "MFC",
+      "aliases": [
+        "microsoft foundation class library",
+        "microsoft foundation classes"
+      ],
+      "tier": 4,
+      "desc": "MFC (Microsoft Foundation Class Library) is a C++ class library wrapping the Windows API, widely used for classic Windows desktop applications.",
+      "wiki": "Microsoft Foundation Class Library"
+    },
+    {
+      "name": "Fyne",
+      "tier": 4,
+      "desc": "Fyne is an open-source cross-platform UI toolkit for Go, with a Material-inspired look and support for desktop and mobile.",
+      "wiki": "Fyne (software)",
+      "url": "https://fyne.io"
+    },
+    {
+      "name": "Kivy",
+      "tier": 4,
+      "desc": "Kivy is an open-source Python framework for multi-touch apps, using its own graphics stack and KV language for UI layout.",
+      "wiki": "Kivy (framework)",
+      "url": "https://kivy.org"
+    },
+    {
+      "name": "PyQt",
+      "aliases": [
+        "pyqt5",
+        "pyqt6"
+      ],
+      "tier": 4,
+      "desc": "PyQt is a set of Python bindings for the Qt toolkit, maintained by Riverbank Computing and widely used for Python desktop applications.",
+      "wiki": "PyQt",
+      "url": "https://riverbankcomputing.com/software/pyqt/"
+    },
+    {
+      "name": "Iced",
+      "tier": 4,
+      "desc": "Iced is a cross-platform GUI library for Rust inspired by Elm, using a declarative message-update architecture.",
+      "wiki": null,
+      "url": "https://iced.rs"
+    },
+    {
+      "name": "Slint",
+      "tier": 4,
+      "desc": "Slint is a declarative UI toolkit for Rust, C++ and JavaScript, targeting embedded and desktop applications with a custom markup language.",
+      "url": "https://slint.dev"
+    },
+    {
+      "name": "LVGL",
+      "aliases": [
+        "light and versatile graphics library"
+      ],
+      "tier": 4,
+      "desc": "LVGL (Light and Versatile Graphics Library) is an open-source embedded GUI library for microcontrollers and displays, written in C.",
+      "wiki": "LVGL",
+      "url": "https://lvgl.io"
+    },
+    {
+      "name": "Nuklear",
+      "tier": 5,
+      "desc": "Nuklear is a minimal immediate-mode GUI toolkit written in ANSI C, distributed as a single header and used in games and tools.",
+      "wiki": null
+    },
+    {
+      "name": "raygui",
+      "tier": 5,
+      "desc": "raygui is an immediate-mode GUI library that provides controls for the raylib game framework, distributed as a single header.",
+      "wiki": null,
+      "url": "https://github.com/raysan5/raygui"
+    },
+    {
+      "name": "TouchGFX",
+      "tier": 5,
+      "desc": "TouchGFX is a graphics framework from STMicroelectronics for building embedded GUIs on STM32 microcontrollers.",
+      "wiki": null,
+      "url": "https://www.touchgfx.com"
+    },
+    {
+      "name": "emWin",
+      "aliases": [
+        "segger emwin"
+      ],
+      "tier": 5,
+      "desc": "emWin is SEGGER's embedded GUI library for microcontrollers, offering widgets, windows and graphics on small displays.",
+      "wiki": null,
+      "url": "https://www.segger.com/products/user-interface/emwin/"
+    },
+    {
+      "name": "Gio",
+      "tier": 5,
+      "desc": "Gio is an open-source Go library for immediate-mode GUI programming, supporting desktop, mobile and WebAssembly targets.",
+      "wiki": null,
+      "url": "https://gioui.org"
+    },
+    {
+      "name": "PySide",
+      "aliases": [
+        "pyside2",
+        "pyside6"
+      ],
+      "tier": 5,
+      "desc": "PySide is the official set of Python bindings for Qt, maintained by the Qt Company and available under the LGPL.",
+      "wiki": "PySide",
+      "url": "https://doc.qt.io/qtforpython/"
+    },
+    {
+      "name": "Motif",
+      "aliases": [
+        "motif toolkit"
+      ],
+      "tier": 5,
+      "desc": "Motif is a Unix GUI toolkit standardized by the Open Group, providing the widgets used by CDE and many 1990s workstation applications.",
+      "wiki": "Motif (software)"
+    },
+    {
+      "name": "FOX Toolkit",
+      "tier": 5,
+      "desc": "FOX is a cross-platform C++ GUI toolkit designed for lightweight, high-performance desktop applications.",
+      "wiki": "FOX toolkit",
+      "url": "http://www.fox-toolkit.org"
+    },
+    {
+      "name": "GNUstep",
+      "tier": 5,
+      "desc": "GNUstep is a free implementation of the OpenStep/Cocoa frameworks, including the AppKit-like GUI toolkit for Unix-like systems.",
+      "wiki": "GNUstep",
+      "url": "https://gnustep.github.io"
+    },
+    {
+      "name": "EFL",
+      "aliases": [
+        "enlightenment foundation libraries"
+      ],
+      "tier": 5,
+      "desc": "EFL (Enlightenment Foundation Libraries) is a set of C libraries for building GUIs, used by the Enlightenment desktop and Tizen.",
+      "wiki": "Enlightenment Foundation Libraries",
+      "url": "https://www.enlightenment.org"
+    },
+    {
+      "name": "VCL",
+      "aliases": [
+        "visual component library"
+      ],
+      "tier": 5,
+      "desc": "The Visual Component Library (VCL) is Delphi and C++Builder's native UI framework for Windows, based on components and the Object Pascal runtime.",
+      "wiki": "Visual Component Library"
+    },
+    {
+      "name": "libadwaita",
+      "aliases": [
+        "adwaita library"
+      ],
+      "tier": 5,
+      "desc": "libadwaita is a GTK library that provides GNOME's Adwaita design system, widgets and adaptive layout helpers for modern GNOME apps.",
+      "wiki": "Libadwaita",
+      "url": "https://gitlab.gnome.org/GNOME/libadwaita"
+    },
+    {
+      "name": "Kirigami",
+      "tier": 5,
+      "desc": "Kirigami is a KDE UI framework built on Qt Quick for creating convergent apps that adapt between phones, tablets and desktops.",
+      "wiki": null,
+      "url": "https://invent.kde.org/frameworks/kirigami"
+    },
+    {
+      "name": "Clutter",
+      "tier": 5,
+      "desc": "Clutter is an OpenGL-based UI toolkit for creating animated, hardware-accelerated interfaces; it was used by GNOME Shell and others."
+    },
+    {
+      "name": "Agar",
+      "tier": 6,
+      "desc": "Agar is a cross-platform GUI toolkit written in C, used by projects such as the FreeBSD installer and various simulation tools.",
+      "wiki": null
+    },
+    {
+      "name": "Xaw",
+      "aliases": [
+        "x athena widgets",
+        "athena widgets"
+      ],
+      "tier": 6,
+      "desc": "Xaw (X Athena Widgets) is a widget set built on the X Toolkit Intrinsics, shipped with X11 and used by classic Unix applications.",
+      "wiki": "X Athena Widgets"
+    },
+    {
+      "name": "Xt",
+      "aliases": [
+        "x toolkit intrinsics",
+        "x toolkit"
+      ],
+      "tier": 6,
+      "desc": "Xt (X Toolkit Intrinsics) is the low-level X11 toolkit that provides the object and widget foundation for Motif, Xaw and other sets.",
+      "wiki": "X Toolkit Intrinsics"
+    },
+    {
+      "name": "LessTif",
+      "tier": 6,
+      "desc": "LessTif is a free reimplementation of the Motif toolkit, created to run Motif-based Unix applications without proprietary libraries.",
+      "wiki": "LessTif"
+    },
+    {
+      "name": "microui",
+      "tier": 6,
+      "desc": "microui is a tiny immediate-mode UI library in ANSI C, designed to be embedded in games and tools with a minimal footprint.",
+      "wiki": null
+    },
+    {
+      "name": "Lazarus LCL",
+      "aliases": [
+        "lazarus component library",
+        "lcl"
+      ],
+      "tier": 6,
+      "desc": "The Lazarus Component Library (LCL) is the cross-platform UI framework of the Lazarus IDE, wrapping native widgets for Free Pascal applications.",
+      "wiki": null
+    }
+  ],
+  "invalid": [
+    {
+      "match": [
+        "bootstrap",
+        "tailwind",
+        "tailwind css",
+        "foundation"
+      ],
+      "message": "Bootstrap and Tailwind are web CSS frameworks, not UI widget toolkits."
+    },
+    {
+      "match": [
+        "html",
+        "css"
+      ],
+      "message": "HTML and CSS are markup and styling languages, not UI libraries."
+    },
+    {
+      "match": [
+        "figma",
+        "sketch",
+        "adobe xd"
+      ],
+      "message": "Figma, Sketch and Adobe XD are design tools, not UI libraries."
+    },
+    {
+      "match": [
+        "unity",
+        "unreal engine",
+        "godot"
+      ],
+      "message": "Unity, Unreal Engine and Godot are game engines, not UI libraries."
+    },
+    {
+      "match": [
+        "opengl",
+        "vulkan",
+        "directx"
+      ],
+      "message": "OpenGL, Vulkan and DirectX are graphics APIs, not UI libraries."
+    },
+    {
+      "match": [
+        "jquery"
+      ],
+      "message": "jQuery is a DOM manipulation library, not a UI widget toolkit."
+    },
+    {
+      "match": [
+        "tcl"
+      ],
+      "message": "Tcl is a scripting language; its UI toolkit is Tk."
+    },
+    {
+      "match": [
+        "sdl",
+        "sfml"
+      ],
+      "message": "SDL and SFML are multimedia/game libraries, not widget toolkits."
+    }
+  ]
+}

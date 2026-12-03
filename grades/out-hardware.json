@@ -1,0 +1,663 @@
+{
+  "category": "hardware",
+  "grades": {
+    "hardware-60": 1,
+    "hardware-66": 1,
+    "hardware-108": 1,
+    "hardware-142": 1,
+    "hardware-73": 1,
+    "hardware-35": 1,
+    "hardware-146": 1,
+    "hardware-32": 1,
+    "hardware-83": 1,
+    "hardware-5": 1,
+    "hardware-36": 1,
+    "hardware-89": 1,
+    "hardware-88": 1,
+    "hardware-90": 1,
+    "hardware-17": 1,
+    "hardware-21": 1,
+    "hardware-100": 1,
+    "hardware-176": 2,
+    "hardware-15": 2,
+    "hardware-4": 2,
+    "hardware-14": 2,
+    "hardware-131": 2,
+    "hardware-10": 2,
+    "hardware-177": 3,
+    "hardware-241": 3,
+    "hardware-242": 3,
+    "hardware-115": 3,
+    "hardware-78": 3,
+    "hardware-246": 3,
+    "hardware-138": 3,
+    "hardware-334": 3,
+    "hardware-297": 3,
+    "hardware-205": 3,
+    "hardware-140": 3,
+    "hardware-219": 3,
+    "hardware-323": 3,
+    "hardware-324": 3,
+    "hardware-206": 3,
+    "hardware-153": 3,
+    "hardware-41": 3,
+    "hardware-144": 3,
+    "hardware-109": 3,
+    "hardware-69": 3,
+    "hardware-160": 3,
+    "hardware-278": 3,
+    "hardware-304": 3,
+    "hardware-306": 3,
+    "hardware-117": 3,
+    "hardware-325": 3,
+    "hardware-97": 3,
+    "hardware-197": 3,
+    "hardware-75": 3,
+    "hardware-77": 3,
+    "hardware-247": 3,
+    "hardware-119": 3,
+    "hardware-148": 3,
+    "hardware-121": 3,
+    "hardware-79": 3,
+    "hardware-25": 3,
+    "hardware-329": 3,
+    "hardware-114": 3,
+    "hardware-313": 3,
+    "hardware-150": 3,
+    "hardware-85": 3,
+    "hardware-250": 3,
+    "hardware-152": 3,
+    "hardware-332": 3,
+    "hardware-147": 3,
+    "hardware-65": 4,
+    "hardware-68": 4,
+    "hardware-156": 4,
+    "hardware-236": 4,
+    "hardware-218": 4,
+    "hardware-208": 4,
+    "hardware-223": 4,
+    "hardware-72": 4,
+    "hardware-155": 4,
+    "hardware-258": 4,
+    "hardware-234": 4,
+    "hardware-295": 4,
+    "hardware-82": 4,
+    "hardware-216": 4,
+    "hardware-81": 4,
+    "hardware-139": 4,
+    "hardware-237": 4,
+    "hardware-296": 4,
+    "hardware-6": 4,
+    "hardware-298": 4,
+    "hardware-185": 4,
+    "hardware-33": 4,
+    "hardware-165": 4,
+    "hardware-9": 4,
+    "hardware-239": 4,
+    "hardware-240": 4,
+    "hardware-126": 4,
+    "hardware-338": 4,
+    "hardware-222": 4,
+    "hardware-343": 4,
+    "hardware-190": 4,
+    "hardware-191": 4,
+    "hardware-143": 4,
+    "hardware-178": 4,
+    "hardware-359": 4,
+    "hardware-19": 4,
+    "hardware-305": 4,
+    "hardware-225": 4,
+    "hardware-345": 4,
+    "hardware-96": 4,
+    "hardware-362": 4,
+    "hardware-326": 4,
+    "hardware-20": 4,
+    "hardware-244": 4,
+    "hardware-45": 4,
+    "hardware-71": 4,
+    "hardware-227": 4,
+    "hardware-212": 4,
+    "hardware-170": 4,
+    "hardware-363": 4,
+    "hardware-171": 4,
+    "hardware-98": 4,
+    "hardware-310": 4,
+    "hardware-172": 4,
+    "hardware-23": 4,
+    "hardware-173": 4,
+    "hardware-46": 4,
+    "hardware-24": 4,
+    "hardware-161": 4,
+    "hardware-230": 4,
+    "hardware-356": 4,
+    "hardware-111": 4,
+    "hardware-48": 4,
+    "hardware-365": 4,
+    "hardware-267": 4,
+    "hardware-283": 4,
+    "hardware-312": 4,
+    "hardware-80": 4,
+    "hardware-349": 4,
+    "hardware-26": 4,
+    "hardware-49": 4,
+    "hardware-27": 4,
+    "hardware-314": 4,
+    "hardware-28": 4,
+    "hardware-84": 4,
+    "hardware-99": 4,
+    "hardware-315": 4,
+    "hardware-112": 4,
+    "hardware-199": 4,
+    "hardware-51": 4,
+    "hardware-200": 4,
+    "hardware-151": 4,
+    "hardware-123": 4,
+    "hardware-318": 4,
+    "hardware-132": 4,
+    "hardware-29": 4,
+    "hardware-215": 4,
+    "hardware-124": 4,
+    "hardware-101": 4,
+    "hardware-320": 4,
+    "hardware-251": 4,
+    "hardware-103": 4,
+    "hardware-53": 4,
+    "hardware-204": 4,
+    "hardware-30": 4,
+    "hardware-233": 4,
+    "hardware-87": 4,
+    "hardware-55": 4,
+    "hardware-254": 4,
+    "hardware-105": 4,
+    "hardware-2": 4,
+    "hardware-125": 4,
+    "hardware-34": 4,
+    "hardware-91": 4,
+    "hardware-11": 4,
+    "hardware-13": 4,
+    "hardware-141": 4,
+    "hardware-137": 4,
+    "hardware-16": 4,
+    "hardware-195": 4,
+    "hardware-214": 4,
+    "hardware-110": 4,
+    "hardware-181": 5,
+    "hardware-235": 5,
+    "hardware-1": 5,
+    "hardware-182": 5,
+    "hardware-183": 5,
+    "hardware-3": 5,
+    "hardware-276": 5,
+    "hardware-134": 5,
+    "hardware-339": 5,
+    "hardware-238": 5,
+    "hardware-351": 5,
+    "hardware-186": 5,
+    "hardware-12": 5,
+    "hardware-263": 5,
+    "hardware-342": 5,
+    "hardware-300": 5,
+    "hardware-270": 5,
+    "hardware-167": 5,
+    "hardware-168": 5,
+    "hardware-301": 5,
+    "hardware-42": 5,
+    "hardware-145": 5,
+    "hardware-353": 5,
+    "hardware-224": 5,
+    "hardware-302": 5,
+    "hardware-118": 5,
+    "hardware-70": 5,
+    "hardware-18": 5,
+    "hardware-303": 5,
+    "hardware-74": 5,
+    "hardware-128": 5,
+    "hardware-179": 5,
+    "hardware-196": 5,
+    "hardware-44": 5,
+    "hardware-228": 5,
+    "hardware-76": 5,
+    "hardware-309": 5,
+    "hardware-327": 5,
+    "hardware-22": 5,
+    "hardware-213": 5,
+    "hardware-293": 5,
+    "hardware-347": 5,
+    "hardware-364": 5,
+    "hardware-279": 5,
+    "hardware-355": 5,
+    "hardware-149": 5,
+    "hardware-348": 5,
+    "hardware-264": 5,
+    "hardware-265": 5,
+    "hardware-266": 5,
+    "hardware-280": 5,
+    "hardware-282": 5,
+    "hardware-366": 5,
+    "hardware-198": 5,
+    "hardware-63": 5,
+    "hardware-50": 5,
+    "hardware-260": 5,
+    "hardware-58": 5,
+    "hardware-175": 5,
+    "hardware-317": 5,
+    "hardware-367": 5,
+    "hardware-274": 5,
+    "hardware-249": 5,
+    "hardware-350": 5,
+    "hardware-232": 5,
+    "hardware-102": 5,
+    "hardware-201": 5,
+    "hardware-210": 5,
+    "hardware-52": 5,
+    "hardware-321": 5,
+    "hardware-202": 5,
+    "hardware-203": 5,
+    "hardware-322": 5,
+    "hardware-285": 5,
+    "hardware-331": 5,
+    "hardware-158": 5,
+    "hardware-86": 5,
+    "hardware-268": 5,
+    "hardware-275": 5,
+    "hardware-116": 5,
+    "hardware-253": 5,
+    "hardware-169": 5,
+    "hardware-120": 5,
+    "hardware-130": 5,
+    "hardware-174": 5,
+    "hardware-255": 5,
+    "hardware-221": 5,
+    "hardware-328": 5,
+    "hardware-308": 5,
+    "hardware-341": 5,
+    "hardware-288": 5,
+    "hardware-129": 5,
+    "hardware-340": 5,
+    "hardware-194": 5,
+    "hardware-207": 5,
+    "hardware-287": 5,
+    "hardware-289": 5,
+    "hardware-281": 6,
+    "hardware-259": 6,
+    "hardware-61": 6,
+    "hardware-62": 6,
+    "hardware-273": 6,
+    "hardware-316": 6,
+    "hardware-231": 6,
+    "hardware-59": 6,
+    "hardware-54": 6,
+    "hardware-286": 6,
+    "hardware-252": 6,
+    "hardware-104": 6,
+    "hardware-37": 6,
+    "hardware-38": 6,
+    "hardware-262": 6,
+    "hardware-261": 6,
+    "hardware-357": 6,
+    "hardware-107": 6,
+    "hardware-217": 6,
+    "hardware-184": 6,
+    "hardware-336": 6,
+    "hardware-57": 6,
+    "hardware-8": 6,
+    "hardware-256": 6,
+    "hardware-257": 6,
+    "hardware-187": 6,
+    "hardware-277": 6,
+    "hardware-127": 6,
+    "hardware-166": 6,
+    "hardware-39": 6,
+    "hardware-154": 6,
+    "hardware-369": 6,
+    "hardware-40": 6,
+    "hardware-92": 6,
+    "hardware-133": 6,
+    "hardware-333": 6,
+    "hardware-344": 6,
+    "hardware-95": 6,
+    "hardware-354": 6,
+    "hardware-43": 6,
+    "hardware-211": 6,
+    "hardware-229": 6,
+    "hardware-245": 6,
+    "hardware-294": 6,
+    "hardware-180": 6,
+    "hardware-248": 6,
+    "hardware-272": 6,
+    "hardware-319": 6,
+    "hardware-335": 6,
+    "hardware-56": 6,
+    "hardware-7": 6,
+    "hardware-292": 6
+  },
+  "remove": [
+    "hardware-64",
+    "hardware-67",
+    "hardware-159",
+    "hardware-358",
+    "hardware-209",
+    "hardware-361",
+    "hardware-269",
+    "hardware-94",
+    "hardware-346",
+    "hardware-226",
+    "hardware-290",
+    "hardware-299",
+    "hardware-220",
+    "hardware-189",
+    "hardware-192",
+    "hardware-193",
+    "hardware-243",
+    "hardware-307",
+    "hardware-271",
+    "hardware-311",
+    "hardware-47",
+    "hardware-136",
+    "hardware-284",
+    "hardware-330",
+    "hardware-291",
+    "hardware-113",
+    "hardware-157",
+    "hardware-122",
+    "hardware-163",
+    "hardware-164",
+    "hardware-368",
+    "hardware-31",
+    "hardware-337",
+    "hardware-188",
+    "hardware-352",
+    "hardware-93",
+    "hardware-135",
+    "hardware-360",
+    "hardware-106",
+    "hardware-162"
+  ],
+  "aliases": {
+    "hardware-60": [
+      "advanced micro devices",
+      "ati"
+    ],
+    "hardware-66": [
+      "apple",
+      "apple computer"
+    ],
+    "hardware-176": [
+      "arm",
+      "arm ltd",
+      "arm holdings plc"
+    ],
+    "hardware-177": [
+      "broadcom inc",
+      "broadcom corporation"
+    ],
+    "hardware-108": [
+      "dell inc",
+      "dell computer"
+    ],
+    "hardware-142": [
+      "hp",
+      "hewlett packard"
+    ],
+    "hardware-73": [
+      "international business machines"
+    ],
+    "hardware-35": [
+      "intel corporation"
+    ],
+    "hardware-146": [
+      "lenovo group"
+    ],
+    "hardware-32": [
+      "nvidia corporation"
+    ],
+    "hardware-83": [
+      "samsung electronics",
+      "samsung semiconductor"
+    ],
+    "hardware-5": [
+      "asustek",
+      "asustek computer"
+    ],
+    "hardware-36": [
+      "acer inc"
+    ],
+    "hardware-89": [
+      "toshiba corporation"
+    ],
+    "hardware-88": [
+      "seagate"
+    ],
+    "hardware-90": [
+      "wd",
+      "western digital corporation"
+    ],
+    "hardware-17": [
+      "gigabyte"
+    ],
+    "hardware-21": [
+      "micro-star international",
+      "micro star international"
+    ],
+    "hardware-100": [
+      "sony corporation",
+      "sony group"
+    ],
+    "hardware-115": [
+      "micron technology",
+      "crucial"
+    ],
+    "hardware-241": [
+      "cisco systems"
+    ],
+    "hardware-242": [
+      "huawei technologies"
+    ],
+    "hardware-78": [
+      "microsoft corporation"
+    ],
+    "hardware-68": [
+      "google llc"
+    ],
+    "hardware-65": [
+      "amazon.com",
+      "amazon inc"
+    ],
+    "hardware-156": [
+      "meta",
+      "facebook"
+    ],
+    "hardware-297": [
+      "beats",
+      "beats by dre",
+      "beats by dr dre"
+    ],
+    "hardware-219": [
+      "bose"
+    ],
+    "hardware-153": [
+      "seiko epson"
+    ],
+    "hardware-306": [
+      "victor company of japan"
+    ],
+    "hardware-117": [
+      "kingston"
+    ],
+    "hardware-97": [
+      "lg electronics",
+      "lucky goldstar"
+    ],
+    "hardware-197": [
+      "logitech international"
+    ],
+    "hardware-77": [
+      "mtk"
+    ],
+    "hardware-75": [
+      "marvell technology"
+    ],
+    "hardware-110": [
+      "lsi logic",
+      "lsi corporation"
+    ],
+    "hardware-278": [
+      "infineon technologies"
+    ],
+    "hardware-334": [
+      "adi"
+    ],
+    "hardware-323": [
+      "brother industries"
+    ],
+    "hardware-325": [
+      "eastman kodak"
+    ],
+    "hardware-326": [
+      "lexmark international"
+    ],
+    "hardware-329": [
+      "ricoh company"
+    ],
+    "hardware-332": [
+      "xerox corporation"
+    ],
+    "hardware-109": [
+      "hpe",
+      "hewlett packard enterprise"
+    ],
+    "hardware-223": [
+      "harman",
+      "harman international"
+    ],
+    "hardware-258": [
+      "mellanox technologies"
+    ],
+    "hardware-14": [
+      "evga"
+    ],
+    "hardware-4": [
+      "asrock inc"
+    ],
+    "hardware-10": [
+      "corsair gaming",
+      "corsair components"
+    ],
+    "hardware-15": [
+      "hon hai",
+      "hon hai precision",
+      "foxconn technology group"
+    ],
+    "hardware-138": [
+      "alienware corporation"
+    ],
+    "hardware-144": [
+      "gateway 2000",
+      "gateway inc"
+    ],
+    "hardware-41": [
+      "fujitsu limited"
+    ],
+    "hardware-69": [
+      "hitachi ltd"
+    ],
+    "hardware-160": [
+      "htc corporation",
+      "high tech computer"
+    ],
+    "hardware-313": [
+      "sennheiser electronic"
+    ],
+    "hardware-150": [
+      "sharp corporation"
+    ],
+    "hardware-85": [
+      "ti"
+    ],
+    "hardware-250": [
+      "tp link",
+      "tplink"
+    ],
+    "hardware-152": [
+      "viewsonic corporation"
+    ],
+    "hardware-247": [
+      "netgear inc"
+    ],
+    "hardware-25": [
+      "razer inc"
+    ],
+    "hardware-79": [
+      "qualcomm incorporated"
+    ],
+    "hardware-205": [
+      "belkin international"
+    ],
+    "hardware-206": [
+      "creative labs"
+    ],
+    "hardware-234": [
+      "3com corporation"
+    ],
+    "hardware-170": [
+      "matrox graphics"
+    ],
+    "hardware-111": [
+      "pny technologies"
+    ],
+    "hardware-225": [
+      "klipsch audio technologies",
+      "klipsch speakers"
+    ]
+  },
+  "too_clever": [
+    "hardware-176",
+    "hardware-15",
+    "hardware-4",
+    "hardware-14",
+    "hardware-131",
+    "hardware-10"
+  ],
+  "invalid": [
+    {
+      "match": [
+        "linux"
+      ],
+      "message": "Linux is an operating system, not a hardware manufacturer."
+    },
+    {
+      "match": [
+        "windows"
+      ],
+      "message": "Windows is software, not a hardware manufacturer."
+    },
+    {
+      "match": [
+        "nvidia geforce",
+        "geforce"
+      ],
+      "message": "GeForce is a product line, not a manufacturer."
+    },
+    {
+      "match": [
+        "intel core",
+        "core i7"
+      ],
+      "message": "Core is a product line, not a manufacturer."
+    },
+    {
+      "match": [
+        "apple macbook",
+        "macbook"
+      ],
+      "message": "MacBook is a product, not a manufacturer."
+    },
+    {
+      "match": [
+        "amd ryzen",
+        "ryzen"
+      ],
+      "message": "Ryzen is a product line, not a manufacturer."
+    }
+  ]
+}

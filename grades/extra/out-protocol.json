@@ -1,0 +1,366 @@
+{
+  "category": "protocol",
+  "prompt": "Name a file transfer protocol",
+  "short": "File transfer protocol",
+  "answers": [
+    {
+      "name": "FTP",
+      "aliases": [
+        "File Transfer Protocol"
+      ],
+      "tier": 1,
+      "desc": "FTP is the classic File Transfer Protocol for moving files between a client and server over a network, typically on port 21.",
+      "wiki": "File Transfer Protocol"
+    },
+    {
+      "name": "SFTP",
+      "aliases": [
+        "SSH File Transfer Protocol",
+        "Secure File Transfer Protocol"
+      ],
+      "tier": 1,
+      "desc": "SFTP is the SSH File Transfer Protocol, providing secure file access and transfer over an SSH connection.",
+      "wiki": "SSH File Transfer Protocol"
+    },
+    {
+      "name": "SCP",
+      "aliases": [
+        "Secure Copy",
+        "secure copy protocol"
+      ],
+      "tier": 1,
+      "desc": "SCP (secure copy protocol) copies files between hosts over SSH using a simple remote-copy command.",
+      "wiki": "Secure copy protocol"
+    },
+    {
+      "name": "HTTP",
+      "aliases": [
+        "Hypertext Transfer Protocol"
+      ],
+      "tier": 1,
+      "desc": "HTTP is the hypertext transfer protocol used by the web; it also transfers files and API payloads between clients and servers.",
+      "wiki": "HTTP"
+    },
+    {
+      "name": "HTTPS",
+      "aliases": [
+        "HTTP Secure",
+        "HTTP over TLS"
+      ],
+      "tier": 1,
+      "desc": "HTTPS is HTTP carried over TLS, adding encryption and integrity for web pages and file downloads.",
+      "wiki": "HTTPS"
+    },
+    {
+      "name": "BitTorrent",
+      "aliases": [
+        "torrent",
+        "BT"
+      ],
+      "tier": 2,
+      "desc": "BitTorrent is a peer-to-peer file-sharing protocol that splits files into pieces and downloads them from multiple peers.",
+      "wiki": "BitTorrent"
+    },
+    {
+      "name": "rsync",
+      "aliases": [
+        "remote sync"
+      ],
+      "tier": 2,
+      "desc": "rsync is a file synchronization algorithm and protocol that transfers only changed blocks, commonly over SSH.",
+      "wiki": "Rsync"
+    },
+    {
+      "name": "WebDAV",
+      "aliases": [
+        "Web Distributed Authoring and Versioning"
+      ],
+      "tier": 2,
+      "desc": "WebDAV extends HTTP with methods for authoring and managing files on remote web servers.",
+      "wiki": "WebDAV"
+    },
+    {
+      "name": "TFTP",
+      "aliases": [
+        "Trivial File Transfer Protocol"
+      ],
+      "tier": 3,
+      "desc": "TFTP is a simple UDP-based file transfer protocol used for booting devices and moving small files on local networks.",
+      "wiki": "Trivial File Transfer Protocol"
+    },
+    {
+      "name": "SMB",
+      "aliases": [
+        "SMB/CIFS",
+        "CIFS",
+        "Server Message Block"
+      ],
+      "tier": 3,
+      "desc": "SMB (Server Message Block), historically CIFS, is a network file-sharing protocol used mainly by Windows and Samba.",
+      "wiki": "Server Message Block"
+    },
+    {
+      "name": "NFS",
+      "aliases": [
+        "Network File System"
+      ],
+      "tier": 3,
+      "desc": "NFS (Network File System) is a Unix network file-sharing protocol that lets clients mount remote directories.",
+      "wiki": "Network File System"
+    },
+    {
+      "name": "FTPS",
+      "aliases": [
+        "FTP Secure",
+        "FTP over TLS"
+      ],
+      "tier": 3,
+      "desc": "FTPS is FTP protected by TLS/SSL, encrypting control and data connections; it is distinct from SFTP.",
+      "wiki": "FTPS"
+    },
+    {
+      "name": "IPFS",
+      "aliases": [
+        "InterPlanetary File System"
+      ],
+      "tier": 3,
+      "desc": "IPFS (InterPlanetary File System) is a content-addressed peer-to-peer protocol for storing and sharing files.",
+      "wiki": "InterPlanetary File System"
+    },
+    {
+      "name": "AFP",
+      "aliases": [
+        "Apple Filing Protocol"
+      ],
+      "tier": 4,
+      "desc": "AFP (Apple Filing Protocol) was Apple's network file-sharing protocol for macOS and classic Mac OS.",
+      "wiki": "Apple Filing Protocol"
+    },
+    {
+      "name": "Gopher",
+      "aliases": [
+        "Gopher protocol"
+      ],
+      "tier": 4,
+      "desc": "Gopher is an early internet protocol for distributing menus and files, predating the web.",
+      "wiki": "Gopher (protocol)"
+    },
+    {
+      "name": "XMODEM",
+      "aliases": [],
+      "tier": 4,
+      "desc": "XMODEM is an early serial file-transfer protocol using 128-byte blocks and checksums, common on BBSes.",
+      "wiki": "XMODEM"
+    },
+    {
+      "name": "ZMODEM",
+      "aliases": [],
+      "tier": 4,
+      "desc": "ZMODEM is a fast serial file-transfer protocol with sliding windows and resume support, popular on BBSes.",
+      "wiki": "ZMODEM"
+    },
+    {
+      "name": "Kermit",
+      "aliases": [
+        "Kermit protocol"
+      ],
+      "tier": 4,
+      "desc": "Kermit is a serial and network file-transfer protocol known for reliability over unreliable connections.",
+      "wiki": "Kermit (protocol)"
+    },
+    {
+      "name": "9P",
+      "aliases": [
+        "Plan 9 file protocol",
+        "9P2000"
+      ],
+      "tier": 5,
+      "desc": "9P is the Plan 9 file protocol for accessing files across a network, also used by Linux and QEMU.",
+      "wiki": "9P (protocol)"
+    },
+    {
+      "name": "UUCP",
+      "aliases": [
+        "Unix-to-Unix Copy"
+      ],
+      "tier": 5,
+      "desc": "UUCP (Unix-to-Unix Copy) is a historical suite and protocol for transferring files and mail between Unix systems.",
+      "wiki": "UUCP"
+    },
+    {
+      "name": "YMODEM",
+      "aliases": [],
+      "tier": 5,
+      "desc": "YMODEM is a variant of XMODEM with larger 1024-byte blocks and batch file transfer.",
+      "wiki": "YMODEM"
+    },
+    {
+      "name": "eDonkey2000",
+      "aliases": [
+        "eDonkey",
+        "ed2k"
+      ],
+      "tier": 5,
+      "desc": "eDonkey2000, or ed2k, was a peer-to-peer file-sharing protocol and client popular in the early 2000s.",
+      "wiki": "EDonkey network"
+    },
+    {
+      "name": "Gnutella",
+      "aliases": [],
+      "tier": 5,
+      "desc": "Gnutella is a decentralized peer-to-peer file-sharing protocol, notably implemented by LimeWire and similar clients.",
+      "wiki": "Gnutella"
+    },
+    {
+      "name": "Direct Connect",
+      "aliases": [
+        "Direct Connect protocol"
+      ],
+      "tier": 5,
+      "desc": "Direct Connect is a peer-to-peer file-sharing protocol used by DC++ and hub-based communities.",
+      "wiki": "Direct Connect (protocol)"
+    },
+    {
+      "name": "Soulseek",
+      "aliases": [
+        "Soulseek protocol"
+      ],
+      "tier": 5,
+      "desc": "Soulseek is a peer-to-peer file-sharing protocol and network, long associated with music sharing.",
+      "wiki": "Soulseek"
+    },
+    {
+      "name": "FastTrack",
+      "aliases": [
+        "KaZaA protocol"
+      ],
+      "tier": 5,
+      "desc": "FastTrack was a peer-to-peer file-sharing protocol used by KaZaA and other early-2000s clients.",
+      "wiki": "FastTrack"
+    },
+    {
+      "name": "NetWare Core Protocol",
+      "aliases": [
+        "NCP"
+      ],
+      "tier": 5,
+      "desc": "NetWare Core Protocol (NCP) is Novell NetWare's file and print service protocol for LAN clients.",
+      "wiki": "NetWare Core Protocol"
+    },
+    {
+      "name": "Andrew File System",
+      "aliases": [
+        "AFS"
+      ],
+      "tier": 5,
+      "desc": "Andrew File System (AFS) is a distributed file system protocol offering location-independent, cached file access.",
+      "wiki": "Andrew File System"
+    },
+    {
+      "name": "OFTP",
+      "aliases": [
+        "Odette File Transfer Protocol"
+      ],
+      "tier": 6,
+      "desc": "OFTP (Odette File Transfer Protocol) is an EDI-oriented file transfer protocol used in automotive and manufacturing supply chains.",
+      "wiki": "OFTP"
+    },
+    {
+      "name": "AS2",
+      "aliases": [
+        "Applicability Statement 2"
+      ],
+      "tier": 6,
+      "desc": "AS2 (Applicability Statement 2) is an EDI protocol for securely transferring business documents over HTTP.",
+      "wiki": "AS2"
+    },
+    {
+      "name": "FXP",
+      "aliases": [
+        "File eXchange Protocol"
+      ],
+      "tier": 6,
+      "desc": "FXP (File eXchange Protocol) lets one FTP client transfer files directly between two FTP servers.",
+      "wiki": "File eXchange Protocol"
+    },
+    {
+      "name": "rcp",
+      "aliases": [
+        "remote copy"
+      ],
+      "tier": 6,
+      "desc": "rcp (remote copy) is a historical Unix command and protocol for copying files between hosts over rsh.",
+      "wiki": "Berkeley r-commands"
+    },
+    {
+      "name": "rdist",
+      "aliases": [
+        "remote distribution"
+      ],
+      "tier": 6,
+      "desc": "rdist is an old Unix utility and protocol for distributing and synchronizing files across multiple hosts.",
+      "wiki": "Rdist"
+    },
+    {
+      "name": "IND$FILE",
+      "aliases": [],
+      "tier": 6,
+      "desc": "IND$FILE is a file-transfer protocol for IBM 3270 terminal sessions, used to move files to and from mainframes.",
+      "wiki": "IND$FILE"
+    },
+    {
+      "name": "BLAST",
+      "aliases": [
+        "Blocked Asynchronous Transmission"
+      ],
+      "tier": 6,
+      "desc": "BLAST (Blocked Asynchronous Transmission) is a serial file-transfer protocol designed for noisy links."
+    },
+    {
+      "name": "zsync",
+      "aliases": [
+        "zsync protocol"
+      ],
+      "tier": 6,
+      "desc": "zsync is a file-transfer protocol and tool that downloads only changed blocks using rsync-like checksums over HTTP."
+    }
+  ],
+  "invalid": [
+    {
+      "match": [
+        "ssh"
+      ],
+      "message": "SSH is a remote login protocol; SFTP and SCP run over it, but SSH itself is not a file transfer protocol."
+    },
+    {
+      "match": [
+        "tcp"
+      ],
+      "message": "TCP is a transport-layer protocol that carries many protocols, not a file transfer protocol."
+    },
+    {
+      "match": [
+        "smtp"
+      ],
+      "message": "SMTP transfers email, not files."
+    },
+    {
+      "match": [
+        "dns"
+      ],
+      "message": "DNS resolves domain names; it does not transfer files."
+    },
+    {
+      "match": [
+        "samba"
+      ],
+      "message": "Samba is an implementation of SMB, not the protocol itself."
+    },
+    {
+      "match": [
+        "vpn"
+      ],
+      "message": "A VPN tunnels network traffic; it is not a file transfer protocol."
+    }
+  ]
+}

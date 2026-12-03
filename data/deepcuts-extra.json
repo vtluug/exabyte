@@ -1,0 +1,405 @@
+{
+  "init": [
+    {
+      "name": "anopa",
+      "aliases": [],
+      "tier": 6,
+      "desc": "anopa is an init system and service manager built around s6.",
+      "url": "https://jjacky.com/anopa/"
+    },
+    {
+      "name": "nosh",
+      "aliases": [],
+      "tier": 6,
+      "desc": "nosh is a suite of system management tools including an init system and service manager.",
+      "url": "http://untroubled.org/nosh/"
+    },
+    {
+      "name": "GNU Shepherd",
+      "aliases": [
+        "shepherd"
+      ],
+      "tier": 6,
+      "desc": "GNU Shepherd is the Guix init system and service manager, written in Guile Scheme.",
+      "wiki": "GNU Shepherd",
+      "url": "https://www.gnu.org/software/shepherd/"
+    },
+    {
+      "name": "Epoch",
+      "aliases": [],
+      "tier": 6,
+      "desc": "Epoch is a small init system and service manager for Linux.",
+      "url": "https://github.com/epoch-init/epoch"
+    }
+  ],
+  "pkg": [
+    {
+      "name": "pkgsrc",
+      "aliases": [
+        "pkgsrc"
+      ],
+      "tier": 6,
+      "desc": "pkgsrc is a cross-platform package manager originally from NetBSD.",
+      "wiki": "Pkgsrc",
+      "url": "https://pkgsrc.org"
+    },
+    {
+      "name": "Paludis",
+      "aliases": [],
+      "tier": 6,
+      "desc": "Paludis is a package manager for Gentoo and Exherbo with a flexible dependency resolver.",
+      "wiki": "Paludis",
+      "url": "https://paludis.exherbo.org"
+    },
+    {
+      "name": "xbps",
+      "aliases": [
+        "xbps"
+      ],
+      "tier": 6,
+      "desc": "XBPS is the package manager used by Void Linux.",
+      "wiki": "XBPS",
+      "url": "https://github.com/void-linux/xbps"
+    },
+    {
+      "name": "eopkg",
+      "aliases": [
+        "eopkg"
+      ],
+      "tier": 6,
+      "desc": "eopkg is the package manager used by Solus Linux.",
+      "wiki": "Eopkg",
+      "url": "https://getsol.us"
+    },
+    {
+      "name": "tdnf",
+      "aliases": [
+        "tdnf"
+      ],
+      "tier": 6,
+      "desc": "tdnf is a lightweight DNF-compatible package manager used in Photon OS.",
+      "url": "https://github.com/vmware/tdnf"
+    }
+  ],
+  "editor": [
+    {
+      "name": "Acme",
+      "aliases": [
+        "acme editor"
+      ],
+      "tier": 6,
+      "desc": "Acme is Rob Pike's Plan 9 text editor and shell interface, known for mouse chording.",
+      "wiki": "Acme (text editor)"
+    },
+    {
+      "name": "Sam",
+      "aliases": [
+        "sam editor"
+      ],
+      "tier": 6,
+      "desc": "Sam is Rob Pike's minimalist text editor from Plan 9.",
+      "wiki": "Sam (text editor)"
+    },
+    {
+      "name": "nvi",
+      "aliases": [],
+      "tier": 6,
+      "desc": "nvi is a reimplementation of the traditional vi editor from BSD.",
+      "wiki": "Nvi"
+    },
+    {
+      "name": "vile",
+      "aliases": [],
+      "tier": 6,
+      "desc": "vile is a vi-like text editor with a powerful macro language.",
+      "wiki": "Vile (text editor)"
+    },
+    {
+      "name": "JOE",
+      "aliases": [
+        "joe editor",
+        "joe's own editor"
+      ],
+      "tier": 6,
+      "desc": "JOE is a full-screen terminal text editor with WordStar-style keybindings.",
+      "wiki": "Joe's Own Editor"
+    }
+  ],
+  "privacy": [
+    {
+      "name": "Bibliogram",
+      "aliases": [],
+      "tier": 6,
+      "desc": "Bibliogram was a privacy frontend for Instagram before it was discontinued.",
+      "wiki": "Bibliogram"
+    },
+    {
+      "name": "ProxiTok",
+      "aliases": [
+        "proxitok"
+      ],
+      "tier": 6,
+      "desc": "ProxiTok is a privacy frontend for TikTok.",
+      "url": "https://github.com/pablouser1/ProxiTok"
+    },
+    {
+      "name": "Wikiless",
+      "aliases": [],
+      "tier": 6,
+      "desc": "Wikiless is a privacy frontend for Wikipedia.",
+      "url": "https://codeberg.org/orenom/Wikiless"
+    },
+    {
+      "name": "BreezeWiki",
+      "aliases": [
+        "breezewiki"
+      ],
+      "tier": 6,
+      "desc": "BreezeWiki is a privacy frontend for Fandom wikis.",
+      "url": "https://breezewiki.com"
+    },
+    {
+      "name": "4get",
+      "aliases": [
+        "4get"
+      ],
+      "tier": 6,
+      "desc": "4get is a privacy-focused metasearch frontend and proxy.",
+      "url": "https://4get.ca"
+    }
+  ],
+  "messaging": [
+    {
+      "name": "Cwtch",
+      "aliases": [
+        "cwtch"
+      ],
+      "tier": 6,
+      "desc": "Cwtch is a decentralized, metadata-resistant messaging app built on Tor.",
+      "wiki": "Cwtch",
+      "url": "https://cwtch.im"
+    },
+    {
+      "name": "Zephyr",
+      "aliases": [],
+      "tier": 6,
+      "desc": "Zephyr is an instant messaging system from MIT's Project Athena.",
+      "wiki": "Zephyr (messaging)"
+    },
+    {
+      "name": "SILC",
+      "aliases": [
+        "silc"
+      ],
+      "tier": 6,
+      "desc": "SILC is a secure instant messaging protocol and client.",
+      "wiki": "SILC"
+    },
+    {
+      "name": "Ricochet",
+      "aliases": [],
+      "tier": 6,
+      "desc": "Ricochet was a decentralized instant messenger using Tor hidden services.",
+      "wiki": "Ricochet (software)"
+    },
+    {
+      "name": "SimpleX",
+      "aliases": [
+        "simplex chat"
+      ],
+      "tier": 5,
+      "desc": "SimpleX Chat is a messaging platform with no user identifiers, using ephemeral queues.",
+      "wiki": "SimpleX Chat",
+      "url": "https://simplex.chat"
+    }
+  ],
+  "desktop": [
+    {
+      "name": "Wayfire",
+      "aliases": [
+        "wayfire"
+      ],
+      "tier": 5,
+      "desc": "Wayfire is a modular Wayland compositor inspired by Compiz.",
+      "wiki": "Wayfire"
+    },
+    {
+      "name": "labwc",
+      "aliases": [
+        "lab wc"
+      ],
+      "tier": 5,
+      "desc": "labwc is a lightweight wlroots-based Wayland stacking compositor.",
+      "wiki": "Labwc",
+      "url": "https://labwc.github.io"
+    },
+    {
+      "name": "river",
+      "aliases": [
+        "river wm"
+      ],
+      "tier": 5,
+      "desc": "river is a dynamic tiling Wayland compositor with a dwm-like layout.",
+      "wiki": "River (window manager)"
+    },
+    {
+      "name": "niri",
+      "aliases": [
+        "niri wm"
+      ],
+      "tier": 5,
+      "desc": "niri is a scrollable-tiling Wayland compositor.",
+      "wiki": "Niri",
+      "url": "https://github.com/YaLTeR/niri"
+    },
+    {
+      "name": "SwayFX",
+      "aliases": [
+        "swayfx"
+      ],
+      "tier": 6,
+      "desc": "SwayFX is a fork of the Sway Wayland compositor adding visual effects.",
+      "url": "https://github.com/WillPower3309/swayfx"
+    },
+    {
+      "name": "herbstluftwm",
+      "aliases": [
+        "herbst luftwm"
+      ],
+      "tier": 6,
+      "desc": "herbstluftwm is a manual tiling window manager for X11 controlled by commands.",
+      "wiki": "Herbstluftwm"
+    }
+  ],
+  "cpu": [
+    {
+      "name": "Alpha",
+      "aliases": [
+        "dec alpha"
+      ],
+      "tier": 5,
+      "desc": "DEC Alpha is a 64-bit RISC instruction set architecture.",
+      "wiki": "Alpha (processor architecture)"
+    },
+    {
+      "name": "PA-RISC",
+      "aliases": [
+        "parisc"
+      ],
+      "tier": 5,
+      "desc": "PA-RISC is Hewlett-Packard's RISC instruction set architecture.",
+      "wiki": "PA-RISC"
+    },
+    {
+      "name": "s390x",
+      "aliases": [
+        "s390",
+        "z architecture"
+      ],
+      "tier": 5,
+      "desc": "IBM z/Architecture, commonly s390x, is the 64-bit mainframe instruction set.",
+      "wiki": "IBM z/Architecture"
+    },
+    {
+      "name": "LoongArch",
+      "aliases": [
+        "loongarch"
+      ],
+      "tier": 5,
+      "desc": "LoongArch is a RISC instruction set architecture developed by Loongson.",
+      "wiki": "LoongArch"
+    },
+    {
+      "name": "m68k",
+      "aliases": [
+        "68000",
+        "motorola 68000"
+      ],
+      "tier": 5,
+      "desc": "Motorola 68000 series, or m68k, is a family of CISC microprocessors and instruction sets.",
+      "wiki": "Motorola 68000 series"
+    },
+    {
+      "name": "VAX",
+      "aliases": [],
+      "tier": 5,
+      "desc": "VAX is a 32-bit CISC instruction set architecture from Digital Equipment Corporation.",
+      "wiki": "VAX"
+    },
+    {
+      "name": "PDP-11",
+      "aliases": [
+        "pdp 11"
+      ],
+      "tier": 5,
+      "desc": "PDP-11 is a 16-bit minicomputer architecture from Digital Equipment Corporation.",
+      "wiki": "PDP-11"
+    },
+    {
+      "name": "SuperH",
+      "aliases": [
+        "super h"
+      ],
+      "tier": 6,
+      "desc": "SuperH is a 32-bit RISC instruction set architecture from Hitachi.",
+      "wiki": "SuperH"
+    }
+  ],
+  "belllabs": [
+    {
+      "name": "Information theory",
+      "aliases": [
+        "information theory"
+      ],
+      "tier": 5,
+      "desc": "Information theory was founded by Claude Shannon at Bell Labs in 1948.",
+      "wiki": "Information theory"
+    },
+    {
+      "name": "Solar cell",
+      "aliases": [
+        "solar cell"
+      ],
+      "tier": 5,
+      "desc": "The first practical silicon solar cell was demonstrated at Bell Labs in 1954.",
+      "wiki": "Solar cell"
+    },
+    {
+      "name": "CCD",
+      "aliases": [
+        "charge-coupled device"
+      ],
+      "tier": 5,
+      "desc": "The charge-coupled device was invented at Bell Labs in 1969.",
+      "wiki": "Charge-coupled device"
+    },
+    {
+      "name": "Thompson shell",
+      "aliases": [
+        "thompson shell"
+      ],
+      "tier": 5,
+      "desc": "The Thompson shell was the first Unix shell, written by Ken Thompson at Bell Labs in 1971.",
+      "wiki": "Thompson shell"
+    },
+    {
+      "name": "Speech synthesis",
+      "aliases": [
+        "speech synthesis"
+      ],
+      "tier": 5,
+      "desc": "Bell Labs developed the Vocoder and early speech synthesis systems.",
+      "wiki": "Speech synthesis"
+    },
+    {
+      "name": "9P",
+      "aliases": [
+        "9p protocol",
+        "plan 9 file protocol"
+      ],
+      "tier": 5,
+      "desc": "9P is the Plan 9 file protocol developed at Bell Labs.",
+      "wiki": "9P (protocol)"
+    }
+  ]
+}

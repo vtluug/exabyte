@@ -1,0 +1,2943 @@
+{
+  "task": "a1",
+  "categories": [
+    {
+      "category": "distro",
+      "prompt": "Name a Linux distro",
+      "items": [
+        {
+          "id": "distro-222",
+          "name": "Alpine Linux",
+          "views": 18245,
+          "tier": 1,
+          "desc": "Alpine Linux is a Linux distribution \"designed for power users who appreciate security, simplicity and resource efficiency\". It uses musl, BusyBox, and OpenRC instead of glibc, GNU Core Utilities, and systemd, respective"
+        },
+        {
+          "id": "distro-149",
+          "name": "Bazzite",
+          "views": 14904,
+          "tier": 1,
+          "desc": "Bazzite is a Linux distribution based on Fedora Linux, designed to be similar to Valve's SteamOS version 3.0. It is currently maintained by contributors of Universal Blue team. It provides a gaming-focused environment, a"
+        },
+        {
+          "id": "distro-121",
+          "name": "CachyOS",
+          "views": 21883,
+          "tier": 1,
+          "desc": "CachyOS is a Linux distribution based on Arch Linux. It incorporates a graphical user interface and a set of performance modifications by default in an effort to create a more user friendly and responsive experience. It "
+        },
+        {
+          "id": "distro-138",
+          "name": "CentOS",
+          "views": 11224,
+          "tier": 1,
+          "desc": "CentOS (, from Community Enterprise Operating System; also known as CentOS Linux) is a discontinued Linux distribution that provided a free and open-source community-supported computing platform, functionally compatible "
+        },
+        {
+          "id": "distro-135",
+          "name": "Fedora",
+          "views": 36171,
+          "tier": 1,
+          "desc": "Fedora Linux is a Linux distribution developed by the Fedora Project. It was originally developed in 2003 as a continuation of the Red Hat Linux project. It contains software distributed under various free and open-sourc"
+        },
+        {
+          "id": "distro-208",
+          "name": "Fire OS",
+          "views": 15406,
+          "tier": 1,
+          "desc": "Fire OS is an Android (AOSP)-based operating system developed by Amazon for their hardware devices. Fire OS includes a customized user interface primarily centered on content consumption, and heavy ties to content availa"
+        },
+        {
+          "id": "distro-209",
+          "name": "GrapheneOS",
+          "views": 49354,
+          "tier": 1,
+          "desc": "GrapheneOS () is an open-source mobile operating system focused on security and privacy, available for Google Pixel and future Motorola devices, including smartphones, tablets, and foldables. It is built on the Android O"
+        },
+        {
+          "id": "distro-81",
+          "name": "Kali Linux",
+          "views": 18612,
+          "tier": 1,
+          "desc": "Kali Linux is a Linux distribution designed for digital forensics and penetration testing. It is maintained and funded by Offensive Security. The software is based on the testing branch of the Debian Linux Distribution: "
+        },
+        {
+          "id": "distro-210",
+          "name": "LineageOS",
+          "views": 26992,
+          "tier": 1,
+          "desc": "LineageOS is an open source Android-based operating system for smartphones, tablets, and set-top boxes. It is community-developed and serves as the successor to CyanogenMod, from which it was forked in December 2016. As "
+        },
+        {
+          "id": "distro-37",
+          "name": "Linux Mint",
+          "views": 42416,
+          "tier": 1,
+          "desc": "Linux Mint is a community-developed Linux distribution for x86-64 systems, based on Ubuntu. First released in 2006, Linux Mint is often noted for its ease of use, out-of-the-box functionality, and appeal to desktop users"
+        },
+        {
+          "id": "distro-86",
+          "name": "LMDE",
+          "views": 42416,
+          "tier": 1,
+          "desc": "Linux Mint is a community-developed Linux distribution for x86-64 systems, based on Ubuntu. First released in 2006, Linux Mint is often noted for its ease of use, out-of-the-box functionality, and appeal to desktop users"
+        },
+        {
+          "id": "distro-89",
+          "name": "MintPPC",
+          "views": 42416,
+          "tier": 1,
+          "desc": "Linux Mint is a community-developed Linux distribution for x86-64 systems, based on Ubuntu. First released in 2006, Linux Mint is often noted for its ease of use, out-of-the-box functionality, and appeal to desktop users"
+        },
+        {
+          "id": "distro-242",
+          "name": "NixOS",
+          "views": 32106,
+          "tier": 1,
+          "desc": "NixOS is a Linux distribution built around the Nix package manager. Unlike traditional Linux distributions, NixOS is configured using Nix's functional programming language or one of Nix's forks. The operating system buil"
+        },
+        {
+          "id": "distro-244",
+          "name": "Nura",
+          "views": 12775,
+          "tier": 1,
+          "desc": "Nura, formerly known as postmarketOS (pmOS), is an operating system primarily for smartphones, based on the Alpine Linux distribution. Developed since 2016, it was launched in 2017, and continues to be a work in progress"
+        },
+        {
+          "id": "distro-126",
+          "name": "Omarchy",
+          "views": 50562,
+          "tier": 1,
+          "desc": "Omarchy is an open-source Linux distribution created by David Heinemeier Hansson. It is an opinionated distro made for onboarding Windows and Mac users unfamiliar with the Linux environment. It is based on Arch Linux and"
+        },
+        {
+          "id": "distro-245",
+          "name": "OpenWrt",
+          "views": 19488,
+          "tier": 1,
+          "desc": "OpenWrt (from open wireless router) is an open-source project for embedded operating systems based on Linux, primarily used on embedded devices to route network traffic. The main components are Linux, util-linux, musl, a"
+        },
+        {
+          "id": "distro-162",
+          "name": "Red Star OS",
+          "views": 0,
+          "tier": 2,
+          "desc": ""
+        },
+        {
+          "id": "distro-136",
+          "name": "AlmaLinux",
+          "views": 8546,
+          "tier": 3,
+          "desc": "AlmaLinux is a free and open source Linux distribution, a community-supported, production-grade enterprise operating system that is binary-compatible with Red Hat Enterprise Linux (RHEL). The name of the distribution com"
+        },
+        {
+          "id": "distro-203",
+          "name": "Android-x86",
+          "views": 3397,
+          "tier": 3,
+          "desc": "Android-x86 was an unofficial port of the Android mobile operating system (developed by the Open Handset Alliance) for the Intel x86 platform. It is an open source project designed to make Android run on devices powered "
+        },
+        {
+          "id": "distro-118",
+          "name": "Artix Linux",
+          "views": 9983,
+          "tier": 3,
+          "desc": "Artix Linux (or simply Artix ) is a rolling-release Linux distribution based on Arch Linux that avoids using systemd, instead allowing users to choose between OpenRC, runit, s6, and dinit. Artix Linux has its own reposit"
+        },
+        {
+          "id": "distro-147",
+          "name": "Asahi Linux",
+          "views": 9481,
+          "tier": 3,
+          "desc": "Asahi Linux (Japanese: \u671d\u65e5, lit. 'rising sun') is a project that ports the Linux kernel and related software to Apple Silicon-powered Macs, started by Hector Martin. It does so by reverse-engineering the SoCs, which lack "
+        },
+        {
+          "id": "distro-65",
+          "name": "Astra Linux",
+          "views": 7085,
+          "tier": 3,
+          "desc": "Astra Linux is a Russian Linux-based computer operating system (OS) that is being widely deployed in the Russian Federation to replace Microsoft Windows. Initially it was created and developed to meet the needs of the Ru"
+        },
+        {
+          "id": "distro-204",
+          "name": "CalyxOS",
+          "views": 5446,
+          "tier": 3,
+          "desc": "CalyxOS is an Android-based operating system for select smartphones, foldables and tablets with mostly free and open-source software. It is produced by the Calyx Institute as part of its mission to \"defend online privacy"
+        },
+        {
+          "id": "distro-151",
+          "name": "CentOS Stream",
+          "views": 5028,
+          "tier": 3,
+          "desc": "CentOS Stream is a community enterprise Linux distribution that exists as a midstream between the upstream development in Fedora Linux and the downstream development for Red Hat Enterprise Linux. CentOS Stream is being u"
+        },
+        {
+          "id": "distro-225",
+          "name": "Chimera Linux",
+          "views": 4473,
+          "tier": 3,
+          "desc": "Chimera Linux is an independent (i.e. has no upstream), general-purpose, rolling-release Linux distribution. Its core feature is a system design approach based on alternative, modular software. It also aims for reproduci"
+        },
+        {
+          "id": "distro-181",
+          "name": "ChromiumOS",
+          "views": 6480,
+          "tier": 3,
+          "desc": "ChromiumOS (formerly styled as Chromium OS) is a free and open-source Linux distribution designed for running web applications and browsing the World Wide Web. It is the open-source version of ChromeOS, a Linux distribut"
+        },
+        {
+          "id": "distro-216",
+          "name": "CRUX",
+          "views": 3861,
+          "tier": 3,
+          "desc": "CRUX is a lightweight x86-64 Linux distribution targeted at experienced Linux users and delivered by a tar.gz-based package system with BSD-style initscripts. It is not based on any other Linux distribution. It also util"
+        },
+        {
+          "id": "distro-206",
+          "name": "CyanogenMod",
+          "views": 10023,
+          "tier": 3,
+          "desc": "CyanogenMod ( sy-AN-oh-jen-mod; CM) is a discontinued open-source operating system for mobile devices, based on the Android mobile platform. Developed between 2009 and 2016, it is free and open-source software based on t"
+        },
+        {
+          "id": "distro-70",
+          "name": "Deepin",
+          "views": 3906,
+          "tier": 3,
+          "desc": "deepin (Chinese: \u6df1\u5ea6\u64cd\u4f5c\u7cfb\u7edf; pinyin: Sh\u0113nd\u00f9 C\u0101ozu\u00f2-x\u00ect\u01d2ng; formerly known as Linux Deepin and Hiweed Linux) is a Linux distribution, formerly based on Ubuntu and Debian, that features the Deepin Desktop Environment (DDE), a "
+        },
+        {
+          "id": "distro-71",
+          "name": "Devuan",
+          "views": 6289,
+          "tier": 3,
+          "desc": "Devuan is an open source Linux distribution based on Debian that aims to maintain compatibility and usability with other alternative init systems to avoid lock-in by systemd. Devuan offers sysvinit, runit and OpenRC as a"
+        },
+        {
+          "id": "distro-122",
+          "name": "EndeavourOS",
+          "views": 6474,
+          "tier": 3,
+          "desc": "EndeavourOS is a free and open-source Arch-based Linux distribution. EndeavourOS began as a successor to Antergos, a discontinued distribution also based on Arch Linux. It uses the same rolling release schedule as Arch L"
+        },
+        {
+          "id": "distro-62",
+          "name": "Feather Linux",
+          "views": 3351,
+          "tier": 3,
+          "desc": "Knoppix, stylized KNOPPIX ( KNOP-iks), is an operating system based on Debian designed to be run directly from a CD or DVD (Live CD) or a USB flash drive (Live USB). It was first released in 2000 by German Linux consulta"
+        },
+        {
+          "id": "distro-229",
+          "name": "Firefox OS",
+          "views": 6047,
+          "tier": 3,
+          "desc": "Firefox OS (project name: Boot to Gecko, also known as B2G) is a discontinued open-source operating system made for smartphones, tablet computers, smart TVs, and dongles designed by Mozilla and external contributors. It "
+        },
+        {
+          "id": "distro-233",
+          "name": "GNU Guix System",
+          "views": 6977,
+          "tier": 3,
+          "desc": "GNU Guix (; portmanteau of Guile and Nix) is a functional programming cross-platform package manager and a tool to instantiate and manage Unix-like operating systems, inspired by the Nix package manager. Configuration an"
+        },
+        {
+          "id": "distro-235",
+          "name": "KaiOS",
+          "views": 11031,
+          "tier": 3,
+          "desc": "KaiOS is a mobile Linux distribution for keypad-based mobile phones. It is designed and optimised for affordable and low-power feature phones, while having access to Internet services through web apps, based on the Gecko"
+        },
+        {
+          "id": "distro-33",
+          "name": "KDE neon",
+          "views": 3709,
+          "tier": 3,
+          "desc": "KDE neon is a Linux distribution developed by KDE based on Ubuntu long-term support (LTS) releases, bundled with a set of additional software repositories containing the latest versions of the Plasma 6 desktop environmen"
+        },
+        {
+          "id": "distro-60",
+          "name": "Knoppix",
+          "views": 3351,
+          "tier": 3,
+          "desc": "Knoppix, stylized KNOPPIX ( KNOP-iks), is an operating system based on Debian designed to be run directly from a CD or DVD (Live CD) or a USB flash drive (Live USB). It was first released in 2000 by German Linux consulta"
+        },
+        {
+          "id": "distro-3",
+          "name": "Kubuntu",
+          "views": 6771,
+          "tier": 3,
+          "desc": "Kubuntu ( kuu-BUUN-too) is an official flavor of Ubuntu, a Linux distribution that uses the KDE Plasma Desktop Environment instead of GNOME. As part of the Ubuntu project, Kubuntu uses the same underlying systems. Kubunt"
+        },
+        {
+          "id": "distro-239",
+          "name": "Linux for PlayStation 2",
+          "views": 5305,
+          "tier": 3,
+          "desc": "Linux for PlayStation 2 (or PS2 Linux) is a kit released by Sony Computer Entertainment in 2002 that allows the PlayStation 2 console to be used as a personal computer. It includes a Linux-based operating system, a USB k"
+        },
+        {
+          "id": "distro-4",
+          "name": "Lubuntu",
+          "views": 9760,
+          "tier": 3,
+          "desc": "Lubuntu ( luu-BUUN-too) is a lightweight Linux distribution based on Ubuntu that uses the LXQt desktop environment in place of GNOME. Lubuntu was originally touted as being \"lighter, less resource hungry and more energy-"
+        },
+        {
+          "id": "distro-170",
+          "name": "Mandriva Linux",
+          "views": 4201,
+          "tier": 3,
+          "desc": "Mandriva Linux is a discontinued Linux distribution developed by Mandriva S.A. as a fusion of the French distribution Mandrake Linux and the Brazilian distribution Conectiva Linux. Each release's lifetime was 18 months f"
+        },
+        {
+          "id": "distro-125",
+          "name": "Manjaro",
+          "views": 8771,
+          "tier": 3,
+          "desc": "Manjaro ( man-JA-row) is a free and open-source Linux distribution based on the Arch Linux operating system with a focus on user-friendliness, accessibility, and improved software testing and stability compared to its up"
+        },
+        {
+          "id": "distro-157",
+          "name": "MeeGo",
+          "views": 4680,
+          "tier": 3,
+          "desc": "MeeGo is a discontinued Linux distribution hosted by the Linux Foundation, using source code from the operating systems Moblin (produced by Intel) and Maemo (produced by Nokia). MeeGo was primarily targeted at mobile dev"
+        },
+        {
+          "id": "distro-91",
+          "name": "MX Linux",
+          "views": 7724,
+          "tier": 3,
+          "desc": "MX Linux is a midweight, desktop-oriented Linux distribution based on Debian Stable 13 \"trixie\" that emphasizes stability, performance, and ease of use. MX Linux uses core antiX components, with additional software creat"
+        },
+        {
+          "id": "distro-160",
+          "name": "Nobara",
+          "views": 5439,
+          "tier": 3,
+          "desc": "Nobara Linux is a Linux distribution based on Fedora Linux. It is developed by Thomas Crider, known pseudonymously as \"Glorious Eggroll\", who is also known for developing Proton-GE, a modification of Valve Corporation's "
+        },
+        {
+          "id": "distro-142",
+          "name": "Oracle Linux",
+          "views": 6376,
+          "tier": 3,
+          "desc": "Oracle Linux (abbreviated OL, formerly known as Oracle Enterprise Linux or OEL) is a Linux distribution packaged and freely distributed by Oracle, available partially under the GNU General Public License since late 2006."
+        },
+        {
+          "id": "distro-63",
+          "name": "Ageless Linux",
+          "views": 946,
+          "tier": 4,
+          "desc": "Ageless Linux is a Debian-based Linux distribution created as an act of political protest against age verification. The Ageless Linux project also builds hardware designed to provide computing devices resistant to age ch"
+        },
+        {
+          "id": "distro-174",
+          "name": "ALT Linux",
+          "views": 1678,
+          "tier": 4,
+          "desc": "ALT Linux is a set of Russian operating systems based on RPM Package Manager (RPM) and built on a Linux kernel and Sisyphus package repository. ALT Linux has been developed collectively by ALT Linux Team developers commu"
+        },
+        {
+          "id": "distro-148",
+          "name": "Amazon Linux 2",
+          "views": 963,
+          "tier": 4,
+          "desc": "An Amazon Machine Image (AMI) is a special type of virtual appliance that is used to create a virtual machine within the Amazon Elastic Compute Cloud (EC2). It serves as the basic unit of deployment for services delivere"
+        },
+        {
+          "id": "distro-115",
+          "name": "Antergos",
+          "views": 1072,
+          "tier": 4,
+          "desc": "Antergos is a discontinued Linux distribution based on Arch Linux. By default, it includes the GNOME desktop environment, but it also offers options for Cinnamon, MATE, KDE Plasma 5, Deepin, and Xfce desktops. Originally"
+        },
+        {
+          "id": "distro-64",
+          "name": "antiX",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-116",
+          "name": "Arch Linux ARM",
+          "views": 1179,
+          "tier": 4,
+          "desc": "Arch Linux ARM is a port of Arch Linux for ARM processors. Its design philosophy is \"simplicity and full control to the end user,\" and like its parent operating system Arch Linux, aims to be very Unix-like."
+        },
+        {
+          "id": "distro-117",
+          "name": "ArchBang",
+          "views": 1172,
+          "tier": 4,
+          "desc": "ArchBang Linux, also briefly known as GreenBANG, is a simple lightweight rolling release Linux distribution based on a minimal Arch Linux operating system with the i3 tiling window manager, previously using the Openbox s"
+        },
+        {
+          "id": "distro-19",
+          "name": "BackBox",
+          "views": 927,
+          "tier": 4,
+          "desc": "BackBox is a penetration test and security assessment oriented Ubuntu-based Linux distribution providing a network and information systems analysis toolkit. It includes a complete set of tools required for ethical hackin"
+        },
+        {
+          "id": "distro-66",
+          "name": "Bharat Operating System Solutions",
+          "views": 1805,
+          "tier": 4,
+          "desc": "Bharat Operating System Solutions GNU/Linux, also referred to as BOSS Linux, is an Indian Linux distribution based on Debian. The latest stable release is 10.0 (Pragya), which was released in March-2024."
+        },
+        {
+          "id": "distro-120",
+          "name": "BlackArch",
+          "views": 2281,
+          "tier": 4,
+          "desc": "BlackArch is a penetration testing distribution based on Arch Linux that provides a large number of security tools. It is an open-source distro created especially for penetration testers and security researchers. The rep"
+        },
+        {
+          "id": "distro-20",
+          "name": "Bodhi Linux",
+          "views": 2358,
+          "tier": 4,
+          "desc": "Bodhi Linux is a light-weight Linux distribution based on Ubuntu that uses an Enlightenment DR17-based fork called Moksha as its desktop environment. The philosophy for the distribution is to provide a minimal base syste"
+        },
+        {
+          "id": "distro-180",
+          "name": "Calculate Linux",
+          "views": 1199,
+          "tier": 4,
+          "desc": "Calculate Linux is a Linux distribution optimized for fast deployment in an organizational environment. It is based on the Gentoo Linux project and includes many preconfigured functions. Calculate Linux is distributed in"
+        },
+        {
+          "id": "distro-175",
+          "name": "Caldera OpenLinux",
+          "views": 903,
+          "tier": 4,
+          "desc": "Caldera OpenLinux is a defunct Linux distribution produced by Caldera, Inc. (and its successors Caldera Systems and Caldera International) that existed from 1997 to 2002. Based on the German LST Power Linux distribution,"
+        },
+        {
+          "id": "distro-226",
+          "name": "Clear Linux OS",
+          "views": 1605,
+          "tier": 4,
+          "desc": "Clear Linux OS is a discontinued Linux distribution, once developed and maintained on Intel's 01.org open-source platform, and optimized for Intel's microprocessors with an emphasis on performance and security. Its optim"
+        },
+        {
+          "id": "distro-183",
+          "name": "Container Linux",
+          "views": 1572,
+          "tier": 4,
+          "desc": "Container Linux (formerly CoreOS Linux) is a discontinued open-source lightweight operating system based on the Linux kernel and designed for providing infrastructure for clustered deployments. One of its focuses was sca"
+        },
+        {
+          "id": "distro-205",
+          "name": "CopperheadOS",
+          "views": 2660,
+          "tier": 4,
+          "desc": "CopperheadOS is a mobile operating system for smartphones, based on the Android mobile platform. It adds privacy and security features to the official releases of the Android Open Source Project by Google. CopperheadOS i"
+        },
+        {
+          "id": "distro-68",
+          "name": "Corel Linux",
+          "views": 1139,
+          "tier": 4,
+          "desc": "Corel Linux, also called Corel LinuxOS, was a Debian-based operating system made by Corel that began beta testing on September 21, 1999 and was released to the public on November 15, 1999. It competed mainly against Micr"
+        },
+        {
+          "id": "distro-69",
+          "name": "CrunchBang Linux",
+          "views": 1116,
+          "tier": 4,
+          "desc": "CrunchBang Linux (abbreviated #!) is an unmaintained Linux distribution derived from Debian by Philip Newborough (who is more commonly known by his username, corenominal). CrunchBang was designed to use comparatively few"
+        },
+        {
+          "id": "distro-61",
+          "name": "Damn Small Linux",
+          "views": 3131,
+          "tier": 4,
+          "desc": "Damn Small Linux (DSL) is a Linux distribution for the x86 family of personal computers. It is free and open-source software under the terms of the GNU GPL and other free and open-source licenses. DSL is designed to run "
+        },
+        {
+          "id": "distro-227",
+          "name": "DD-WRT",
+          "views": 3062,
+          "tier": 4,
+          "desc": "DD-WRT is Linux-based firmware for wireless routers and access points. Originally designed for the Linksys WRT54G series, it now runs on a wide variety of models."
+        },
+        {
+          "id": "distro-207",
+          "name": "DivestOS",
+          "views": 2911,
+          "tier": 4,
+          "desc": "DivestOS is a discontinued open source Android-based operating system. It was a soft fork of LineageOS that aimed to increase security and privacy with support for end-of-life devices. It removed many proprietary blobs a"
+        },
+        {
+          "id": "distro-22",
+          "name": "dyne:bolic",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-1",
+          "name": "Edubuntu",
+          "views": 1526,
+          "tier": 4,
+          "desc": "Edubuntu is an official derivative of the Ubuntu operating system designed for use in classrooms inside schools, homes, and communities."
+        },
+        {
+          "id": "distro-25",
+          "name": "elementary OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-230",
+          "name": "fli4l",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-123",
+          "name": "Garuda Linux",
+          "views": 3097,
+          "tier": 4,
+          "desc": "Garuda Linux is an Arch Linux-based Linux distribution It offers multiple desktop environments, but the KDE Plasma version is the default. The distribution is named after Garuda, the divine eagle mount of the god Vishnu "
+        },
+        {
+          "id": "distro-28",
+          "name": "GendBuntu",
+          "views": 2714,
+          "tier": 4,
+          "desc": "GendBuntu is a version of Ubuntu adapted for use by France's National Gendarmerie. The Gendarmerie pioneered the use of open source software on servers and personal computers in 2005 when it adopted the OpenOffice.org of"
+        },
+        {
+          "id": "distro-77",
+          "name": "gLinux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-78",
+          "name": "gNewSense",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-217",
+          "name": "GoboLinux",
+          "views": 1447,
+          "tier": 4,
+          "desc": "GoboLinux is a Linux distribution whose most prominent feature is a reorganization of the traditional Linux file system. Rather than following the Filesystem Hierarchy Standard like most Unix-like systems, each program i"
+        },
+        {
+          "id": "distro-30",
+          "name": "gOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-79",
+          "name": "grml",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-132",
+          "name": "Hyperbola GNU/Linux-libre",
+          "views": 2178,
+          "tier": 4,
+          "desc": "Hyperbola GNU/Linux-libre is a Linux distribution for the i686 and x86-64 architectures, including the GNU operating system components and the Linux-libre kernel instead of the generic Linux kernel. Free Software Foundat"
+        },
+        {
+          "id": "distro-82",
+          "name": "Kali NetHunter",
+          "views": 2626,
+          "tier": 4,
+          "desc": "Kali NetHunter is a free and open-source mobile penetration testing platform for Android devices, based on Kali Linux. Kali NetHunter is available for non-rooted devices (NetHunter Rootless), for rooted devices that have"
+        },
+        {
+          "id": "distro-133",
+          "name": "KaOS",
+          "views": 1300,
+          "tier": 4,
+          "desc": "KaOS is an independent Linux distribution based on Qt software development toolkit. It includes Calligra and other KDE Applications."
+        },
+        {
+          "id": "distro-237",
+          "name": "Lightweight Portable Security",
+          "views": 882,
+          "tier": 4,
+          "desc": "Lightweight Portable Security (LPS) or Trusted End Node Security (TENS) was a Linux LiveCD (or LiveUSB) distribution. The application Encryption Wizard, originally bundled with TENS is still actively maintained."
+        },
+        {
+          "id": "distro-34",
+          "name": "LiMux",
+          "views": 2405,
+          "tier": 4,
+          "desc": "LiMux was a project launched by the city of Munich in 2004 in order to replace the software on its desktop computers, migrating from Microsoft Windows to free software based on Linux. By 2012, the city had migrated 12,60"
+        },
+        {
+          "id": "distro-218",
+          "name": "Linux from Scratch",
+          "views": 2970,
+          "tier": 4,
+          "desc": "Linux From Scratch (LFS) is a type of Linux installation, and the name of a book written by Gerard Beekmans, and as of May 2021, mainly maintained by Bruce Dubbs. The book gives readers instructions on how to build a Lin"
+        },
+        {
+          "id": "distro-36",
+          "name": "Linux Lite",
+          "views": 2477,
+          "tier": 4,
+          "desc": "Linux Lite is a Linux distribution based on Ubuntu LTS created by a team of programmers led by Jerry Bezencon. Created in 2012, it uses a customized implementation of Xfce as its desktop environment, and runs on the main"
+        },
+        {
+          "id": "distro-87",
+          "name": "Maemo",
+          "views": 3198,
+          "tier": 4,
+          "desc": "Maemo is a Linux-based software platform originally developed by Nokia, now developed by the community, for smartphones and Internet tablets. The platform comprises both the Maemo operating system and SDK. Maemo played a"
+        },
+        {
+          "id": "distro-171",
+          "name": "Mageia",
+          "views": 2460,
+          "tier": 4,
+          "desc": "Mageia is a Linux-based operating system, distributed as free and open-source software. It was forked from the Mandriva Linux distribution. The name comes from the Greek \u03bc\u03b1\u03b3\u03b5\u03af\u03b1 (mageia, lit. 'magic' or 'sorcery'). The fi"
+        },
+        {
+          "id": "distro-43",
+          "name": "Maya OS",
+          "views": 975,
+          "tier": 4,
+          "desc": "Maya OS is an operating system developed by the Indian Defence Research and Development Organisation (DRDO) in 2021, with implementation commencing after 15-August-2023. It is based on the Ubuntu distribution of Linux. I"
+        },
+        {
+          "id": "distro-259",
+          "name": "MCC Interim Linux",
+          "views": 973,
+          "tier": 4,
+          "desc": "MCC Interim Linux is a Linux distribution first released in February 1992 by Owen Le Blanc of the Manchester Computing Centre (MCC), part of the University of Manchester."
+        },
+        {
+          "id": "distro-141",
+          "name": "Miracle Linux",
+          "views": 2096,
+          "tier": 4,
+          "desc": "Red Hat Enterprise Linux derivatives are Linux distributions that are based on the Red Hat Enterprise Linux (RHEL) Linux distribution."
+        },
+        {
+          "id": "distro-241",
+          "name": "MkLinux",
+          "views": 1624,
+          "tier": 4,
+          "desc": "MkLinux (Microkernel Linux) is a discontinued open-source experimental operating system for PowerPC Macintosh computers. It was launched in 1995 as a collaboration between the Open Software Foundation (OSF) and Apple Com"
+        },
+        {
+          "id": "distro-46",
+          "name": "Nova",
+          "views": 1746,
+          "tier": 4,
+          "desc": "Nova is a Cuban state-sponsored Linux distribution launched in February 2009. It was developed in Havana at the University of Information Science (UCI) by students and professors to provide free and open-source software "
+        },
+        {
+          "id": "distro-211",
+          "name": "OmniROM",
+          "views": 922,
+          "tier": 4,
+          "desc": "OmniROM is a discontinued open-source operating system for smartphones and tablet computers, based on the Android mobile platform. It involves a number of prominent developers from other projects."
+        },
+        {
+          "id": "distro-172",
+          "name": "OpenMandriva Lx",
+          "views": 1936,
+          "tier": 4,
+          "desc": "OpenMandriva Lx is a general-purpose Linux distribution maintained by the OpenMandriva Association for x86_64 (64-bit) and ARM computers. It is a community-supported continuation of Mandriva Linux, which was active from "
+        },
+        {
+          "id": "distro-167",
+          "name": "openSUSE",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-114",
+          "name": "Pacman",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-252",
+          "name": "paldo",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-127",
+          "name": "Parabola GNU/Linux-libre",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-212",
+          "name": "Paranoid Android",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-94",
+          "name": "Pardus",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-95",
+          "name": "Parrot OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-176",
+          "name": "PCLinuxOS",
+          "views": 2991,
+          "tier": 4,
+          "desc": "PCLinuxOS, often shortened to PCLOS, is a rolling-release Linux distribution for x86-64 computers, with KDE Plasma, MATE, and Xfce as its default user interfaces. It is a primarily FOSS operating system for personal comp"
+        },
+        {
+          "id": "distro-96",
+          "name": "PelicanHPC",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-184",
+          "name": "Pentoo",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-97",
+          "name": "Peppermint OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-48",
+          "name": "Pinguy OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-192",
+          "name": "Platypux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-49",
+          "name": "Pop!_OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-193",
+          "name": "Porteus",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-50",
+          "name": "Poseidon Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-246",
+          "name": "Prevas Industrial Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-247",
+          "name": "Puppy Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-98",
+          "name": "PureOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-99",
+          "name": "Q4OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-161",
+          "name": "Qubes OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-100",
+          "name": "Raspberry Pi OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-143",
+          "name": "Red Flag Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-134",
+          "name": "Red Hat Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-213",
+          "name": "Remix OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-214",
+          "name": "Replicant",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-215",
+          "name": "Resurrection Remix OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-144",
+          "name": "Rocks Cluster Distribution",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-145",
+          "name": "Rocky Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-173",
+          "name": "ROSA Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-248",
+          "name": "rPath",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-163",
+          "name": "Russian Fedora Remix",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-185",
+          "name": "Sabayon Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-51",
+          "name": "Sabily",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-164",
+          "name": "Sailfish OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-194",
+          "name": "Salix OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-146",
+          "name": "Scientific Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-195",
+          "name": "Sentry Firewall",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-196",
+          "name": "Slackintosh",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-197",
+          "name": "Slax",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-249",
+          "name": "SliTaz",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-251",
+          "name": "SmoothWall",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-260",
+          "name": "Softlanding Linux System",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-253",
+          "name": "Solus",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-101",
+          "name": "SolydXK",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-219",
+          "name": "Source Mage",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-102",
+          "name": "SparkyLinux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-128",
+          "name": "SteamOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-165",
+          "name": "Sugar-on-a-Stick Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-103",
+          "name": "Sunwah Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-52",
+          "name": "SuperGamer",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-169",
+          "name": "SUSE Linux Enterprise",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-129",
+          "name": "SystemRescue",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-220",
+          "name": "T2 SDE",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-104",
+          "name": "Tails",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-177",
+          "name": "Think Blue Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-254",
+          "name": "Tinfoil Hat Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-255",
+          "name": "Tiny Core Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-256",
+          "name": "Tizen",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-257",
+          "name": "tomsrtbt",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-198",
+          "name": "Topologilinux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-53",
+          "name": "Trisquel GNU/Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-106",
+          "name": "TrueNAS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-178",
+          "name": "Turbolinux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-105",
+          "name": "TurnKey Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-107",
+          "name": "Twister OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-54",
+          "name": "UberStudent",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-6",
+          "name": "Ubuntu Budgie",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-7",
+          "name": "Ubuntu Cinnamon",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-8",
+          "name": "Ubuntu GNOME",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-9",
+          "name": "Ubuntu JeOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-10",
+          "name": "Ubuntu Kylin",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-11",
+          "name": "Ubuntu MATE",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-12",
+          "name": "Ubuntu Mobile",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-13",
+          "name": "Ubuntu Netbook Edition",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-14",
+          "name": "Ubuntu Server",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-15",
+          "name": "Ubuntu Studio",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-16",
+          "name": "Ubuntu TV",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-17",
+          "name": "Ubuntu Unity",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-55",
+          "name": "Uncom OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-108",
+          "name": "Univention Corporate Server",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-109",
+          "name": "Uruk GNU/Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-56",
+          "name": "Ututo",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-199",
+          "name": "VectorLinux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-179",
+          "name": "Vine Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-57",
+          "name": "Vinux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-258",
+          "name": "Void Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-112",
+          "name": "Vyatta",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-113",
+          "name": "VyOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-110",
+          "name": "Webconverger",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-111",
+          "name": "Whonix",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-58",
+          "name": "Winux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-18",
+          "name": "Xubuntu",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-166",
+          "name": "Yellow Dog Linux",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-261",
+          "name": "Yggdrasil Linux/GNU/X",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-200",
+          "name": "Zenwalk",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-201",
+          "name": "ZipSlack",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-59",
+          "name": "Zorin OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "distro-202",
+          "name": "/e/",
+          "views": 684,
+          "tier": 5,
+          "desc": "/e/ (also known as /e/ OS and /e/OS, formerly Eelo) is a fork of LineageOS, an Android-based mobile operating system, and associated online services. /e/ is presented as privacy software that does not contain proprietary"
+        },
+        {
+          "id": "distro-221",
+          "name": "4MLinux",
+          "views": 438,
+          "tier": 5,
+          "desc": "4MLinux is a lightweight Linux distribution. It is named \"4MLinux\" since it has 4 main components of the OS. Maintenance (it can be used a rescue Live CD), Multimedia (There is inbuilt support for almost every multimedia"
+        },
+        {
+          "id": "distro-186",
+          "name": "Absolute Linux",
+          "views": 866,
+          "tier": 5,
+          "desc": "Absolute Linux is a lightweight Linux distribution that works on older hardware and is based on Slackware Linux. The client is designed for everyday use (internet, multimedia, documents). Absolute Linux's default window "
+        },
+        {
+          "id": "distro-119",
+          "name": "ArchLabs",
+          "views": 345,
+          "tier": 5,
+          "desc": "ArchLabs Linux was a lightweight rolling release Linux distribution based on a minimal Arch Linux operating system with the Openbox window manager. ArchLabs was inspired by BunsenLabs. It was last released in 2023 and is"
+        },
+        {
+          "id": "distro-137",
+          "name": "Asianux",
+          "views": 254,
+          "tier": 5,
+          "desc": "Asianux was a Linux distribution based on Red Hat Enterprise Linux (RHEL) and jointly developed by companies in Japan, China, South Korea, Vietnam, Thailand and Sri Lanka. This project was dissolved in September 2015. Th"
+        },
+        {
+          "id": "distro-187",
+          "name": "Austrumi Linux",
+          "views": 322,
+          "tier": 5,
+          "desc": "Austrumi (Austrum Latvijas Linukss) is a bootable live CD Linux distribution based on Slackware. It was created and is actively maintained by a group from the Latgale region of Latvia. The entire operating system and all"
+        },
+        {
+          "id": "distro-223",
+          "name": "Bedrock Linux",
+          "views": 576,
+          "tier": 5,
+          "desc": "Bedrock Linux is a meta Linux distribution with a modular design philosophy which enables the user to integrate chosen features of otherwise disparate distros. Bedrock Linux's development began 2009-06-06; its latest ver"
+        },
+        {
+          "id": "distro-150",
+          "name": "BLAG Linux and GNU",
+          "views": 361,
+          "tier": 5,
+          "desc": "BLAG Linux and GNU is a discontinued Linux distribution that was made by the Brixton Linux Action Group. BLAG was a single-CD distro with a range of default desktop applications, including multimedia, graphics, desktop i"
+        },
+        {
+          "id": "distro-67",
+          "name": "Canaima",
+          "views": 714,
+          "tier": 5,
+          "desc": "Canaima GNU/Linux is a free and open-source Linux distribution that is based on the architecture of Debian. It was created as a solution to cover the needs of the Venezuelan Government as a response to presidential decre"
+        },
+        {
+          "id": "distro-130",
+          "name": "Chakra Linux",
+          "views": 378,
+          "tier": 5,
+          "desc": "Chakra (officially Chakra GNU/Linux) was a Linux distribution originally based on Arch Linux and focused on KDE software, intending to provide a KDE/Qt minimizing the use of other widget toolkits where possible. It was w"
+        },
+        {
+          "id": "distro-224",
+          "name": "CHAOS",
+          "views": 276,
+          "tier": 5,
+          "desc": "Chaos is a small (6 MB) Linux distribution designed for creating ad hoc computer clusters."
+        },
+        {
+          "id": "distro-139",
+          "name": "ClearOS",
+          "views": 838,
+          "tier": 5,
+          "desc": "ClearOS (also known as the ClearOS System, formerly ClarkConnect) was a Linux distribution by ClearFoundation, with network gateway, file, print, mail, and messaging services."
+        },
+        {
+          "id": "distro-21",
+          "name": "Cub Linux",
+          "views": 344,
+          "tier": 5,
+          "desc": "Cub Linux was a computer operating system designed to mimic the desktop appearance and functionality of ChromeOS. It was based on Ubuntu Linux LTS 14.04 \"Trusty Tahr\". It used Openbox as the window manager and tools take"
+        },
+        {
+          "id": "distro-188",
+          "name": "Damn Vulnerable Linux",
+          "views": 499,
+          "tier": 5,
+          "desc": "Damn Vulnerable Linux (DVL) is a discontinued SLAX-based Linux distribution geared towards computer security students. It functioned as a tool for observing and studying vulnerabilities in the Linux kernel and popular us"
+        },
+        {
+          "id": "distro-228",
+          "name": "Dragora GNU/Linux-Libre",
+          "views": 865,
+          "tier": 5,
+          "desc": "Dragora GNU/Linux-Libre is a dormant Argentine Linux distribution written from scratch sharing some similarities with Slackware. It has a simple packaging system that allows installing, removing, upgrading, and creating "
+        },
+        {
+          "id": "distro-23",
+          "name": "EasyPeasy",
+          "views": 393,
+          "tier": 5,
+          "desc": "EasyPeasy (formerly named Ubuntu Eee) was a Linux-based operating system for netbooks. EasyPeasy was built upon Debian and Ubuntu, but was customized for low-powered computers and access to web applications. EasyPeasy is"
+        },
+        {
+          "id": "distro-24",
+          "name": "Element OS",
+          "views": 289,
+          "tier": 5,
+          "desc": "Element OS was a Linux operating system that was intended for Home theater PC computers. It was discontinued in 2011."
+        },
+        {
+          "id": "distro-74",
+          "name": "Elive",
+          "views": 671,
+          "tier": 5,
+          "desc": "Elive is a non-commercial Linux distribution based on Debian. It uses the Enlightenment desktop environment, offering a live DVD and a persistent USB image for 32- and 64-bit computers with Intel or AMD x86 processors."
+        },
+        {
+          "id": "distro-26",
+          "name": "Emmabunt\u00fcs",
+          "views": 578,
+          "tier": 5,
+          "desc": "Emmabunt\u00fcs is a Linux distribution derived from Debian (previously Ubuntu) and designed to facilitate the restoration of computers donated to humanitarian organizations like the Emma\u00fcs Communities. The name Emmabunt\u00fcs is"
+        },
+        {
+          "id": "distro-76",
+          "name": "Finnix",
+          "views": 425,
+          "tier": 5,
+          "desc": "Finnix is a Debian-based Live CD operating system, developed by Ryan Finnie and intended for system administrators for tasks such as filesystem recovery, network monitoring and OS installation. Finnix is a relatively sma"
+        },
+        {
+          "id": "distro-231",
+          "name": "Foresight Linux",
+          "views": 246,
+          "tier": 5,
+          "desc": "Foresight Linux was a Linux distribution comprising free and proprietary software with the goal of showcasing the latest in Linux desktop technologies. Foresight was developed by the Foresight community and is based on r"
+        },
+        {
+          "id": "distro-131",
+          "name": "Frugalware Linux",
+          "views": 332,
+          "tier": 5,
+          "desc": "Frugalware Linux was a general-purpose Linux distribution designed for intermediate users who were familiar with command-line operations. Early versions were based on Slackware, but it later became an independently devel"
+        },
+        {
+          "id": "distro-153",
+          "name": "Fuduntu",
+          "views": 274,
+          "tier": 5,
+          "desc": "Fuduntu Linux was a Fedora-based Linux distribution created by Andrew Wyatt. It was actively developed between 2010 and 2013. It was designed to fit in somewhere between Fedora and Ubuntu. It was notable for providing a "
+        },
+        {
+          "id": "distro-27",
+          "name": "GalliumOS",
+          "views": 505,
+          "tier": 5,
+          "desc": "GalliumOS was a Linux distribution for ChromeOS devices, developed by the community-supported GalliumOS project. The distribution was made for Chrome hardware including Chromebook, Chromebox, Chromebit and Chromebase. Ga"
+        },
+        {
+          "id": "distro-168",
+          "name": "GeckoLinux",
+          "views": 852,
+          "tier": 5,
+          "desc": "GeckoLinux is a dormant Linux distribution based on openSUSE. It is available in two editions: Static, which is based on openSUSE Leap, and Rolling, which is based on openSUSE Tumbleweed."
+        },
+        {
+          "id": "distro-2",
+          "name": "Gobuntu",
+          "views": 469,
+          "tier": 5,
+          "desc": "Gobuntu was a short-lived official derivative of the Ubuntu operating system that was conceived to provide a distribution consisting of only free software. It was first released in October 2007. In early 2008, a \"free so"
+        },
+        {
+          "id": "distro-29",
+          "name": "Goobuntu",
+          "views": 650,
+          "tier": 5,
+          "desc": "Goobuntu was a Linux distribution based on Ubuntu LTS (long-term support). It was used by almost 10,000 Google employees. It added a number of packages for in-house use, including security features and disabled the insta"
+        },
+        {
+          "id": "distro-80",
+          "name": "HandyLinux",
+          "views": 323,
+          "tier": 5,
+          "desc": "HandyLinux is a simplified Linux operating system developed in France, derived from the Debian stable branch. It was designed to be easily accessible and downloadable,"
+        },
+        {
+          "id": "distro-83",
+          "name": "Kanotix",
+          "views": 694,
+          "tier": 5,
+          "desc": "Kanotix, also referred to as KANOTIX, is an operating system based on Debian, with advanced hardware detection. It can run from an optical disc drive or other media i.e. USB-stick without using a hard disk drive. Kanotix"
+        },
+        {
+          "id": "distro-155",
+          "name": "Korora",
+          "views": 251,
+          "tier": 5,
+          "desc": "Korora (previously Kororaa) was a remix of the Fedora Linux distribution. Originally Kororaa was a binary installation method for Gentoo Linux which aimed for easy installation of a Gentoo system by using install scripts"
+        },
+        {
+          "id": "distro-84",
+          "name": "LEAF Project",
+          "views": 482,
+          "tier": 5,
+          "desc": "The LEAF (Linux Embedded Appliance Framework) Project is a secure, feature-rich, customizable embedded Linux network appliance for use in a variety of network topologies. Although it can be used in other ways, it is prim"
+        },
+        {
+          "id": "distro-124",
+          "name": "LinHES",
+          "views": 379,
+          "tier": 5,
+          "desc": "LinHES (Linux Home Entertainment Server) is a Linux distribution designed for use on Home Theater PCs (HTPCs). Before version 6, it was called KnoppMyth. The most recent release (R8), for 64-bit machines only, is based o"
+        },
+        {
+          "id": "distro-156",
+          "name": "Linux XP",
+          "views": 562,
+          "tier": 5,
+          "desc": "Linux XP was a Fedora Linux-based shareware Linux distribution designed to imitate Windows environment using GNOME desktop; it could run some Microsoft Windows programs using the Wine compatibility layer. Linux XP had to"
+        },
+        {
+          "id": "distro-238",
+          "name": "LinuxConsole",
+          "views": 683,
+          "tier": 5,
+          "desc": "LinuxConsole is a Linux distribution independently developed by Yann Le Doar\u00e9. LinuxConsole should be written as a single word,"
+        },
+        {
+          "id": "distro-38",
+          "name": "LinuxMCE",
+          "views": 567,
+          "tier": 5,
+          "desc": "LinuxMCE (Linux Media Center Edition) is a free and open source software platform with a 10-foot user interface designed to allow a computer to act as a home theater PC (HTPC) for the living-room TV, personal video recor"
+        },
+        {
+          "id": "distro-40",
+          "name": "LliureX",
+          "views": 295,
+          "tier": 5,
+          "desc": "LliureX (Valencian pronunciation: [\u02c8\u028eiw\u027eeks]) is a project of the Generalitat Valenciana with the goal of introducing new ICTs based on free software in the Valencian Community education system. It is a Linux distributio"
+        },
+        {
+          "id": "distro-41",
+          "name": "LXLE Linux",
+          "views": 596,
+          "tier": 5,
+          "desc": "LXLE was a Linux distribution based upon the most recent Ubuntu/Lubuntu LTS release, using the LXDE desktop environment. LXLE is a lightweight distro, with a focus on visual aesthetics, that works well on both old and ne"
+        },
+        {
+          "id": "distro-88",
+          "name": "MEPIS",
+          "views": 879,
+          "tier": 5,
+          "desc": "MEPIS was a set of Linux distributions, distributed as Live CDs or DVDs that could be installed onto a hard disk drive. MEPIS was started by Warren Woodford and MEPIS LLC. The most popular MEPIS distribution was SimplyME"
+        },
+        {
+          "id": "distro-158",
+          "name": "Moblin",
+          "views": 858,
+          "tier": 5,
+          "desc": "Moblin, short for 'mobile Linux', is a discontinued open source operating system and application stack for Mobile Internet Devices (MIDs), netbooks, nettops and embedded devices. Moblin was built around the Intel Atom pr"
+        },
+        {
+          "id": "distro-243",
+          "name": "MontaVista Linux",
+          "views": 605,
+          "tier": 5,
+          "desc": "MontaVista Software, Inc. is a company that develops embedded Linux system software, development tools, and related software. Its products are made for other corporations developing embedded systems such as automotive el"
+        },
+        {
+          "id": "distro-190",
+          "name": "MuLinux",
+          "views": 248,
+          "tier": 5,
+          "desc": "muLinux was an Italian, English-language lightweight Linux distribution maintained by mathematics and physics professor Michele Andreoli, meant to allow very old and obsolete computers (80386,"
+        },
+        {
+          "id": "distro-90",
+          "name": "Musix GNU+Linux",
+          "views": 292,
+          "tier": 5,
+          "desc": "Musix GNU+Linux is a discontinued live CD and DVD Linux distribution for the IA-32 processor family based on Debian. It contained a collection of software for audio production, graphic design, video editing and general-p"
+        },
+        {
+          "id": "distro-5",
+          "name": "Mythbuntu",
+          "views": 499,
+          "tier": 5,
+          "desc": "Mythbuntu is a discontinued media center operating system based on Ubuntu, which integrated the MythTV media center software as its main function, and did not install with all of the programs included with Ubuntu. Follow"
+        },
+        {
+          "id": "distro-45",
+          "name": "Netrunner",
+          "views": 726,
+          "tier": 5,
+          "desc": "Netrunner is a Debian-based open source Linux distribution for desktop computers, laptops, netbooks and ARM-based devices. Two versions of Netrunner are available: Desktop and Core."
+        },
+        {
+          "id": "distro-159",
+          "name": "Network Security Toolkit",
+          "views": 322,
+          "tier": 5,
+          "desc": "Network Security Toolkit (NST) is a Linux-based Live DVD/USB Flash Drive that provides a set of free and open-source computer security and networking tools to perform routine security and networking diagnostic and monito"
+        },
+        {
+          "id": "distro-93",
+          "name": "OpenZaurus",
+          "views": 278,
+          "tier": 5,
+          "desc": "OpenZaurus is a defunct embedded operating system for the Sharp Zaurus personal mobile tool PDA."
+        },
+        {
+          "id": "distro-182",
+          "name": "Clip OS",
+          "views": 229,
+          "tier": 6,
+          "desc": "CLIP OS is a Linux-based operating system created by ANSSI, the National Cybersecurity Agency of France. The aim is to produce a hardened operating system to secure sensitive information which meets the needs of the Fren"
+        },
+        {
+          "id": "distro-72",
+          "name": "DoudouLinux",
+          "views": 177,
+          "tier": 6,
+          "desc": "DoudouLinux is a discontinued Linux distribution based on Debian intended for children as young as 2 years old. DoudouLinux is named after the French word doudou which refers to a wubby, which is a comfort object such as"
+        },
+        {
+          "id": "distro-73",
+          "name": "Dreamlinux",
+          "views": 222,
+          "tier": 6,
+          "desc": "Dreamlinux was a Brazilian computer operating system based on Debian Linux. It can boot as a live CD, from USB flash drive, or can be installed on a hard drive. The distribution's GUI aims to have a centered animated too"
+        },
+        {
+          "id": "distro-75",
+          "name": "Emdebian Grip",
+          "views": 81,
+          "tier": 6,
+          "desc": "Emdebian Grip is a discontinued small-footprint Linux distribution based on and compatible with Debian. Compared to Debian, it provides more fine-grained control over the package selection, size, dependencies and content"
+        },
+        {
+          "id": "distro-152",
+          "name": "EnGarde Secure Linux",
+          "views": 90,
+          "tier": 6,
+          "desc": "EnGarde Secure Linux was an open source server-only Linux distribution developed by Guardian Digital. EnGarde incorporates open source tools such as Postfix, BIND, and the LAMP stack. The platform includes services for w"
+        },
+        {
+          "id": "distro-140",
+          "name": "Fermi Linux LTS",
+          "views": 188,
+          "tier": 6,
+          "desc": "Fermi Linux is the generic name for Linux distributions that are created and used at Fermi National Accelerator Laboratory (Fermilab). These releases have gone under different names: Fermi Linux, Fermi Linux LTS, LTS, Fe"
+        },
+        {
+          "id": "distro-232",
+          "name": "GeeXboX",
+          "views": 241,
+          "tier": 6,
+          "desc": "GeeXboX (stylized as GeeXboX) is a free Linux distribution providing a media center software suite for personal computers. GeeXboX 2.0 and later uses XBMC for media playback and is implemented as Live USB and Live CD opt"
+        },
+        {
+          "id": "distro-154",
+          "name": "Hanthana",
+          "views": 132,
+          "tier": 6,
+          "desc": "Hanthana Linux is a Linux distribution based on Fedora, distributed as free and open source software. It is specially designed to cater to the needs of Sri Lankan computer users who are unable to access the Internet freq"
+        },
+        {
+          "id": "distro-234",
+          "name": "Jlime",
+          "views": 172,
+          "tier": 6,
+          "desc": "Jornada Linux Mobility Edition or JLime is a defunct Linux distribution originally aimed for the HP Jornada platform. It was created in late 2003 by Kristoffer Ericson and Henk Brunsting. It was developed using the OpenE"
+        },
+        {
+          "id": "distro-31",
+          "name": "Joli OS",
+          "views": 243,
+          "tier": 6,
+          "desc": "Joli OS is a discontinued Ubuntu-based Linux distribution created by Tariq Krim and Romain Huet, co-founders of the French company Jolicloud (which was also the name of the operating system until version 1.2). Joli OS is"
+        },
+        {
+          "id": "distro-32",
+          "name": "Karoshi",
+          "views": 116,
+          "tier": 6,
+          "desc": "The Linux Schools Project (formerly Karoshi, which can be translated literally as \"death from overwork\" in Japanese) is an operating system designed for schools. It is a Linux distribution based on Ubuntu (operating syst"
+        },
+        {
+          "id": "distro-189",
+          "name": "KateOS",
+          "views": 192,
+          "tier": 6,
+          "desc": "KateOS was a Linux distribution originally based on Slackware. It was designed for intermediate users. Its package management system used so called TGZex (.tgz) packages, which unlike Slackware packages support dependenc"
+        },
+        {
+          "id": "distro-236",
+          "name": "Kwort",
+          "views": 145,
+          "tier": 6,
+          "desc": "Kwort is a Linux distribution, based on CRUX, with the intent of making a distribution that is straight forward and minimal."
+        },
+        {
+          "id": "distro-85",
+          "name": "Libranet",
+          "views": 174,
+          "tier": 6,
+          "desc": "Libranet was an operating system based on Debian. The last version (as of April 25, 2005) released is Libranet 3.0, which cost about $90 in US dollars for new users, or $65 for existing Libranet users. The previous versi"
+        },
+        {
+          "id": "distro-35",
+          "name": "Linux Caixa M\u00e1gica",
+          "views": 207,
+          "tier": 6,
+          "desc": "Linux Caixa M\u00e1gica (sometimes abbreviated as Caixa M\u00e1gica, Linux CM or CM) is an open-source operating system managed by the company Caixa M\u00e1gica Software. It is a Portuguese distribution of the Linux operating system ba"
+        },
+        {
+          "id": "distro-240",
+          "name": "Linux Router Project",
+          "views": 242,
+          "tier": 6,
+          "desc": "The Linux Router Project (LRP) is a now defunct networking-centric micro Linux distribution. The released versions of LRP were small enough to fit on a single 1.44MB floppy disk, and made building and maintaining routers"
+        },
+        {
+          "id": "distro-39",
+          "name": "LinuxTLE",
+          "views": 212,
+          "tier": 6,
+          "desc": "LinuxTLE (\u0e25\u0e34\u0e19\u0e38\u0e01\u0e0b\u0e4c\u0e17\u0e30\u0e40\u0e25, ) is a discontinued Thai Linux distribution based on Ubuntu and developed by the Thailand National Electronics and Computer Technology Center (NECTEC). TLE stands for Thai Language Extension, as it"
+        },
+        {
+          "id": "distro-42",
+          "name": "MAX",
+          "views": 230,
+          "tier": 6,
+          "desc": "MaX, also known as Madrid_linux, is a Linux distribution created with funds from the Consejer\u00eda de Educaci\u00f3n, Juventud y Deporte of the Comunidad de Madrid adapted for use in educational environments. The main features o"
+        },
+        {
+          "id": "distro-44",
+          "name": "Molinux",
+          "views": 114,
+          "tier": 6,
+          "desc": "Molinux was an operating system based on Ubuntu sponsored by the autonomous community of Castilla-La Mancha and the Fundaci\u00f3n \u00cdnsula Barataria. The name \"Molinux\" derives from the Spanish word molino, meaning \"mill\" or \""
+        },
+        {
+          "id": "distro-92",
+          "name": "NepaLinux",
+          "views": 76,
+          "tier": 6,
+          "desc": "NepaLinux was a Debian and Morphix-based Linux distribution focused on desktop usage in Nepali language computing. It contains applications for desktop users, such as OpenOffice.org, Nepali GNOME and KDE desktops, Nepali"
+        },
+        {
+          "id": "distro-191",
+          "name": "NimbleX",
+          "views": 146,
+          "tier": 6,
+          "desc": "NimbleX is a small Slackware-based Linux distribution optimized to run from a CD, USB drive or a network environment. NimbleX has been praised for how fast it boots, as well as for its small disk footprint, which is cons"
+        },
+        {
+          "id": "distro-47",
+          "name": "OpenGEU",
+          "views": 112,
+          "tier": 6,
+          "desc": "OpenGEU was a free computer operating system based upon the popular Ubuntu Linux distribution, which in turn is based on Debian. OpenGEU combined the strengths and ease of use of GNOME desktop environment with the lightw"
+        },
+        {
+          "id": "distro-250",
+          "name": "Smallfoot",
+          "views": 103,
+          "tier": 6,
+          "desc": "Smallfoot was the name of both a rapid application development toolkit and an embedded operating system designed and released by Caldera Systems/Caldera International/The SCO Group in both UnixWare and Linux formats. Cre"
+        }
+      ]
+    },
+    {
+      "category": "browser",
+      "prompt": "Name a web browser",
+      "items": [
+        {
+          "id": "browser-50",
+          "name": "Baidu",
+          "views": 47114,
+          "tier": 1,
+          "desc": "Baidu, Inc. ( BY-doo; Chinese: \u767e\u5ea6; pinyin: B\u01ceid\u00f9; lit. 'hundred times') is a Chinese multinational technology company specializing in internet services and artificial intelligence. It holds a leading share of China's sea"
+        },
+        {
+          "id": "browser-82",
+          "name": "Brave",
+          "views": 90038,
+          "tier": 1,
+          "desc": "Brave is a free and open-source web browser which was first released in 2016. It is developed by US-based Brave Software, Inc. and based on the Chromium web browser. Brave is marketed as a privacy-focused web browser and"
+        },
+        {
+          "id": "browser-80",
+          "name": "Chromium",
+          "views": 164243,
+          "tier": 1,
+          "desc": "Chromium is a free and open-source web browser project, primarily developed and maintained by Google. It is a widely used codebase, providing the vast majority of code for Google Chrome and many other browsers, including"
+        },
+        {
+          "id": "browser-97",
+          "name": "DuckDuckGo",
+          "views": 443737,
+          "tier": 1,
+          "desc": "DuckDuckGo is an American software company founded by Gabriel Weinberg in 2008 that focuses on Internet privacy. It is known for focusing on user privacy and limiting the amount of personal information collected during o"
+        },
+        {
+          "id": "browser-62",
+          "name": "DuckDuckGo browser",
+          "views": 443737,
+          "tier": 1,
+          "desc": "DuckDuckGo is an American software company founded by Gabriel Weinberg in 2008 that focuses on Internet privacy. It is known for focusing on user privacy and limiting the amount of personal information collected during o"
+        },
+        {
+          "id": "browser-18",
+          "name": "Firefox",
+          "views": 153521,
+          "tier": 1,
+          "desc": "Mozilla Firefox, or simply Firefox, is a free and open-source web browser developed by the Mozilla Foundation and its subsidiary, the Mozilla Corporation. It uses the Gecko rendering engine to display web pages, which im"
+        },
+        {
+          "id": "browser-94",
+          "name": "Google Chrome",
+          "views": 632394,
+          "tier": 1,
+          "desc": "Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source (FOSS) components from Apple WebKit and Mozilla Firefox. Version"
+        },
+        {
+          "id": "browser-5",
+          "name": "Internet Explorer",
+          "views": 28311,
+          "tier": 1,
+          "desc": "Internet Explorer (formerly Microsoft Internet Explorer and Windows Internet Explorer, commonly abbreviated as IE or MSIE) is a retired series of graphical web browsers developed by Microsoft that were used in the Window"
+        },
+        {
+          "id": "browser-95",
+          "name": "JioPages",
+          "views": 67559,
+          "tier": 1,
+          "desc": "Reliance Jio Infocomm Limited (d/b/a Jio) is an Indian telecommunications company, a subsidiary of Jio Platforms. The company is headquartered in Navi Mumbai. It operates a national LTE network with coverage across all 2"
+        },
+        {
+          "id": "browser-51",
+          "name": "Microsoft Edge",
+          "views": 38915,
+          "tier": 1,
+          "desc": "Microsoft Edge is a proprietary cross-platform web browser created by Microsoft and based on the Chromium open-source project, superseding Edge Legacy. In Windows 11, Edge is the only browser available from Microsoft. Ho"
+        },
+        {
+          "id": "browser-57",
+          "name": "Opera",
+          "views": 35491,
+          "tier": 1,
+          "desc": "Opera is a multi-platform web browser developed by its namesake company Opera. The current edition of the browser is based on Chromium. Opera is available on Windows, macOS, Linux, Android, and iOS (Safari WebKit engine)"
+        },
+        {
+          "id": "browser-98",
+          "name": "Opera GX",
+          "views": 35491,
+          "tier": 1,
+          "desc": "Opera is a multi-platform web browser developed by its namesake company Opera. The current edition of the browser is based on Chromium. Opera is available on Windows, macOS, Linux, Android, and iOS (Safari WebKit engine)"
+        },
+        {
+          "id": "browser-88",
+          "name": "Arc",
+          "views": 24189,
+          "tier": 2,
+          "desc": "Arc is a freeware web browser that was developed by The Browser Company, an American startup company founded by Josh Miller and Harsh Agrawal and owned by Atlassian since 2025. It was first released in 2023 for macOS and"
+        },
+        {
+          "id": "browser-26",
+          "name": "LibreWolf",
+          "views": 17087,
+          "tier": 2,
+          "desc": "LibreWolf is a free and open-source fork of Firefox, with an emphasis on privacy and security. It is licensed under the MPL 2.0."
+        },
+        {
+          "id": "browser-30",
+          "name": "Tor Browser",
+          "views": 0,
+          "tier": 2,
+          "desc": ""
+        },
+        {
+          "id": "browser-106",
+          "name": "Vivaldi",
+          "views": 0,
+          "tier": 2,
+          "desc": ""
+        },
+        {
+          "id": "browser-90",
+          "name": "ChatGPT Atlas",
+          "views": 7487,
+          "tier": 3,
+          "desc": "ChatGPT Atlas was an AI browser developed by OpenAI. It was based on Chromium and was only available on macOS. The browser integrated ChatGPT into the browsing interface via a sidebar assistant that could answer question"
+        },
+        {
+          "id": "browser-151",
+          "name": "Emacs/W3",
+          "views": 6296,
+          "tier": 3,
+          "desc": "GNU Emacs is a text editor and suite of free software tools. Its development began in 1984 by GNU Project founder Richard Stallman, based on the Emacs editor developed for Unix operating systems. GNU Emacs has been a cen"
+        },
+        {
+          "id": "browser-36",
+          "name": "Firefox for Android",
+          "views": 4074,
+          "tier": 3,
+          "desc": "Firefox for Android is a web browser developed by Mozilla for Android smartphones and tablet computers. As with its desktop version, it uses the Gecko layout engine, and supports features such as synchronization with Fir"
+        },
+        {
+          "id": "browser-23",
+          "name": "Floorp",
+          "views": 4646,
+          "tier": 3,
+          "desc": "Floorp is a free and open-source Japanese web browser based on Firefox, with an emphasis on UI customization and impute options. Its first version was released on 22 August 2021. There are official releases for Linux, ma"
+        },
+        {
+          "id": "browser-48",
+          "name": "GNOME Web",
+          "views": 4489,
+          "tier": 3,
+          "desc": "GNOME Web, called Epiphany until 2012 and still known by that code name, is a free and open-source web browser based on the GTK port of Apple's WebKit rendering engine, called WebKitGTK. It is developed by the GNOME proj"
+        },
+        {
+          "id": "browser-25",
+          "name": "GNU IceCat",
+          "views": 5994,
+          "tier": 3,
+          "desc": "GNU IceCat, formerly known as GNU IceWeasel, is a version of the Mozilla Firefox web browser distributed by the GNU Project that exclusively comprises free software. Its official releases were compatible with Linux, Wind"
+        },
+        {
+          "id": "browser-40",
+          "name": "Gnuzilla",
+          "views": 5994,
+          "tier": 3,
+          "desc": "GNU IceCat, formerly known as GNU IceWeasel, is a version of the Mozilla Firefox web browser distributed by the GNU Project that exclusively comprises free software. Its official releases were compatible with Linux, Wind"
+        },
+        {
+          "id": "browser-53",
+          "name": "Konqueror",
+          "views": 5322,
+          "tier": 3,
+          "desc": "Konqueror is a free and open-source web browser and file manager that provides web access and file-viewer functionality for file systems (such as local files, files on a remote FTP server and files in a disk image). It f"
+        },
+        {
+          "id": "browser-54",
+          "name": "Konqueror Embedded",
+          "views": 5322,
+          "tier": 3,
+          "desc": "Konqueror is a free and open-source web browser and file manager that provides web access and file-viewer functionality for file systems (such as local files, files on a remote FTP server and files in a disk image). It f"
+        },
+        {
+          "id": "browser-140",
+          "name": "Ladybird",
+          "views": 22503,
+          "tier": 3,
+          "desc": "Ladybird is an open-source web browser licensed under the BSD 2-Clause License. It is developed by the Ladybird Browser Initiative, a nonprofit organization focused solely on development of the browser. The initiative is"
+        },
+        {
+          "id": "browser-156",
+          "name": "Lynx",
+          "views": 9937,
+          "tier": 3,
+          "desc": "Lynx is a customizable text-based web browser for use on cursor-addressable character cell terminals. As of 2026, it is the oldest web browser still being maintained, having started in 1992."
+        },
+        {
+          "id": "browser-108",
+          "name": "Microsoft Edge [Legacy",
+          "views": 4683,
+          "tier": 3,
+          "desc": "Microsoft Edge Legacy (often shortened to Edge Legacy), originally released as simply Microsoft Edge or Edge, is a discontinued proprietary cross-platform web browser created by Microsoft. Released in 2015 along with bot"
+        },
+        {
+          "id": "browser-125",
+          "name": "Mosaic-CK",
+          "views": 7331,
+          "tier": 3,
+          "desc": "NCSA Mosaic, colloquially Mosaic, is a discontinued web browser that was instrumental in popularizing the World Wide Web and the general Internet during the 1990s. Although not the first web browser (preceded by WorldWid"
+        },
+        {
+          "id": "browser-31",
+          "name": "Mullvad Browser",
+          "views": 21964,
+          "tier": 3,
+          "desc": "Mullvad is a commercial VPN service based in Sweden. The name \"Mullvad\" is the word for \"mole\" in the Swedish language. Mullvad operates using the WireGuard protocol. It also supports Shadowsocks as a bridge protocol for"
+        },
+        {
+          "id": "browser-142",
+          "name": "NetPositive",
+          "views": 14752,
+          "tier": 3,
+          "desc": "BeOS is a discontinued operating system for personal computers that was developed by Be Inc. It was conceived for the company's BeBox personal computer which was released in 1995. BeOS was designed for multitasking, mult"
+        },
+        {
+          "id": "browser-41",
+          "name": "Netscape",
+          "views": 7167,
+          "tier": 3,
+          "desc": "The Netscape web browser is the general name for a series of web browsers formerly produced by Netscape Communications Corporation, which eventually became a subsidiary of AOL. The original browser was once the dominant "
+        },
+        {
+          "id": "browser-111",
+          "name": "Opera Mini",
+          "views": 18424,
+          "tier": 3,
+          "desc": "Opera Mini is a mobile web browser made by Opera. It was primarily designed for the Java ME platform, as a low-end sibling for Opera Mobile, but as of February 2026 only the Android port is still under active development"
+        },
+        {
+          "id": "browser-68",
+          "name": "Orion",
+          "views": 10682,
+          "tier": 3,
+          "desc": "Kagi ( KAH-ghee) (stylized as kagi) is a paid ad-free search engine developed by Kagi Inc., a company located in Palo Alto, California. Its name is derived from the Japanese character \u9375 (kagi), which translates to 'key'."
+        },
+        {
+          "id": "browser-1",
+          "name": "360 Secure Browser",
+          "views": 1485,
+          "tier": 4,
+          "desc": "360 Secure Browser (360 Security Browser) or 360 Safe Browser (Chinese: 360\u5b89\u5168\u6d4f\u89c8\u5668) is a freeware web browser developed by the Qihoo company of Beijing, China. Version 1.0 was released in July 2008 (first non-beta release;"
+        },
+        {
+          "id": "browser-87",
+          "name": "Amazon Silk",
+          "views": 2550,
+          "tier": 4,
+          "desc": "Amazon Silk is a web browser developed by Amazon. It was launched in November 2011 for Amazon Fire and Fire Phone, and a Fire TV version was launched in November 2017. Amazon Silk was announced for the Echo Show in Septe"
+        },
+        {
+          "id": "browser-46",
+          "name": "Basilisk",
+          "views": 3264,
+          "tier": 4,
+          "desc": "Basilisk is a free and open-source web browser available for Windows, Linux, and with experimental support for FreeBSD and macOS. Basilisk is an updated fork of Firefox designed to look and feel similar to versions befor"
+        },
+        {
+          "id": "browser-91",
+          "name": "C\u1ed1c C\u1ed1c",
+          "views": 1785,
+          "tier": 4,
+          "desc": "C\u1ed1c C\u1ed1c browser (Vietnamese: [k\u0259wk\u02e7\u02e5 k\u0259wk\u02e7\u02e5]; meaning \"knock knock\" and previously C\u1edd R\u00f4m+ Vietnamese: [k\u0259\u0300\u02d0 r\u014dm k\u0259w\u014b\u02e8\u02e9\u02e8]; lit. 'Chrome+') is a freeware web browser focused on the Vietnamese market, developed by Vietname"
+        },
+        {
+          "id": "browser-134",
+          "name": "Dillo",
+          "views": 3345,
+          "tier": 4,
+          "desc": "Dillo is a minimalistic web browser particularly intended for old or slow computers and embedded systems. It supports only plain HTML/XHTML (with CSS rendering) and images over HTTP and HTTPS; scripting is ignored entire"
+        },
+        {
+          "id": "browser-61",
+          "name": "Dolphin Browser",
+          "views": 1143,
+          "tier": 4,
+          "desc": "The Dolphin Browser is a web browser for the Android and iOS operating systems developed by MoboTap. It was one of the first alternative browsers for the Android platform that introduced support for multi-touch gestures."
+        },
+        {
+          "id": "browser-155",
+          "name": "ELinks",
+          "views": 1559,
+          "tier": 4,
+          "desc": "ELinks is a text-based web browser for the operating systems DOS, Linux, and Windows. It is free and open-source software with a GNU General Public License (GPL) 2.0 only."
+        },
+        {
+          "id": "browser-93",
+          "name": "Epic",
+          "views": 1134,
+          "tier": 4,
+          "desc": "Epic is an Indian proprietary privacy-centric web browser developed by Hidden Reflex using Chromium source code. Epic is always in private browsing mode, and exiting the browser deletes all browser data. The browser's de"
+        },
+        {
+          "id": "browser-152",
+          "name": "EWW",
+          "views": 2176,
+          "tier": 4,
+          "desc": "Emacs Web Wowser (a backronym of \"eww\") is a lightweight web browser within the GNU Emacs text editor. Eww can only do basic rendering of HTML; there is no capability for executing JavaScript or handling the intricacies "
+        },
+        {
+          "id": "browser-85",
+          "name": "Falkon",
+          "views": 3022,
+          "tier": 4,
+          "desc": "Falkon (formerly QupZilla) is a free and open-source web browser developed by KDE. It is built on the QtWebEngine, which is a wrapper for the Chromium browser core. Both KaOS and openMandriva Lx use Falkon as their defau"
+        },
+        {
+          "id": "browser-147",
+          "name": "Firefox Focus",
+          "views": 2238,
+          "tier": 4,
+          "desc": "Firefox Focus is a free and open-source privacy-focused mobile browser by Mozilla, based on Firefox. It is available for Android and iOS smartphones and tablets. Its predecessor, Focus by Firefox,"
+        },
+        {
+          "id": "browser-22",
+          "name": "Flock",
+          "views": 2657,
+          "tier": 4,
+          "desc": "Flock is a discontinued web browser that specialized in providing social networking and Web 2.0 facilities built into its user interface. Earlier versions of Flock used the Gecko HTML rendering engine by Mozilla. Version"
+        },
+        {
+          "id": "browser-63",
+          "name": "iCab",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-43",
+          "name": "Iceape",
+          "views": 1122,
+          "tier": 4,
+          "desc": "In 2006, a branding issue developed when Mike Connor, representing the Mozilla Corporation, requested that the Debian Project comply with Mozilla standards for use of the Thunderbird trademark when redistributing the Thu"
+        },
+        {
+          "id": "browser-24",
+          "name": "Iceweasel",
+          "views": 1122,
+          "tier": 4,
+          "desc": "In 2006, a branding issue developed when Mike Connor, representing the Mozilla Corporation, requested that the Debian Project comply with Mozilla standards for use of the Thunderbird trademark when redistributing the Thu"
+        },
+        {
+          "id": "browser-55",
+          "name": "Internet Channel",
+          "views": 3661,
+          "tier": 4,
+          "desc": "The Wii system software is the software frontend on the Wii, a home video game console by Nintendo. Updates could be downloaded over the internet or read from a game disc, allowing Nintendo to add additional features, ch"
+        },
+        {
+          "id": "browser-124",
+          "name": "Internet in a Box",
+          "views": 1857,
+          "tier": 4,
+          "desc": "Internet-in-a-Box (IIAB) is a low-cost digital library, consisting of a wireless access point with storage, which users nearby can connect to. The hardware and software from which it is built has changed since 2012, as m"
+        },
+        {
+          "id": "browser-14",
+          "name": "K-Meleon",
+          "views": 2588,
+          "tier": 4,
+          "desc": "K-Meleon is a free and open-source, lightweight web browser for Microsoft Windows XP. It uses the native Windows API to create its user interface. Early versions of K-Meleon rendered web pages with Gecko, Mozilla's brows"
+        },
+        {
+          "id": "browser-15",
+          "name": "K-Ninja",
+          "views": 2588,
+          "tier": 4,
+          "desc": "K-Meleon is a free and open-source, lightweight web browser for Microsoft Windows XP. It uses the native Windows API to create its user interface. Early versions of K-Meleon rendered web pages with Gecko, Mozilla's brows"
+        },
+        {
+          "id": "browser-153",
+          "name": "Line Mode Browser",
+          "views": 1887,
+          "tier": 4,
+          "desc": "The Line Mode Browser (also known as LMB, WWWLib, or just www) is the second web browser ever created. The browser was the first demonstrated to be portable to several different operating systems. Operated from a simple "
+        },
+        {
+          "id": "browser-154",
+          "name": "Links",
+          "views": 3953,
+          "tier": 4,
+          "desc": "Links is a free software text and graphical web browser with a pull-down menu system. It renders complex pages, has partial HTML 4.0 support (including tables, frames, and support for UTF-8), supports color and monochrom"
+        },
+        {
+          "id": "browser-49",
+          "name": "Maxthon",
+          "views": 1316,
+          "tier": 4,
+          "desc": "Maxthon (Chinese: \u50b2\u6e38\u6d4f\u89c8\u5668, formerly named MyIE2) is a freeware web browser, created by Jeff Chen in Singapore. It is available for Windows, macOS, Linux, and as Maxthon Mobile for Android, iOS, and Windows Phone 8. Since v"
+        },
+        {
+          "id": "browser-65",
+          "name": "Midori",
+          "views": 4060,
+          "tier": 4,
+          "desc": "Midori (Japanese: \u7dd1, lit. 'green') is a free and open-source web browser. In 2019, the Midori project was acquired by the Astian Foundation. After the acquisition, the project became a derivative of the Firefox browser."
+        },
+        {
+          "id": "browser-37",
+          "name": "Mozilla Application Suite",
+          "views": 2266,
+          "tier": 4,
+          "desc": "The Mozilla Application Suite (originally known as Mozilla, marketed as the Mozilla Suite) is a discontinued cross-platform integrated Internet suite. Its development was initiated by Netscape Communications Corporation,"
+        },
+        {
+          "id": "browser-7",
+          "name": "MSN Explorer",
+          "views": 2067,
+          "tier": 4,
+          "desc": "MSN Dial-Up Internet Access is an Internet service provider operated by Microsoft in the United States and formerly also in several other countries. Originally named The Microsoft Network, it debuted as a proprietary onl"
+        },
+        {
+          "id": "browser-66",
+          "name": "NetFront",
+          "views": 1048,
+          "tier": 4,
+          "desc": "NetFront Browser is a mobile browser developed by Access Company of Japan. The first version shipped in 1995. They currently have several browser variants, both Chromium-based and WebKit-based. Over its lifetime, various"
+        },
+        {
+          "id": "browser-27",
+          "name": "Netscape Browser",
+          "views": 3546,
+          "tier": 4,
+          "desc": "Netscape Browser (or Netscape 8) is the eighth major release of the Netscape series of web browsers, now all discontinued. It was published by AOL, but developed by Mercurial Communications, and originally released for W"
+        },
+        {
+          "id": "browser-143",
+          "name": "NetSurf",
+          "views": 3740,
+          "tier": 4,
+          "desc": "NetSurf is an open-source web browser which uses its own layout engine. Its design goal is to be lightweight and portable. NetSurf provides features including tabbed browsing, bookmarks, and page thumbnailing."
+        },
+        {
+          "id": "browser-56",
+          "name": "Nintendo DS Browser",
+          "views": 1254,
+          "tier": 4,
+          "desc": "The Nintendo DS Browser is a port of the Opera 8.5 web browser for use on the Nintendo DS, developed by Opera Software and Nintendo, and sold as a standalone game cartridge. Two versions were sold, one for the original N"
+        },
+        {
+          "id": "browser-148",
+          "name": "Opera Mobile",
+          "views": 1633,
+          "tier": 4,
+          "desc": "Opera Mobile is a mobile web browser for smartphones, tablets and PDAs developed by Opera."
+        },
+        {
+          "id": "browser-69",
+          "name": "Otter Browser",
+          "views": 1746,
+          "tier": 4,
+          "desc": "Otter Browser is a cross-platform web browser that aims to recreate aspects of Opera 12.x using the Qt framework. It is free and open-source software licensed under the GNU General Public License (GPL) 3.0 or later. It w"
+        },
+        {
+          "id": "browser-47",
+          "name": "Pale Moon",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-73",
+          "name": "PhantomJS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-144",
+          "name": "Phoenix",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-118",
+          "name": "Prodigy Classic",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-99",
+          "name": "Puffin Browser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-145",
+          "name": "Qihoo",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-10",
+          "name": "QQ Browser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-83",
+          "name": "Qt WebEngine",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-71",
+          "name": "QtWeb",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-72",
+          "name": "qutebrowser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-100",
+          "name": "Redcore",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-101",
+          "name": "Rockmelt",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-58",
+          "name": "Safari",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-102",
+          "name": "SalamWeb",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-149",
+          "name": "Samsung Browser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-42",
+          "name": "SeaMonkey",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-74",
+          "name": "Shiira",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-44",
+          "name": "Skyfire",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-103",
+          "name": "Sleipnir",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-45",
+          "name": "SlimBrowser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-119",
+          "name": "Songbird",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-120",
+          "name": "SpaceTime",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-126",
+          "name": "Spyglass Mosaic",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-104",
+          "name": "SRWare Iron",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-75",
+          "name": "Steel",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-76",
+          "name": "surf",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-32",
+          "name": "Swiftfox",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-28",
+          "name": "TenFourFox",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-112",
+          "name": "ThunderHawk",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-29",
+          "name": "Timberwolf",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-105",
+          "name": "Torch",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-150",
+          "name": "UC Browser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-86",
+          "name": "Ungoogled-chromium",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-77",
+          "name": "Uzbl",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-127",
+          "name": "VMS Mosaic",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-146",
+          "name": "Voyager",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-157",
+          "name": "w3m",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-33",
+          "name": "Waterfox",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-34",
+          "name": "xB Browser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-79",
+          "name": "xombrero",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-107",
+          "name": "Yandex Browser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-121",
+          "name": "ZAC Browser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-35",
+          "name": "Zen Browser",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "browser-128",
+          "name": "Abaco",
+          "views": 304,
+          "tier": 5,
+          "desc": "Abaco is a discontinued web browser for the Plan 9 operating system. It is a graphical web browser with support for inline images, tables and frames. It has a true multiple document interface inspired by acme's interface"
+        },
+        {
+          "id": "browser-129",
+          "name": "Amaya",
+          "views": 504,
+          "tier": 5,
+          "desc": "Amaya (formerly Amaya World) is a discontinued free and open source WYSIWYG web authoring tool with browsing abilities. It was created by a structured editor project at the INRIA, a French national research institution, "
+        },
+        {
+          "id": "browser-2",
+          "name": "AOL Explorer",
+          "views": 840,
+          "tier": 5,
+          "desc": "AOL Explorer, previously known as AOL Browser, was a graphical web browser developed by AOL. It was released in July 2005 as a free, standalone download, or as an optional software bundled while installing AOL Instant Me"
+        },
+        {
+          "id": "browser-130",
+          "name": "Arachne",
+          "views": 989,
+          "tier": 5,
+          "desc": "Arachne is an Internet suite containing a graphical web browser, email client, and dialer. Originally, Arachne was developed by Michal Pol\u00e1k under his xChaos label, a name he later changed into Arachne Labs. It was writt"
+        },
+        {
+          "id": "browser-131",
+          "name": "Arena",
+          "views": 592,
+          "tier": 5,
+          "desc": "The Arena browser (also known as the Arena WWW Browser) was one of the first web browsers for Unix. Originally begun by Dave Raggett in 1993, development continued at CERN and the World Wide Web Consortium (W3C) and subs"
+        },
+        {
+          "id": "browser-59",
+          "name": "Arora",
+          "views": 715,
+          "tier": 5,
+          "desc": "Arora is a discontinued free and open-source web browser developed by Benjamin C. Meyer. It was available for Linux, Mac OS X, Windows, FreeBSD, OS/2, Haiku, Genode, and any other operating system supported by the Qt too"
+        },
+        {
+          "id": "browser-89",
+          "name": "Avast Secure Browser",
+          "views": 937,
+          "tier": 5,
+          "desc": "Avast Secure Browser (formerly Avast! SafeZone) is an Avast Software web browser included for optional installation in the Avast Antivirus installer since 2016, but it is also available on its website. It is based on the"
+        },
+        {
+          "id": "browser-81",
+          "name": "Beaker",
+          "views": 518,
+          "tier": 5,
+          "desc": "Beaker is a discontinued free and open-source web browser developed by Blue Link Labs. Beaker Browser peer-to-peer technology allows users to self-publish websites and web apps directly from the browser, without the need"
+        },
+        {
+          "id": "browser-60",
+          "name": "Bolt",
+          "views": 444,
+          "tier": 5,
+          "desc": "The BOLT Browser was a web browsing system for mobile phones including feature phones and smartphones able to run Java ME applications. The BOLT browser was installed on the phone, and BOLT servers accessed web pages, pr"
+        },
+        {
+          "id": "browser-109",
+          "name": "BOLT Browser",
+          "views": 444,
+          "tier": 5,
+          "desc": "The BOLT Browser was a web browsing system for mobile phones including feature phones and smartphones able to run Java ME applications. The BOLT browser was installed on the phone, and BOLT servers accessed web pages, pr"
+        },
+        {
+          "id": "browser-11",
+          "name": "Camino",
+          "views": 925,
+          "tier": 5,
+          "desc": "Camino (from the Spanish word camino meaning \"path\") is a discontinued free, open source, GUI-based Web browser based on Mozilla's Gecko layout engine and specifically designed for the OS X operating system. In place of "
+        },
+        {
+          "id": "browser-39",
+          "name": "Classilla",
+          "views": 542,
+          "tier": 5,
+          "desc": "Classilla was a Gecko-based Internet suite for PowerPC-based classic Macintosh operating systems, essentially an updated descendant of the defunct Mozilla Application Suite by way of the Mac OS port maintained in the abo"
+        },
+        {
+          "id": "browser-20",
+          "name": "Cliqz",
+          "views": 675,
+          "tier": 5,
+          "desc": "Cliqz was a privacy-oriented web browser and search engine developed by Cliqz GmbH and majority-owned by Hubert Burda Media. It was available as a desktop and mobile web browser, as well as an extension for Firefox."
+        },
+        {
+          "id": "browser-92",
+          "name": "Comodo Dragon",
+          "views": 795,
+          "tier": 5,
+          "desc": "Comodo Dragon is a discontinued freeware web browser based on Chromium and produced by Comodo Group. Sporting a similar interface to Google Chrome, Dragon does not implement Chrome's user tracking and some other potentia"
+        },
+        {
+          "id": "browser-21",
+          "name": "Comodo IceDragon",
+          "views": 527,
+          "tier": 5,
+          "desc": "Comodo IceDragon is a discontinued Firefox-based open source web browser from the Comodo Group, written for Microsoft Windows."
+        },
+        {
+          "id": "browser-12",
+          "name": "Conkeror",
+          "views": 524,
+          "tier": 5,
+          "desc": "Conkeror is a Mozilla-based web browser designed to be navigated primarily by a computer keyboard. Its design is mainly patterned after the text editor GNU Emacs, with some influence from other programs, including vi. It"
+        },
+        {
+          "id": "browser-3",
+          "name": "Deepnet Explorer",
+          "views": 262,
+          "tier": 5,
+          "desc": "Deepnet Explorer was a web browser created by Deepnet Security for the Microsoft Windows platform, first released in 2005. The most recent version is 1.5.3 (BETA 3) which was released October 19, 2006. Developed in Brita"
+        },
+        {
+          "id": "browser-84",
+          "name": "Dooble",
+          "views": 1040,
+          "tier": 5,
+          "desc": "Dooble is a free and open-source web browser that was created to offer improved privacy for users. Currently, Dooble is available for FreeBSD, Haiku, Linux, macOS, OS/2, and Windows. Dooble uses Qt for its user interface"
+        },
+        {
+          "id": "browser-137",
+          "name": "Flow browser",
+          "views": 953,
+          "tier": 5,
+          "desc": "Flow is a web browser with a proprietary browser engine intended for low-power devices or embedded systems, such as the Raspberry Pi."
+        },
+        {
+          "id": "browser-13",
+          "name": "Galeon",
+          "views": 495,
+          "tier": 5,
+          "desc": "Galeon is a discontinued Gecko-based web browser that was created by Marco Pesenti Gritti with the goal of delivering a consistent browsing experience to GNOME desktop environment. It gained some popularity in the early "
+        },
+        {
+          "id": "browser-4",
+          "name": "GreenBrowser",
+          "views": 528,
+          "tier": 5,
+          "desc": "GreenBrowser is a discontinued freeware web browser based on Internet Explorer's core. GreenBrowser is based upon the Trident rendering engine used in Internet Explorer. GreenBrowser is a full-featured browser, highly cu"
+        },
+        {
+          "id": "browser-110",
+          "name": "HotJava",
+          "views": 567,
+          "tier": 5,
+          "desc": "HotJava (later called HotJava Browser to distinguish it from HotJava Views) was a modular, extensible web browser from Sun Microsystems implemented in Java. It was the first browser to support Java applets, and was Sun's"
+        },
+        {
+          "id": "browser-123",
+          "name": "IBM WebExplorer",
+          "views": 347,
+          "tier": 5,
+          "desc": "IBM WebExplorer was an early web browser designed at IBM facilities in the Research Triangle Park for OS/2."
+        },
+        {
+          "id": "browser-64",
+          "name": "Iris Browser",
+          "views": 322,
+          "tier": 5,
+          "desc": "Iris Browser is a discontinued web browser for Windows Mobile smartphones and personal digital assistants (PDAs) developed by the Torch Mobile company. The first version was released in 2008. It was one of the first mobi"
+        },
+        {
+          "id": "browser-52",
+          "name": "Lunascape",
+          "views": 742,
+          "tier": 5,
+          "desc": "Lunascape is a web browser developed by Lunascape Corporation in Tokyo, Japan. It is unusual in that it contains three rendering engines: Gecko (used in Mozilla Firefox), WebKit (used in Apple's Safari), and Trident (use"
+        },
+        {
+          "id": "browser-141",
+          "name": "Mothra",
+          "views": 386,
+          "tier": 5,
+          "desc": "This is a list of Plan 9 programs. Many of these programs are very similar to the UNIX programs with the same name, others are to be found only on Plan 9. Others again share only the name, but have a different behaviour."
+        },
+        {
+          "id": "browser-96",
+          "name": "NAVER Whale",
+          "views": 931,
+          "tier": 5,
+          "desc": "Naver Whale (Korean: \ub124\uc774\ubc84 \uc6e8\uc77c) is a freeware web browser developed by South Korean technology company Naver Corporation, which is available in English and Korean. It became available on Android on April 13, 2018."
+        },
+        {
+          "id": "browser-8",
+          "name": "NeoPlanet",
+          "views": 485,
+          "tier": 5,
+          "desc": "NeoPlanet was a Trident-shell graphical web browser initially released in 1997 by New York\u2013based Bigfoot International, Inc. and later maintained and developed by its subsidiary NeoPlanet, Inc. It was one of the first br"
+        },
+        {
+          "id": "browser-9",
+          "name": "NetCaptor",
+          "views": 264,
+          "tier": 5,
+          "desc": "NetCaptor was an Internet Explorer shell that was in development from 1997 to 2005. It used the Trident layout engine of Internet Explorer in conjunction with additional programmed features to create an alternate browsin"
+        },
+        {
+          "id": "browser-117",
+          "name": "Nightingale",
+          "views": 313,
+          "tier": 5,
+          "desc": "Nightingale is a discontinued free, open source audio player based on the Songbird media player source code. As such, Nightingale's engine is based on the Mozilla XULRunner with libraries such as the GStreamer media fram"
+        },
+        {
+          "id": "browser-78",
+          "name": "Nokia Browser for Symbian",
+          "views": 312,
+          "tier": 5,
+          "desc": "Nokia Browser for Symbian (formerly known as Web Browser for S60) was the default web browser for the S60 and Symbian mobile phone platform. The browser is based on a port of Apple Inc.'s open-source WebCore and JavaScri"
+        },
+        {
+          "id": "browser-67",
+          "name": "OmniWeb",
+          "views": 723,
+          "tier": 5,
+          "desc": "OmniWeb is a web browser developed and marketed by The Omni Group exclusively for Apple's macOS operating system. Though a stable version is no longer maintained, it is still available as a free download, and unstable ve"
+        },
+        {
+          "id": "browser-70",
+          "name": "Origyn Web Browser",
+          "views": 304,
+          "tier": 5,
+          "desc": "Origyn Web Browser (OWB) is a discontinued web browser that was synchronized with WebKit and sponsored by the technology company Pleyo. OWB provides a meta-port to an abstract platform with the aim of making porting to e"
+        },
+        {
+          "id": "browser-122",
+          "name": "AMosaic",
+          "views": 196,
+          "tier": 6,
+          "desc": "AMosaic was a port to the Amiga of the Mosaic web browser, developed beginning in 1993, and was the first graphical web browser for the Amiga. AMosaic was based on NCSA's Mosaic, but was not distributed by the University"
+        },
+        {
+          "id": "browser-132",
+          "name": "Ariadna",
+          "views": 77,
+          "tier": 6,
+          "desc": "AMSD Ariadna is the first Russian web browser ever developed. It was developed by Advanced Multimedia System Design (AMSD) in early 1994."
+        },
+        {
+          "id": "browser-19",
+          "name": "AT&T Pogo",
+          "views": 249,
+          "tier": 6,
+          "desc": "AT&T Pogo was a Mozilla Firefox based web browser developed by AT&T and Vizible. A private beta was released to a limited number of users, but the project was terminated when Vizible sold its intellectual property to Ope"
+        },
+        {
+          "id": "browser-133",
+          "name": "AWeb",
+          "views": 198,
+          "tier": 6,
+          "desc": "AWeb is a web browser for the Amiga range of computers. Originally developed by Yvon Rozijn, AWeb was shipped with version 3.9 of AmigaOS, and is now open source. AWeb supports HTML 3.2, and some 4.01, JavaScript, frames"
+        },
+        {
+          "id": "browser-38",
+          "name": "Beonex Communicator",
+          "views": 199,
+          "tier": 6,
+          "desc": "Beonex Communicator is a discontinued open-source Internet suite based on the Mozilla Application Suite (MAS) by Ben Bucksch, a German Mozilla developer. It was intended to have a higher security and privacy level than o"
+        },
+        {
+          "id": "browser-135",
+          "name": "DR-WebSpyder",
+          "views": 207,
+          "tier": 6,
+          "desc": "DR-WebSpyder is a DOS web browser, mail client and operating system runtime environment that was developed by Caldera UK in 1997. It was based on the DR-DOS operating system and networking components from Novell as well "
+        },
+        {
+          "id": "browser-136",
+          "name": "Embrowser",
+          "views": 207,
+          "tier": 6,
+          "desc": "DR-WebSpyder is a DOS web browser, mail client and operating system runtime environment that was developed by Caldera UK in 1997. It was based on the DR-DOS operating system and networking components from Novell as well "
+        },
+        {
+          "id": "browser-138",
+          "name": "Gazelle",
+          "views": 143,
+          "tier": 6,
+          "desc": "Gazelle was a research web browser project by Microsoft Research, first announced in early 2009. The central notion of the project was to apply operating system (OS) principles to browser construction. In particular, the"
+        },
+        {
+          "id": "browser-113",
+          "name": "Ghostzilla",
+          "views": 198,
+          "tier": 6,
+          "desc": "Ghostzilla is a discontinued open source web browser for Microsoft Windows based on Mozilla Application Suite 1.0.1. It ran the browser inside the window space of another application (e.g. in Microsoft Outlook), where th"
+        },
+        {
+          "id": "browser-114",
+          "name": "Gollum browser",
+          "views": 125,
+          "tier": 6,
+          "desc": "Gollum browser is a discontinued web browser for accessing Wikipedia. Since 2017, Gollum is no longer accessible online. Gollum is designed to browse Wikipedia in an easier way than directly using the web browser. Links "
+        },
+        {
+          "id": "browser-139",
+          "name": "IBrowse",
+          "views": 244,
+          "tier": 6,
+          "desc": "IBrowse is a MUI-based web browser for the Amiga range of computers and was a rewritten follow-on to Amiga Mosaic, one of the first web browsers for the Amiga Computer. IBrowse was originally developed for the now-defunc"
+        },
+        {
+          "id": "browser-115",
+          "name": "Kirix Strata",
+          "views": 129,
+          "tier": 6,
+          "desc": "Kirix Strata is a specialty desktop database tool designed for data processing and data analytics. Strata includes a range of features to perform data analysis and create reports based on structured data from local files"
+        },
+        {
+          "id": "browser-6",
+          "name": "MediaBrowser",
+          "views": 256,
+          "tier": 6,
+          "desc": "MediaBrowser (MediaBrowser.com, Inc.) was a web browser branding company founded in 2000 by Mark C. Brown. They made specially branded versions of Internet Explorer for various company brands and themes, including Ninten"
+        },
+        {
+          "id": "browser-16",
+          "name": "MicroB",
+          "views": 220,
+          "tier": 6,
+          "desc": "MicroB was a mobile web browser developed by Nokia for use in smartphones and mobile devices that run the Maemo operating system. The browser is Mozilla-based and uses the Gecko layout engine. It is shipped with Nokia's "
+        },
+        {
+          "id": "browser-17",
+          "name": "Minimo",
+          "views": 226,
+          "tier": 6,
+          "desc": "Minimo (from \"Mini Mozilla\") was a project to create a version of the Mozilla web browser for small devices like personal digital assistants and mobile phones. The project aimed to make it easier for developers to embed "
+        },
+        {
+          "id": "browser-116",
+          "name": "Miro",
+          "views": 257,
+          "tier": 6,
+          "desc": "Miro (formerly named Democracy Player or DTV) was an audio, video player and Internet television application released by the Participatory Culture Foundation in 2006. Miro could automatically download videos from RSS-bas"
+        }
+      ]
+    }
+  ]
+}

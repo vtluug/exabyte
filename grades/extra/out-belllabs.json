@@ -1,0 +1,401 @@
+{
+  "category": "belllabs",
+  "prompt": "Name something made at Bell Labs",
+  "short": "Bell Labs invention",
+  "answers": [
+    {
+      "name": "Unix",
+      "aliases": ["UNIX", "Unix operating system"],
+      "tier": 1,
+      "desc": "Unix is the influential operating system created at Bell Labs in 1969 by Ken Thompson, Dennis Ritchie, and colleagues.",
+      "wiki": "Unix"
+    },
+    {
+      "name": "C",
+      "aliases": ["C language", "C programming language"],
+      "tier": 1,
+      "desc": "Dennis Ritchie developed the C programming language at Bell Labs in the early 1970s to write Unix.",
+      "wiki": "C (programming language)"
+    },
+    {
+      "name": "Transistor",
+      "aliases": ["point-contact transistor"],
+      "tier": 1,
+      "desc": "The first working point-contact transistor was invented at Bell Labs in 1947 by John Bardeen, Walter Brattain, and William Shockley.",
+      "wiki": "Transistor"
+    },
+    {
+      "name": "C++",
+      "aliases": ["C plus plus", "cpp"],
+      "tier": 2,
+      "desc": "Bjarne Stroustrup developed C++ at Bell Labs beginning in 1979 as an extension of C with classes.",
+      "wiki": "C++"
+    },
+    {
+      "name": "Plan 9 from Bell Labs",
+      "aliases": ["Plan 9", "Plan9"],
+      "tier": 2,
+      "desc": "Plan 9 is a distributed operating system developed at Bell Labs in the 1980s by the Unix team, introducing 9P and UTF-8.",
+      "wiki": "Plan 9 from Bell Labs"
+    },
+    {
+      "name": "UTF-8",
+      "aliases": ["UTF8", "universal character set transformation format 8-bit"],
+      "tier": 2,
+      "desc": "Ken Thompson and Rob Pike designed UTF-8 at Bell Labs in 1992 for Plan 9; it became the dominant Unicode encoding.",
+      "wiki": "UTF-8"
+    },
+    {
+      "name": "Laser",
+      "aliases": ["continuous-wave laser"],
+      "tier": 2,
+      "desc": "Bell Labs researchers proposed the laser concept and built the first continuous-wave laser, though the first working laser was demonstrated at Hughes Research Laboratories.",
+      "wiki": "Laser"
+    },
+    {
+      "name": "AWK",
+      "aliases": ["awk language"],
+      "tier": 3,
+      "desc": "AWK is a pattern-scanning language created at Bell Labs in 1977 by Alfred Aho, Peter Weinberger, and Brian Kernighan.",
+      "wiki": "AWK"
+    },
+    {
+      "name": "grep",
+      "aliases": ["global regular expression print"],
+      "tier": 3,
+      "desc": "grep, the global regular expression print tool, was written at Bell Labs by Ken Thompson and others in the early 1970s.",
+      "wiki": "Grep"
+    },
+    {
+      "name": "sed",
+      "aliases": ["stream editor"],
+      "tier": 3,
+      "desc": "sed is a Unix stream editor developed at Bell Labs by Lee E. McMahon in the 1970s.",
+      "wiki": "Sed"
+    },
+    {
+      "name": "make",
+      "aliases": ["GNU make", "make build tool"],
+      "tier": 3,
+      "desc": "Stuart Feldman created make at Bell Labs in 1976 to automate builds from dependency rules.",
+      "wiki": "Make (software)"
+    },
+    {
+      "name": "Information theory",
+      "aliases": ["Shannon information theory"],
+      "tier": 3,
+      "desc": "Claude Shannon founded information theory at Bell Labs with his 1948 paper 'A Mathematical Theory of Communication'.",
+      "wiki": "Information theory"
+    },
+    {
+      "name": "Bourne shell",
+      "aliases": ["sh", "Bourne sh"],
+      "tier": 4,
+      "desc": "Stephen Bourne wrote the Bourne shell at Bell Labs in the 1970s; its descendants include Bash and Dash.",
+      "wiki": "Bourne shell"
+    },
+    {
+      "name": "yacc",
+      "aliases": ["yet another compiler compiler"],
+      "tier": 4,
+      "desc": "Stephen C. Johnson developed yacc, a LALR parser generator, at Bell Labs in the 1970s.",
+      "wiki": "Yacc"
+    },
+    {
+      "name": "lex",
+      "aliases": ["lexical analyzer generator"],
+      "tier": 4,
+      "desc": "Mike Lesk and Eric Schmidt wrote lex, a lexical analyzer generator, at Bell Labs.",
+      "wiki": "Lex (software)"
+    },
+    {
+      "name": "9P",
+      "aliases": ["9P protocol", "Plan 9 file protocol"],
+      "tier": 4,
+      "desc": "9P is the file protocol used by Plan 9, designed at Bell Labs to access files and services uniformly over a network.",
+      "wiki": "9P (protocol)"
+    },
+    {
+      "name": "CCD",
+      "aliases": ["charge-coupled device", "charge coupled device"],
+      "tier": 4,
+      "desc": "Willard Boyle and George E. Smith invented the charge-coupled device at Bell Labs in 1969; it enabled digital imaging.",
+      "wiki": "Charge-coupled device"
+    },
+    {
+      "name": "Solar cell",
+      "aliases": ["silicon solar cell", "photovoltaic cell"],
+      "tier": 4,
+      "desc": "Bell Labs demonstrated the first practical silicon solar cell in 1954, with about 6% efficiency.",
+      "wiki": "Solar cell"
+    },
+    {
+      "name": "Hamming code",
+      "aliases": ["Hamming codes"],
+      "tier": 4,
+      "desc": "Richard Hamming created the Hamming code, an error-correcting code, at Bell Labs in 1950.",
+      "wiki": "Hamming code"
+    },
+    {
+      "name": "Telstar",
+      "aliases": ["Telstar 1"],
+      "tier": 4,
+      "desc": "Telstar 1, a communications satellite built by Bell Labs for AT&T, relayed the first live transatlantic television signals in 1962.",
+      "wiki": "Telstar"
+    },
+    {
+      "name": "Inferno",
+      "aliases": ["Inferno OS"],
+      "tier": 4,
+      "desc": "Inferno is a distributed operating system developed at Bell Labs in the 1990s, running on its Dis virtual machine and programmed in Limbo.",
+      "wiki": "Inferno (operating system)"
+    },
+    {
+      "name": "MOSFET",
+      "aliases": ["metal-oxide-semiconductor field-effect transistor", "MOS transistor"],
+      "tier": 4,
+      "desc": "Mohamed Atalla and Dawon Kahng invented the MOSFET at Bell Labs in 1959, the basis of modern electronics.",
+      "wiki": "MOSFET"
+    },
+    {
+      "name": "Touch-Tone",
+      "aliases": ["touch tone", "DTMF", "dual-tone multi-frequency"],
+      "tier": 5,
+      "desc": "Bell Labs developed Touch-Tone dialing in the early 1960s, replacing rotary pulses with dual-tone multifrequency signals.",
+      "wiki": "Touch-Tone"
+    },
+    {
+      "name": "SCCS",
+      "aliases": ["Source Code Control System"],
+      "tier": 5,
+      "desc": "Marc Rochkind developed the Source Code Control System at Bell Labs in 1972, an early version-control system.",
+      "wiki": "Source Code Control System"
+    },
+    {
+      "name": "diff",
+      "aliases": ["diff utility"],
+      "tier": 5,
+      "desc": "Douglas McIlroy wrote the original diff utility at Bell Labs in the early 1970s.",
+      "wiki": "Diff"
+    },
+    {
+      "name": "B",
+      "aliases": ["B language", "B programming language"],
+      "tier": 5,
+      "desc": "B is a programming language developed by Ken Thompson and Dennis Ritchie at Bell Labs around 1969; C succeeded it.",
+      "wiki": "B (programming language)"
+    },
+    {
+      "name": "S",
+      "aliases": ["S language", "S programming language"],
+      "tier": 5,
+      "desc": "S is a statistical programming language created at Bell Labs in 1976 by John Chambers and colleagues; R was inspired by it.",
+      "wiki": "S (programming language)"
+    },
+    {
+      "name": "troff",
+      "aliases": ["typesetter roff"],
+      "tier": 5,
+      "desc": "troff is the Bell Labs typesetting system written by Joe Ossanna in the 1970s, still used for Unix manuals.",
+      "wiki": "Troff"
+    },
+    {
+      "name": "m4",
+      "aliases": ["m4 macro processor"],
+      "tier": 5,
+      "desc": "m4 is a macro processor written by Dennis Ritchie and Brian Kernighan at Bell Labs in 1977.",
+      "wiki": "M4 (computer language)"
+    },
+    {
+      "name": "UUCP",
+      "aliases": ["Unix-to-Unix Copy"],
+      "tier": 5,
+      "desc": "UUCP, Unix-to-Unix Copy, was developed at Bell Labs in 1976 to transfer files and mail between Unix systems.",
+      "wiki": "UUCP"
+    },
+    {
+      "name": "Picturephone",
+      "aliases": ["PicturePhone", "videophone"],
+      "tier": 5,
+      "desc": "The Picturephone was a Bell Labs videophone demonstrated publicly at the 1964 New York World's Fair.",
+      "wiki": "Picturephone"
+    },
+    {
+      "name": "AMPS",
+      "aliases": ["Advanced Mobile Phone System", "analog cellular"],
+      "tier": 5,
+      "desc": "Advanced Mobile Phone System, the first analog cellular standard in North America, was developed at Bell Labs in the 1970s.",
+      "wiki": "Advanced Mobile Phone System"
+    },
+    {
+      "name": "Cfront",
+      "aliases": ["C++ compiler front end"],
+      "tier": 5,
+      "desc": "Cfront was Bjarne Stroustrup's first C++ compiler, written at Bell Labs and released in 1985.",
+      "wiki": "Cfront"
+    },
+    {
+      "name": "Portable C Compiler",
+      "aliases": ["pcc"],
+      "tier": 5,
+      "desc": "The Portable C Compiler, written by Stephen C. Johnson at Bell Labs, made C easy to port to new machines.",
+      "wiki": "Portable C Compiler"
+    },
+    {
+      "name": "Unix pipe",
+      "aliases": ["pipeline", "pipes"],
+      "tier": 5,
+      "desc": "Douglas McIlroy proposed and implemented the Unix pipe at Bell Labs in 1973, enabling small tools to be composed.",
+      "wiki": "Pipeline (Unix)"
+    },
+    {
+      "name": "Nyquist–Shannon sampling theorem",
+      "aliases": ["Nyquist-Shannon theorem", "sampling theorem"],
+      "tier": 5,
+      "desc": "Harry Nyquist and Claude Shannon developed the sampling theorem at Bell Labs, underpinning digital signal processing.",
+      "wiki": "Nyquist–Shannon sampling theorem"
+    },
+    {
+      "name": "AMPL",
+      "aliases": ["A Mathematical Programming Language"],
+      "tier": 5,
+      "desc": "AMPL is a mathematical modeling language developed at Bell Labs by Robert Fourer, David Gay, and Brian Kernighan.",
+      "wiki": "AMPL"
+    },
+    {
+      "name": "lint",
+      "aliases": ["lint tool"],
+      "tier": 5,
+      "desc": "lint is a C static analyzer written by Stephen C. Johnson at Bell Labs in 1978.",
+      "wiki": "Lint (software)"
+    },
+    {
+      "name": "KornShell",
+      "aliases": ["ksh", "Korn shell"],
+      "tier": 5,
+      "desc": "David Korn developed KornShell at Bell Labs in the early 1980s as a superset of the Bourne shell.",
+      "wiki": "KornShell"
+    },
+    {
+      "name": "Belle",
+      "aliases": ["Belle chess machine"],
+      "tier": 6,
+      "desc": "Belle was a chess computer built by Ken Thompson and Joe Condon at Bell Labs, among the strongest machines of its era.",
+      "wiki": "Belle (chess machine)"
+    },
+    {
+      "name": "Voder",
+      "aliases": ["Bell Labs Voder"],
+      "tier": 6,
+      "desc": "The Voder, a keyboard-operated speech synthesizer, was demonstrated by Bell Labs at the 1939 World's Fair.",
+      "wiki": "Voder"
+    },
+    {
+      "name": "eqn",
+      "aliases": ["eqn preprocessor"],
+      "tier": 6,
+      "desc": "eqn is a troff preprocessor for mathematical equations, created at Bell Labs by Brian Kernighan and Lorinda Cherry.",
+      "wiki": null
+    },
+    {
+      "name": "Ratfor",
+      "aliases": ["RATFOR", "rational Fortran"],
+      "tier": 6,
+      "desc": "Ratfor, a Fortran preprocessor adding C-like control flow, was created by Brian Kernighan at Bell Labs.",
+      "wiki": "Ratfor"
+    },
+    {
+      "name": "Limbo",
+      "aliases": ["Limbo language"],
+      "tier": 6,
+      "desc": "Limbo is a concurrent programming language created at Bell Labs for the Inferno operating system.",
+      "wiki": "Limbo (programming language)"
+    },
+    {
+      "name": "Newsqueak",
+      "aliases": ["Newsqueak language"],
+      "tier": 6,
+      "desc": "Newsqueak is a concurrent programming language developed by Rob Pike at Bell Labs; it influenced Go.",
+      "wiki": "Newsqueak"
+    },
+    {
+      "name": "rc shell",
+      "aliases": ["rc", "Plan 9 shell"],
+      "tier": 6,
+      "desc": "rc is the command shell of Plan 9 from Bell Labs, designed by Tom Duff with a simpler syntax than Bourne shell.",
+      "wiki": "Rc (Unix shell)"
+    },
+    {
+      "name": "sam",
+      "aliases": ["sam editor"],
+      "tier": 6,
+      "desc": "sam is a graphical text editor created by Rob Pike at Bell Labs for Unix and Plan 9.",
+      "wiki": "Sam (text editor)"
+    },
+    {
+      "name": "Acme",
+      "aliases": ["Acme editor"],
+      "tier": 6,
+      "desc": "Acme is a Plan 9 text editor and user interface by Rob Pike, controlled through mouse chords and 9P.",
+      "wiki": "Acme (text editor)"
+    },
+    {
+      "name": "8½",
+      "aliases": ["8 1/2", "Plan 9 window system"],
+      "tier": 6,
+      "desc": "8½ is the window system for Plan 9 from Bell Labs, named after Federico Fellini's film.",
+      "wiki": null
+    },
+    {
+      "name": "mk",
+      "aliases": ["mk build tool"],
+      "tier": 6,
+      "desc": "mk is the Plan 9 build tool developed at Bell Labs as a simpler successor to make.",
+      "wiki": null
+    },
+    {
+      "name": "Version 7 Unix",
+      "aliases": ["V7 Unix", "Seventh Edition Unix"],
+      "tier": 6,
+      "desc": "Version 7 Unix, released by Bell Labs in 1979, was the influential version that spread to universities and inspired BSD.",
+      "wiki": "Version 7 Unix"
+    },
+    {
+      "name": "bc",
+      "aliases": ["bc calculator", "basic calculator"],
+      "tier": 6,
+      "desc": "bc is an arbitrary-precision calculator language written at Bell Labs by Lorinda Cherry and Robert Morris.",
+      "wiki": "Bc (programming language)"
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["bash"],
+      "message": "Bash was created for the GNU Project by Brian Fox, not at Bell Labs."
+    },
+    {
+      "match": ["linux"],
+      "message": "Linux was created by Linus Torvalds; Bell Labs made Unix."
+    },
+    {
+      "match": ["go", "golang"],
+      "message": "Go was created at Google by former Bell Labs researchers, not at Bell Labs."
+    },
+    {
+      "match": ["python"],
+      "message": "Python was created by Guido van Rossum at CWI in the Netherlands."
+    },
+    {
+      "match": ["integrated circuit", "microchip"],
+      "message": "The integrated circuit was invented by Jack Kilby at Texas Instruments and Robert Noyce at Fairchild."
+    },
+    {
+      "match": ["ethernet"],
+      "message": "Ethernet was developed at Xerox PARC, not Bell Labs."
+    },
+    {
+      "match": ["java"],
+      "message": "Java was created at Sun Microsystems, not Bell Labs."
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "category": "game",
+  "prompt": "Name an open-source game",
+  "short": "Open-source game",
+  "answers": [
+    {
+      "name": "SuperTuxKart",
+      "aliases": ["STK"],
+      "tier": 1,
+      "desc": "Free and open-source 3D kart racing game starring Tux and other open-source mascots, with multiple tracks, vehicles, and online multiplayer.",
+      "wiki": "SuperTuxKart",
+      "url": "https://supertuxkart.net"
+    },
+    {
+      "name": "The Battle for Wesnoth",
+      "aliases": ["Wesnoth"],
+      "tier": 1,
+      "desc": "Free and open-source turn-based strategy game set in a high-fantasy world, known for hex-based combat, campaigns, and an active modding community.",
+      "wiki": "The Battle for Wesnoth",
+      "url": "https://www.wesnoth.org"
+    },
+    {
+      "name": "0 A.D.",
+      "aliases": ["0AD"],
+      "tier": 1,
+      "desc": "Free and open-source historical real-time strategy game by Wildfire Games, depicting ancient civilizations from 500 BC to 1 BC.",
+      "wiki": "0 A.D. (video game)",
+      "url": "https://play0ad.com"
+    },
+    {
+      "name": "OpenTTD",
+      "tier": 1,
+      "desc": "Open-source remake and expansion of Transport Tycoon Deluxe, focused on building transport networks for passengers, goods, and cargo.",
+      "wiki": "OpenTTD",
+      "url": "https://www.openttd.org"
+    },
+    {
+      "name": "Luanti",
+      "aliases": ["Minetest"],
+      "tier": 1,
+      "desc": "Free and open-source voxel game engine and sandbox formerly called Minetest, used to build blocky worlds and games.",
+      "wiki": "Luanti",
+      "url": "https://www.luanti.org"
+    },
+    {
+      "name": "NetHack",
+      "tier": 2,
+      "desc": "Classic free and open-source roguelike dungeon crawler, first released in 1987 and known for its depth, permadeath, and Yendor quest.",
+      "wiki": "NetHack",
+      "url": "https://www.nethack.org"
+    },
+    {
+      "name": "Xonotic",
+      "tier": 2,
+      "desc": "Free and open-source arena first-person shooter forked from Nexuiz, featuring fast movement, futuristic weapons, and community-run servers.",
+      "wiki": "Xonotic",
+      "url": "https://xonotic.org"
+    },
+    {
+      "name": "Cataclysm: Dark Days Ahead",
+      "aliases": ["CDDA", "Cataclysm DDA"],
+      "tier": 2,
+      "desc": "Open-source survival horror roguelike set in post-apocalyptic New England, with deep crafting, vehicle building, and turn-based combat.",
+      "wiki": "Cataclysm: Dark Days Ahead",
+      "url": "https://cataclysmdda.org"
+    },
+    {
+      "name": "2048",
+      "tier": 2,
+      "desc": "Open-source sliding-tile puzzle game by Gabriele Cirulli in which players combine numbered tiles to reach 2048; released on GitHub in 2014.",
+      "wiki": "2048 (video game)",
+      "url": "https://play2048.co"
+    },
+    {
+      "name": "Mindustry",
+      "tier": 2,
+      "desc": "Open-source tower-defense and factory-building game where players mine resources, build automated production lines, and defend against waves.",
+      "wiki": "Mindustry",
+      "url": "https://mindustrygame.github.io"
+    },
+    {
+      "name": "OpenRA",
+      "tier": 3,
+      "desc": "Open-source real-time strategy engine and remake of Command & Conquer, Red Alert, and Dune 2000, with modern multiplayer and modding support.",
+      "wiki": null,
+      "url": "https://www.openra.net"
+    },
+    {
+      "name": "Freeciv",
+      "tier": 3,
+      "desc": "Free and open-source turn-based strategy game inspired by Civilization, supporting single-player and multiplayer across many platforms.",
+      "wiki": "Freeciv",
+      "url": "https://freeciv.org"
+    },
+    {
+      "name": "Hedgewars",
+      "tier": 3,
+      "desc": "Free and open-source turn-based artillery game featuring teams of hedgehogs, destructible terrain, and a wide variety of weapons.",
+      "wiki": null,
+      "url": "https://hedgewars.org"
+    },
+    {
+      "name": "Teeworlds",
+      "tier": 3,
+      "desc": "Free and open-source 2D side-scrolling multiplayer shooter with grappling hooks, cartoon graphics, and fast-paced arena combat.",
+      "wiki": "Teeworlds",
+      "url": "https://www.teeworlds.com"
+    },
+    {
+      "name": "Widelands",
+      "tier": 3,
+      "desc": "Free and open-source real-time strategy and city-building game inspired by The Settlers, with economies, tribes, and military campaigns.",
+      "wiki": "Widelands",
+      "url": "https://www.widelands.org"
+    },
+    {
+      "name": "Endless Sky",
+      "tier": 3,
+      "desc": "Free and open-source space trading and combat game inspired by Escape Velocity, with a large galaxy, ship customization, and storylines.",
+      "wiki": "Endless Sky",
+      "url": "https://endless-sky.github.io"
+    },
+    {
+      "name": "Veloren",
+      "tier": 3,
+      "desc": "Free and open-source multiplayer voxel RPG written in Rust, featuring procedural terrain, crafting, combat, and exploration.",
+      "wiki": null,
+      "url": "https://veloren.net"
+    },
+    {
+      "name": "Warzone 2100",
+      "aliases": ["Warzone"],
+      "tier": 3,
+      "desc": "Open-source real-time strategy and tactics game originally released in 1999, featuring a persistent campaign and modular unit design.",
+      "wiki": "Warzone 2100",
+      "url": "https://wz2100.net"
+    },
+    {
+      "name": "SuperTux",
+      "tier": 3,
+      "desc": "Free and open-source 2D platformer starring Linux mascot Tux, inspired by Super Mario Bros. and featuring numerous fan-made levels.",
+      "wiki": "SuperTux",
+      "url": "https://www.supertux.org"
+    },
+    {
+      "name": "Frozen Bubble",
+      "tier": 3,
+      "desc": "Free and open-source puzzle game similar to Puzzle Bobble, where players shoot colored bubbles to clear matching groups.",
+      "wiki": "Frozen Bubble",
+      "url": "http://www.frozen-bubble.org"
+    },
+    {
+      "name": "Armagetron Advanced",
+      "aliases": ["Armagetron"],
+      "tier": 3,
+      "desc": "Free and open-source 3D light-cycle racing game based on Tron, with multiplayer matches and customizable game modes.",
+      "wiki": "Armagetron Advanced",
+      "url": "https://armagetronad.org"
+    },
+    {
+      "name": "FlightGear",
+      "aliases": ["FGFS"],
+      "tier": 3,
+      "desc": "Free and open-source flight simulator project started in 1997, offering realistic aircraft, scenery, and multiplayer flight.",
+      "wiki": "FlightGear",
+      "url": "https://www.flightgear.org"
+    },
+    {
+      "name": "OpenRCT2",
+      "tier": 3,
+      "desc": "Open-source reimplementation and expansion of RollerCoaster Tycoon 2, requiring the original game assets for full play.",
+      "wiki": "OpenRCT2",
+      "url": "https://openrct2.org"
+    },
+    {
+      "name": "OpenMW",
+      "aliases": ["Open Morrowind"],
+      "tier": 3,
+      "desc": "Open-source game engine recreation of The Elder Scrolls III: Morrowind, adding modern features while requiring Morrowind data files.",
+      "wiki": "OpenMW",
+      "url": "https://openmw.org"
+    },
+    {
+      "name": "OpenXcom",
+      "aliases": ["Open X-COM"],
+      "tier": 3,
+      "desc": "Open-source reimplementation of the original X-COM: UFO Defense engine, supporting mods and modern platforms while requiring game data.",
+      "wiki": null,
+      "url": "https://openxcom.org"
+    },
+    {
+      "name": "Simon Tatham's Portable Puzzle Collection",
+      "aliases": ["Simon Tatham's Puzzles"],
+      "tier": 3,
+      "desc": "Collection of small open-source logic puzzles by Simon Tatham, including Minesweeper, Sudoku, and Slant, available on many platforms.",
+      "wiki": null,
+      "url": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/"
+    },
+    {
+      "name": "Dungeon Crawl Stone Soup",
+      "aliases": ["DCSS", "Stone Soup"],
+      "tier": 3,
+      "desc": "Free and open-source roguelike dungeon crawler and successor to Linley's Dungeon Crawl, known for its races, backgrounds, and gods.",
+      "wiki": "Dungeon Crawl Stone Soup",
+      "url": "https://crawl.develz.org"
+    },
+    {
+      "name": "Shattered Pixel Dungeon",
+      "aliases": ["Shattered PD"],
+      "tier": 3,
+      "desc": "Open-source roguelike dungeon crawler for Android and desktop, expanding on Pixel Dungeon with new heroes, items, and balance changes.",
+      "wiki": null,
+      "url": "https://shatteredpixel.com/shatteredpd/"
+    },
+    {
+      "name": "Red Eclipse",
+      "tier": 4,
+      "desc": "Open-source arena first-person shooter forked from Cube 2: Sauerbraten, emphasizing parkour movement, editing, and multiplayer.",
+      "wiki": "Red Eclipse",
+      "url": "https://www.redeclipse.net"
+    },
+    {
+      "name": "BZFlag",
+      "tier": 4,
+      "desc": "Free and open-source multiplayer tank game with capture-the-flag modes, currently maintained by the BZFlag project.",
+      "wiki": "BZFlag",
+      "url": "https://www.bzflag.org"
+    },
+    {
+      "name": "Cube 2: Sauerbraten",
+      "aliases": ["Sauerbraten", "Cube 2"],
+      "tier": 4,
+      "desc": "Open-source first-person shooter and game engine known for in-game level editing, fast movement, and community-made maps.",
+      "wiki": "Cube 2: Sauerbraten",
+      "url": "https://sauerbraten.org"
+    },
+    {
+      "name": "OpenArena",
+      "tier": 4,
+      "desc": "Free and open-source first-person shooter based on the Quake III Arena engine, with free assets and multiplayer arena combat.",
+      "wiki": "OpenArena",
+      "url": "https://openarena.ws"
+    },
+    {
+      "name": "The Dark Mod",
+      "aliases": ["Dark Mod", "TDM"],
+      "tier": 4,
+      "desc": "Free and open-source first-person stealth game inspired by Thief, with a mission editor and many fan-made missions.",
+      "wiki": "The Dark Mod",
+      "url": "https://www.thedarkmod.com"
+    },
+    {
+      "name": "Oolite",
+      "tier": 4,
+      "desc": "Free and open-source space trading and combat simulator inspired by Elite, written in Objective-C and highly moddable.",
+      "wiki": "Oolite (video game)",
+      "url": "https://oolite.space"
+    },
+    {
+      "name": "Naev",
+      "tier": 4,
+      "desc": "Free and open-source 2D space trading and combat game inspired by Escape Velocity, featuring a large universe and story missions.",
+      "wiki": null,
+      "url": "https://naev.org"
+    },
+    {
+      "name": "FreeOrion",
+      "tier": 4,
+      "desc": "Free and open-source turn-based 4X space strategy game inspired by Master of Orion, with empire building, diplomacy, and combat.",
+      "wiki": null,
+      "url": "https://www.freeorion.org"
+    },
+    {
+      "name": "UFO: Alien Invasion",
+      "aliases": ["UFO AI", "UFOAI"],
+      "tier": 4,
+      "desc": "Free and open-source turn-based strategy game inspired by X-COM, where players defend Earth from an alien invasion.",
+      "wiki": "UFO: Alien Invasion",
+      "url": "https://ufoai.org"
+    },
+    {
+      "name": "Zero-K",
+      "aliases": ["ZeroK"],
+      "tier": 4,
+      "desc": "Free and open-source real-time strategy game built on the Spring engine, featuring physics-based combat and a large unit roster.",
+      "wiki": "Zero-K",
+      "url": "https://zero-k.info"
+    },
+    {
+      "name": "Beyond All Reason",
+      "aliases": ["BAR"],
+      "tier": 4,
+      "desc": "Free and open-source real-time strategy game built on the Recoil engine, featuring large-scale battles and Total Annihilation-style gameplay.",
+      "wiki": "Beyond All Reason",
+      "url": "https://www.beyondallreason.info"
+    },
+    {
+      "name": "Simutrans",
+      "tier": 4,
+      "desc": "Free and open-source transport simulation game where players build and manage rail, road, air, and water networks.",
+      "wiki": "Simutrans",
+      "url": "https://www.simutrans.com"
+    },
+    {
+      "name": "MegaGlest",
+      "tier": 4,
+      "desc": "Free and open-source real-time strategy game with fantasy factions, resource gathering, and multiplayer, forked from Glest.",
+      "wiki": "MegaGlest",
+      "url": "https://megaglest.org"
+    },
+    {
+      "name": "TORCS",
+      "aliases": ["The Open Racing Car Simulator"],
+      "tier": 4,
+      "desc": "Open-source 3D racing car simulator with realistic physics, AI opponents, and support for many platforms and mods.",
+      "wiki": "TORCS"
+    },
+    {
+      "name": "Rigs of Rods",
+      "aliases": ["RoR"],
+      "tier": 4,
+      "desc": "Free and open-source vehicle simulation game using soft-body physics for trucks, cars, aircraft, and destruction.",
+      "wiki": "Rigs of Rods",
+      "url": "https://www.rigsofrods.org"
+    },
+    {
+      "name": "OpenLoco",
+      "tier": 4,
+      "desc": "Open-source reimplementation of Chris Sawyer's Locomotion, adding modern features while requiring the original game data.",
+      "wiki": null,
+      "url": "https://openloco.io"
+    },
+    {
+      "name": "CorsixTH",
+      "tier": 4,
+      "desc": "Open-source reimplementation of Theme Hospital, adding modern resolutions and mod support while requiring original game data.",
+      "wiki": null,
+      "url": "https://corsixth.com"
+    },
+    {
+      "name": "Daggerfall Unity",
+      "aliases": ["DFU"],
+      "tier": 4,
+      "desc": "Open-source recreation of The Elder Scrolls II: Daggerfall in the Unity engine, requiring the original freeware game data.",
+      "wiki": null,
+      "url": "https://www.dfworkshop.net"
+    },
+    {
+      "name": "Brogue",
+      "tier": 5,
+      "desc": "Free and open-source roguelike created by Brian Walker, known for its elegant design, procedural dungeons, and ASCII graphics.",
+      "wiki": "Brogue (video game)"
+    },
+    {
+      "name": "Angband",
+      "tier": 5,
+      "desc": "Free and open-source dungeon-crawling roguelike derived from Moria and inspired by Tolkien, with deep item and monster systems.",
+      "wiki": "Angband (video game)",
+      "url": "https://angband.github.io/angband/"
+    },
+    {
+      "name": "DDraceNetwork",
+      "aliases": ["DDNet"],
+      "tier": 5,
+      "desc": "Open-source cooperative platformer built on Teeworlds, where teams use grappling hooks and weapons to complete race maps.",
+      "wiki": null,
+      "url": "https://ddnet.org"
+    },
+    {
+      "name": "Warsow",
+      "aliases": ["War§ow"],
+      "tier": 5,
+      "desc": "Open-source arena first-person shooter known for its cel-shaded visuals, movement tricks, and competitive multiplayer.",
+      "wiki": "Warsow (video game)"
+    },
+    {
+      "name": "Tremulous",
+      "tier": 5,
+      "desc": "Free and open-source asymmetric team shooter combining first-person combat with real-time strategy elements.",
+      "wiki": "Tremulous",
+      "url": "https://tremulous.net"
+    },
+    {
+      "name": "Unvanquished",
+      "tier": 5,
+      "desc": "Free and open-source first-person shooter and real-time strategy hybrid, developed as a successor to Tremulous.",
+      "wiki": "Unvanquished (video game)",
+      "url": "https://unvanquished.net"
+    },
+    {
+      "name": "Nexuiz",
+      "tier": 5,
+      "desc": "Free and open-source arena first-person shooter released in 2005, using the DarkPlaces engine and later forking into Xonotic.",
+      "wiki": "Nexuiz"
+    },
+    {
+      "name": "OpenClonk",
+      "tier": 5,
+      "desc": "Free and open-source 2D multiplayer action game about small humanoids mining, building, and fighting in destructible environments.",
+      "wiki": "OpenClonk",
+      "url": "https://www.openclonk.org"
+    },
+    {
+      "name": "The Mana World",
+      "aliases": ["TMW"],
+      "tier": 5,
+      "desc": "Free and open-source 2D MMORPG with pixel art, quests, and a player-driven economy, inspired by early console RPGs.",
+      "wiki": null,
+      "url": "https://www.themanaworld.org"
+    },
+    {
+      "name": "PlaneShift",
+      "tier": 5,
+      "desc": "Free-to-play, open-source 3D MMORPG with a fantasy setting, developed by a volunteer community.",
+      "wiki": "PlaneShift (video game)",
+      "url": "https://www.planeshift.it"
+    },
+    {
+      "name": "Pioneer",
+      "aliases": ["Pioneer Space Sim"],
+      "tier": 5,
+      "desc": "Free and open-source space trading and combat simulator inspired by Frontier: Elite II, with procedural planets and missions.",
+      "wiki": "Pioneer (video game)",
+      "url": "https://pioneerspacesim.net"
+    },
+    {
+      "name": "HyperRogue",
+      "tier": 5,
+      "desc": "Free and open-source roguelike set in a hyperbolic plane, with unusual geometry, many worlds, and turn-based combat.",
+      "wiki": "HyperRogue",
+      "url": "https://www.roguetemple.com/z/hyper/"
+    },
+    {
+      "name": "Unciv",
+      "tier": 5,
+      "desc": "Open-source Android and desktop remake of Civilization V, with turn-based empire building, mods, and no ads.",
+      "wiki": null,
+      "url": "https://github.com/yairm210/Unciv"
+    },
+    {
+      "name": "Kobo Deluxe",
+      "tier": 6,
+      "desc": "Open-source scrolling shooter with vector-style graphics, originally derived from the arcade game XKobo.",
+      "wiki": null
+    },
+    {
+      "name": "Abuse",
+      "tier": 6,
+      "desc": "Run-and-gun platform shooter released in 1996; its source code was later released, and it is available as free software.",
+      "wiki": "Abuse (video game)"
+    },
+    {
+      "name": "OpenCity",
+      "tier": 6,
+      "desc": "Discontinued open-source 3D city-building game similar to SimCity, started in 2003.",
+      "wiki": "OpenCity"
+    },
+    {
+      "name": "Crossfire",
+      "aliases": ["Crossfire MMORPG"],
+      "tier": 6,
+      "desc": "Free and open-source multiplayer online role-playing game begun in 1992, with a tile-based world and many skills.",
+      "wiki": "Crossfire (1992 video game)",
+      "url": "https://crossfire.real-time.com"
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["minecraft"],
+      "message": "Minecraft is proprietary software owned by Mojang and Microsoft, not an open-source game."
+    },
+    {
+      "match": ["fortnite"],
+      "message": "Fortnite is a proprietary game by Epic Games, not open source."
+    },
+    {
+      "match": ["dwarf fortress"],
+      "message": "Dwarf Fortress is proprietary freeware; its source code is not released under an open-source license."
+    },
+    {
+      "match": ["counter-strike", "counter strike"],
+      "message": "Counter-Strike is a proprietary Valve game, not open source."
+    },
+    {
+      "match": ["among us"],
+      "message": "Among Us is proprietary software by Innersloth, not open source."
+    },
+    {
+      "match": ["roblox"],
+      "message": "Roblox is a proprietary platform and game, not open source."
+    }
+  ]
+}

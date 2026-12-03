@@ -1,0 +1,522 @@
+{
+  "category": "social",
+  "prompt": "Name a social media app",
+  "short": "Social media app",
+  "answers": [
+    {
+      "name": "Facebook",
+      "aliases": [
+        "fb",
+        "meta facebook"
+      ],
+      "tier": 1,
+      "desc": "Facebook is Meta's mainstream social networking platform for profiles, groups, and feeds.",
+      "wiki": "Facebook",
+      "url": "https://facebook.com"
+    },
+    {
+      "name": "Instagram",
+      "aliases": [
+        "insta",
+        "ig"
+      ],
+      "tier": 1,
+      "desc": "Instagram is Meta's photo- and video-sharing social network built around reels, stories, and feeds.",
+      "wiki": "Instagram",
+      "url": "https://instagram.com"
+    },
+    {
+      "name": "TikTok",
+      "tier": 1,
+      "desc": "TikTok is ByteDance's short-form video social platform with algorithmic feeds and creator tools.",
+      "wiki": "TikTok",
+      "url": "https://tiktok.com"
+    },
+    {
+      "name": "X",
+      "aliases": [
+        "twitter",
+        "x.com"
+      ],
+      "tier": 1,
+      "desc": "X, formerly Twitter, is a microblogging social network owned by Elon Musk's X Corp.",
+      "wiki": "X (social network)",
+      "url": "https://x.com"
+    },
+    {
+      "name": "Reddit",
+      "tier": 1,
+      "desc": "Reddit is a social news and discussion platform organized around user-created communities called subreddits.",
+      "wiki": "Reddit",
+      "url": "https://reddit.com"
+    },
+    {
+      "name": "Snapchat",
+      "aliases": [
+        "snap"
+      ],
+      "tier": 1,
+      "desc": "Snapchat is Snap Inc.'s multimedia messaging and social app known for disappearing posts and stories.",
+      "wiki": "Snapchat",
+      "url": "https://snapchat.com"
+    },
+    {
+      "name": "YouTube",
+      "aliases": [
+        "yt"
+      ],
+      "tier": 1,
+      "desc": "YouTube is Google's video-sharing social platform with channels, subscriptions, comments, and shorts.",
+      "wiki": "YouTube",
+      "url": "https://youtube.com"
+    },
+    {
+      "name": "Mastodon",
+      "aliases": [
+        "mastodon social"
+      ],
+      "tier": 2,
+      "desc": "Mastodon is a free, open-source, decentralized social network built on the ActivityPub protocol.",
+      "wiki": "Mastodon (social network)",
+      "url": "https://joinmastodon.org"
+    },
+    {
+      "name": "LinkedIn",
+      "aliases": [
+        "linked in"
+      ],
+      "tier": 2,
+      "desc": "LinkedIn is Microsoft's professional networking and social platform for jobs, careers, and industry content.",
+      "wiki": "LinkedIn",
+      "url": "https://linkedin.com"
+    },
+    {
+      "name": "Tumblr",
+      "tier": 2,
+      "desc": "Tumblr is a microblogging and social platform known for fandom communities, reblogs, and visual posts.",
+      "wiki": "Tumblr",
+      "url": "https://tumblr.com"
+    },
+    {
+      "name": "MySpace",
+      "tier": 2,
+      "desc": "Myspace is a social networking site that dominated the 2000s and later pivoted toward music.",
+      "wiki": "Myspace",
+      "url": "https://myspace.com"
+    },
+    {
+      "name": "Bluesky",
+      "aliases": [
+        "bsky"
+      ],
+      "tier": 3,
+      "desc": "Bluesky is a decentralized microblogging social network built on the AT Protocol.",
+      "wiki": "Bluesky",
+      "url": "https://bsky.app"
+    },
+    {
+      "name": "Threads",
+      "aliases": [
+        "threads app"
+      ],
+      "tier": 3,
+      "desc": "Threads is Meta's text-based social network linked to Instagram and the fediverse.",
+      "wiki": "Threads (social network)",
+      "url": "https://threads.net"
+    },
+    {
+      "name": "Pinterest",
+      "tier": 3,
+      "desc": "Pinterest is a visual discovery and social bookmarking platform built around pins and boards.",
+      "wiki": "Pinterest",
+      "url": "https://pinterest.com"
+    },
+    {
+      "name": "Discord",
+      "aliases": [
+        "discord app"
+      ],
+      "tier": 3,
+      "desc": "Discord is a chat and community platform with servers, channels, voice, and video, popular with gamers.",
+      "wiki": "Discord",
+      "url": "https://discord.com"
+    },
+    {
+      "name": "Twitch",
+      "tier": 3,
+      "desc": "Twitch is Amazon's live-streaming social platform focused on gaming, creators, and chat.",
+      "wiki": "Twitch (service)",
+      "url": "https://twitch.tv"
+    },
+    {
+      "name": "Lemmy",
+      "aliases": [
+        "lemmy social"
+      ],
+      "tier": 3,
+      "desc": "Lemmy is a free, open-source, federated link-aggregator and discussion platform, similar to Reddit.",
+      "wiki": "Lemmy (social network)",
+      "url": "https://join-lemmy.org"
+    },
+    {
+      "name": "Pixelfed",
+      "tier": 3,
+      "desc": "Pixelfed is a free, open-source, federated photo-sharing social network built on ActivityPub.",
+      "wiki": "Pixelfed",
+      "url": "https://pixelfed.org"
+    },
+    {
+      "name": "PeerTube",
+      "tier": 3,
+      "desc": "PeerTube is a free, open-source, federated video-sharing platform using peer-to-peer delivery.",
+      "wiki": "PeerTube",
+      "url": "https://joinpeertube.org"
+    },
+    {
+      "name": "Vimeo",
+      "tier": 4,
+      "desc": "Vimeo is a video-sharing platform popular with filmmakers and creative professionals.",
+      "wiki": "Vimeo",
+      "url": "https://vimeo.com"
+    },
+    {
+      "name": "Dailymotion",
+      "tier": 4,
+      "desc": "Dailymotion is a French video-sharing platform and one of YouTube's older competitors.",
+      "wiki": "Dailymotion",
+      "url": "https://dailymotion.com"
+    },
+    {
+      "name": "WeChat",
+      "aliases": [
+        "weixin"
+      ],
+      "tier": 4,
+      "desc": "WeChat is Tencent's Chinese super-app combining messaging, social feeds, payments, and mini-programs.",
+      "wiki": "WeChat",
+      "url": "https://wechat.com"
+    },
+    {
+      "name": "VK",
+      "aliases": [
+        "vk.com",
+        "vkontakte"
+      ],
+      "tier": 4,
+      "desc": "VK is a major Russian social network with feeds, communities, messaging, and media.",
+      "wiki": "VK (service)",
+      "url": "https://vk.com"
+    },
+    {
+      "name": "Weibo",
+      "aliases": [
+        "sina weibo"
+      ],
+      "tier": 4,
+      "desc": "Weibo is a Chinese microblogging social platform, often compared to Twitter/X.",
+      "wiki": "Weibo",
+      "url": "https://weibo.com"
+    },
+    {
+      "name": "Douyin",
+      "tier": 4,
+      "desc": "Douyin is ByteDance's Chinese short-video social platform and the sister app of TikTok.",
+      "wiki": "Douyin",
+      "url": "https://douyin.com"
+    },
+    {
+      "name": "Bilibili",
+      "tier": 4,
+      "desc": "Bilibili is a Chinese video-sharing and community platform focused on animation, gaming, and creators.",
+      "wiki": "Bilibili",
+      "url": "https://bilibili.com"
+    },
+    {
+      "name": "Misskey",
+      "tier": 4,
+      "desc": "Misskey is a free, open-source, federated microblogging platform from Japan with a customizable UI.",
+      "wiki": "Misskey",
+      "url": "https://misskey.page"
+    },
+    {
+      "name": "Pleroma",
+      "tier": 4,
+      "desc": "Pleroma is a lightweight, free, open-source federated microblogging server compatible with ActivityPub.",
+      "wiki": "Pleroma (software)",
+      "url": "https://pleroma.social"
+    },
+    {
+      "name": "Friendica",
+      "tier": 4,
+      "desc": "Friendica is a free, open-source, federated social network that can bridge multiple protocols.",
+      "wiki": "Friendica",
+      "url": "https://friendi.ca"
+    },
+    {
+      "name": "Diaspora",
+      "aliases": [
+        "diaspora*"
+      ],
+      "tier": 4,
+      "desc": "Diaspora is a free, open-source, decentralized social network of independently run pods.",
+      "wiki": "Diaspora (social network)",
+      "url": "https://diasporafoundation.org"
+    },
+    {
+      "name": "Nostr",
+      "tier": 4,
+      "desc": "Nostr is an open, decentralized protocol for social networking with censorship-resistant relays and clients.",
+      "wiki": "Nostr",
+      "url": "https://nostr.com"
+    },
+    {
+      "name": "Truth Social",
+      "tier": 4,
+      "desc": "Truth Social is a social media platform launched by Trump Media & Technology Group.",
+      "wiki": "Truth Social",
+      "url": "https://truthsocial.com"
+    },
+    {
+      "name": "Rumble",
+      "tier": 4,
+      "desc": "Rumble is a video-sharing platform popular with right-leaning creators and commentators.",
+      "wiki": "Rumble (company)",
+      "url": "https://rumble.com"
+    },
+    {
+      "name": "Odysee",
+      "tier": 4,
+      "desc": "Odysee is a video-sharing platform built on the LBRY protocol, emphasizing creator independence.",
+      "wiki": "Odysee",
+      "url": "https://odysee.com"
+    },
+    {
+      "name": "Kick",
+      "tier": 4,
+      "desc": "Kick is a live-streaming platform that competes with Twitch, focused on creators and gambling content.",
+      "wiki": "Kick (service)",
+      "url": "https://kick.com"
+    },
+    {
+      "name": "Clubhouse",
+      "tier": 5,
+      "desc": "Clubhouse is an audio-only social app built around live drop-in conversations and rooms.",
+      "wiki": "Clubhouse (app)",
+      "url": "https://clubhouse.com"
+    },
+    {
+      "name": "BeReal",
+      "tier": 5,
+      "desc": "BeReal is a photo-sharing social app that prompts users to post one unedited photo a day.",
+      "wiki": "BeReal",
+      "url": "https://bere.al"
+    },
+    {
+      "name": "Flickr",
+      "tier": 5,
+      "desc": "Flickr is a photo-sharing and social community site popular with photographers.",
+      "wiki": "Flickr",
+      "url": "https://flickr.com"
+    },
+    {
+      "name": "DeviantArt",
+      "tier": 5,
+      "desc": "DeviantArt is an online art community and portfolio platform for artists and fans.",
+      "wiki": "DeviantArt",
+      "url": "https://deviantart.com"
+    },
+    {
+      "name": "Letterboxd",
+      "tier": 5,
+      "desc": "Letterboxd is a social film-discovery platform for rating, reviewing, and listing movies.",
+      "wiki": "Letterboxd",
+      "url": "https://letterboxd.com"
+    },
+    {
+      "name": "Strava",
+      "tier": 5,
+      "desc": "Strava is a fitness-focused social network for tracking runs, rides, and other activities.",
+      "wiki": "Strava",
+      "url": "https://strava.com"
+    },
+    {
+      "name": "Goodreads",
+      "tier": 5,
+      "desc": "Goodreads is Amazon's social cataloging site for tracking, rating, and reviewing books.",
+      "wiki": "Goodreads",
+      "url": "https://goodreads.com"
+    },
+    {
+      "name": "SoundCloud",
+      "tier": 5,
+      "desc": "SoundCloud is an audio-sharing and social platform for music creators and listeners.",
+      "wiki": "SoundCloud",
+      "url": "https://soundcloud.com"
+    },
+    {
+      "name": "Imgur",
+      "tier": 5,
+      "desc": "Imgur is an image-hosting and community platform known for viral galleries and memes.",
+      "wiki": "Imgur",
+      "url": "https://imgur.com"
+    },
+    {
+      "name": "VRChat",
+      "tier": 5,
+      "desc": "VRChat is a social virtual-reality platform where users meet in user-created worlds.",
+      "wiki": "VRChat",
+      "url": "https://vrchat.com"
+    },
+    {
+      "name": "GoToSocial",
+      "tier": 5,
+      "desc": "GoToSocial is a lightweight, open-source ActivityPub server for federated social networking.",
+      "wiki": null,
+      "url": "https://gotosocial.org"
+    },
+    {
+      "name": "Akkoma",
+      "tier": 5,
+      "desc": "Akkoma is a fork of Pleroma, offering a lightweight, open-source federated microblogging server.",
+      "wiki": null,
+      "url": "https://akkoma.dev"
+    },
+    {
+      "name": "Hubzilla",
+      "tier": 5,
+      "desc": "Hubzilla is a free, open-source decentralized social platform with nomadic identity and multiple services.",
+      "wiki": null,
+      "url": "https://hubzilla.org"
+    },
+    {
+      "name": "GNU social",
+      "aliases": [
+        "gnusocial"
+      ],
+      "tier": 5,
+      "desc": "GNU social is a free, open-source federated microblogging server and a precursor to Mastodon.",
+      "wiki": "GNU social",
+      "url": "https://gnusocial.network"
+    },
+    {
+      "name": "Scuttlebutt",
+      "aliases": [
+        "secure scuttlebutt",
+        "ssb"
+      ],
+      "tier": 5,
+      "desc": "Secure Scuttlebutt is a decentralized social protocol based on peer-to-peer gossip between friends.",
+      "wiki": "Secure Scuttlebutt",
+      "url": "https://scuttlebutt.nz"
+    },
+    {
+      "name": "Funkwhale",
+      "tier": 5,
+      "desc": "Funkwhale is a free, open-source, federated platform for sharing and streaming music.",
+      "wiki": null,
+      "url": "https://funkwhale.audio"
+    },
+    {
+      "name": "Cohost",
+      "tier": 5,
+      "desc": "Cohost was an ad-free, community-focused social media platform that shut down in 2025.",
+      "wiki": "Cohost"
+    },
+    {
+      "name": "Owncast",
+      "tier": 6,
+      "desc": "Owncast is free, open-source, self-hosted live-streaming software with built-in chat.",
+      "wiki": null,
+      "url": "https://owncast.online"
+    },
+    {
+      "name": "Mbin",
+      "tier": 6,
+      "desc": "Mbin is a free, open-source federated content aggregator formed from the merger of Kbin and Fedia.",
+      "wiki": null,
+      "url": "https://mbin.org"
+    },
+    {
+      "name": "PieFed",
+      "aliases": [
+        "pie fed"
+      ],
+      "tier": 6,
+      "desc": "PieFed is an open-source, federated link-aggregation platform in the Threadiverse.",
+      "wiki": null,
+      "url": "https://piefed.social"
+    },
+    {
+      "name": "Renren",
+      "tier": 6,
+      "desc": "Renren was a Chinese social networking site often called China's Facebook; it declined after 2011.",
+      "wiki": "Renren"
+    },
+    {
+      "name": "Orkut",
+      "tier": 6,
+      "desc": "Orkut was Google's early social networking service, hugely popular in Brazil before shutting in 2014.",
+      "wiki": "Orkut"
+    },
+    {
+      "name": "Friendster",
+      "tier": 6,
+      "desc": "Friendster was an early social networking site founded in 2002, predating Facebook.",
+      "wiki": "Friendster"
+    },
+    {
+      "name": "Google+",
+      "aliases": [
+        "google plus",
+        "g+"
+      ],
+      "tier": 6,
+      "desc": "Google+ was Google's social network, launched in 2011 and shut down for consumers in 2019.",
+      "wiki": "Google+"
+    },
+    {
+      "name": "Vine",
+      "tier": 6,
+      "desc": "Vine was a short-form looping-video social app owned by Twitter, shut down in 2017.",
+      "wiki": "Vine (service)"
+    }
+  ],
+  "invalid": [
+    {
+      "match": [
+        "whatsapp"
+      ],
+      "message": "WhatsApp is a messaging app, not a social media platform."
+    },
+    {
+      "match": [
+        "telegram"
+      ],
+      "message": "Telegram is a messaging app, not social media."
+    },
+    {
+      "match": [
+        "signal"
+      ],
+      "message": "Signal is a messaging app, not a social media platform."
+    },
+    {
+      "match": [
+        "slack"
+      ],
+      "message": "Slack is workplace chat software, not social media."
+    },
+    {
+      "match": [
+        "zoom"
+      ],
+      "message": "Zoom is video-conferencing software, not social media."
+    },
+    {
+      "match": [
+        "email"
+      ],
+      "message": "Email is a communication protocol, not a social media app."
+    }
+  ]
+}

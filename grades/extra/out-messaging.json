@@ -1,0 +1,476 @@
+{
+  "category": "messaging",
+  "prompt": "Name a FOSS messaging app",
+  "short": "FOSS messaging app",
+  "answers": [
+    {
+      "name": "Signal",
+      "aliases": [
+        "signal messenger",
+        "signal app"
+      ],
+      "tier": 1,
+      "desc": "Signal is a free, open-source, end-to-end encrypted messaging app run by a nonprofit foundation.",
+      "wiki": "Signal (software)",
+      "url": "https://signal.org"
+    },
+    {
+      "name": "Element",
+      "aliases": [
+        "element matrix",
+        "riot.im"
+      ],
+      "tier": 1,
+      "desc": "Element is an open-source Matrix client with encrypted chats, calls, and bridges to other networks.",
+      "wiki": "Element (software)",
+      "url": "https://element.io"
+    },
+    {
+      "name": "Matrix",
+      "aliases": [
+        "matrix protocol"
+      ],
+      "tier": 2,
+      "desc": "Matrix is an open, decentralized communication protocol for real-time messaging and VoIP.",
+      "wiki": "Matrix (protocol)",
+      "url": "https://matrix.org"
+    },
+    {
+      "name": "XMPP",
+      "aliases": [
+        "jabber"
+      ],
+      "tier": 2,
+      "desc": "XMPP is an open XML-based messaging protocol, formerly known as Jabber, used by many federated chat apps.",
+      "wiki": "XMPP",
+      "url": "https://xmpp.org"
+    },
+    {
+      "name": "IRC",
+      "aliases": [
+        "internet relay chat"
+      ],
+      "tier": 2,
+      "desc": "IRC is a long-running open text-chat protocol built on networks of servers and channels.",
+      "wiki": "IRC",
+      "url": "https://ircv3.net"
+    },
+    {
+      "name": "Briar",
+      "aliases": [
+        "briar app"
+      ],
+      "tier": 2,
+      "desc": "Briar is an open-source, peer-to-peer messenger that syncs over Tor or local networks and works offline.",
+      "wiki": "Briar (software)",
+      "url": "https://briarproject.org"
+    },
+    {
+      "name": "Session",
+      "aliases": [
+        "session messenger"
+      ],
+      "tier": 3,
+      "desc": "Session is an open-source, decentralized messenger built on a fork of the Signal Protocol and onion routing.",
+      "wiki": "Session (software)",
+      "url": "https://getsession.org"
+    },
+    {
+      "name": "SimpleX Chat",
+      "aliases": [
+        "simplex"
+      ],
+      "tier": 3,
+      "desc": "SimpleX Chat is an open-source messenger that uses no user identifiers and routes messages through relay servers.",
+      "wiki": "SimpleX Chat",
+      "url": "https://simplex.chat"
+    },
+    {
+      "name": "Tox",
+      "aliases": [
+        "tox protocol"
+      ],
+      "tier": 3,
+      "desc": "Tox is an open-source, peer-to-peer instant messaging and calling protocol designed as a Skype replacement.",
+      "wiki": "Tox (protocol)",
+      "url": "https://tox.chat"
+    },
+    {
+      "name": "Jami",
+      "aliases": [
+        "gnu ring",
+        "ring"
+      ],
+      "tier": 3,
+      "desc": "Jami, formerly Ring, is an open-source, distributed peer-to-peer messaging and calling app.",
+      "wiki": "Jami (software)",
+      "url": "https://jami.net"
+    },
+    {
+      "name": "Wire",
+      "aliases": [
+        "wire messenger"
+      ],
+      "tier": 3,
+      "desc": "Wire is an open-source messaging app with end-to-end encryption, aimed at both consumers and businesses.",
+      "wiki": "Wire (software)",
+      "url": "https://wire.com"
+    },
+    {
+      "name": "Rocket.Chat",
+      "aliases": [
+        "rocketchat",
+        "rocket chat"
+      ],
+      "tier": 3,
+      "desc": "Rocket.Chat is an open-source team communication platform with channels, direct messages, and video calls.",
+      "wiki": "Rocket.Chat",
+      "url": "https://rocket.chat"
+    },
+    {
+      "name": "Mattermost",
+      "tier": 3,
+      "desc": "Mattermost is an open-source, self-hostable team messaging platform positioned as a Slack alternative.",
+      "wiki": "Mattermost",
+      "url": "https://mattermost.com"
+    },
+    {
+      "name": "Zulip",
+      "aliases": [
+        "zulip chat"
+      ],
+      "tier": 3,
+      "desc": "Zulip is an open-source team chat app built around threaded conversations and topics.",
+      "wiki": "Zulip",
+      "url": "https://zulip.com"
+    },
+    {
+      "name": "Revolt",
+      "aliases": [
+        "revolt chat",
+        "stoat"
+      ],
+      "tier": 3,
+      "desc": "Revolt, now Stoat, is an open-source chat platform with servers, channels, and voice, modeled on Discord.",
+      "wiki": "Stoat (software)",
+      "url": "https://revolt.chat"
+    },
+    {
+      "name": "Delta Chat",
+      "aliases": [
+        "deltachat"
+      ],
+      "tier": 3,
+      "desc": "Delta Chat is an open-source messenger that uses email as its transport and works with existing mail accounts.",
+      "wiki": null,
+      "url": "https://delta.chat"
+    },
+    {
+      "name": "Pidgin",
+      "aliases": [
+        "pidgin im"
+      ],
+      "tier": 3,
+      "desc": "Pidgin is a free, multi-protocol desktop chat client supporting XMPP, IRC, and other networks.",
+      "wiki": "Pidgin (software)",
+      "url": "https://pidgin.im"
+    },
+    {
+      "name": "Nextcloud Talk",
+      "tier": 4,
+      "desc": "Nextcloud Talk is an open-source chat and video-call app that integrates with Nextcloud.",
+      "wiki": null,
+      "url": "https://nextcloud.com/talk/"
+    },
+    {
+      "name": "Fractal",
+      "aliases": [
+        "fractal matrix"
+      ],
+      "tier": 4,
+      "desc": "Fractal is an open-source Matrix client for GNOME, written in Rust.",
+      "wiki": "Fractal (software)",
+      "url": "https://gitlab.gnome.org/GNOME/fractal"
+    },
+    {
+      "name": "Nheko",
+      "tier": 4,
+      "desc": "Nheko is a lightweight, open-source Matrix desktop client built with Qt.",
+      "wiki": null,
+      "url": "https://github.com/Nheko-Reborn/nheko"
+    },
+    {
+      "name": "FluffyChat",
+      "tier": 4,
+      "desc": "FluffyChat is an open-source Matrix client with a friendly, mobile-first interface.",
+      "wiki": null,
+      "url": "https://fluffychat.im"
+    },
+    {
+      "name": "NeoChat",
+      "tier": 4,
+      "desc": "NeoChat is an open-source Matrix client from KDE built with Kirigami.",
+      "wiki": null,
+      "url": "https://apps.kde.org/neochat/"
+    },
+    {
+      "name": "Cinny",
+      "tier": 4,
+      "desc": "Cinny is an open-source, web-based Matrix client with a clean, Discord-like layout.",
+      "wiki": null,
+      "url": "https://cinny.in"
+    },
+    {
+      "name": "Conversations",
+      "aliases": [
+        "conversations xmpp"
+      ],
+      "tier": 4,
+      "desc": "Conversations is an open-source XMPP messaging app for Android with OMEMO encryption.",
+      "wiki": "Conversations (software)",
+      "url": "https://conversations.im"
+    },
+    {
+      "name": "Gajim",
+      "tier": 4,
+      "desc": "Gajim is an open-source XMPP desktop client with encryption and plugin support.",
+      "wiki": "Gajim",
+      "url": "https://gajim.org"
+    },
+    {
+      "name": "Dino",
+      "aliases": [
+        "dino xmpp"
+      ],
+      "tier": 4,
+      "desc": "Dino is an open-source XMPP client for Linux with a modern GTK interface.",
+      "wiki": null,
+      "url": "https://dino.im"
+    },
+    {
+      "name": "Monal",
+      "aliases": [
+        "monal im"
+      ],
+      "tier": 4,
+      "desc": "Monal is an open-source XMPP client for iOS and macOS.",
+      "wiki": null,
+      "url": "https://monal-im.org"
+    },
+    {
+      "name": "WeeChat",
+      "tier": 4,
+      "desc": "WeeChat is a highly extensible, open-source IRC and chat client that runs in a terminal.",
+      "wiki": "WeeChat",
+      "url": "https://weechat.org"
+    },
+    {
+      "name": "Irssi",
+      "tier": 4,
+      "desc": "Irssi is a terminal-based, open-source IRC client popular among Unix users.",
+      "wiki": "Irssi",
+      "url": "https://irssi.org"
+    },
+    {
+      "name": "HexChat",
+      "tier": 4,
+      "desc": "HexChat is an open-source graphical IRC client for Windows and Unix-like systems.",
+      "wiki": null,
+      "url": "https://hexchat.github.io"
+    },
+    {
+      "name": "The Lounge",
+      "aliases": [
+        "thelounge"
+      ],
+      "tier": 4,
+      "desc": "The Lounge is a self-hosted, open-source IRC web client that stays connected around the clock.",
+      "wiki": null,
+      "url": "https://thelounge.chat"
+    },
+    {
+      "name": "Psi",
+      "aliases": [
+        "psi im"
+      ],
+      "tier": 5,
+      "desc": "Psi is an open-source XMPP desktop client focused on privacy and usability.",
+      "wiki": "Psi (instant messaging client)",
+      "url": "https://psi-im.org"
+    },
+    {
+      "name": "Profanity",
+      "aliases": [
+        "profanity xmpp"
+      ],
+      "tier": 5,
+      "desc": "Profanity is a console-based, open-source XMPP client written in C.",
+      "wiki": "Profanity (instant messaging client)",
+      "url": "https://profanity-im.github.io"
+    },
+    {
+      "name": "Konversation",
+      "tier": 5,
+      "desc": "Konversation is an open-source IRC client for KDE.",
+      "wiki": "Konversation",
+      "url": "https://apps.kde.org/konversation/"
+    },
+    {
+      "name": "Quassel",
+      "aliases": [
+        "quassel irc"
+      ],
+      "tier": 5,
+      "desc": "Quassel IRC is an open-source, distributed IRC client with a separate core and frontends.",
+      "wiki": "Quassel IRC",
+      "url": "https://quassel-irc.org"
+    },
+    {
+      "name": "Keybase",
+      "aliases": [
+        "keybase chat"
+      ],
+      "tier": 5,
+      "desc": "Keybase is an open-source encrypted chat and file-sharing app built around public-key identities.",
+      "wiki": "Keybase",
+      "url": "https://keybase.io"
+    },
+    {
+      "name": "Spacebar",
+      "aliases": [
+        "fosscord"
+      ],
+      "tier": 5,
+      "desc": "Spacebar, formerly Fosscord, is an open-source, self-hostable Discord-compatible chat platform.",
+      "wiki": null,
+      "url": "https://spacebar.chat"
+    },
+    {
+      "name": "RetroShare",
+      "tier": 5,
+      "desc": "RetroShare is an open-source friend-to-friend network for encrypted chat, file sharing, and forums.",
+      "wiki": "RetroShare",
+      "url": "https://retroshare.cc"
+    },
+    {
+      "name": "Status",
+      "aliases": [
+        "status im"
+      ],
+      "tier": 5,
+      "desc": "Status is an open-source, Ethereum-based messenger and crypto wallet.",
+      "wiki": null,
+      "url": "https://status.app"
+    },
+    {
+      "name": "Snikket",
+      "tier": 5,
+      "desc": "Snikket is an open-source XMPP-based messaging platform designed for small groups and families.",
+      "wiki": null,
+      "url": "https://snikket.org"
+    },
+    {
+      "name": "Cwtch",
+      "tier": 6,
+      "desc": "Cwtch is an open-source, metadata-resistant messaging app built on Tor onion services.",
+      "wiki": null,
+      "url": "https://cwtch.im"
+    },
+    {
+      "name": "Zephyr",
+      "aliases": [
+        "mit zephyr",
+        "zephyr protocol"
+      ],
+      "tier": 6,
+      "desc": "Zephyr is a historical instant-messaging protocol developed at MIT in the 1980s.",
+      "wiki": "Zephyr (protocol)"
+    },
+    {
+      "name": "SILC",
+      "aliases": [
+        "secure internet live conferencing"
+      ],
+      "tier": 6,
+      "desc": "SILC is an open, secure conferencing protocol designed as an IRC alternative.",
+      "wiki": "SILC (protocol)",
+      "url": "https://silc.github.io"
+    },
+    {
+      "name": "Ricochet",
+      "aliases": [
+        "ricochet im"
+      ],
+      "tier": 6,
+      "desc": "Ricochet was an open-source peer-to-peer messenger that used Tor hidden services; it was discontinued.",
+      "wiki": "Ricochet (software)"
+    },
+    {
+      "name": "Cryptocat",
+      "tier": 6,
+      "desc": "Cryptocat was an open-source browser-based encrypted chat app; development ended in 2016.",
+      "wiki": "Cryptocat"
+    },
+    {
+      "name": "Tor Messenger",
+      "tier": 6,
+      "desc": "Tor Messenger was a discontinued open-source XMPP client that routed traffic over Tor.",
+      "wiki": null
+    },
+    {
+      "name": "Berty",
+      "aliases": [
+        "berty messenger"
+      ],
+      "tier": 6,
+      "desc": "Berty is an open-source, peer-to-peer messenger that works over Bluetooth, Wi-Fi, or the internet.",
+      "wiki": null,
+      "url": "https://berty.tech"
+    }
+  ],
+  "invalid": [
+    {
+      "match": [
+        "telegram"
+      ],
+      "message": "Telegram's clients are open source, but its server and network are proprietary, so it is not fully FOSS."
+    },
+    {
+      "match": [
+        "whatsapp"
+      ],
+      "message": "WhatsApp is proprietary software owned by Meta, not a FOSS messaging app."
+    },
+    {
+      "match": [
+        "discord"
+      ],
+      "message": "Discord is a proprietary chat platform, not free or open-source software."
+    },
+    {
+      "match": [
+        "slack"
+      ],
+      "message": "Slack is a proprietary workplace chat service, not FOSS."
+    },
+    {
+      "match": [
+        "threema"
+      ],
+      "message": "Threema's client source is available, but its service is proprietary, so it is not a fully FOSS messenger."
+    },
+    {
+      "match": [
+        "zoom"
+      ],
+      "message": "Zoom is proprietary video-conferencing software, not a FOSS messaging app."
+    },
+    {
+      "match": [
+        "microsoft teams",
+        "teams"
+      ],
+      "message": "Microsoft Teams is proprietary workplace chat software, not FOSS."
+    }
+  ]
+}

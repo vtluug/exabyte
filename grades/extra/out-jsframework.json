@@ -1,0 +1,365 @@
+{
+  "category": "jsframework",
+  "prompt": "Name a JavaScript framework",
+  "short": "JavaScript framework",
+  "answers": [
+    {
+      "name": "React",
+      "aliases": ["reactjs", "react.js"],
+      "tier": 1,
+      "desc": "React is a declarative, component-based JavaScript framework for building user interfaces, maintained by Meta and widely used for web and native apps.",
+      "wiki": "React (software)",
+      "url": "https://react.dev"
+    },
+    {
+      "name": "Vue.js",
+      "aliases": ["vue", "vuejs", "vue 3"],
+      "tier": 1,
+      "desc": "Vue.js is a progressive, open-source JavaScript framework for building user interfaces and single-page applications, created by Evan You in 2014.",
+      "wiki": "Vue.js",
+      "url": "https://vuejs.org"
+    },
+    {
+      "name": "Angular",
+      "aliases": ["angular 2", "angular2", "angular io"],
+      "tier": 1,
+      "desc": "Angular is a TypeScript-based open-source web application framework led by the Angular Team at Google, using components, dependency injection and RxJS.",
+      "wiki": "Angular (web framework)",
+      "url": "https://angular.dev"
+    },
+    {
+      "name": "Svelte",
+      "aliases": ["sveltejs"],
+      "tier": 1,
+      "desc": "Svelte is a free and open-source component framework that compiles components to efficient imperative JavaScript at build time rather than shipping a runtime.",
+      "wiki": "Svelte",
+      "url": "https://svelte.dev"
+    },
+    {
+      "name": "Next.js",
+      "aliases": ["nextjs", "next js"],
+      "tier": 1,
+      "desc": "Next.js is an open-source React framework by Vercel providing server-side rendering, static generation, routing and API routes for web applications.",
+      "wiki": "Next.js",
+      "url": "https://nextjs.org"
+    },
+    {
+      "name": "Ember.js",
+      "aliases": ["ember", "emberjs"],
+      "tier": 2,
+      "desc": "Ember.js is an open-source, opinionated JavaScript framework for ambitious web applications, featuring routing, a data layer and conventions over configuration.",
+      "wiki": "Ember.js",
+      "url": "https://emberjs.com"
+    },
+    {
+      "name": "Backbone.js",
+      "aliases": ["backbone", "backbonejs"],
+      "tier": 2,
+      "desc": "Backbone.js is a lightweight JavaScript framework providing models with key-value binding, collections, views and routing; it influenced early single-page apps.",
+      "wiki": "Backbone.js",
+      "url": "https://backbonejs.org"
+    },
+    {
+      "name": "Preact",
+      "aliases": ["preactjs"],
+      "tier": 2,
+      "desc": "Preact is a fast 3 kB alternative to React with a similar component API, virtual DOM and a compatibility layer for React ecosystem packages.",
+      "wiki": null,
+      "url": "https://preactjs.com"
+    },
+    {
+      "name": "Alpine.js",
+      "aliases": ["alpine", "alpinejs"],
+      "tier": 2,
+      "desc": "Alpine.js is a minimal JavaScript framework for adding reactive, declarative behavior to HTML markup, often used alongside server-rendered pages.",
+      "wiki": "Alpine.js",
+      "url": "https://alpinejs.dev"
+    },
+    {
+      "name": "Nuxt",
+      "aliases": ["nuxtjs", "nuxt.js", "nuxt 3"],
+      "tier": 3,
+      "desc": "Nuxt is a free and open-source framework built on Vue.js that provides server-side rendering, file-based routing, auto-imports and static generation.",
+      "wiki": "Nuxt",
+      "url": "https://nuxt.com"
+    },
+    {
+      "name": "SvelteKit",
+      "aliases": ["svelte kit"],
+      "tier": 3,
+      "desc": "SvelteKit is the official application framework for Svelte, adding routing, server-side rendering, data loading and adapters for deployment.",
+      "wiki": "SvelteKit",
+      "url": "https://kit.svelte.dev"
+    },
+    {
+      "name": "Astro",
+      "aliases": ["astrojs", "astro framework"],
+      "tier": 3,
+      "desc": "Astro is an open-source web framework focused on content sites, shipping minimal JavaScript through its islands architecture and supporting multiple UI frameworks.",
+      "wiki": null,
+      "url": "https://astro.build"
+    },
+    {
+      "name": "SolidJS",
+      "aliases": ["solid", "solid js", "solid.js"],
+      "tier": 3,
+      "desc": "SolidJS is a declarative JavaScript framework using fine-grained reactivity and compiled templates, with a JSX-based API similar to React.",
+      "wiki": null,
+      "url": "https://www.solidjs.com"
+    },
+    {
+      "name": "Lit",
+      "aliases": ["litjs", "lit.js"],
+      "tier": 3,
+      "desc": "Lit is a lightweight framework for building fast, encapsulated web components with reactive properties and declarative templates.",
+      "wiki": null,
+      "url": "https://lit.dev"
+    },
+    {
+      "name": "Meteor",
+      "aliases": ["meteorjs", "meteor.js"],
+      "tier": 3,
+      "desc": "Meteor is a full-stack JavaScript framework for building real-time web and mobile apps, bundling a data layer, build tool and client-server reactivity.",
+      "wiki": "Meteor (web framework)",
+      "url": "https://www.meteor.com"
+    },
+    {
+      "name": "Express.js",
+      "aliases": ["express", "expressjs"],
+      "tier": 3,
+      "desc": "Express.js is a minimal, unopinionated web framework for Node.js, providing routing and middleware for APIs and web applications.",
+      "wiki": "Express.js",
+      "url": "https://expressjs.com"
+    },
+    {
+      "name": "NestJS",
+      "aliases": ["nest.js", "nest"],
+      "tier": 3,
+      "desc": "NestJS is a progressive Node.js framework for building scalable server-side applications, using TypeScript decorators, dependency injection and modular architecture.",
+      "wiki": "NestJS",
+      "url": "https://nestjs.com"
+    },
+    {
+      "name": "Remix",
+      "aliases": ["remix run", "remix.run"],
+      "tier": 4,
+      "desc": "Remix is a full-stack web framework built on React that emphasizes web standards, nested routes, server loaders and progressive enhancement.",
+      "wiki": null,
+      "url": "https://remix.run"
+    },
+    {
+      "name": "React Native",
+      "aliases": ["reactnative", "rn"],
+      "tier": 4,
+      "desc": "React Native is a framework for building native mobile apps with React components and JavaScript, rendering to platform-native UI.",
+      "wiki": "React Native",
+      "url": "https://reactnative.dev"
+    },
+    {
+      "name": "AngularJS",
+      "aliases": ["angular 1", "angular1", "ng1"],
+      "tier": 4,
+      "desc": "AngularJS is the original 2010 JavaScript MVVM framework by Google, using controllers, directives and two-way data binding; it was superseded by Angular.",
+      "wiki": "AngularJS",
+      "url": "https://angularjs.org"
+    },
+    {
+      "name": "Polymer",
+      "aliases": ["polymerjs", "polymer.js"],
+      "tier": 4,
+      "desc": "Polymer is a Google-led open-source framework for building web applications from Web Components, with data binding and a component catalog.",
+      "wiki": "Polymer (library)",
+      "url": "https://polymer-library.polymer-project.org"
+    },
+    {
+      "name": "Qwik",
+      "aliases": ["qwikjs", "qwik.js"],
+      "tier": 4,
+      "desc": "Qwik is a resumable JavaScript framework that serializes application state into HTML for instant loading without a traditional hydration step.",
+      "wiki": null,
+      "url": "https://qwik.dev"
+    },
+    {
+      "name": "Koa",
+      "aliases": ["koajs", "koa.js"],
+      "tier": 4,
+      "desc": "Koa is a lightweight Node.js web framework by the Express team, using async functions and a middleware cascade instead of callbacks.",
+      "wiki": "Koa (web framework)",
+      "url": "https://koajs.com"
+    },
+    {
+      "name": "Fastify",
+      "aliases": ["fastifyjs"],
+      "tier": 4,
+      "desc": "Fastify is a low-overhead Node.js web framework focused on speed, with schema-based validation, logging and a plugin system.",
+      "wiki": "Fastify",
+      "url": "https://fastify.dev"
+    },
+    {
+      "name": "Hapi",
+      "aliases": ["hapi.js", "hapijs"],
+      "tier": 4,
+      "desc": "Hapi is a config-driven Node.js web framework from Walmart Labs, emphasizing input validation, authentication and reusable plugins.",
+      "wiki": "Hapi (web framework)",
+      "url": "https://hapi.dev"
+    },
+    {
+      "name": "Hono",
+      "aliases": ["honojs", "hono.js"],
+      "tier": 4,
+      "desc": "Hono is an ultrafast, small web framework for JavaScript runtimes including Cloudflare Workers, Deno, Bun and Node.js.",
+      "wiki": null,
+      "url": "https://hono.dev"
+    },
+    {
+      "name": "Aurelia",
+      "aliases": ["aureliajs", "aurelia.js"],
+      "tier": 5,
+      "desc": "Aurelia is an open-source JavaScript framework for web, mobile and desktop apps, known for standards-based templating and dependency injection.",
+      "wiki": null,
+      "url": "https://aurelia.io"
+    },
+    {
+      "name": "Mithril",
+      "aliases": ["mithriljs", "mithril.js"],
+      "tier": 5,
+      "desc": "Mithril is a small JavaScript framework for single-page applications, providing a virtual DOM, routing and XHR utilities in a compact API.",
+      "wiki": "Mithril (JavaScript library)",
+      "url": "https://mithril.js.org"
+    },
+    {
+      "name": "Dojo Toolkit",
+      "aliases": ["dojo"],
+      "tier": 5,
+      "desc": "Dojo Toolkit is a modular JavaScript framework from the 2000s providing widgets, AMD modules, AJAX utilities and build tools for rich web apps.",
+      "wiki": "Dojo Toolkit",
+      "url": "https://dojotoolkit.org"
+    },
+    {
+      "name": "Knockout.js",
+      "aliases": ["knockout", "knockoutjs"],
+      "tier": 5,
+      "desc": "Knockout.js is a JavaScript MVVM framework for declarative data binding and automatic UI updates, popular in the early 2010s.",
+      "wiki": "Knockout.js",
+      "url": "https://knockoutjs.com"
+    },
+    {
+      "name": "Gatsby",
+      "aliases": ["gatsbyjs", "gatsby.js"],
+      "tier": 5,
+      "desc": "Gatsby is a React-based open-source framework for building fast static websites and apps, with GraphQL data sourcing, routing and image optimization.",
+      "wiki": "Gatsby (software)",
+      "url": "https://www.gatsbyjs.com"
+    },
+    {
+      "name": "Ionic",
+      "aliases": ["ionic framework", "ionicjs"],
+      "tier": 5,
+      "desc": "Ionic is an open-source framework for building cross-platform mobile and web apps with web technologies, UI components and Capacitor integration.",
+      "wiki": "Ionic (mobile app framework)",
+      "url": "https://ionicframework.com"
+    },
+    {
+      "name": "Stimulus",
+      "aliases": ["stimulusjs", "stimulus.js"],
+      "tier": 5,
+      "desc": "Stimulus is a modest JavaScript framework from Basecamp that augments server-rendered HTML by connecting controllers to DOM elements.",
+      "wiki": null,
+      "url": "https://stimulus.hotwired.dev"
+    },
+    {
+      "name": "Sails.js",
+      "aliases": ["sails", "sailsjs"],
+      "tier": 5,
+      "desc": "Sails.js is a Node.js MVC framework modeled on Ruby on Rails, with an ORM, blueprint routes and real-time WebSocket support.",
+      "wiki": "Sails.js",
+      "url": "https://sailsjs.com"
+    },
+    {
+      "name": "Derby.js",
+      "aliases": ["derby", "derbyjs"],
+      "tier": 6,
+      "desc": "Derby.js is a full-stack JavaScript framework for real-time collaborative web apps, combining server rendering with client-side data synchronization.",
+      "wiki": "Derby.js",
+      "url": "https://derbyjs.com"
+    },
+    {
+      "name": "Sencha Touch",
+      "aliases": ["senchatouch"],
+      "tier": 6,
+      "desc": "Sencha Touch was a mobile web application framework from Sencha for building touch interfaces with HTML5 and CSS3; it was discontinued in favor of Ext JS.",
+      "wiki": "Sencha Touch",
+      "url": null
+    },
+    {
+      "name": "SproutCore",
+      "aliases": ["sprout core"],
+      "tier": 6,
+      "desc": "SproutCore is an open-source JavaScript framework for rich desktop-style web applications, notably used by Apple's iCloud web apps.",
+      "wiki": "SproutCore",
+      "url": "https://sproutcore.com"
+    },
+    {
+      "name": "Batman.js",
+      "aliases": ["batman", "batmanjs"],
+      "tier": 6,
+      "desc": "Batman.js is a JavaScript framework for building rich single-page applications, using CoffeeScript-friendly conventions and a Rails-inspired structure.",
+      "wiki": "Batman.js",
+      "url": "https://batmanjs.org"
+    },
+    {
+      "name": "Enyo",
+      "aliases": ["enyojs", "enyo.js"],
+      "tier": 6,
+      "desc": "Enyo is a JavaScript application framework created by HP for webOS, designed for cross-platform mobile and TV apps with reusable components.",
+      "wiki": "Enyo",
+      "url": "https://enyojs.com"
+    },
+    {
+      "name": "Cycle.js",
+      "aliases": ["cycle", "cyclejs"],
+      "tier": 6,
+      "desc": "Cycle.js is a functional and reactive JavaScript framework where applications are pure functions of streams, using RxJS-style observables.",
+      "wiki": "Cycle.js",
+      "url": "https://cycle.js.org"
+    },
+    {
+      "name": "Marko",
+      "aliases": ["markojs", "marko.js"],
+      "tier": 6,
+      "desc": "Marko is an open-source, eBay-developed JavaScript framework for building fast server-rendered and streaming web applications with reactive components.",
+      "wiki": null,
+      "url": "https://markojs.com"
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["jquery", "jquery ui"],
+      "message": "jQuery is a DOM and utility library, not an application framework."
+    },
+    {
+      "match": ["node", "nodejs", "node.js"],
+      "message": "Node.js is a JavaScript runtime, not a framework."
+    },
+    {
+      "match": ["bootstrap"],
+      "message": "Bootstrap is a CSS framework, not a JavaScript application framework."
+    },
+    {
+      "match": ["typescript"],
+      "message": "TypeScript is a language that compiles to JavaScript, not a framework."
+    },
+    {
+      "match": ["htmx"],
+      "message": "htmx is a hypermedia library, not an application framework."
+    },
+    {
+      "match": ["vanilla js", "vanilla javascript", "vanilla"],
+      "message": "Vanilla JS means plain JavaScript; it is not a framework."
+    },
+    {
+      "match": ["django"],
+      "message": "Django is a Python web framework, not a JavaScript one."
+    }
+  ]
+}

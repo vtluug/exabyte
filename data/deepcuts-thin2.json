@@ -1,0 +1,38 @@
+{
+  "statichost": [
+    {"name": "Amazon S3", "aliases": ["aws s3", "s3 static hosting"], "tier": 4, "desc": "Amazon S3 can host static websites directly from a bucket.", "wiki": "Amazon S3", "url": "https://aws.amazon.com/s3/"},
+    {"name": "Google Cloud Storage", "aliases": ["gcs static hosting"], "tier": 4, "desc": "Google Cloud Storage can serve static websites from a public bucket.", "wiki": "Google Cloud Storage", "url": "https://cloud.google.com/storage"},
+    {"name": "Azure Blob Storage", "aliases": ["azure blob static hosting"], "tier": 4, "desc": "Azure Blob Storage can host static websites through its static website endpoint.", "wiki": "Azure Blob Storage", "url": "https://azure.microsoft.com/en-us/products/storage/blobs/"},
+    {"name": "DigitalOcean App Platform", "aliases": ["do app platform"], "tier": 4, "desc": "DigitalOcean App Platform can deploy static sites alongside apps and APIs.", "wiki": "DigitalOcean", "url": "https://www.digitalocean.com/products/app-platform"},
+    {"name": "Statically", "aliases": [], "tier": 6, "desc": "Statically is a free static asset hosting and CDN service for developers.", "url": "https://statically.io"}
+  ],
+  "shell": [
+    {"name": "rbash", "aliases": ["restricted bash"], "tier": 6, "desc": "rbash is a restricted mode of Bash that limits commands, paths, and redirections.", "wiki": "Bash (Unix shell)"},
+    {"name": "esh", "aliases": ["easy shell"], "tier": 6, "desc": "esh is a small, embeddable Unix shell with a simple scripting language.", "url": "https://github.com/esh-org/esh"}
+  ],
+  "protocol": [
+    {"name": "FSP", "aliases": ["file service protocol"], "tier": 6, "desc": "FSP is a lightweight UDP-based file transfer protocol designed for anonymous archives.", "wiki": "File Service Protocol"},
+    {"name": "UDT", "aliases": ["udt protocol"], "tier": 6, "desc": "UDT is a UDP-based data transfer protocol designed for high-speed wide-area networks.", "wiki": "UDT (protocol)"},
+    {"name": "UFTP", "aliases": ["udp file transfer protocol"], "tier": 6, "desc": "UFTP is a UDP-based file transfer protocol for multicast and large file distribution.", "wiki": "UFTP"},
+    {"name": "Tsunami", "aliases": ["tsunami protocol"], "tier": 6, "desc": "Tsunami is a UDP-based file transfer protocol designed for fast transfer over long-distance networks.", "url": "https://github.com/hpc/tsunami"},
+    {"name": "SEAlink", "aliases": ["sea link"], "tier": 6, "desc": "SEAlink is a file transfer protocol for BBS and serial connections with batch and resume support.", "url": "https://en.wikipedia.org/wiki/SEAlink"},
+    {"name": "Telink", "aliases": [], "tier": 6, "desc": "Telink is a file transfer protocol used on bulletin board systems.", "url": "https://en.wikipedia.org/wiki/Telink"},
+    {"name": "HS/Link", "aliases": ["hslink"], "tier": 6, "desc": "HS/Link is a bidirectional file transfer protocol used by BBS software.", "url": "https://en.wikipedia.org/wiki/HS/Link"},
+    {"name": "BiModem", "aliases": ["bi modem"], "tier": 6, "desc": "BiModem is a bidirectional file transfer protocol for modems and BBSes.", "url": "https://en.wikipedia.org/wiki/BiModem"},
+    {"name": "FTPmail", "aliases": ["ftp mail"], "tier": 6, "desc": "FTPmail is an email-based file transfer method that retrieves files from FTP servers by mail.", "wiki": "FTPmail"}
+  ],
+  "webserver": [
+    {"name": "H2O", "aliases": ["h2o web server"], "tier": 5, "desc": "H2O is an HTTP/2-capable web server focused on performance.", "wiki": "H2O (web server)"},
+    {"name": "libmicrohttpd", "aliases": ["gnu libmicrohttpd"], "tier": 6, "desc": "GNU libmicrohttpd is a small embeddable HTTP server library.", "wiki": "GNU libmicrohttpd"},
+    {"name": "Boa", "aliases": ["boa web server"], "tier": 6, "desc": "Boa is a small, single-tasking HTTP server for embedded systems.", "wiki": "Boa (web server)"},
+    {"name": "Crow", "aliases": ["crow cpp"], "tier": 6, "desc": "Crow is a small C++ microframework for building HTTP APIs and web services.", "wiki": "Crow (C++ framework)"}
+  ],
+  "cpu": [
+    {"name": "LatticeMico32", "aliases": ["mico32"], "tier": 6, "desc": "LatticeMico32 is an open-source 32-bit RISC soft-core processor architecture.", "wiki": "LatticeMico32"},
+    {"name": "PDP-1", "aliases": ["pdp 1"], "tier": 6, "desc": "PDP-1 is an early 18-bit minicomputer architecture from Digital Equipment Corporation.", "wiki": "PDP-1"},
+    {"name": "PDP-6", "aliases": ["pdp 6"], "tier": 6, "desc": "PDP-6 is a 36-bit mainframe architecture from Digital Equipment Corporation.", "wiki": "PDP-6"},
+    {"name": "System/370", "aliases": ["ibm system 370"], "tier": 5, "desc": "IBM System/370 is a 32-bit mainframe architecture and successor to System/360.", "wiki": "IBM System/370"},
+    {"name": "UNIVAC I", "aliases": ["univac 1"], "tier": 6, "desc": "UNIVAC I is the first commercial computer architecture in the United States.", "wiki": "UNIVAC I"},
+    {"name": "MIX", "aliases": ["mix architecture"], "tier": 6, "desc": "MIX is Donald Knuth's hypothetical computer architecture used in The Art of Computer Programming.", "wiki": "MIX"}
+  ]
+}

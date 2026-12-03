@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="One in an Exabyte: Tech Surf - name the rarest valid tech or Linux answer and see how far you can surf.">
+  <title>One in an Exabyte - Tech Surf</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/pico.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ocean" aria-hidden="true">
+    <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+    <span class="bubble b4"></span><span class="bubble b5"></span><span class="bubble b6"></span>
+    <span class="bubble b7"></span><span class="bubble b8"></span>
+  </div>
+
+  <main class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="One in an Exabyte home">
+        <img src="favicon.svg" class="brand-mark" alt="">
+        <span>ONE IN AN <strong>EXABYTE</strong><small>TECH SURF</small></span>
+      </a>
+      <div class="topstats">
+        <span id="bestStat" title="Personal best depth">BEST 0 m</span>
+        <span id="surfStat" title="Surfs played">SURF #1</span>
+        <button id="soundBtn" class="ghost" type="button" aria-label="Toggle sound" title="Toggle sound">SOUND ON</button>
+      </div>
+    </header>
+
+    <section id="screen-start" class="screen active">
+      <div class="hero">
+        <h1>How far can you <em>surf</em>?</h1>
+        <p class="lede">Name the rarest valid answer you can think of. Seven prompts per surf, 25 seconds each.</p>
+        <div class="cta-row">
+          <button id="startBtn" class="contrast big" type="button">Start surfing <span aria-hidden="true">→</span></button>
+          <a href="party.html" role="button" class="secondary outline">LAN Party</a>
+          <button id="howBtn" class="secondary outline" type="button" aria-expanded="false" aria-controls="howPanel">How it works</button>
+        </div>
+        <div class="stats-grid">
+          <article><strong id="startBest">0 m</strong><small>Personal best</small></article>
+          <article><strong id="startSurfs">0</strong><small>Surfs logged</small></article>
+          <article><strong id="startAnswers">0</strong><small>Accepted answers</small></article>
+        </div>
+      </div>
+
+      <details id="howPanel" class="how">
+        <summary>Rarity tiers &amp; scoring</summary>
+        <div class="tier-list">
+          <div class="tier t1"><span>01</span><div><strong>Byte</strong><small>10 pts · 100 m - 1 in a byte. The reflex answer almost everyone thinks of first.</small></div></div>
+          <div class="tier t2"><span>02</span><div><strong>Kilobyte</strong><small>15 pts · 150 m - 1 in a kilobyte. The common clever second choice. Trying to game it makes it common.</small></div></div>
+          <div class="tier t3"><span>03</span><div><strong>Megabyte</strong><small>30 pts · 300 m - 1 in a megabyte. Familiar, but one step past the first instinct.</small></div></div>
+          <div class="tier t4"><span>04</span><div><strong>Gigabyte</strong><small>60 pts · 600 m - 1 in a gigabyte. Genuinely uncommon, enthusiast-level knowledge.</small></div></div>
+          <div class="tier t5"><span>05</span><div><strong>Terabyte</strong><small>85 pts · 850 m - 1 in a terabyte. Obscure, specialist, regional, or historical.</small></div></div>
+          <div class="tier t6"><span>06</span><div><strong>Exabyte</strong><small>100 pts · 1,000 m - 1 in an exabyte. The rarest gems in the database.</small></div></div>
+        </div>
+        <p class="fineprint">Higher tiers are rarer and score more. You get 25 seconds per prompt. Wrong answers cost time, not points. Passing or timing out scores zero. Surfs are unlimited.</p>
+      </details>
+    </section>
+
+    <section id="screen-game" class="screen" aria-live="polite">
+      <div class="game-head">
+        <div class="prompt-block">
+          <p class="eyebrow" id="progressLabel">PROMPT 1 / 7</p>
+          <h2 id="promptText">Name a web browser</h2>
+          <p class="answer-count" id="answerCount"></p>
+        </div>
+        <div class="timer" id="timer" role="timer" aria-label="25 seconds remaining">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="track" cx="60" cy="60" r="52"></circle>
+            <circle class="progress" id="timerRing" cx="60" cy="60" r="52"></circle>
+          </svg>
+          <span id="timerNum">25</span>
+        </div>
+      </div>
+
+      <div class="depth-track" aria-hidden="true">
+        <div class="depth-fill" id="depthFill"></div>
+        <span class="depth-label" id="depthLabel">0 m</span>
+        <span class="depth-target">7,000 m</span>
+      </div>
+
+      <article class="playcard" id="playcard">
+        <form id="answerForm" autocomplete="off" novalidate>
+          <label for="answerInput">Your answer</label>
+          <div class="inputrow">
+            <input id="answerInput" name="answer" type="text" placeholder="Type a valid answer…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send">
+            <button type="submit" id="submitBtn">Submit</button>
+          </div>
+          <p class="hint" id="hint">Wrong guesses cost time, not points. Keep guessing until the timer runs out.</p>
+        </form>
+        <div id="feedback" class="feedback" aria-live="assertive"></div>
+        <div id="reveal" class="reveal" hidden></div>
+      </article>
+
+      <div class="game-foot">
+        <button id="passBtn" class="secondary outline" type="button">Pass · 0 pts</button>
+        <span id="roundScore" class="round-score">Surf total: 0 pts</span>
+      </div>
+    </section>
+
+    <section id="screen-end" class="screen" aria-live="polite">
+      <div class="end-hero">
+        <p class="eyebrow">SURF COMPLETE</p>
+        <h1 id="endTitle">You wiped out at 0 m</h1>
+        <p id="endSubtitle" class="lede"></p>
+        <div class="big-score"><strong id="endDepth">0</strong><span>metres surfed</span></div>
+        <div class="end-stats">
+          <span><strong id="endPoints">0</strong> / 700 pts</span>
+          <span><strong id="endAvg">0</strong> pts avg</span>
+          <span><strong id="endBestTier">-</strong> best tier</span>
+        </div>
+        <div class="cta-row centered">
+          <button id="againBtn" class="contrast big" type="button">Surf again <span aria-hidden="true">↻</span></button>
+          <button id="shareBtn" class="secondary outline" type="button">Copy result</button>
+        </div>
+      </div>
+      <div id="endBreakdown" class="breakdown"></div>
+      <p class="fineprint centered">No daily reset. No lives. Just you, the open water, and whatever is rattling around in your brain at 2 a.m.</p>
+    </section>
+
+    <footer class="footer">
+      <span id="dataMeta"></span>
+    </footer>
+  </main>
+
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

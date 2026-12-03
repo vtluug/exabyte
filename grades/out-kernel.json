@@ -1,0 +1,229 @@
+{
+  "category": "kernel",
+  "grades": {
+    "kernel-8": 1,
+    "kernel-4": 2,
+    "kernel-26": 2,
+    "kernel-28": 2,
+    "kernel-3": 3,
+    "kernel-14": 3,
+    "kernel-12": 3,
+    "kernel-20": 3,
+    "kernel-10": 3,
+    "kernel-30": 3,
+    "kernel-24": 3,
+    "kernel-33": 3,
+    "kernel-11": 3,
+    "kernel-2": 4,
+    "kernel-50": 4,
+    "kernel-16": 4,
+    "kernel-17": 4,
+    "kernel-40": 4,
+    "kernel-41": 4,
+    "kernel-31": 4,
+    "kernel-13": 4,
+    "kernel-15": 4,
+    "kernel-5": 4,
+    "kernel-42": 4,
+    "kernel-7": 4,
+    "kernel-29": 4,
+    "kernel-23": 4,
+    "kernel-34": 4,
+    "kernel-6": 5,
+    "kernel-32": 5,
+    "kernel-35": 5,
+    "kernel-36": 5,
+    "kernel-37": 5,
+    "kernel-48": 5,
+    "kernel-19": 5,
+    "kernel-21": 5,
+    "kernel-25": 5,
+    "kernel-18": 5,
+    "kernel-45": 5,
+    "kernel-46": 5,
+    "kernel-39": 5,
+    "kernel-49": 5,
+    "kernel-38": 5,
+    "kernel-1": 5,
+    "kernel-47": 6,
+    "kernel-44": 6,
+    "kernel-22": 6,
+    "kernel-9": 6,
+    "kernel-43": 6,
+    "kernel-27": 6
+  },
+  "aliases": {
+    "kernel-8": [
+      "linux kernel"
+    ],
+    "kernel-4": [
+      "hurd"
+    ],
+    "kernel-26": [
+      "xnu kernel"
+    ],
+    "kernel-28": [
+      "zircon kernel"
+    ],
+    "kernel-20": [
+      "solaris kernel"
+    ],
+    "kernel-10": [
+      "mach kernel"
+    ],
+    "kernel-30": [
+      "qnx neutrino",
+      "neutrino"
+    ],
+    "kernel-24": [
+      "nt kernel"
+    ],
+    "kernel-11": [
+      "minix"
+    ],
+    "kernel-2": [
+      "dragonfly"
+    ],
+    "kernel-50": [
+      "illumos kernel"
+    ],
+    "kernel-16": [
+      "plan9"
+    ],
+    "kernel-17": [
+      "reactos kernel"
+    ],
+    "kernel-40": [
+      "redox os"
+    ],
+    "kernel-41": [
+      "serenity os"
+    ],
+    "kernel-31": [
+      "vxworks kernel"
+    ],
+    "kernel-13": [
+      "novell netware"
+    ],
+    "kernel-15": [
+      "os2"
+    ],
+    "kernel-5": [
+      "gnu mach microkernel"
+    ],
+    "kernel-7": [
+      "l4 microkernel"
+    ],
+    "kernel-34": [
+      "zephyr kernel"
+    ],
+    "kernel-6": [
+      "inferno os"
+    ],
+    "kernel-32": [
+      "rtems kernel"
+    ],
+    "kernel-35": [
+      "apache nuttx"
+    ],
+    "kernel-36": [
+      "contiki os"
+    ],
+    "kernel-37": [
+      "riot os"
+    ],
+    "kernel-48": [
+      "mirage os"
+    ],
+    "kernel-19": [
+      "sunos kernel"
+    ],
+    "kernel-21": [
+      "system v release 5"
+    ],
+    "kernel-45": [
+      "unikraft unikernel"
+    ],
+    "kernel-46": [
+      "osv unikernel"
+    ],
+    "kernel-49": [
+      "rump"
+    ],
+    "kernel-38": [
+      "tock kernel"
+    ],
+    "kernel-1": [
+      "exec",
+      "amigaos exec"
+    ],
+    "kernel-47": [
+      "includeos unikernel"
+    ],
+    "kernel-44": [
+      "theseus os"
+    ],
+    "kernel-9": [
+      "cnl"
+    ],
+    "kernel-27": [
+      "spartan microkernel"
+    ]
+  },
+  "too_clever": [
+    "kernel-4",
+    "kernel-26",
+    "kernel-28"
+  ],
+  "invalid": [
+    {
+      "match": [
+        "windows"
+      ],
+      "message": "Name the kernel itself, not the operating system."
+    },
+    {
+      "match": [
+        "ubuntu"
+      ],
+      "message": "Ubuntu is a Linux distribution, not a kernel."
+    },
+    {
+      "match": [
+        "unix"
+      ],
+      "message": "Unix is a family of operating systems, not a kernel."
+    },
+    {
+      "match": [
+        "gnu"
+      ],
+      "message": "GNU is a project and OS family; name a specific kernel such as Linux or the Hurd."
+    },
+    {
+      "match": [
+        "macos",
+        "os x"
+      ],
+      "message": "macOS is an operating system; its kernel is XNU."
+    },
+    {
+      "match": [
+        "android"
+      ],
+      "message": "Android is an operating system; it runs on the Linux kernel."
+    },
+    {
+      "match": [
+        "systemd"
+      ],
+      "message": "systemd is an init system, not a kernel."
+    },
+    {
+      "match": [
+        "grub"
+      ],
+      "message": "GRUB is a bootloader, not a kernel."
+    }
+  ]
+}

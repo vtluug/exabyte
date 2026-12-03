@@ -1,0 +1,249 @@
+{
+  "category": "wayland",
+  "prompt": "Name a Wayland compositor",
+  "short": "Wayland compositor",
+  "answers": [
+    {
+      "name": "Sway",
+      "aliases": ["swaywm", "Sway WM"],
+      "tier": 1,
+      "desc": "Sway is an i3-compatible tiling compositor built on wlroots and configured with a plain-text file.",
+      "wiki": "Sway (window manager)",
+      "url": null
+    },
+    {
+      "name": "Mutter",
+      "aliases": ["Mutter compositor", "GNOME Mutter"],
+      "tier": 1,
+      "desc": "Mutter is GNOME's compositing window manager and the default Wayland compositor for GNOME sessions.",
+      "wiki": "Mutter (software)",
+      "url": null
+    },
+    {
+      "name": "KWin",
+      "aliases": ["KWin compositor", "KWin WM"],
+      "tier": 1,
+      "desc": "KWin is KDE Plasma's compositor, providing stacking and tiling layouts in Plasma's Wayland session.",
+      "wiki": "KWin",
+      "url": null
+    },
+    {
+      "name": "Hyprland",
+      "aliases": ["Hyprland compositor"],
+      "tier": 2,
+      "desc": "Hyprland is a dynamic tiling compositor known for smooth animations, rounded corners, and extensive customization.",
+      "wiki": "Hyprland",
+      "url": null
+    },
+    {
+      "name": "Weston",
+      "aliases": ["Weston compositor"],
+      "tier": 2,
+      "desc": "Weston is the reference Wayland compositor maintained by the Wayland project, used for testing, embedded systems, and kiosks.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Gamescope",
+      "aliases": ["Gamescope compositor"],
+      "tier": 2,
+      "desc": "Gamescope is Valve's gaming micro-compositor, used by Steam Deck to handle scaling, resolution, and frame limiting.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Wayfire",
+      "aliases": ["Wayfire compositor"],
+      "tier": 3,
+      "desc": "Wayfire is a wlroots-based stacking compositor with a plugin system and 3D desktop effects.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "labwc",
+      "aliases": ["labwc compositor"],
+      "tier": 3,
+      "desc": "labwc is a lightweight, Openbox-inspired stacking compositor built on wlroots.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "river",
+      "aliases": ["River WM", "riverwm"],
+      "tier": 3,
+      "desc": "river is a dynamic tiling Wayland compositor written in Zig and built on wlroots.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Niri",
+      "aliases": ["niri compositor"],
+      "tier": 3,
+      "desc": "Niri is a scrollable-tiling Wayland compositor written in Rust, where windows flow along an infinite horizontal strip.",
+      "wiki": "Niri",
+      "url": null
+    },
+    {
+      "name": "Mir",
+      "aliases": ["Mir compositor", "Mir display server"],
+      "tier": 3,
+      "desc": "Mir is Canonical's Wayland compositor and display server, now used by Ubuntu Frame and other embedded products.",
+      "wiki": "Mir (software)",
+      "url": null
+    },
+    {
+      "name": "COSMIC",
+      "aliases": ["COSMIC DE", "cosmic-comp"],
+      "tier": 3,
+      "desc": "COSMIC is System76's Rust-based desktop environment whose cosmic-comp compositor provides its Wayland session.",
+      "wiki": "COSMIC desktop",
+      "url": null
+    },
+    {
+      "name": "Enlightenment",
+      "aliases": ["Enlightenment DE", "Enlightenment desktop"],
+      "tier": 3,
+      "desc": "Enlightenment is a long-running lightweight desktop shell whose compositor gained Wayland support in version 0.25.",
+      "wiki": "Enlightenment (window manager)",
+      "url": null
+    },
+    {
+      "name": "Cage",
+      "aliases": ["Cage kiosk", "Cage compositor"],
+      "tier": 4,
+      "desc": "Cage is a kiosk Wayland compositor that displays a single application full-screen, often on embedded devices.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Gala",
+      "aliases": ["Gala window manager", "Gala compositor"],
+      "tier": 4,
+      "desc": "Gala is the Mutter-based window manager and compositor for elementary OS, which made its Wayland session default in 8.1.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Muffin",
+      "aliases": ["Muffin window manager", "Muffin compositor"],
+      "tier": 4,
+      "desc": "Muffin is Cinnamon's Mutter fork and compositor; Cinnamon added an experimental Wayland session on top of it.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "dwl",
+      "aliases": ["dwl compositor"],
+      "tier": 4,
+      "desc": "dwl is a dwm-inspired tiling Wayland compositor built on wlroots and configured by editing its C source.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "SwayFX",
+      "aliases": ["Sway FX", "swayfx"],
+      "tier": 4,
+      "desc": "SwayFX is a fork of Sway that adds visual effects such as blur, rounded corners, and shadows.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Miracle WM",
+      "aliases": ["MiracleWM", "miracle-wm"],
+      "tier": 4,
+      "desc": "Miracle WM is a tiling Wayland compositor built on Mir and aimed at traditional desktop workflows.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Phoc",
+      "aliases": ["Phoc compositor"],
+      "tier": 5,
+      "desc": "Phoc is the wlroots-based Wayland compositor that powers the Phosh mobile shell.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Lipstick",
+      "aliases": ["Lipstick compositor", "Sailfish Lipstick"],
+      "tier": 5,
+      "desc": "Lipstick is Sailfish OS's mobile home screen and Wayland compositor, built with Qt Wayland Compositor.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "velox",
+      "aliases": ["Velox compositor"],
+      "tier": 5,
+      "desc": "Velox is a minimalist tiling Wayland compositor inspired by dwm and built on the swc library.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "hikari",
+      "aliases": ["Hikari compositor"],
+      "tier": 5,
+      "desc": "Hikari is a stacking Wayland compositor with workspaces and optional tiling, built on wlroots.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Treeland",
+      "aliases": ["Deepin Treeland", "Treeland compositor"],
+      "tier": 5,
+      "desc": "Treeland is the Wayland compositor developed for Deepin's DDE desktop environment.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Way Cooler",
+      "aliases": ["way-cooler", "Way Cooler compositor"],
+      "tier": 6,
+      "desc": "Way Cooler was an early Rust-based Wayland compositor with a configurable tiling layout, later abandoned.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Vivarium",
+      "aliases": ["Vivarium compositor"],
+      "tier": 6,
+      "desc": "Vivarium is a dynamic tiling Wayland compositor built on wlroots, used as a compositor testbed.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Cagebreak",
+      "aliases": ["Cagebreak compositor"],
+      "tier": 6,
+      "desc": "Cagebreak is a tiling kiosk compositor for Wayland, inspired by Ratpoison and built on wlroots.",
+      "wiki": null,
+      "url": null
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["wlroots"],
+      "message": "wlroots is a compositor library/toolkit, not a compositor itself; it is used by Sway, labwc, river, and many others."
+    },
+    {
+      "match": ["wayland", "wayland protocol"],
+      "message": "Wayland is the display protocol; a Wayland compositor is the program that implements it."
+    },
+    {
+      "match": ["x11", "xorg", "x server"],
+      "message": "X11/Xorg is a separate display protocol and server, not a Wayland compositor."
+    },
+    {
+      "match": ["i3", "i3wm"],
+      "message": "i3 is an X11 tiling window manager; Sway is its Wayland counterpart."
+    },
+    {
+      "match": ["picom", "compton"],
+      "message": "Picom (formerly Compton) is an X11 compositor, not a Wayland compositor."
+    },
+    {
+      "match": ["xwayland"],
+      "message": "XWayland is an X11 compatibility layer for Wayland compositors, not a compositor."
+    }
+  ]
+}

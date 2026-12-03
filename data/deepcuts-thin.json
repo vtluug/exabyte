@@ -1,0 +1,69 @@
+{
+  "wayland": [
+    {"name": "Cagebreak", "aliases": [], "tier": 6, "desc": "Cagebreak is a tiling kiosk Wayland compositor based on wlroots.", "url": "https://github.com/project-repo/cagebreak"},
+    {"name": "Treeland", "aliases": [], "tier": 6, "desc": "Treeland is the Wayland compositor developed for the Deepin desktop environment.", "url": "https://github.com/linuxdeepin/treeland"},
+    {"name": "Way Cooler", "aliases": ["way-cooler"], "tier": 6, "desc": "Way Cooler was a Rust-based tiling Wayland compositor inspired by i3.", "url": "https://github.com/way-cooler/way-cooler"},
+    {"name": "Velox", "aliases": [], "tier": 6, "desc": "Velox is a tiling Wayland compositor derived from swc.", "url": "https://github.com/michaelforney/velox"},
+    {"name": "Hikari", "aliases": [], "tier": 6, "desc": "Hikari is a stacking Wayland compositor focused on a simple, keyboard-driven workflow.", "url": "https://github.com/iruzo/hikari"},
+    {"name": "Waybox", "aliases": ["way box"], "tier": 6, "desc": "Waybox is a lightweight stacking Wayland compositor based on wlroots.", "url": "https://github.com/wmww/waybox"},
+    {"name": "Miriway", "aliases": ["miri way"], "tier": 6, "desc": "Miriway is a Wayland compositor built on the Mir server.", "url": "https://github.com/MirServer/miriway"},
+    {"name": "Greenfield", "aliases": [], "tier": 6, "desc": "Greenfield is a Wayland compositor that runs in the browser and supports remote applications.", "url": "https://github.com/udevbe/greenfield"}
+  ],
+  "statichost": [
+    {"name": "Tiiny.host", "aliases": ["tiiny host"], "tier": 5, "desc": "Tiiny.host is a simple static site and file hosting service.", "url": "https://tiiny.host"},
+    {"name": "Static.app", "aliases": ["static app"], "tier": 5, "desc": "Static.app is a static website hosting service with a drag-and-drop workflow.", "url": "https://static.app"},
+    {"name": "Site44", "aliases": ["site 44"], "tier": 6, "desc": "Site44 hosts static websites directly from Dropbox folders.", "url": "https://www.site44.com"},
+    {"name": "DropPages", "aliases": ["drop pages"], "tier": 6, "desc": "DropPages turns Dropbox folders into static websites.", "url": "https://droppages.com"},
+    {"name": "BitBalloon", "aliases": ["bit balloon"], "tier": 6, "desc": "BitBalloon was a static site hosting service later acquired by Netlify.", "url": "https://www.bitballoon.com"},
+    {"name": "Divshot", "aliases": [], "tier": 6, "desc": "Divshot was an early static site hosting and deployment service.", "url": "https://divshot.com"},
+    {"name": "Aerobatic", "aliases": [], "tier": 6, "desc": "Aerobatic was a static site hosting platform for modern web apps.", "url": "https://www.aerobatic.com"},
+    {"name": "Fleek", "aliases": [], "tier": 5, "desc": "Fleek is a hosting platform for static sites and web3/IPFS deployments.", "url": "https://fleek.co"}
+  ],
+  "shell": [
+    {"name": "scsh", "aliases": ["scheme shell"], "tier": 6, "desc": "scsh is a Unix shell embedded in Scheme, designed for scripting with Scheme syntax.", "wiki": "Scsh"},
+    {"name": "akanga", "aliases": [], "tier": 6, "desc": "akanga is an rc-derived Unix shell with richer scripting features.", "url": "https://github.com/rakitzis/akanga"},
+    {"name": "es", "aliases": ["extensible shell"], "tier": 6, "desc": "es is an extensible Unix shell descended from rc with first-class functions.", "wiki": "Es (shell)"},
+    {"name": "wish", "aliases": ["windowing shell"], "tier": 6, "desc": "wish is the Tcl/Tk windowing shell for building graphical Tcl applications.", "wiki": "Wish (Unix shell)"},
+    {"name": "lsh", "aliases": [], "tier": 6, "desc": "lsh is a Unix shell written by Juliusz Chroboczek with advanced job control.", "wiki": "Lsh (Unix shell)"},
+    {"name": "psh", "aliases": ["perl shell"], "tier": 6, "desc": "psh is a Perl-based Unix shell that mixes shell syntax with Perl.", "wiki": "Psh (shell)"}
+  ],
+  "init": [
+    {"name": "perp", "aliases": [], "tier": 6, "desc": "perp is a persistent process supervisor and init system.", "url": "https://b0llix.net/perp/"},
+    {"name": "daemontools", "aliases": ["daemontools supervise"], "tier": 5, "desc": "daemontools is a collection of tools for managing Unix services, including supervise.", "wiki": "Daemontools", "url": "https://cr.yp.to/daemontools.html"},
+    {"name": "s6-rc", "aliases": ["s6 rc"], "tier": 6, "desc": "s6-rc is a service manager built on top of the s6 supervision suite.", "url": "https://skarnet.org/software/s6-rc/"},
+    {"name": "procd", "aliases": [], "tier": 6, "desc": "procd is the init system and process manager used by OpenWrt.", "url": "https://github.com/openwrt/procd"},
+    {"name": "SMF", "aliases": ["service management facility"], "tier": 5, "desc": "SMF is the Service Management Facility init and service manager used by Solaris.", "wiki": "Service Management Facility"}
+  ],
+  "gitserver": [
+    {"name": "Soft Serve", "aliases": ["soft-serve"], "tier": 6, "desc": "Soft Serve is a self-hostable Git server with a terminal UI from Charm.", "url": "https://github.com/charmbracelet/soft-serve"},
+    {"name": "Apache Allura", "aliases": ["allura"], "tier": 6, "desc": "Apache Allura is an open-source forge platform for Git and other repositories.", "wiki": "Apache Allura"},
+    {"name": "Kiln", "aliases": [], "tier": 6, "desc": "Kiln was a commercial Git and Mercurial hosting and code review service.", "wiki": "Kiln (software)"},
+    {"name": "Gitiles", "aliases": [], "tier": 6, "desc": "Gitiles is a simple Git repository browser from Google.", "url": "https://github.com/google/gitiles"},
+    {"name": "cgit", "aliases": [], "tier": 5, "desc": "cgit is a fast web frontend for Git repositories written in C.", "wiki": "Cgit"},
+    {"name": "GitWeb", "aliases": ["gitweb"], "tier": 6, "desc": "GitWeb is the default web interface bundled with Git.", "wiki": "Gitweb"}
+  ],
+  "protocol": [
+    {"name": "Kermit", "aliases": ["kermit protocol"], "tier": 5, "desc": "Kermit is a robust file transfer protocol designed for serial and unreliable links.", "wiki": "Kermit (protocol)"},
+    {"name": "XMODEM", "aliases": ["xmodem"], "tier": 5, "desc": "XMODEM is an early serial file transfer protocol with 128-byte blocks.", "wiki": "XMODEM"},
+    {"name": "YMODEM", "aliases": ["ymodem"], "tier": 6, "desc": "YMODEM is a batch file transfer protocol derived from XMODEM.", "wiki": "YMODEM"},
+    {"name": "ZMODEM", "aliases": ["zmodem"], "tier": 5, "desc": "ZMODEM is a fast serial file transfer protocol with resume and crash recovery.", "wiki": "ZMODEM"},
+    {"name": "UUCP", "aliases": ["unix to unix copy"], "tier": 5, "desc": "UUCP is a Unix-to-Unix copy protocol for store-and-forward file transfers.", "wiki": "UUCP"},
+    {"name": "FISH", "aliases": ["files transferred over shell"], "tier": 6, "desc": "FISH is a file transfer protocol that runs over a remote shell connection.", "wiki": "Files transferred over Shell protocol"}
+  ],
+  "webserver": [
+    {"name": "mathopd", "aliases": [], "tier": 6, "desc": "mathopd is a small, fast, and minimalist HTTP server.", "url": "https://github.com/mathopd/mathopd"},
+    {"name": "fnord", "aliases": [], "tier": 6, "desc": "fnord is a tiny HTTP server designed for simplicity and speed.", "url": "https://github.com/Stargated/fnord"},
+    {"name": "dhttpd", "aliases": [], "tier": 6, "desc": "dhttpd is a minimal HTTP server implementation.", "url": "https://github.com/dhttpd/dhttpd"},
+    {"name": "Hiawatha", "aliases": [], "tier": 5, "desc": "Hiawatha is a lightweight web server focused on security and ease of use.", "wiki": "Hiawatha (web server)"},
+    {"name": "Cherokee", "aliases": [], "tier": 5, "desc": "Cherokee is a lightweight, fast web server with a web-based admin interface.", "wiki": "Cherokee (web server)"},
+    {"name": "thttpd", "aliases": [], "tier": 6, "desc": "thttpd is a simple, small, portable HTTP server.", "wiki": "Thttpd"}
+  ],
+  "cpu": [
+    {"name": "OpenRISC", "aliases": ["openrisc"], "tier": 5, "desc": "OpenRISC is an open-source RISC instruction set architecture.", "wiki": "OpenRISC"},
+    {"name": "Nios II", "aliases": ["nios2", "nios ii"], "tier": 6, "desc": "Nios II is a soft-core RISC architecture from Altera/Intel.", "wiki": "Nios II"},
+    {"name": "MicroBlaze", "aliases": ["microblaze"], "tier": 6, "desc": "MicroBlaze is a soft-core RISC architecture from Xilinx/AMD.", "wiki": "MicroBlaze"},
+    {"name": "Xtensa", "aliases": [], "tier": 6, "desc": "Xtensa is a configurable RISC architecture from Tensilica.", "wiki": "Xtensa"},
+    {"name": "ARC", "aliases": ["arc processor"], "tier": 6, "desc": "ARC is a configurable RISC architecture from Synopsys.", "wiki": "ARC (processor)"},
+    {"name": "C-SKY", "aliases": ["csky"], "tier": 6, "desc": "C-SKY is a Chinese RISC instruction set architecture.", "wiki": "C-SKY"}
+  ]
+}

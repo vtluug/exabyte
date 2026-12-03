@@ -1,0 +1,485 @@
+{
+  "category": "jslibrary",
+  "prompt": "Name a JavaScript library",
+  "short": "JavaScript library",
+  "answers": [
+    {
+      "name": "jQuery",
+      "aliases": ["jquery library"],
+      "tier": 1,
+      "desc": "jQuery is a fast, small JavaScript library for DOM traversal and manipulation, event handling, animation and AJAX, released by John Resig in 2006.",
+      "wiki": "JQuery",
+      "url": "https://jquery.com"
+    },
+    {
+      "name": "Lodash",
+      "aliases": ["lodash.js", "lo dash"],
+      "tier": 1,
+      "desc": "Lodash is a JavaScript utility library providing modular functions for arrays, objects, strings, numbers and function composition.",
+      "wiki": "Lodash",
+      "url": "https://lodash.com"
+    },
+    {
+      "name": "D3.js",
+      "aliases": ["d3", "d3js"],
+      "tier": 1,
+      "desc": "D3.js is a JavaScript library for producing dynamic, interactive data visualizations by binding data to the DOM and SVG.",
+      "wiki": "D3.js",
+      "url": "https://d3js.org"
+    },
+    {
+      "name": "Three.js",
+      "aliases": ["three", "threejs"],
+      "tier": 1,
+      "desc": "Three.js is a JavaScript library for creating and displaying 3D graphics in the browser using WebGL.",
+      "wiki": "Three.js",
+      "url": "https://threejs.org"
+    },
+    {
+      "name": "Axios",
+      "aliases": ["axios.js", "axiosjs"],
+      "tier": 1,
+      "desc": "Axios is a promise-based HTTP client for browsers and Node.js, with interceptors, automatic JSON handling and request cancellation.",
+      "wiki": null,
+      "url": "https://axios-http.com"
+    },
+    {
+      "name": "Chart.js",
+      "aliases": ["chartjs", "chart"],
+      "tier": 1,
+      "desc": "Chart.js is an open-source JavaScript library for drawing responsive charts on an HTML canvas, supporting line, bar, pie, radar and other types.",
+      "wiki": "Chart.js",
+      "url": "https://www.chartjs.org"
+    },
+    {
+      "name": "Moment.js",
+      "aliases": ["moment", "momentjs"],
+      "tier": 1,
+      "desc": "Moment.js is a legacy JavaScript date and time library for parsing, validating, formatting and manipulating dates; it is now in maintenance mode.",
+      "wiki": "Moment.js",
+      "url": "https://momentjs.com"
+    },
+    {
+      "name": "Underscore.js",
+      "aliases": ["underscore", "underscorejs"],
+      "tier": 2,
+      "desc": "Underscore.js is a JavaScript utility library supplying functional helpers for collections, arrays, objects and functions; it inspired Lodash.",
+      "wiki": "Underscore.js",
+      "url": "https://underscorejs.org"
+    },
+    {
+      "name": "Ramda",
+      "aliases": ["ramdajs", "ramda.js"],
+      "tier": 2,
+      "desc": "Ramda is a functional JavaScript library emphasizing curried, composable functions and immutable data, with a data-last API.",
+      "wiki": null,
+      "url": "https://ramdajs.com"
+    },
+    {
+      "name": "RxJS",
+      "aliases": ["rx"],
+      "tier": 2,
+      "desc": "RxJS is a reactive programming library for JavaScript using observables and operators to compose asynchronous and event-based programs.",
+      "wiki": "RxJS",
+      "url": "https://rxjs.dev"
+    },
+    {
+      "name": "left-pad",
+      "aliases": ["left pad", "leftpad"],
+      "tier": 2,
+      "desc": "left-pad is a tiny npm package that pads a string on the left; its 2016 unpublishing briefly broke many JavaScript builds and became a packaging meme.",
+      "wiki": "Left-pad",
+      "url": null
+    },
+    {
+      "name": "Day.js",
+      "aliases": ["dayjs", "day js"],
+      "tier": 3,
+      "desc": "Day.js is a small, immutable date library with a Moment.js-compatible API for parsing, formatting and manipulating dates.",
+      "wiki": null,
+      "url": "https://day.js.org"
+    },
+    {
+      "name": "date-fns",
+      "aliases": ["datefns", "date fns"],
+      "tier": 3,
+      "desc": "date-fns is a modular JavaScript date utility library offering immutable functions for formatting, parsing and date arithmetic.",
+      "wiki": null,
+      "url": "https://date-fns.org"
+    },
+    {
+      "name": "GSAP",
+      "aliases": ["greensock", "green sock animation platform"],
+      "tier": 3,
+      "desc": "GSAP (GreenSock Animation Platform) is a JavaScript animation library for high-performance tweening of DOM, SVG, canvas and WebGL content.",
+      "wiki": "GSAP",
+      "url": "https://gsap.com"
+    },
+    {
+      "name": "Anime.js",
+      "aliases": ["anime", "animejs"],
+      "tier": 3,
+      "desc": "Anime.js is a lightweight JavaScript animation library for DOM elements, CSS properties, SVG and JavaScript objects.",
+      "wiki": null,
+      "url": "https://animejs.com"
+    },
+    {
+      "name": "Leaflet",
+      "aliases": ["leafletjs", "leaflet.js"],
+      "tier": 3,
+      "desc": "Leaflet is an open-source JavaScript library for mobile-friendly interactive maps, with tiles, markers, layers and plugins.",
+      "wiki": "Leaflet (software)",
+      "url": "https://leafletjs.com"
+    },
+    {
+      "name": "Socket.IO",
+      "aliases": ["socketio"],
+      "tier": 3,
+      "desc": "Socket.IO is a JavaScript library enabling low-latency, bidirectional event-based communication between clients and a Node.js server, with fallback transports.",
+      "wiki": "Socket.IO",
+      "url": "https://socket.io"
+    },
+    {
+      "name": "Popper",
+      "aliases": ["popper.js", "popperjs"],
+      "tier": 3,
+      "desc": "Popper is a positioning engine library that places tooltips, popovers and dropdowns relative to a reference element, handling overflow.",
+      "wiki": null,
+      "url": "https://popper.js.org"
+    },
+    {
+      "name": "Howler.js",
+      "aliases": ["howler", "howlerjs"],
+      "tier": 3,
+      "desc": "Howler.js is an audio library for the web, simplifying playback of audio sprites, spatial sound and multiple codecs across browsers.",
+      "wiki": null,
+      "url": "https://howlerjs.com"
+    },
+    {
+      "name": "p5.js",
+      "aliases": ["p5", "p5js"],
+      "tier": 3,
+      "desc": "p5.js is a JavaScript library for creative coding, making drawing, interaction, sound and webcam input accessible to artists and beginners.",
+      "wiki": "P5.js",
+      "url": "https://p5js.org"
+    },
+    {
+      "name": "Video.js",
+      "aliases": ["videojs", "video js"],
+      "tier": 3,
+      "desc": "Video.js is an open-source HTML5 video player library with a customizable skin, plugins, captions and streaming format support.",
+      "wiki": "Video.js",
+      "url": "https://videojs.com"
+    },
+    {
+      "name": "Marked",
+      "aliases": ["markedjs", "marked.js"],
+      "tier": 3,
+      "desc": "Marked is a fast JavaScript Markdown parser and compiler that converts Markdown into HTML in browsers and Node.js.",
+      "wiki": null,
+      "url": "https://marked.js.org"
+    },
+    {
+      "name": "Handlebars.js",
+      "aliases": ["handlebars", "handlebarsjs"],
+      "tier": 3,
+      "desc": "Handlebars.js is a logic-less templating library that compiles templates into JavaScript functions, with helpers and partials.",
+      "wiki": "Handlebars (template engine)",
+      "url": "https://handlebarsjs.com"
+    },
+    {
+      "name": "Babylon.js",
+      "aliases": ["babylon", "babylonjs"],
+      "tier": 4,
+      "desc": "Babylon.js is a JavaScript 3D engine and library for building WebGL, WebGPU and WebXR experiences in the browser.",
+      "wiki": "Babylon.js",
+      "url": "https://www.babylonjs.com"
+    },
+    {
+      "name": "PixiJS",
+      "aliases": ["pixi", "pixi.js"],
+      "tier": 4,
+      "desc": "PixiJS is a 2D WebGL rendering library for interactive graphics, games and rich media, with a fast scene graph.",
+      "wiki": null,
+      "url": "https://pixijs.com"
+    },
+    {
+      "name": "Matter.js",
+      "aliases": ["matter", "matterjs"],
+      "tier": 4,
+      "desc": "Matter.js is a 2D rigid-body physics engine library for the web, offering bodies, constraints, collisions and composite shapes.",
+      "wiki": null,
+      "url": "https://brm.io/matter-js"
+    },
+    {
+      "name": "Tone.js",
+      "aliases": ["tone", "tonejs"],
+      "tier": 4,
+      "desc": "Tone.js is a Web Audio library for creating interactive music in the browser, with synthesizers, effects, transport and scheduling.",
+      "wiki": null,
+      "url": "https://tonejs.github.io"
+    },
+    {
+      "name": "hls.js",
+      "aliases": ["hls", "hlsjs"],
+      "tier": 4,
+      "desc": "hls.js is a JavaScript library that plays HTTP Live Streaming (HLS) in browsers via Media Source Extensions.",
+      "wiki": null,
+      "url": "https://github.com/video-dev/hls.js"
+    },
+    {
+      "name": "Papa Parse",
+      "aliases": ["papaparse", "papa"],
+      "tier": 4,
+      "desc": "Papa Parse is a CSV parser library for JavaScript that handles large files, delimited text, streaming and worker threads.",
+      "wiki": null,
+      "url": "https://www.papaparse.com"
+    },
+    {
+      "name": "Fuse.js",
+      "aliases": ["fuse", "fusejs"],
+      "tier": 4,
+      "desc": "Fuse.js is a lightweight fuzzy-search library for JavaScript, supporting weighted keys, tokenization and relevance scoring.",
+      "wiki": null,
+      "url": "https://fusejs.io"
+    },
+    {
+      "name": "DOMPurify",
+      "aliases": ["dom purify"],
+      "tier": 4,
+      "desc": "DOMPurify is a DOM-only sanitization library for HTML, SVG and MathML, widely used to prevent cross-site scripting.",
+      "wiki": null,
+      "url": "https://github.com/cure53/DOMPurify"
+    },
+    {
+      "name": "Prism.js",
+      "aliases": ["prism", "prismjs"],
+      "tier": 4,
+      "desc": "Prism is a lightweight syntax highlighting library for web pages, supporting many languages and themes.",
+      "wiki": "Prism (syntax highlighter)",
+      "url": "https://prismjs.com"
+    },
+    {
+      "name": "highlight.js",
+      "aliases": ["highlightjs", "hljs"],
+      "tier": 4,
+      "desc": "highlight.js is a syntax highlighting library that detects languages and highlights code in HTML, with many themes and languages.",
+      "wiki": "Highlight.js",
+      "url": "https://highlightjs.org"
+    },
+    {
+      "name": "SweetAlert2",
+      "aliases": ["sweetalert", "sweetalert 2"],
+      "tier": 4,
+      "desc": "SweetAlert2 is a customizable JavaScript popup and modal library for alerts, confirmations and prompts, with accessible dialogs.",
+      "wiki": null,
+      "url": "https://sweetalert2.github.io"
+    },
+    {
+      "name": "SortableJS",
+      "aliases": ["sortable"],
+      "tier": 4,
+      "desc": "SortableJS is a JavaScript library for reorderable drag-and-drop lists, tables and grids, with touch support and no dependencies.",
+      "wiki": null,
+      "url": "https://sortablejs.github.io/Sortable"
+    },
+    {
+      "name": "Tippy.js",
+      "aliases": ["tippy", "tippyjs"],
+      "tier": 4,
+      "desc": "Tippy.js is a lightweight tooltip and popover library built on Popper, offering many placements, themes and animations.",
+      "wiki": null,
+      "url": "https://atomiks.github.io/tippyjs"
+    },
+    {
+      "name": "PDF.js",
+      "aliases": ["pdfjs", "pdf js"],
+      "tier": 4,
+      "desc": "PDF.js is a Mozilla-developed JavaScript library that renders PDF documents in web browsers using HTML5 canvas.",
+      "wiki": "PDF.js",
+      "url": "https://mozilla.github.io/pdf.js"
+    },
+    {
+      "name": "CodeMirror",
+      "aliases": ["codemirror.js"],
+      "tier": 4,
+      "desc": "CodeMirror is a versatile JavaScript code editor library for the browser, with syntax highlighting, keymaps and extensible modes.",
+      "wiki": "CodeMirror",
+      "url": "https://codemirror.net"
+    },
+    {
+      "name": "Quill",
+      "aliases": ["quilljs", "quill.js"],
+      "tier": 4,
+      "desc": "Quill is an open-source WYSIWYG editor library for the web, with a modular architecture, Delta format and customizable toolbars.",
+      "wiki": "Quill (software)",
+      "url": "https://quilljs.com"
+    },
+    {
+      "name": "Zod",
+      "aliases": ["zodjs", "zod.js"],
+      "tier": 4,
+      "desc": "Zod is a TypeScript-first schema declaration and validation library with static type inference for JavaScript and TypeScript.",
+      "wiki": null,
+      "url": "https://zod.dev"
+    },
+    {
+      "name": "Plotly.js",
+      "aliases": ["plotly", "plotlyjs"],
+      "tier": 4,
+      "desc": "Plotly.js is a JavaScript graphing library for interactive charts, built on D3 and stack.gl, supporting many scientific chart types.",
+      "wiki": "Plotly",
+      "url": "https://plotly.com/javascript"
+    },
+    {
+      "name": "Prototype.js",
+      "aliases": ["prototype", "prototypejs"],
+      "tier": 5,
+      "desc": "Prototype.js is a JavaScript library from 2005 that added DOM helpers, Ajax and class-style inheritance; it powered early Rails apps.",
+      "wiki": "Prototype JavaScript Framework",
+      "url": "http://prototypejs.org"
+    },
+    {
+      "name": "MooTools",
+      "aliases": ["moo tools"],
+      "tier": 5,
+      "desc": "MooTools is a modular JavaScript library offering DOM effects, classes and utilities, popular for web animation in the late 2000s.",
+      "wiki": "MooTools",
+      "url": "https://mootools.net"
+    },
+    {
+      "name": "script.aculo.us",
+      "aliases": ["scriptaculous", "script.aculo.us library"],
+      "tier": 5,
+      "desc": "script.aculo.us is a JavaScript library of visual effects, drag-and-drop and controls built on Prototype.js, popular in the Rails era.",
+      "wiki": "Script.aculo.us",
+      "url": "https://script.aculo.us"
+    },
+    {
+      "name": "Zepto.js",
+      "aliases": ["zepto", "zeptojs"],
+      "tier": 5,
+      "desc": "Zepto.js is a minimalist JavaScript library with a jQuery-compatible API, aimed at mobile browsers with a small footprint.",
+      "wiki": "Zepto (JavaScript library)",
+      "url": "https://zeptojs.com"
+    },
+    {
+      "name": "Modernizr",
+      "aliases": ["modernizrjs"],
+      "tier": 5,
+      "desc": "Modernizr is a JavaScript library that detects browser HTML5 and CSS3 feature support, enabling progressive enhancement.",
+      "wiki": "Modernizr",
+      "url": "https://modernizr.com"
+    },
+    {
+      "name": "RequireJS",
+      "aliases": ["require.js"],
+      "tier": 5,
+      "desc": "RequireJS is a JavaScript module loader implementing Asynchronous Module Definition (AMD), used to organize browser dependencies.",
+      "wiki": "RequireJS",
+      "url": "https://requirejs.org"
+    },
+    {
+      "name": "jsPDF",
+      "aliases": ["js pdf"],
+      "tier": 5,
+      "desc": "jsPDF is a client-side JavaScript library for generating PDF documents in the browser, with text, images and vector drawing.",
+      "wiki": null,
+      "url": "https://github.com/parallax/jsPDF"
+    },
+    {
+      "name": "DataTables",
+      "aliases": ["data tables", "datatables.net"],
+      "tier": 5,
+      "desc": "DataTables is a jQuery plugin library that adds advanced table features such as sorting, filtering, paging and server-side processing.",
+      "wiki": null,
+      "url": "https://datatables.net"
+    },
+    {
+      "name": "Floating UI",
+      "aliases": ["floating-ui", "floatingui"],
+      "tier": 5,
+      "desc": "Floating UI is a JavaScript positioning library for tooltips, popovers and dropdowns, succeeding Popper with React and vanilla bindings.",
+      "wiki": null,
+      "url": "https://floating-ui.com"
+    },
+    {
+      "name": "AlaSQL",
+      "aliases": ["ala sql", "alasql.js"],
+      "tier": 6,
+      "desc": "AlaSQL is a JavaScript SQL database library that runs in the browser and Node.js, querying in-memory data and supporting joins.",
+      "wiki": null,
+      "url": "https://alasql.org"
+    },
+    {
+      "name": "Lunr.js",
+      "aliases": ["lunr", "lunrjs"],
+      "tier": 6,
+      "desc": "Lunr.js is a small full-text search library for the browser that builds an index and returns ranked results, used by static site generators.",
+      "wiki": null,
+      "url": "https://lunrjs.com"
+    },
+    {
+      "name": "FlexSearch",
+      "aliases": ["flex search", "flexsearch.js"],
+      "tier": 6,
+      "desc": "FlexSearch is a JavaScript full-text search library designed for speed and low memory, with contextual indexing and web worker support.",
+      "wiki": null,
+      "url": "https://github.com/nextapps-de/flexsearch"
+    },
+    {
+      "name": "Turf.js",
+      "aliases": ["turf", "turfjs"],
+      "tier": 6,
+      "desc": "Turf.js is a geospatial analysis library for JavaScript, providing spatial operations on GeoJSON such as buffers, intersections and measurements.",
+      "wiki": null,
+      "url": "https://turfjs.org"
+    },
+    {
+      "name": "wavesurfer.js",
+      "aliases": ["wavesurfer", "wave surfer"],
+      "tier": 6,
+      "desc": "wavesurfer.js is a JavaScript library for rendering and interacting with audio waveforms in the browser using Web Audio and canvas.",
+      "wiki": null,
+      "url": "https://wavesurfer.xyz"
+    },
+    {
+      "name": "RecordRTC",
+      "aliases": ["record rtc", "recordrtc.js"],
+      "tier": 6,
+      "desc": "RecordRTC is a JavaScript library for recording audio, video, screen and canvas streams in the browser using MediaRecorder.",
+      "wiki": null,
+      "url": "https://recordrtc.org"
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["react", "reactjs", "react.js"],
+      "message": "React is a UI framework, not a utility library."
+    },
+    {
+      "match": ["vue", "vuejs", "vue.js"],
+      "message": "Vue is a framework, not a library."
+    },
+    {
+      "match": ["node", "nodejs", "node.js"],
+      "message": "Node.js is a JavaScript runtime, not a library."
+    },
+    {
+      "match": ["bootstrap"],
+      "message": "Bootstrap is a CSS framework, not a JavaScript library."
+    },
+    {
+      "match": ["typescript"],
+      "message": "TypeScript is a language, not a JavaScript library."
+    },
+    {
+      "match": ["webpack"],
+      "message": "Webpack is a module bundler, not a library."
+    },
+    {
+      "match": ["express", "expressjs", "express.js"],
+      "message": "Express is a web framework, not a library."
+    }
+  ]
+}

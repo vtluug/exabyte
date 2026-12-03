@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LAN Party - a live hot-potato trivia mode for One in an Exabyte: Tech Surf.">
+  <title>LAN Party - One in an Exabyte</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/pico.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/party.css">
+</head>
+<body>
+  <div class="ocean" aria-hidden="true">
+    <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+    <span class="bubble b4"></span><span class="bubble b5"></span><span class="bubble b6"></span>
+    <span class="bubble b7"></span><span class="bubble b8"></span>
+  </div>
+
+  <main class="wrap party-wrap">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Back to solo surf">
+        <img src="favicon.svg" class="brand-mark" alt="">
+        <span>LAN <strong>PARTY</strong></span>
+      </a>
+      <div class="topstats">
+        <span id="connStatus">CONNECTING…</span>
+        <a class="party-link" href="./">← Solo surf</a>
+      </div>
+    </header>
+
+    <section id="screen-entry" class="screen active">
+      <div class="party-hero">
+        <h1>Pass the packet<br><em>before it drops.</em></h1>
+        <p class="lede">Name a valid answer. Pass the packet. Last one connected wins.</p>
+      </div>
+
+      <div class="entry-grid">
+        <article class="party-card">
+          <h2>Create a room</h2>
+          <form id="createForm">
+            <label for="createName">Your nickname</label>
+            <input id="createName" type="text" maxlength="18" placeholder="e.g. packetpilot" autocomplete="nickname">
+            <div class="split three">
+              <div>
+                <label for="createMax">Max players</label>
+                <select id="createMax">
+                  <option>2</option><option>3</option><option>4</option><option>5</option>
+                  <option>6</option><option>7</option><option selected>8</option>
+                </select>
+              </div>
+              <div>
+                <label for="createLives">Lives</label>
+                <select id="createLives">
+                  <option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option>
+                  <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+                </select>
+              </div>
+              <div>
+                <label for="createFuse">Fuse</label>
+                <select id="createFuse">
+                  <option value="0" selected>Random</option><option value="10">10s</option><option value="15">15s</option><option value="20">20s</option><option value="25">25s</option><option value="30">30s</option><option value="45">45s</option><option value="60">60s</option>
+                </select>
+              </div>
+            </div>
+            <button id="createBtn" class="contrast" type="submit">Create room →</button>
+          </form>
+        </article>
+
+        <article class="party-card">
+          <h2>Join a room</h2>
+          <form id="joinForm">
+            <label for="joinName">Your nickname</label>
+            <input id="joinName" type="text" maxlength="18" placeholder="e.g. netrunner" autocomplete="nickname">
+            <label for="joinCode">Room code</label>
+            <input id="joinCode" type="text" maxlength="4" placeholder="ABCD" autocapitalize="characters" autocomplete="off" spellcheck="false" class="code-input">
+            <button id="joinBtn" class="secondary outline" type="submit">Join room</button>
+          </form>
+        </article>
+      </div>
+      <p id="entryError" class="party-error" role="alert"></p>
+    </section>
+
+    <section id="screen-room" class="screen">
+      <div class="room-head">
+        <div>
+          <p class="eyebrow">LOBBY</p>
+          <h2>Room <span id="roomCode" class="code-badge">----</span></h2>
+          <p id="roomMeta" class="fineprint"></p>
+        </div>
+        <div class="room-actions">
+          <button id="copyCodeBtn" class="secondary outline" type="button">Copy code</button>
+          <button id="leaveRoomBtn" class="secondary outline" type="button">Leave</button>
+        </div>
+      </div>
+
+      <div class="room-layout">
+        <article class="party-card">
+          <div class="card-head"><h3>Players</h3><span id="playerCount" class="count-pill">0 / 8</span></div>
+          <div id="roomPlayers" class="player-grid"></div>
+          <p id="lobbyHint" class="fineprint"></p>
+        </article>
+
+        <article class="party-card">
+          <div class="card-head"><h3>Table settings</h3><span class="host-only" id="hostOnly">Host only</span></div>
+          <div class="split three">
+            <div>
+              <label for="roomMax">Max players</label>
+              <select id="roomMax">
+                <option>2</option><option>3</option><option>4</option><option>5</option>
+                <option>6</option><option>7</option><option>8</option>
+              </select>
+            </div>
+            <div>
+              <label for="roomLives">Lives</label>
+              <select id="roomLives">
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+                <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+              </select>
+            </div>
+            <div>
+              <label for="roomFuse">Fuse</label>
+              <select id="roomFuse">
+                <option value="0">Random</option><option value="10">10s</option><option value="15">15s</option><option value="20">20s</option><option value="25">25s</option><option value="30">30s</option><option value="45">45s</option><option value="60">60s</option>
+              </select>
+            </div>
+          </div>
+          <button id="startGameBtn" class="contrast" type="button">Start game</button>
+          <p id="roomError" class="party-error" role="alert"></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="screen-game" class="screen">
+      <div class="game-top">
+        <div>
+          <p class="eyebrow" id="roundLabel">PROMPT 1</p>
+          <h2 id="promptText">Name a web browser</h2>
+          <p id="promptMeta" class="fineprint"></p>
+        </div>
+        <div class="room-chip"><span id="gameCode">----</span><button id="leaveGameBtn" class="ghost" type="button">Leave</button></div>
+      </div>
+
+      <div id="topicBanner" class="topic-banner" hidden>
+        <span>NEW TOPIC</span>
+        <strong id="topicBannerText"></strong>
+      </div>
+
+      <div class="game-layout">
+        <article class="party-card lan-card">
+          <div id="lanStage" class="lan-stage">
+            <div id="lanToken" class="lan-token" aria-hidden="true">LAN</div>
+            <div id="dropFlash" class="drop-flash" aria-hidden="true">DROP</div>
+          </div>
+          <p id="lanHolder" class="lan-holder">Waiting…</p>
+          <p id="lanHint" class="fineprint centered">Watch the packet pulse. The fuse is hidden.</p>
+          <p id="typingPreview" class="typing-preview" aria-live="polite"></p>
+          <form id="answerForm" class="answer-form">
+            <div class="inputrow">
+              <input id="answerInput" type="text" placeholder="Type a valid answer…" autocomplete="off" autocapitalize="off" spellcheck="false">
+              <button id="answerBtn" type="submit">Pass it →</button>
+            </div>
+          </form>
+          <p id="answerFeedback" class="party-error" role="alert"></p>
+          <p id="usedCount" class="fineprint centered"></p>
+        </article>
+
+        <div class="game-side">
+          <article class="party-card">
+            <div class="card-head"><h3>Table</h3><span id="gamePlayerCount" class="count-pill">0</span></div>
+            <div id="gamePlayers" class="player-grid compact"></div>
+          </article>
+          <article class="party-card log-card">
+            <div class="card-head"><h3>Match log</h3><span class="live-dot">LIVE</span></div>
+            <div id="partyLog" class="party-log" aria-live="polite"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-over" class="screen">
+      <div class="over-hero">
+        <p class="eyebrow">PARTY OVER</p>
+        <h1 id="winnerTitle">Last one connected.</h1>
+        <p id="winnerText" class="lede"></p>
+        <div id="finalStandings" class="final-standings"></div>
+        <div class="cta-row centered">
+          <button id="rematchBtn" class="contrast big" type="button">Rematch</button>
+          <button id="leaveOverBtn" class="secondary outline" type="button">Leave room</button>
+        </div>
+        <p id="overHint" class="fineprint centered"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="js/party.js"></script>
+</body>
+</html>

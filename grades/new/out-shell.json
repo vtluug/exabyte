@@ -1,0 +1,265 @@
+{
+  "category": "shell",
+  "prompt": "Name a Linux shell",
+  "short": "Linux shell",
+  "answers": [
+    {
+      "name": "bash",
+      "aliases": ["Bourne Again Shell", "GNU Bash"],
+      "tier": 1,
+      "desc": "Bash (Bourne Again SHell) is the default interactive shell on most Linux distributions and the long-standing standard for shell scripting.",
+      "wiki": "Bash (Unix shell)",
+      "url": "https://www.gnu.org/software/bash/"
+    },
+    {
+      "name": "zsh",
+      "aliases": ["Z shell"],
+      "tier": 2,
+      "desc": "Zsh is an extended Bourne-style shell with powerful completion, globbing and theming; it is the default login shell on macOS.",
+      "wiki": "Z shell",
+      "url": "https://www.zsh.org/"
+    },
+    {
+      "name": "fish",
+      "aliases": ["Friendly Interactive Shell"],
+      "tier": 2,
+      "desc": "fish is a user-friendly interactive shell with syntax highlighting, autosuggestions and sensible defaults out of the box.",
+      "wiki": "Fish (Unix shell)",
+      "url": "https://fishshell.com/"
+    },
+    {
+      "name": "sh",
+      "aliases": ["Bourne shell", "Bourne", "bsh"],
+      "tier": 2,
+      "desc": "sh is the original Bourne shell and the name of the POSIX shell standard; on Linux, /bin/sh is usually dash or bash.",
+      "wiki": "Bourne shell"
+    },
+    {
+      "name": "dash",
+      "aliases": ["Debian Almquist shell"],
+      "tier": 3,
+      "desc": "dash is a small, fast POSIX shell (the Debian Almquist shell) used as /bin/sh on Debian and Ubuntu for boot scripts.",
+      "wiki": "Almquist shell",
+      "url": "http://gondor.apana.org.au/~herbert/dash/"
+    },
+    {
+      "name": "ksh",
+      "aliases": ["KornShell", "Korn shell", "ksh93"],
+      "tier": 3,
+      "desc": "ksh (KornShell) is a Bourne-compatible shell from Bell Labs with associative arrays, arithmetic and job control; ksh93 is its modern variant.",
+      "wiki": "KornShell",
+      "url": "https://www.kornshell.com/"
+    },
+    {
+      "name": "csh",
+      "aliases": ["C shell"],
+      "tier": 3,
+      "desc": "csh (C shell) is Bill Joy's BSD shell with C-like syntax and history; it introduced many interactive conveniences but is rarely used for scripting.",
+      "wiki": "C shell"
+    },
+    {
+      "name": "tcsh",
+      "aliases": ["TENEX C shell"],
+      "tier": 3,
+      "desc": "tcsh is an enhanced, compatible successor to the C shell with command-line editing and completion; it was long the default on FreeBSD.",
+      "wiki": "Tcsh",
+      "url": "https://www.tcsh.org/"
+    },
+    {
+      "name": "ash",
+      "aliases": ["Almquist shell"],
+      "tier": 3,
+      "desc": "ash (Almquist shell) is a lightweight Bourne-compatible shell used in BSD systems and embedded Linux; dash is a descendant.",
+      "wiki": "Almquist shell"
+    },
+    {
+      "name": "PowerShell",
+      "aliases": ["pwsh", "PowerShell Core"],
+      "tier": 3,
+      "desc": "PowerShell is Microsoft's cross-platform task-automation shell and scripting language, available on Linux as pwsh.",
+      "wiki": "PowerShell",
+      "url": "https://github.com/PowerShell/PowerShell"
+    },
+    {
+      "name": "nushell",
+      "aliases": ["Nu shell", "nu"],
+      "tier": 4,
+      "desc": "Nushell is a modern structured-data shell that treats command output as tables and supports many data formats in pipelines.",
+      "wiki": null,
+      "url": "https://www.nushell.sh/"
+    },
+    {
+      "name": "mksh",
+      "aliases": ["MirBSD Korn shell", "MirBSD ksh"],
+      "tier": 4,
+      "desc": "mksh is the MirBSD Korn shell, a compact, actively maintained pdksh descendant used as the Android shell and on some BSDs.",
+      "wiki": "KornShell",
+      "url": "http://www.mirbsd.org/mksh.htm"
+    },
+    {
+      "name": "yash",
+      "aliases": ["Yet Another Shell"],
+      "tier": 4,
+      "desc": "yash (Yet Another Shell) is a POSIX-compliant shell that emphasizes strict standards conformance and portability.",
+      "wiki": null,
+      "url": "https://github.com/magicant/yash"
+    },
+    {
+      "name": "elvish",
+      "aliases": ["Elvish shell"],
+      "tier": 4,
+      "desc": "Elvish is a modern shell and scripting language with structured values, closures and a cross-platform interactive interface.",
+      "wiki": null,
+      "url": "https://elv.sh/"
+    },
+    {
+      "name": "xonsh",
+      "aliases": [],
+      "tier": 4,
+      "desc": "Xonsh is a Python-powered shell that mixes Python expressions with shell syntax on Linux, macOS and Windows.",
+      "wiki": null,
+      "url": "https://xon.sh/"
+    },
+    {
+      "name": "rc",
+      "aliases": ["Plan 9 shell", "Plan 9 rc"],
+      "tier": 4,
+      "desc": "rc is the minimalist shell of Plan 9 from Bell Labs, with a clean syntax, first-class lists and a Unix port via plan9port.",
+      "wiki": "Rc (Unix shell)"
+    },
+    {
+      "name": "oils",
+      "aliases": ["Oil shell", "Oil", "OSH", "YSH"],
+      "tier": 4,
+      "desc": "Oils (formerly Oil shell) pairs OSH, a Bash-compatible shell, with YSH, its newer structured shell language.",
+      "wiki": null,
+      "url": "https://oils.pub/"
+    },
+    {
+      "name": "ion",
+      "aliases": ["Ion shell"],
+      "tier": 5,
+      "desc": "Ion is the shell of Redox OS, written in Rust, with a concise syntax and structured pipelines.",
+      "wiki": null,
+      "url": "https://github.com/redox-os/ion"
+    },
+    {
+      "name": "es",
+      "aliases": ["es shell"],
+      "tier": 5,
+      "desc": "es is an extensible Unix shell from the early 1990s that added first-class functions and functional programming to rc-style syntax.",
+      "wiki": "Rc (Unix shell)",
+      "url": "https://wryun.github.io/es-shell/"
+    },
+    {
+      "name": "Thompson shell",
+      "aliases": ["V6 shell", "Thompson sh"],
+      "tier": 5,
+      "desc": "The Thompson shell was the original Unix shell, written by Ken Thompson for Version 6 Unix, and supported pipes and redirection.",
+      "wiki": "Thompson shell"
+    },
+    {
+      "name": "pdksh",
+      "aliases": ["Public Domain Korn shell"],
+      "tier": 5,
+      "desc": "pdksh is the Public Domain Korn Shell, a freely redistributable ksh clone that spawned mksh and other variants.",
+      "wiki": "KornShell"
+    },
+    {
+      "name": "sash",
+      "aliases": ["Stand-alone shell"],
+      "tier": 5,
+      "desc": "sash (stand-alone shell) is a statically linked rescue shell with many utilities built in, useful when system libraries are broken.",
+      "wiki": "Stand-alone shell"
+    },
+    {
+      "name": "scsh",
+      "aliases": ["Scheme shell"],
+      "tier": 5,
+      "desc": "scsh (Scheme shell) is a Unix shell embedded in Scheme, exposing POSIX process and file-system operations as Scheme APIs.",
+      "wiki": "Scsh",
+      "url": "https://scsh.net/"
+    },
+    {
+      "name": "murex",
+      "aliases": ["Murex shell"],
+      "tier": 5,
+      "desc": "Murex is a modern, typed shell with smart pipelines, structured data and built-in support for many file formats.",
+      "wiki": null,
+      "url": "https://murex.rocks/"
+    },
+    {
+      "name": "PWB shell",
+      "aliases": ["Mashey shell", "PWB/UNIX shell"],
+      "tier": 6,
+      "desc": "The PWB shell, or Mashey shell, was an early Unix shell from PWB/UNIX that added shell variables and control flow before the Bourne shell.",
+      "wiki": "PWB shell"
+    },
+    {
+      "name": "oksh",
+      "aliases": ["OpenBSD Korn shell"],
+      "tier": 6,
+      "desc": "oksh is the portable version of OpenBSD's ksh, a lean pdksh-derived shell used on BSD and Linux systems.",
+      "wiki": null,
+      "url": "https://github.com/ibara/oksh"
+    },
+    {
+      "name": "loksh",
+      "aliases": ["Linux port of OpenBSD ksh"],
+      "tier": 6,
+      "desc": "loksh is a Linux port of OpenBSD's ksh, packaged as a lightweight alternative to bash for interactive and script use.",
+      "wiki": null,
+      "url": "https://github.com/dimkr/loksh"
+    },
+    {
+      "name": "bosh",
+      "aliases": ["Schily Bourne shell"],
+      "tier": 6,
+      "desc": "bosh is the Schily Bourne shell, a maintained port of the original Bourne shell included in the schilytools collection.",
+      "wiki": null,
+      "url": "https://sourceforge.net/projects/schilytools/"
+    },
+    {
+      "name": "hilbish",
+      "aliases": ["Hilbish shell"],
+      "tier": 6,
+      "desc": "Hilbish is a modern Linux shell written in Go, configured and extended with Lua.",
+      "wiki": null,
+      "url": "https://github.com/sammy-ette/Hilbish"
+    },
+    {
+      "name": "closh",
+      "aliases": ["Clojure shell"],
+      "tier": 6,
+      "desc": "Closh is a shell that uses Clojure for scripting, combining a REPL-like environment with traditional command execution.",
+      "wiki": null,
+      "url": "https://github.com/dundalek/closh"
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["xterm", "urxvt", "rxvt", "kitty", "alacritty", "konsole", "gnome-terminal", "gnome terminal", "wezterm", "iterm2", "windows terminal", "terminal", "console"],
+      "message": "That's a terminal emulator, not a shell. It hosts a shell inside a terminal window but does not interpret commands itself."
+    },
+    {
+      "match": ["tmux", "screen", "byobu", "zellij"],
+      "message": "tmux and screen are terminal multiplexers; they manage sessions and panes but do not interpret shell commands."
+    },
+    {
+      "match": ["python", "perl", "ruby", "node", "nodejs", "javascript", "lua", "php"],
+      "message": "Python, Perl and similar entries are general-purpose programming languages, not command shells. Language-based shells such as Xonsh are separate projects."
+    },
+    {
+      "match": ["cmd", "cmd.exe", "command prompt", "command.com"],
+      "message": "cmd.exe is the Windows command interpreter, not a Linux shell. PowerShell (pwsh) is the cross-platform exception."
+    },
+    {
+      "match": ["ssh", "telnet", "sudo", "su", "doas"],
+      "message": "ssh, sudo and su may start or change a shell, but they are login or privilege tools, not shells themselves."
+    },
+    {
+      "match": ["vim", "vi", "emacs", "nano", "ed"],
+      "message": "vim and emacs are text editors, not command shells, even though they can run shell commands."
+    }
+  ]
+}

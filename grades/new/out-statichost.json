@@ -1,0 +1,265 @@
+{
+  "category": "statichost",
+  "prompt": "Name a static site host",
+  "short": "Static site host",
+  "answers": [
+    {
+      "name": "GitHub Pages",
+      "aliases": ["gh pages", "github.io"],
+      "tier": 1,
+      "desc": "GitHub Pages serves static sites straight from a GitHub repository, with free hosting, custom domains and optional Jekyll builds.",
+      "wiki": "GitHub",
+      "url": "https://pages.github.com/"
+    },
+    {
+      "name": "Netlify",
+      "aliases": ["netlify.com"],
+      "tier": 1,
+      "desc": "Netlify is a JAMstack hosting platform with Git-based deploys, previews, forms and serverless functions alongside static files.",
+      "wiki": "Netlify",
+      "url": "https://www.netlify.com/"
+    },
+    {
+      "name": "Vercel",
+      "aliases": ["vercel.com", "zeit now"],
+      "tier": 1,
+      "desc": "Vercel is a frontend cloud that deploys static sites and frameworks from Git, adding edge functions and previews.",
+      "wiki": "Vercel",
+      "url": "https://vercel.com/"
+    },
+    {
+      "name": "Cloudflare Pages",
+      "aliases": ["cf pages", "pages.dev"],
+      "tier": 2,
+      "desc": "Cloudflare Pages hosts static sites built from Git, with preview deployments, custom domains and Workers integration.",
+      "wiki": "Cloudflare",
+      "url": "https://pages.cloudflare.com/"
+    },
+    {
+      "name": "Neocities",
+      "aliases": ["neocities.org"],
+      "tier": 2,
+      "desc": "Neocities is a Geocities-inspired, ad-free host for personal static websites, with a strong indie-web community.",
+      "wiki": "Neocities",
+      "url": "https://neocities.org/"
+    },
+    {
+      "name": "Surge",
+      "aliases": ["surge.sh"],
+      "tier": 2,
+      "desc": "Surge is a CLI-first static publishing service that uploads a folder and serves it over HTTPS on a surge.sh subdomain or custom domain.",
+      "wiki": null,
+      "url": "https://surge.sh/"
+    },
+    {
+      "name": "Deno Deploy",
+      "aliases": ["deno.com/deploy"],
+      "tier": 3,
+      "desc": "Deno Deploy is an edge platform for static assets and TypeScript/JavaScript, with global distribution and Git deploys.",
+      "wiki": null,
+      "url": "https://deno.com/deploy"
+    },
+    {
+      "name": "Firebase Hosting",
+      "aliases": ["firebase"],
+      "tier": 3,
+      "desc": "Firebase Hosting is Google's static hosting service with a global CDN, SSL, URL rewrites and Cloud Functions integration.",
+      "wiki": "Firebase",
+      "url": "https://firebase.google.com/products/hosting"
+    },
+    {
+      "name": "GitLab Pages",
+      "aliases": ["gitlab.io"],
+      "tier": 3,
+      "desc": "GitLab Pages publishes static sites from GitLab repositories and CI pipelines, with custom domains and access control.",
+      "wiki": "GitLab",
+      "url": "https://docs.gitlab.com/ee/user/project/pages/"
+    },
+    {
+      "name": "Railway",
+      "aliases": ["railway.app", "railway.com"],
+      "tier": 3,
+      "desc": "Railway is a deployment platform that can serve static sites from a Git repo or CLI, alongside managed services.",
+      "wiki": null,
+      "url": "https://railway.com/"
+    },
+    {
+      "name": "Render",
+      "aliases": ["render.com"],
+      "tier": 3,
+      "desc": "Render is a PaaS with first-class static site hosting, Git deploys, previews and a global CDN.",
+      "wiki": null,
+      "url": "https://render.com/"
+    },
+    {
+      "name": "AWS Amplify Hosting",
+      "aliases": ["amplify hosting", "aws amplify"],
+      "tier": 4,
+      "desc": "AWS Amplify Hosting deploys static and server-rendered front ends from Git, with a global CDN, previews and custom domains.",
+      "wiki": null,
+      "url": "https://aws.amazon.com/amplify/hosting/"
+    },
+    {
+      "name": "Azure Static Web Apps",
+      "aliases": ["azure static apps"],
+      "tier": 4,
+      "desc": "Azure Static Web Apps hosts static front ends from GitHub or Azure DevOps and adds serverless API functions and authentication.",
+      "wiki": null,
+      "url": "https://azure.microsoft.com/en-us/products/app-service/static"
+    },
+    {
+      "name": "Codeberg Pages",
+      "aliases": ["codeberg.page"],
+      "tier": 4,
+      "desc": "Codeberg Pages serves static sites from Codeberg repositories at codeberg.page, run by the nonprofit Codeberg e.V.",
+      "wiki": "Codeberg",
+      "url": "https://codeberg.page/"
+    },
+    {
+      "name": "Koyeb",
+      "aliases": ["koyeb.com"],
+      "tier": 4,
+      "desc": "Koyeb is a developer-focused PaaS that can deploy static sites and containerized apps across its global edge.",
+      "wiki": null,
+      "url": "https://www.koyeb.com/"
+    },
+    {
+      "name": "Nekoweb",
+      "aliases": ["nekoweb.org"],
+      "tier": 4,
+      "desc": "Nekoweb is a free, donation-run static host for personal websites, with FTP, WebDAV, Git support and custom domains.",
+      "wiki": null,
+      "url": "https://nekoweb.org/"
+    },
+    {
+      "name": "SourceHut Pages",
+      "aliases": ["srht.site"],
+      "tier": 4,
+      "desc": "SourceHut Pages is a minimalist static hosting service for SourceHut users, published at srht.site.",
+      "wiki": null,
+      "url": "https://srht.site/"
+    },
+    {
+      "name": "Static.app",
+      "aliases": ["staticapp"],
+      "tier": 4,
+      "desc": "Static.app is a drag-and-drop static hosting service with a browser editor, SSL, forms and custom domains.",
+      "wiki": null,
+      "url": "https://static.app/"
+    },
+    {
+      "name": "Tiiny.host",
+      "aliases": ["tiinyhost"],
+      "tier": 4,
+      "desc": "Tiiny.host is a simple static host: upload a ZIP or HTML file and get a live link, with custom domains on paid plans.",
+      "wiki": null,
+      "url": "https://tiiny.host/"
+    },
+    {
+      "name": "Aerobatic",
+      "aliases": ["aerobatic.io"],
+      "tier": 5,
+      "desc": "Aerobatic was a static hosting add-on for Bitbucket, offering Git deploys, custom domains and wildcard SSL; it is now discontinued.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "BitBalloon",
+      "aliases": ["bitballoon.com"],
+      "tier": 5,
+      "desc": "BitBalloon was an early drag-and-drop static hosting service launched in 2013; its domain now redirects to Netlify.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Bitbucket Pages",
+      "aliases": ["bitbucket.io", "bitbucket static websites"],
+      "tier": 5,
+      "desc": "Bitbucket Pages publishes a static site from a repository named workspace.bitbucket.io on Bitbucket Cloud.",
+      "wiki": "Bitbucket",
+      "url": "https://support.atlassian.com/bitbucket-cloud/docs/publishing-a-website-on-bitbucket-cloud/"
+    },
+    {
+      "name": "Divshot",
+      "aliases": ["divshot.com"],
+      "tier": 5,
+      "desc": "Divshot was a static hosting platform for front-end apps, acquired by Google for Firebase in 2015 and shut down that December.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "DropPages",
+      "aliases": ["droppages.com", "drop pages"],
+      "tier": 5,
+      "desc": "DropPages turns a Dropbox folder into a static website, syncing file changes without a separate deploy step.",
+      "wiki": null,
+      "url": "https://droppages.com/"
+    },
+    {
+      "name": "Fleek",
+      "aliases": ["fleek.xyz", "fleek.co"],
+      "tier": 5,
+      "desc": "Fleek was a Web3 hosting platform that deployed static sites to IPFS; it discontinued its hosting service on 31 January 2026.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Site44",
+      "aliases": ["site44.com", "site 44"],
+      "tier": 5,
+      "desc": "Site44 publishes a Dropbox folder as a website, with custom domains and automatic updates when files change.",
+      "wiki": null,
+      "url": "https://www.site44.com/"
+    },
+    {
+      "name": "Stormkit",
+      "aliases": ["stormkit.io"],
+      "tier": 5,
+      "desc": "Stormkit is an open-source, self-hostable static and JAMstack hosting platform with Git deploys and preview environments.",
+      "wiki": null,
+      "url": "https://www.stormkit.io/"
+    },
+    {
+      "name": "Cloudflare Workers Sites",
+      "aliases": ["workers sites"],
+      "tier": 6,
+      "desc": "Workers Sites was Cloudflare's pre-Pages way to deploy static sites to Workers, built on Workers KV and now deprecated.",
+      "wiki": null,
+      "url": "https://developers.cloudflare.com/workers/configuration/sites/"
+    },
+    {
+      "name": "Pancake.io",
+      "aliases": ["pancake"],
+      "tier": 6,
+      "desc": "Pancake.io was an early service that published static sites from a Dropbox folder or Git repository.",
+      "wiki": null,
+      "url": null
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["github"],
+      "message": "GitHub is a code host; GitHub Pages is its static-site hosting product."
+    },
+    {
+      "match": ["cloudflare"],
+      "message": "Cloudflare is a CDN and security company; Cloudflare Pages is its static hosting product."
+    },
+    {
+      "match": ["nginx", "apache", "apache http server", "caddy"],
+      "message": "These are web servers, not static-site hosting services."
+    },
+    {
+      "match": ["wordpress", "wix", "squarespace", "google sites"],
+      "message": "These are CMS or website-builder platforms, not static-site hosts."
+    },
+    {
+      "match": ["hugo", "jekyll", "gatsby", "hexo"],
+      "message": "These are static-site generators: they build a site but do not host it."
+    },
+    {
+      "match": ["digitalocean", "linode", "vultr"],
+      "message": "These are VPS and cloud providers, not dedicated static-site hosting services."
+    }
+  ]
+}

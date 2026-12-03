@@ -1,0 +1,1086 @@
+{
+  "categories": {
+    "statichost": [
+      {
+        "name": "DigitalOcean Spaces",
+        "aliases": [
+          "DO Spaces"
+        ],
+        "tier": 4,
+        "desc": "DigitalOcean Spaces is S3-compatible object storage that can serve a static website directly from a bucket.",
+        "url": "https://docs.digitalocean.com/products/spaces/",
+        "wiki": null
+      },
+      {
+        "name": "Kinsta Static Site Hosting",
+        "aliases": [
+          "Kinsta Static Sites"
+        ],
+        "tier": 4,
+        "desc": "Kinsta Static Site Hosting is a managed service for deploying static sites from Git with a global CDN.",
+        "url": "https://kinsta.com/static-site-hosting/",
+        "wiki": null
+      },
+      {
+        "name": "Hostman",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Hostman is a cloud hosting platform that offers static site hosting with automatic builds and a global CDN.",
+        "url": "https://hostman.com/",
+        "wiki": null
+      },
+      {
+        "name": "Sevalla",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Sevalla is an application hosting platform launched by the Kinsta team that also offers static site hosting.",
+        "url": "https://sevalla.com/",
+        "wiki": null
+      },
+      {
+        "name": "Zeabur",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Zeabur is a deployment platform that hosts static sites, applications, and databases from Git repositories.",
+        "url": "https://zeabur.com/",
+        "wiki": null
+      },
+      {
+        "name": "Begin",
+        "aliases": [
+          "begin.com"
+        ],
+        "tier": 4,
+        "desc": "Begin is a serverless platform for deploying static sites and JavaScript applications built with Architect.",
+        "url": "https://begin.com/",
+        "wiki": null
+      },
+      {
+        "name": "Gatsby Cloud",
+        "aliases": [
+          "Gatsby Cloud Hosting"
+        ],
+        "tier": 4,
+        "desc": "Gatsby Cloud was a hosted build and deployment service for Gatsby sites that Netlify shut down after acquiring Gatsby.",
+        "url": "https://www.gatsbyjs.com/products/cloud/",
+        "wiki": null
+      },
+      {
+        "name": "Scaleway Object Storage",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Scaleway Object Storage is S3-compatible storage that supports static website hosting.",
+        "url": "https://www.scaleway.com/en/object-storage/",
+        "wiki": null
+      },
+      {
+        "name": "Cloudflare R2",
+        "aliases": [
+          "R2"
+        ],
+        "tier": 4,
+        "desc": "Cloudflare R2 is S3-compatible object storage that can serve static sites through a public bucket and custom domain.",
+        "url": "https://www.cloudflare.com/developer-platform/r2/",
+        "wiki": null
+      },
+      {
+        "name": "Hugging Face Spaces",
+        "aliases": [
+          "HF Spaces"
+        ],
+        "tier": 4,
+        "desc": "Hugging Face Spaces can host static websites built with HTML, CSS, and JavaScript using its static SDK.",
+        "url": "https://huggingface.co/docs/hub/spaces-sdks-static",
+        "wiki": null
+      },
+      {
+        "name": "4EVERLAND",
+        "aliases": [
+          "4everland.org"
+        ],
+        "tier": 5,
+        "desc": "4EVERLAND is a Web3 cloud platform that hosts static sites on decentralized storage such as IPFS and Arweave.",
+        "url": "https://www.4everland.org/",
+        "wiki": null
+      },
+      {
+        "name": "Spheron",
+        "aliases": [
+          "Spheron Network"
+        ],
+        "tier": 5,
+        "desc": "Spheron is a decentralized hosting platform for deploying static sites to IPFS and other Web3 networks.",
+        "url": "https://spheron.network/",
+        "wiki": null
+      }
+    ],
+    "webserver": [
+      {
+        "name": "Thin",
+        "aliases": [
+          "thin server"
+        ],
+        "tier": 4,
+        "desc": "Thin is a Ruby web server that combines the Mongrel parser, EventMachine, and Rack.",
+        "url": "https://github.com/macournoyer/thin",
+        "wiki": null
+      },
+      {
+        "name": "Unicorn",
+        "aliases": [
+          "Unicorn web server"
+        ],
+        "tier": 4,
+        "desc": "Unicorn is a Rack HTTP server for Ruby designed for fast clients and Unix-like operating systems.",
+        "url": "https://en.wikipedia.org/wiki/Unicorn_(web_server)",
+        "wiki": null
+      },
+      {
+        "name": "Phusion Passenger",
+        "aliases": [
+          "Passenger",
+          "mod_passenger"
+        ],
+        "tier": 4,
+        "desc": "Phusion Passenger is an application server that integrates with Apache and nginx to run Ruby, Python, and Node.js applications.",
+        "url": "https://www.phusionpassenger.com/",
+        "wiki": null
+      },
+      {
+        "name": "HTTP.sys",
+        "aliases": [
+          "HTTP Server API"
+        ],
+        "tier": 4,
+        "desc": "HTTP.sys is the kernel-mode HTTP server in Windows that underlies IIS and other Windows HTTP services.",
+        "url": "https://learn.microsoft.com/en-us/windows/win32/http/http-server-api-overview",
+        "wiki": null
+      },
+      {
+        "name": "Oracle HTTP Server",
+        "aliases": [
+          "OHS"
+        ],
+        "tier": 4,
+        "desc": "Oracle HTTP Server is an Apache-derived web server bundled with Oracle Fusion Middleware.",
+        "url": "https://docs.oracle.com/cd/E23943_01/web.1111/e10144/intro_ohs.htm",
+        "wiki": null
+      },
+      {
+        "name": "IBM HTTP Server",
+        "aliases": [
+          "IHS"
+        ],
+        "tier": 4,
+        "desc": "IBM HTTP Server is an Apache-based web server distributed with IBM WebSphere and other IBM products.",
+        "url": "https://www.ibm.com/products/http-server",
+        "wiki": null
+      },
+      {
+        "name": "Netscape Enterprise Server",
+        "aliases": [
+          "Netscape Enterprise"
+        ],
+        "tier": 4,
+        "desc": "Netscape Enterprise Server was a web server from Netscape Communications introduced in the mid-1990s.",
+        "url": "https://en.wikipedia.org/wiki/Netscape_Enterprise_Server",
+        "wiki": null
+      },
+      {
+        "name": "Sun Java System Web Server",
+        "aliases": [
+          "Sun ONE Web Server",
+          "iPlanet Web Server"
+        ],
+        "tier": 5,
+        "desc": "Sun Java System Web Server was a Sun Microsystems web server derived from Netscape Enterprise Server.",
+        "url": "https://en.wikipedia.org/wiki/Sun_Java_System_Web_Server",
+        "wiki": null
+      },
+      {
+        "name": "AOLserver",
+        "aliases": [],
+        "tier": 5,
+        "desc": "AOLserver was an open-source multithreaded web server with built-in Tcl scripting and database access.",
+        "url": "https://en.wikipedia.org/wiki/AOLserver",
+        "wiki": null
+      },
+      {
+        "name": "Roxen",
+        "aliases": [
+          "Roxen WebServer"
+        ],
+        "tier": 5,
+        "desc": "Roxen is a web server and content management platform developed by Roxen Internet Software.",
+        "url": "https://roxen.com/",
+        "wiki": null
+      },
+      {
+        "name": "Twisted Web",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Twisted Web is the HTTP server and web framework component of the Twisted networking engine for Python.",
+        "url": "https://twisted.org/",
+        "wiki": null
+      },
+      {
+        "name": "Cowboy",
+        "aliases": [
+          "Cowboy HTTP server"
+        ],
+        "tier": 4,
+        "desc": "Cowboy is a small and fast HTTP server for Erlang and Elixir.",
+        "url": "https://github.com/ninenines/cowboy",
+        "wiki": null
+      },
+      {
+        "name": "Yaws",
+        "aliases": [
+          "Yaws web server"
+        ],
+        "tier": 5,
+        "desc": "Yaws is an Erlang web server and framework used for dynamic web applications.",
+        "url": "https://github.com/erlyaws/yaws",
+        "wiki": null
+      },
+      {
+        "name": "GoAhead",
+        "aliases": [
+          "GoAhead WebServer"
+        ],
+        "tier": 5,
+        "desc": "GoAhead is an embedded web server from Embedthis designed for resource-constrained devices.",
+        "url": "https://www.embedthis.com/goahead/",
+        "wiki": null
+      },
+      {
+        "name": "Cheroot",
+        "aliases": [
+          "Cheroot server"
+        ],
+        "tier": 5,
+        "desc": "Cheroot is a pure-Python HTTP server used by CherryPy and other WSGI applications.",
+        "url": "https://cheroot.cherrypy.dev/",
+        "wiki": null
+      }
+    ],
+    "gitserver": [
+      {
+        "name": "SourceForge",
+        "aliases": [
+          "sourceforge.net"
+        ],
+        "tier": 3,
+        "desc": "SourceForge is a software hosting platform that provides Git repositories along with project downloads and collaboration tools.",
+        "url": "https://sourceforge.net/",
+        "wiki": null
+      },
+      {
+        "name": "Google Code",
+        "aliases": [
+          "code.google.com"
+        ],
+        "tier": 4,
+        "desc": "Google Code was a code hosting service that supported Git, Mercurial, and Subversion before shutting down in 2016.",
+        "url": "https://en.wikipedia.org/wiki/Google_Code",
+        "wiki": null
+      },
+      {
+        "name": "CodePlex",
+        "aliases": [
+          "codeplex.com"
+        ],
+        "tier": 4,
+        "desc": "CodePlex was Microsoft's open-source project hosting site, supporting Git and other version control systems, and closed in 2017.",
+        "url": "https://en.wikipedia.org/wiki/CodePlex",
+        "wiki": null
+      },
+      {
+        "name": "Gitorious",
+        "aliases": [
+          "gitorious.org"
+        ],
+        "tier": 5,
+        "desc": "Gitorious was a free Git hosting platform that GitLab acquired and shut down in 2015.",
+        "url": "https://en.wikipedia.org/wiki/Gitorious",
+        "wiki": null
+      },
+      {
+        "name": "GitLink",
+        "aliases": [
+          "gitlink.org.cn"
+        ],
+        "tier": 6,
+        "desc": "GitLink is a Chinese Git hosting and collaboration platform.",
+        "url": "https://gitlink.org.cn/",
+        "wiki": null
+      },
+      {
+        "name": "Assembla",
+        "aliases": [
+          "assembla.com"
+        ],
+        "tier": 4,
+        "desc": "Assembla is a hosted Git and Subversion platform focused on secure repository management for teams.",
+        "url": "https://www.assembla.com/",
+        "wiki": null
+      },
+      {
+        "name": "Unfuddle",
+        "aliases": [
+          "unfuddle.com"
+        ],
+        "tier": 5,
+        "desc": "Unfuddle is a hosted Git and Subversion service that bundles repositories with issue tracking.",
+        "url": "https://unfuddle.com/",
+        "wiki": null
+      },
+      {
+        "name": "OneDev",
+        "aliases": [
+          "OneDev Git server"
+        ],
+        "tier": 4,
+        "desc": "OneDev is a self-hosted Git server with integrated code search, pull requests, and CI/CD.",
+        "url": "https://github.com/theonedev/onedev",
+        "wiki": null
+      },
+      {
+        "name": "GitList",
+        "aliases": [
+          "gitlist.org"
+        ],
+        "tier": 5,
+        "desc": "GitList is a web-based Git repository browser written in PHP.",
+        "url": "https://gitlist.org/",
+        "wiki": null
+      },
+      {
+        "name": "GitGud",
+        "aliases": [
+          "gitgud.io"
+        ],
+        "tier": 5,
+        "desc": "GitGud is a Git hosting service running a GitLab instance for open-source projects.",
+        "url": "https://gitgud.io/",
+        "wiki": null
+      },
+      {
+        "name": "GitFlic",
+        "aliases": [
+          "gitflic.ru"
+        ],
+        "tier": 5,
+        "desc": "GitFlic is a Russian Git hosting and collaboration platform.",
+        "url": "https://gitflic.ru/",
+        "wiki": null
+      },
+      {
+        "name": "GitVerse",
+        "aliases": [
+          "gitverse.ru"
+        ],
+        "tier": 6,
+        "desc": "GitVerse is a Russian Git hosting platform with CI/CD and collaboration features.",
+        "url": "https://gitverse.ru/",
+        "wiki": null
+      }
+    ],
+    "org": [
+      {
+        "name": "Debian Project",
+        "aliases": [],
+        "tier": 3,
+        "desc": "The Debian Project is the volunteer organization that develops the Debian GNU/Linux distribution.",
+        "url": "https://www.debian.org/",
+        "wiki": null
+      },
+      {
+        "name": "OWASP",
+        "aliases": [
+          "Open Web Application Security Project",
+          "OWASP Foundation"
+        ],
+        "tier": 3,
+        "desc": "OWASP is a nonprofit foundation that produces open-source security resources, including the OWASP Top Ten.",
+        "url": "https://owasp.org/",
+        "wiki": null
+      },
+      {
+        "name": "Open Source Robotics Foundation",
+        "aliases": [
+          "OSRF"
+        ],
+        "tier": 4,
+        "desc": "The Open Source Robotics Foundation develops and supports open-source robotics software including ROS and Gazebo.",
+        "url": "https://www.osrfoundation.org/",
+        "wiki": null
+      },
+      {
+        "name": "Framasoft",
+        "aliases": [
+          "framasoft.org"
+        ],
+        "tier": 5,
+        "desc": "Framasoft is a French nonprofit association that develops and promotes free and open-source software and services.",
+        "url": "https://framasoft.org/",
+        "wiki": null
+      },
+      {
+        "name": "OpenAtom Foundation",
+        "aliases": [
+          "OpenAtom",
+          "openatom.org"
+        ],
+        "tier": 5,
+        "desc": "The OpenAtom Foundation is a Chinese nonprofit foundation supporting open-source projects and communities.",
+        "url": "https://www.openatom.org/",
+        "wiki": null
+      },
+      {
+        "name": "OpenUK",
+        "aliases": [],
+        "tier": 5,
+        "desc": "OpenUK is a UK nonprofit that advocates for open technology, including open-source software, hardware, and data.",
+        "url": "https://openuk.uk/",
+        "wiki": null
+      },
+      {
+        "name": "OpenForum Europe",
+        "aliases": [
+          "OFE"
+        ],
+        "tier": 5,
+        "desc": "OpenForum Europe is a Brussels-based nonprofit that promotes open standards and open-source software in European policy.",
+        "url": "https://openforumeurope.org/",
+        "wiki": null
+      },
+      {
+        "name": "Open Library Foundation",
+        "aliases": [
+          "OLF"
+        ],
+        "tier": 5,
+        "desc": "The Open Library Foundation supports open-source library technology projects such as FOLIO and VuFind.",
+        "url": "https://openlibraryfoundation.org/",
+        "wiki": null
+      },
+      {
+        "name": "OpenID Foundation",
+        "aliases": [
+          "OpenID"
+        ],
+        "tier": 4,
+        "desc": "The OpenID Foundation is a nonprofit standards organization that promotes and develops OpenID identity specifications.",
+        "url": "https://openid.net/",
+        "wiki": null
+      },
+      {
+        "name": "Free Software Movement of India",
+        "aliases": [
+          "FSMI"
+        ],
+        "tier": 5,
+        "desc": "The Free Software Movement of India is a national coalition of organizations advocating free software.",
+        "url": "https://fsmi.in/",
+        "wiki": null
+      },
+      {
+        "name": "Linux Kernel Organization",
+        "aliases": [
+          "kernel.org"
+        ],
+        "tier": 5,
+        "desc": "The Linux Kernel Organization is a California nonprofit that operates kernel.org and supports Linux kernel development.",
+        "url": "https://en.wikipedia.org/wiki/Linux_Kernel_Organization",
+        "wiki": null
+      },
+      {
+        "name": "Node.js Foundation",
+        "aliases": [
+          "Node Foundation"
+        ],
+        "tier": 4,
+        "desc": "The Node.js Foundation was a nonprofit that stewarded Node.js before merging into the OpenJS Foundation in 2019.",
+        "url": "https://en.wikipedia.org/wiki/Node.js_Foundation",
+        "wiki": null
+      },
+      {
+        "name": "JS Foundation",
+        "aliases": [
+          "JavaScript Foundation"
+        ],
+        "tier": 4,
+        "desc": "The JS Foundation was a nonprofit that hosted JavaScript projects before merging into the OpenJS Foundation in 2019.",
+        "url": "https://en.wikipedia.org/wiki/JS_Foundation",
+        "wiki": null
+      },
+      {
+        "name": "jQuery Foundation",
+        "aliases": [
+          "jquery.org"
+        ],
+        "tier": 4,
+        "desc": "The jQuery Foundation was a nonprofit that supported jQuery and other JavaScript projects before merging into the JS Foundation.",
+        "url": "https://en.wikipedia.org/wiki/JQuery_Foundation",
+        "wiki": null
+      },
+      {
+        "name": "XFree86 Project",
+        "aliases": [
+          "XFree86"
+        ],
+        "tier": 5,
+        "desc": "The XFree86 Project developed the XFree86 implementation of the X Window System before the X.Org fork.",
+        "url": "https://en.wikipedia.org/wiki/XFree86",
+        "wiki": null
+      }
+    ],
+    "jsframework": [
+      {
+        "name": "Quasar",
+        "aliases": [
+          "Quasar Framework"
+        ],
+        "tier": 3,
+        "desc": "Quasar is a Vue.js framework for building responsive websites, PWAs, and cross-platform mobile and desktop apps.",
+        "url": "https://quasar.dev/",
+        "wiki": null
+      },
+      {
+        "name": "Ext JS",
+        "aliases": [
+          "Sencha Ext JS"
+        ],
+        "tier": 3,
+        "desc": "Ext JS is a commercial JavaScript framework from Sencha for building data-intensive web applications.",
+        "url": "https://www.sencha.com/products/extjs/",
+        "wiki": null
+      },
+      {
+        "name": "Sapper",
+        "aliases": [
+          "sapperjs"
+        ],
+        "tier": 4,
+        "desc": "Sapper was a Svelte-based framework for building server-rendered web applications and was the precursor to SvelteKit.",
+        "url": "https://github.com/sveltejs/sapper",
+        "wiki": null
+      },
+      {
+        "name": "qooxdoo",
+        "aliases": [
+          "qooxdoo framework"
+        ],
+        "tier": 5,
+        "desc": "qooxdoo is an open-source JavaScript framework for building rich internet applications and mobile apps.",
+        "url": "https://qooxdoo.org/",
+        "wiki": null
+      },
+      {
+        "name": "Cappuccino",
+        "aliases": [
+          "Cappuccino framework"
+        ],
+        "tier": 5,
+        "desc": "Cappuccino is an open-source framework that lets developers build desktop-style web applications in Objective-J.",
+        "url": "https://www.cappuccino.dev/",
+        "wiki": null
+      },
+      {
+        "name": "Hyperapp",
+        "aliases": [
+          "hyperappjs"
+        ],
+        "tier": 5,
+        "desc": "Hyperapp is a tiny JavaScript framework for building declarative web applications with a functional state model.",
+        "url": "https://hyperapp.dev/",
+        "wiki": null
+      },
+      {
+        "name": "Choo",
+        "aliases": [
+          "choojs"
+        ],
+        "tier": 5,
+        "desc": "Choo is a small JavaScript framework for building single-page applications with a component-based architecture.",
+        "url": "https://choo.io/",
+        "wiki": null
+      },
+      {
+        "name": "CanJS",
+        "aliases": [],
+        "tier": 5,
+        "desc": "CanJS is an open-source JavaScript framework for building web applications with observable data and live binding.",
+        "url": "https://canjs.com/",
+        "wiki": null
+      },
+      {
+        "name": "DoneJS",
+        "aliases": [],
+        "tier": 6,
+        "desc": "DoneJS is a full-stack JavaScript framework built on CanJS for creating real-time web and mobile apps.",
+        "url": "https://donejs.com/",
+        "wiki": null
+      },
+      {
+        "name": "Total.js",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Total.js is a Node.js framework for building web applications and services with a modular architecture.",
+        "url": "https://www.totaljs.com/",
+        "wiki": null
+      },
+      {
+        "name": "Restify",
+        "aliases": [
+          "restifyjs"
+        ],
+        "tier": 4,
+        "desc": "Restify is a Node.js framework focused on building RESTful APIs and services.",
+        "url": "http://restify.com/",
+        "wiki": null
+      },
+      {
+        "name": "ActionHero",
+        "aliases": [],
+        "tier": 5,
+        "desc": "ActionHero is a Node.js API framework for building scalable APIs, servers, and background tasks.",
+        "url": "https://www.actionherojs.com/",
+        "wiki": null
+      },
+      {
+        "name": "KeystoneJS",
+        "aliases": [
+          "Keystone"
+        ],
+        "tier": 4,
+        "desc": "KeystoneJS is a headless CMS for Node.js that generates a GraphQL API and an admin UI.",
+        "url": "https://keystonejs.com/",
+        "wiki": null
+      },
+      {
+        "name": "Glimmer",
+        "aliases": [
+          "Glimmer.js"
+        ],
+        "tier": 5,
+        "desc": "Glimmer is the component-based rendering engine and framework that powers Ember.js.",
+        "url": "https://glimmerjs.com/",
+        "wiki": null
+      },
+      {
+        "name": "Flight",
+        "aliases": [
+          "FlightJS"
+        ],
+        "tier": 5,
+        "desc": "Flight is a lightweight, event-driven JavaScript framework originally developed by Twitter.",
+        "url": "https://flightjs.github.io/",
+        "wiki": null
+      }
+    ],
+    "jslibrary": [
+      {
+        "name": "lazysizes",
+        "aliases": [],
+        "tier": 4,
+        "desc": "lazysizes is a lazy loading library that loads images and other elements as they enter the viewport.",
+        "url": "https://github.com/aFarkas/lazysizes",
+        "wiki": null
+      },
+      {
+        "name": "Highcharts",
+        "aliases": [
+          "Highcharts JS",
+          "highcharts.com"
+        ],
+        "tier": 3,
+        "desc": "Highcharts is a charting library for interactive charts that is free for personal and noncommercial use.",
+        "url": "https://www.highcharts.com/",
+        "wiki": null
+      },
+      {
+        "name": "Bluebird",
+        "aliases": [
+          "bluebirdjs"
+        ],
+        "tier": 4,
+        "desc": "Bluebird is a full-featured Promise library for JavaScript known for its performance and debugging tools.",
+        "url": "https://github.com/petkaantonov/bluebird",
+        "wiki": null
+      },
+      {
+        "name": "Async.js",
+        "aliases": [
+          "Async"
+        ],
+        "tier": 4,
+        "desc": "Async.js is a utility library for working with asynchronous JavaScript using callbacks and collections.",
+        "url": "https://caolan.github.io/async/",
+        "wiki": null
+      },
+      {
+        "name": "Superagent",
+        "aliases": [
+          "superagent.js"
+        ],
+        "tier": 4,
+        "desc": "Superagent is a small progressive client-side HTTP request library and Node.js module.",
+        "url": "https://superagent.org/",
+        "wiki": null
+      },
+      {
+        "name": "node-fetch",
+        "aliases": [],
+        "tier": 4,
+        "desc": "node-fetch is a lightweight module that brings the Fetch API to Node.js.",
+        "url": "https://github.com/node-fetch/node-fetch",
+        "wiki": null
+      },
+      {
+        "name": "NProgress",
+        "aliases": [
+          "nprogress.js"
+        ],
+        "tier": 4,
+        "desc": "NProgress is a small library that adds a progress bar for page loads and AJAX navigation.",
+        "url": "https://ricostacruz.com/nprogress/",
+        "wiki": null
+      },
+      {
+        "name": "Toastr",
+        "aliases": [
+          "toastr.js"
+        ],
+        "tier": 4,
+        "desc": "Toastr is a JavaScript library for non-blocking toast notifications.",
+        "url": "https://codeseven.github.io/toastr/",
+        "wiki": null
+      },
+      {
+        "name": "Flickity",
+        "aliases": [
+          "flickityjs"
+        ],
+        "tier": 4,
+        "desc": "Flickity is a touch-friendly carousel library with draggable and flickable slides.",
+        "url": "https://flickity.metafizzy.co/",
+        "wiki": null
+      },
+      {
+        "name": "Owl Carousel",
+        "aliases": [
+          "owl carousel 2"
+        ],
+        "tier": 4,
+        "desc": "Owl Carousel is a jQuery plugin for responsive, touch-enabled carousels.",
+        "url": "https://owlcarousel2.github.io/OwlCarousel2/",
+        "wiki": null
+      },
+      {
+        "name": "Locomotive Scroll",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Locomotive Scroll is a library for smooth scrolling and parallax effects on web pages.",
+        "url": "https://scroll.locomotive.ca/",
+        "wiki": null
+      },
+      {
+        "name": "Velocity.js",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Velocity is an animation engine that provides a fast alternative to jQuery's animate method.",
+        "url": "http://velocityjs.org/",
+        "wiki": null
+      },
+      {
+        "name": "Mo.js",
+        "aliases": [
+          "Mo"
+        ],
+        "tier": 5,
+        "desc": "Mo.js is a motion graphics library for creating animations and visual effects on the web.",
+        "url": "https://mojs.github.io/",
+        "wiki": null
+      },
+      {
+        "name": "Two.js",
+        "aliases": [
+          "Two"
+        ],
+        "tier": 5,
+        "desc": "Two.js is a two-dimensional drawing API for rendering with SVG, Canvas, and WebGL.",
+        "url": "https://two.js.org/",
+        "wiki": null
+      },
+      {
+        "name": "Rough.js",
+        "aliases": [
+          "Rough"
+        ],
+        "tier": 5,
+        "desc": "Rough.js is a graphics library for drawing hand-drawn, sketch-style shapes on Canvas and SVG.",
+        "url": "https://roughjs.com/",
+        "wiki": null
+      },
+      {
+        "name": "Inferno.js",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Inferno is a React-like JavaScript library for building high-performance user interfaces.",
+        "url": "https://infernojs.org/",
+        "wiki": null
+      },
+      {
+        "name": "Riot.js",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Riot.js is a lightweight component-based UI library with a syntax close to HTML and JavaScript.",
+        "url": "https://riot.js.org/",
+        "wiki": null
+      },
+      {
+        "name": "Recharts",
+        "aliases": [
+          "recharts.org"
+        ],
+        "tier": 4,
+        "desc": "Recharts is a charting library for React built on D3 and composable SVG components.",
+        "url": "https://recharts.org/",
+        "wiki": null
+      },
+      {
+        "name": "Vega",
+        "aliases": [
+          "Vega visualization grammar"
+        ],
+        "tier": 4,
+        "desc": "Vega is a visualization grammar and library for creating interactive charts declaratively.",
+        "url": "https://vega.github.io/vega/",
+        "wiki": null
+      },
+      {
+        "name": "Handsontable",
+        "aliases": [
+          "handsontable.js"
+        ],
+        "tier": 4,
+        "desc": "Handsontable is a JavaScript data grid component with spreadsheet-like editing and formulas.",
+        "url": "https://handsontable.com/",
+        "wiki": null
+      },
+      {
+        "name": "Cheerio",
+        "aliases": [
+          "cheeriojs"
+        ],
+        "tier": 4,
+        "desc": "Cheerio is a fast jQuery-like library for parsing and manipulating HTML and XML on the server.",
+        "url": "https://cheerio.js.org/",
+        "wiki": null
+      },
+      {
+        "name": "jsdom",
+        "aliases": [
+          "jsdom.js"
+        ],
+        "tier": 4,
+        "desc": "jsdom is a pure-JavaScript implementation of the DOM and HTML standards for use in Node.js.",
+        "url": "https://github.com/jsdom/jsdom",
+        "wiki": null
+      },
+      {
+        "name": "PostCSS",
+        "aliases": [],
+        "tier": 3,
+        "desc": "PostCSS is a tool for transforming CSS with JavaScript plugins.",
+        "url": "https://postcss.org/",
+        "wiki": null
+      },
+      {
+        "name": "styled-components",
+        "aliases": [],
+        "tier": 3,
+        "desc": "styled-components is a CSS-in-JS library that lets React components define their own styles.",
+        "url": "https://styled-components.com/",
+        "wiki": null
+      },
+      {
+        "name": "core-js",
+        "aliases": [],
+        "tier": 3,
+        "desc": "core-js is a modular polyfill library for JavaScript features missing from older engines.",
+        "url": "https://github.com/zloirock/core-js",
+        "wiki": null
+      }
+    ],
+    "uilibrary": [
+      {
+        "name": "Vuetify",
+        "aliases": [
+          "Vuetify.js"
+        ],
+        "tier": 3,
+        "desc": "Vuetify is a Material Design component framework for Vue.js.",
+        "url": "https://vuetifyjs.com/",
+        "wiki": null
+      },
+      {
+        "name": "Element Plus",
+        "aliases": [
+          "Element Plus UI"
+        ],
+        "tier": 4,
+        "desc": "Element Plus is a Vue 3 component library for building desktop web interfaces.",
+        "url": "https://element-plus.org/",
+        "wiki": null
+      },
+      {
+        "name": "PrimeVue",
+        "aliases": [],
+        "tier": 4,
+        "desc": "PrimeVue is a UI component library for Vue.js with a large set of themes and components.",
+        "url": "https://primevue.org/",
+        "wiki": null
+      },
+      {
+        "name": "PrimeReact",
+        "aliases": [],
+        "tier": 4,
+        "desc": "PrimeReact is a UI component library for React with a broad set of customizable components.",
+        "url": "https://primereact.org/",
+        "wiki": null
+      },
+      {
+        "name": "PrimeNG",
+        "aliases": [],
+        "tier": 4,
+        "desc": "PrimeNG is a UI component library for Angular with a large collection of widgets.",
+        "url": "https://primeng.org/",
+        "wiki": null
+      },
+      {
+        "name": "Kendo UI",
+        "aliases": [
+          "Kendo"
+        ],
+        "tier": 3,
+        "desc": "Kendo UI is a commercial UI library from Progress Telerik for building web apps with JavaScript frameworks.",
+        "url": "https://www.telerik.com/kendo-ui",
+        "wiki": null
+      },
+      {
+        "name": "Syncfusion",
+        "aliases": [
+          "Syncfusion Essential Studio"
+        ],
+        "tier": 3,
+        "desc": "Syncfusion Essential Studio is a commercial suite of UI components for web, desktop, and mobile development.",
+        "url": "https://www.syncfusion.com/",
+        "wiki": null
+      },
+      {
+        "name": "DevExtreme",
+        "aliases": [],
+        "tier": 4,
+        "desc": "DevExtreme is a commercial UI component library from DevExpress for JavaScript and mobile apps.",
+        "url": "https://js.devexpress.com/",
+        "wiki": null
+      },
+      {
+        "name": "Wijmo",
+        "aliases": [
+          "Wijmo UI"
+        ],
+        "tier": 4,
+        "desc": "Wijmo is a commercial JavaScript UI component library from GrapeCity focused on data grids and charts.",
+        "url": "https://www.grapecity.com/wijmo",
+        "wiki": null
+      },
+      {
+        "name": "Ignite UI",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Ignite UI is a commercial UI component library from Infragistics for Angular, React, and web apps.",
+        "url": "https://www.infragistics.com/products/ignite-ui",
+        "wiki": null
+      },
+      {
+        "name": "jQWidgets",
+        "aliases": [],
+        "tier": 5,
+        "desc": "jQWidgets is a commercial UI library offering widgets and frameworks for JavaScript and Angular.",
+        "url": "https://www.jqwidgets.com/",
+        "wiki": null
+      },
+      {
+        "name": "Shoelace Web Components",
+        "aliases": [
+          "shoelace.style"
+        ],
+        "tier": 4,
+        "desc": "Shoelace is a library of web components with a customizable design system and framework-agnostic API.",
+        "url": "https://shoelace.style/",
+        "wiki": null
+      },
+      {
+        "name": "Web Awesome",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Web Awesome is a web component library from the Font Awesome team and the successor to Shoelace.",
+        "url": "https://www.webawesome.com/",
+        "wiki": null
+      },
+      {
+        "name": "FAST",
+        "aliases": [
+          "FAST Element",
+          "FAST design system"
+        ],
+        "tier": 4,
+        "desc": "FAST is Microsoft's open-source library for building web components and design systems.",
+        "url": "https://www.fast.design/",
+        "wiki": null
+      },
+      {
+        "name": "Spectrum Web Components",
+        "aliases": [
+          "Adobe Spectrum"
+        ],
+        "tier": 5,
+        "desc": "Spectrum Web Components is Adobe's implementation of the Spectrum design system using web components.",
+        "url": "https://opensource.adobe.com/spectrum-web-components/",
+        "wiki": null
+      },
+      {
+        "name": "Onsen UI",
+        "aliases": [
+          "Onsen"
+        ],
+        "tier": 4,
+        "desc": "Onsen UI is a UI framework for building hybrid and progressive web apps with Angular, React, or Vue.",
+        "url": "https://onsen.io/",
+        "wiki": null
+      },
+      {
+        "name": "Framework7",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Framework7 is a framework for building mobile, desktop, and progressive web apps with native-style UI components.",
+        "url": "https://framework7.io/",
+        "wiki": null
+      },
+      {
+        "name": "Naive UI",
+        "aliases": [
+          "Naive"
+        ],
+        "tier": 5,
+        "desc": "Naive UI is a Vue 3 component library with a TypeScript-first API and themeable design.",
+        "url": "https://www.naiveui.com/",
+        "wiki": null
+      }
+    ]
+  }
+}

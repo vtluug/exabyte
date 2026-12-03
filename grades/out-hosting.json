@@ -1,0 +1,222 @@
+{
+  "category": "hosting",
+  "grades": {
+    "hosting-1": 1,
+    "hosting-2": 3,
+    "hosting-3": 4,
+    "hosting-4": 4,
+    "hosting-6": 4,
+    "hosting-9": 2,
+    "hosting-11": 2,
+    "hosting-12": 5,
+    "hosting-14": 3,
+    "hosting-15": 3,
+    "hosting-16": 4,
+    "hosting-17": 3,
+    "hosting-18": 1,
+    "hosting-19": 3,
+    "hosting-20": 4,
+    "hosting-23": 5,
+    "hosting-29": 6,
+    "hosting-30": 5,
+    "hosting-31": 6,
+    "hosting-32": 5,
+    "hosting-33": 4,
+    "hosting-34": 6,
+    "hosting-36": 5,
+    "hosting-37": 5,
+    "hosting-43": 4,
+    "hosting-50": 5,
+    "hosting-55": 4,
+    "hosting-57": 3,
+    "hosting-58": 5,
+    "hosting-60": 5,
+    "hosting-61": 5,
+    "hosting-63": 5,
+    "hosting-66": 5,
+    "hosting-67": 5,
+    "hosting-68": 6,
+    "hosting-69": 6,
+    "hosting-70": 6,
+    "hosting-71": 6,
+    "hosting-82": 5,
+    "hosting-93": 4,
+    "hosting-95": 4,
+    "hosting-96": 4,
+    "hosting-97": 3,
+    "hosting-98": 3,
+    "hosting-102": 3,
+    "hosting-105": 3,
+    "hosting-112": 5,
+    "hosting-113": 5,
+    "hosting-114": 6,
+    "hosting-115": 5
+  },
+  "remove": [
+    "hosting-8",
+    "hosting-54",
+    "hosting-81",
+    "hosting-99",
+    "hosting-111"
+  ],
+  "aliases": {
+    "hosting-1": [
+      "aws"
+    ],
+    "hosting-97": [
+      "azure"
+    ],
+    "hosting-98": [
+      "gcp",
+      "google cloud"
+    ],
+    "hosting-11": [
+      "gh pages"
+    ],
+    "hosting-93": [
+      "aliyun"
+    ],
+    "hosting-2": [
+      "digital ocean"
+    ],
+    "hosting-57": [
+      "yahoo geocities"
+    ],
+    "hosting-18": [
+      "go daddy"
+    ],
+    "hosting-19": [
+      "name cheap"
+    ],
+    "hosting-14": [
+      "blue host"
+    ],
+    "hosting-113": [
+      "ddos guard"
+    ],
+    "hosting-3": [
+      "hetzner online"
+    ],
+    "hosting-95": [
+      "bluemix"
+    ],
+    "hosting-20": [
+      "1&1",
+      "1and1"
+    ],
+    "hosting-6": [
+      "akamai cloud"
+    ],
+    "hosting-96": [
+      "oci",
+      "oracle cloud infrastructure"
+    ],
+    "hosting-4": [
+      "ovh"
+    ],
+    "hosting-61": [
+      "123reg"
+    ],
+    "hosting-16": [
+      "dream host"
+    ],
+    "hosting-60": [
+      "fast hosts"
+    ],
+    "hosting-15": [
+      "host gator"
+    ],
+    "hosting-66": [
+      "host papa"
+    ],
+    "hosting-67": [
+      "host way"
+    ],
+    "hosting-115": [
+      "ecatel",
+      "quasi networks",
+      "novogara"
+    ],
+    "hosting-30": [
+      "nearly free speech"
+    ],
+    "hosting-34": [
+      "byte mark"
+    ],
+    "hosting-114": [
+      "est domains"
+    ],
+    "hosting-29": [
+      "glow host"
+    ],
+    "hosting-68": [
+      "host dime"
+    ],
+    "hosting-31": [
+      "krystal"
+    ],
+    "hosting-70": [
+      "logic works"
+    ],
+    "hosting-69": [
+      "green house data"
+    ],
+    "hosting-71": [
+      "op source"
+    ],
+    "hosting-37": [
+      "mediatemple"
+    ],
+    "hosting-105": [
+      "neo cities"
+    ]
+  },
+  "too_clever": [
+    "hosting-9",
+    "hosting-11"
+  ],
+  "invalid": [
+    {
+      "match": [
+        "wordpress"
+      ],
+      "message": "WordPress is software, not a hosting provider."
+    },
+    {
+      "match": [
+        "blogger"
+      ],
+      "message": "Blogger is a blogging platform, not a web hosting provider."
+    },
+    {
+      "match": [
+        "backblaze"
+      ],
+      "message": "Backblaze is cloud storage and backup, not web hosting."
+    },
+    {
+      "match": [
+        "amazon"
+      ],
+      "message": "Amazon is the parent company; Amazon Web Services is the hosting provider."
+    },
+    {
+      "match": [
+        "microsoft"
+      ],
+      "message": "Microsoft is the parent company; Azure is the hosting provider."
+    },
+    {
+      "match": [
+        "cloudflare"
+      ],
+      "message": "Cloudflare is a CDN and security company; Cloudflare Pages is its hosting product."
+    },
+    {
+      "match": [
+        "hashbang"
+      ],
+      "message": "A hashbang is a script character sequence, not a hosting provider."
+    }
+  ]
+}

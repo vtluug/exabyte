@@ -1,0 +1,698 @@
+{
+  "categories": {
+    "init": [
+      {
+        "name": "sinit",
+        "aliases": ["suckless init"],
+        "tier": 5,
+        "desc": "sinit is the minimal init program from suckless, providing a small PID 1 for Linux systems.",
+        "url": "https://core.suckless.org/sinit/",
+        "wiki": null
+      },
+      {
+        "name": "god",
+        "aliases": ["god process monitor"],
+        "tier": 6,
+        "desc": "god is a Ruby-based process monitoring framework that starts, restarts and monitors services.",
+        "url": "https://github.com/mojombo/god",
+        "wiki": null
+      },
+      {
+        "name": "launch_daemon",
+        "aliases": ["haiku launch daemon"],
+        "tier": 5,
+        "desc": "launch_daemon is Haiku's service manager and init system, starting system and user services at boot.",
+        "url": null,
+        "wiki": "Haiku (operating system)"
+      },
+      {
+        "name": "Service Control Manager",
+        "aliases": ["windows scm", "scm", "services.exe"],
+        "tier": 4,
+        "desc": "Service Control Manager is the Windows service manager that starts, stops and controls system services.",
+        "url": "https://learn.microsoft.com/en-us/windows/win32/services/service-control-manager",
+        "wiki": null
+      },
+      {
+        "name": "SystemServer",
+        "aliases": ["serenity system server"],
+        "tier": 6,
+        "desc": "SystemServer is SerenityOS's userspace service manager, starting and supervising core system services.",
+        "url": "https://github.com/SerenityOS/serenity/tree/master/Userland/Services/SystemServer",
+        "wiki": null
+      },
+      {
+        "name": "monit",
+        "aliases": ["monit supervisor"],
+        "tier": 4,
+        "desc": "Monit is a small utility that monitors and automatically restarts Unix services and processes.",
+        "url": "https://mmonit.com/monit/",
+        "wiki": "Monit"
+      },
+      {
+        "name": "immortal",
+        "aliases": ["immortal supervisor"],
+        "tier": 5,
+        "desc": "Immortal is a cross-platform process supervisor that starts, watches and restarts services.",
+        "url": "https://github.com/immortal/immortal",
+        "wiki": null
+      },
+      {
+        "name": "foreman",
+        "aliases": ["foreman procfile"],
+        "tier": 5,
+        "desc": "Foreman is a Procfile-based process manager that runs and supervises application processes during development.",
+        "url": "https://github.com/ddollar/foreman",
+        "wiki": null
+      },
+      {
+        "name": "honcho",
+        "aliases": ["honcho procfile"],
+        "tier": 6,
+        "desc": "Honcho is a Python clone of Foreman that manages Procfile-based processes.",
+        "url": "https://github.com/nickstenning/honcho",
+        "wiki": null
+      },
+      {
+        "name": "System Resource Controller",
+        "aliases": ["aix src", "src"],
+        "tier": 5,
+        "desc": "System Resource Controller is AIX's service management framework for starting and controlling subsystems.",
+        "url": null,
+        "wiki": "IBM AIX"
+      }
+    ],
+    "shell": [
+      {
+        "name": "hush",
+        "aliases": ["busybox hush"],
+        "tier": 5,
+        "desc": "hush is BusyBox's small Bourne-compatible shell, designed for embedded systems with limited resources.",
+        "url": "https://busybox.net/",
+        "wiki": "BusyBox"
+      },
+      {
+        "name": "posh",
+        "aliases": ["policy-compliant ordinary shell"],
+        "tier": 5,
+        "desc": "posh is a pdksh-derived shell that aims for strict POSIX compliance and is packaged by Debian.",
+        "url": "https://packages.debian.org/bookworm/posh",
+        "wiki": null
+      },
+      {
+        "name": "dtksh",
+        "aliases": ["desktop kornshell"],
+        "tier": 5,
+        "desc": "dtksh is the Desktop KornShell, a ksh93 variant distributed with the Common Desktop Environment.",
+        "url": null,
+        "wiki": "KornShell"
+      },
+      {
+        "name": "vsh",
+        "aliases": ["vsh shell"],
+        "tier": 6,
+        "desc": "vsh is a Unix shell written in Rust with a focus on simplicity and interactive use.",
+        "url": "https://github.com/Vaimer9/vsh",
+        "wiki": null
+      },
+      {
+        "name": "tclsh",
+        "aliases": ["tcl shell"],
+        "tier": 5,
+        "desc": "tclsh is the standard Tcl command shell, providing an interactive interpreter for Tcl scripts.",
+        "url": "https://www.tcl-lang.org/",
+        "wiki": "Tcl"
+      },
+      {
+        "name": "pash",
+        "aliases": ["pash shell"],
+        "tier": 6,
+        "desc": "Pash is an open-source PowerShell implementation for Mono and .NET.",
+        "url": "https://github.com/Pash-Project/Pash",
+        "wiki": null
+      },
+      {
+        "name": "brush",
+        "aliases": ["brush shell"],
+        "tier": 6,
+        "desc": "brush is a bash-compatible shell written in Rust, aiming to run existing shell scripts.",
+        "url": "https://github.com/reubeno/brush",
+        "wiki": null
+      },
+      {
+        "name": "nsh",
+        "aliases": ["nsh shell"],
+        "tier": 6,
+        "desc": "nsh is a fish-like interactive shell written in Rust that remains POSIX compatible.",
+        "url": "https://github.com/nuta/nsh",
+        "wiki": null
+      },
+      {
+        "name": "klish",
+        "aliases": ["klish shell"],
+        "tier": 6,
+        "desc": "Klish is a framework for building Cisco-like command-line shells on Unix systems.",
+        "url": "https://github.com/pkun/klish",
+        "wiki": null
+      },
+      {
+        "name": "BusyBox ash",
+        "aliases": ["busybox sh"],
+        "tier": 5,
+        "desc": "BusyBox ash is the Almquist shell implementation bundled in BusyBox for embedded Linux systems.",
+        "url": "https://busybox.net/",
+        "wiki": "BusyBox"
+      }
+    ],
+    "terminal": [
+      {
+        "name": "Termite",
+        "aliases": ["termite terminal"],
+        "tier": 4,
+        "desc": "Termite is a lightweight VTE-based terminal emulator for X11, popular with tiling window manager users.",
+        "url": "https://github.com/thestinger/termite",
+        "wiki": null
+      },
+      {
+        "name": "rxvt",
+        "aliases": ["rxvt terminal"],
+        "tier": 3,
+        "desc": "rxvt is a lightweight terminal emulator for X11 and a common base for forks such as urxvt and mrxvt.",
+        "url": null,
+        "wiki": "Rxvt"
+      },
+      {
+        "name": "pterm",
+        "aliases": ["pterm terminal"],
+        "tier": 5,
+        "desc": "pterm is the standalone Unix terminal emulator included with the PuTTY suite.",
+        "url": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
+        "wiki": "PuTTY"
+      },
+      {
+        "name": "Console2",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Console2 is a Windows console window enhancement that adds tabs and customizable appearance.",
+        "url": "https://sourceforge.net/projects/console/",
+        "wiki": null
+      },
+      {
+        "name": "ConsoleZ",
+        "aliases": [],
+        "tier": 6,
+        "desc": "ConsoleZ is a fork of Console2 that adds more customization and taskbar features.",
+        "url": "https://github.com/cbucher/console",
+        "wiki": null
+      },
+      {
+        "name": "ConnectBot",
+        "aliases": [],
+        "tier": 5,
+        "desc": "ConnectBot is an open-source SSH and Telnet client for Android with a terminal emulator.",
+        "url": "https://connectbot.org/",
+        "wiki": null
+      },
+      {
+        "name": "Blink Shell",
+        "aliases": ["blink"],
+        "tier": 5,
+        "desc": "Blink Shell is a professional terminal emulator for iOS and iPadOS with SSH and Mosh support.",
+        "url": "https://blink.sh/",
+        "wiki": null
+      },
+      {
+        "name": "Wetty",
+        "aliases": ["wetty terminal"],
+        "tier": 5,
+        "desc": "Wetty is a web-based terminal that exposes a shell over HTTP using websockets.",
+        "url": "https://github.com/butlerx/wetty",
+        "wiki": null
+      },
+      {
+        "name": "tty.js",
+        "aliases": [],
+        "tier": 6,
+        "desc": "tty.js is a terminal emulator for the browser built on Node.js and socket.io.",
+        "url": "https://github.com/chjj/tty.js",
+        "wiki": null
+      },
+      {
+        "name": "Gate One",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Gate One is a browser-based terminal emulator and SSH client.",
+        "url": "https://github.com/liftoff/GateOne",
+        "wiki": null
+      },
+      {
+        "name": "Butterfly",
+        "aliases": ["butterfly terminal"],
+        "tier": 6,
+        "desc": "Butterfly is a web-based terminal emulator written in Python using Tornado.",
+        "url": "https://github.com/paradoxxxzero/butterfly",
+        "wiki": null
+      },
+      {
+        "name": "x3270",
+        "aliases": ["x3270 terminal"],
+        "tier": 5,
+        "desc": "x3270 is an IBM 3270 terminal emulator for the X Window System.",
+        "url": "https://x3270.miraheze.org/wiki/Main_Page",
+        "wiki": null
+      },
+      {
+        "name": "PowerTerm",
+        "aliases": [],
+        "tier": 6,
+        "desc": "PowerTerm is Ericom's family of terminal emulators for IBM, UNIX and legacy host systems.",
+        "url": "https://www.ericom.com/powertem/",
+        "wiki": null
+      },
+      {
+        "name": "HyperACCESS",
+        "aliases": [],
+        "tier": 5,
+        "desc": "HyperACCESS is a terminal emulator and communications program for Windows and DOS.",
+        "url": null,
+        "wiki": "HyperACCESS"
+      },
+      {
+        "name": "TinyTERM",
+        "aliases": [],
+        "tier": 6,
+        "desc": "TinyTERM is a terminal emulator for Windows and macOS from Century Software.",
+        "url": "https://www.centurysoftware.com/",
+        "wiki": null
+      }
+    ],
+    "desktop": [
+      {
+        "name": "Compiz",
+        "aliases": ["compiz fusion"],
+        "tier": 3,
+        "desc": "Compiz is a compositing window manager for X11, famous for its desktop effects and the 3D cube.",
+        "url": null,
+        "wiki": "Compiz"
+      },
+      {
+        "name": "Sawfish",
+        "aliases": ["sawmill"],
+        "tier": 5,
+        "desc": "Sawfish is a highly configurable window manager for X11, originally known as Sawmill and scriptable in Lisp.",
+        "url": null,
+        "wiki": "Sawfish (window manager)"
+      },
+      {
+        "name": "Beryl",
+        "aliases": ["beryl wm"],
+        "tier": 5,
+        "desc": "Beryl was a compositing window manager forked from Compiz, later merged back into Compiz Fusion.",
+        "url": null,
+        "wiki": "Beryl (window manager)"
+      },
+      {
+        "name": "Marco",
+        "aliases": ["marco wm"],
+        "tier": 5,
+        "desc": "Marco is the MATE desktop's window manager, forked from GNOME's Metacity.",
+        "url": "https://github.com/mate-desktop/marco",
+        "wiki": null
+      },
+      {
+        "name": "Xfwm4",
+        "aliases": ["xfwm", "xfce window manager"],
+        "tier": 5,
+        "desc": "Xfwm4 is the Xfce desktop's window manager, offering compositing and a compact footprint.",
+        "url": "https://docs.xfce.org/xfce/xfwm4/start",
+        "wiki": null
+      },
+      {
+        "name": "GNOME Flashback",
+        "aliases": ["gnome fallback", "flashback"],
+        "tier": 4,
+        "desc": "GNOME Flashback is a GNOME session that keeps the traditional GNOME 2 panel and Metacity layout.",
+        "url": "https://wiki.gnome.org/Projects/GnomeFlashback",
+        "wiki": null
+      },
+      {
+        "name": "Java Desktop System",
+        "aliases": ["jds", "sun java desktop system"],
+        "tier": 5,
+        "desc": "Java Desktop System was Sun's GNOME-based desktop environment for Solaris and Linux.",
+        "url": null,
+        "wiki": "Java Desktop System"
+      },
+      {
+        "name": "HP VUE",
+        "aliases": ["visual user environment"],
+        "tier": 6,
+        "desc": "HP VUE was Hewlett-Packard's Motif-based desktop environment for HP-UX workstations.",
+        "url": null,
+        "wiki": "Visual User Environment"
+      },
+      {
+        "name": "DECwindows",
+        "aliases": [],
+        "tier": 6,
+        "desc": "DECwindows was Digital's X11-based desktop environment for VMS and Ultrix.",
+        "url": null,
+        "wiki": "DECwindows"
+      },
+      {
+        "name": "IRIX Interactive Desktop",
+        "aliases": ["irix desktop", "iid"],
+        "tier": 5,
+        "desc": "IRIX Interactive Desktop was Silicon Graphics' Motif-based desktop environment for IRIX.",
+        "url": null,
+        "wiki": "IRIX Interactive Desktop"
+      },
+      {
+        "name": "olwm",
+        "aliases": ["open look window manager"],
+        "tier": 6,
+        "desc": "olwm is the OPEN LOOK window manager for the X Window System, used on Sun and AT&T Unix workstations.",
+        "url": null,
+        "wiki": "OPEN LOOK"
+      },
+      {
+        "name": "Project Looking Glass",
+        "aliases": ["looking glass"],
+        "tier": 6,
+        "desc": "Project Looking Glass was Sun's experimental 3D desktop environment for Java.",
+        "url": null,
+        "wiki": "Project Looking Glass"
+      },
+      {
+        "name": "FrankenWM",
+        "aliases": [],
+        "tier": 6,
+        "desc": "FrankenWM is a dynamic tiling window manager for X11 with a small codebase and simple configuration.",
+        "url": "https://github.com/sulami/FrankenWM",
+        "wiki": null
+      },
+      {
+        "name": "2bwm",
+        "aliases": [],
+        "tier": 6,
+        "desc": "2bwm is a fast floating window manager for X11 with keyboard-driven window control.",
+        "url": "https://github.com/venam/2bwm",
+        "wiki": null
+      },
+      {
+        "name": "MonsterWM",
+        "aliases": [],
+        "tier": 6,
+        "desc": "MonsterWM is a minimal dynamic tiling window manager for X11.",
+        "url": "https://github.com/c00kiemon5ter/monsterwm",
+        "wiki": null
+      }
+    ],
+    "wayland": [
+      {
+        "name": "KWinFT",
+        "aliases": ["kwinft compositor"],
+        "tier": 5,
+        "desc": "KWinFT is a fork of KWin focused on a modern compositor architecture and Wayland support.",
+        "url": "https://gitlab.com/kwinft/kwinft",
+        "wiki": null
+      },
+      {
+        "name": "Wlmaker",
+        "aliases": ["wlmaker compositor"],
+        "tier": 6,
+        "desc": "Wlmaker is a Wayland compositor that recreates the look and feel of Window Maker.",
+        "url": "https://github.com/phkaeser/wlmaker",
+        "wiki": null
+      },
+      {
+        "name": "Pinnacle Compositor",
+        "aliases": ["pinnacle-comp"],
+        "tier": 6,
+        "desc": "Pinnacle is a Wayland compositor built on wlroots for creating custom desktop shells.",
+        "url": "https://github.com/pinnacle-comp/pinnacle",
+        "wiki": null
+      },
+      {
+        "name": "MangoWC",
+        "aliases": ["mangowm"],
+        "tier": 6,
+        "desc": "MangoWC is a dynamic tiling Wayland compositor based on dwl with animations and effects.",
+        "url": "https://github.com/mangowm/mango",
+        "wiki": null
+      },
+      {
+        "name": "Tinywl",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Tinywl is the minimal reference compositor shipped with wlroots for learning and testing.",
+        "url": "https://gitlab.freedesktop.org/wlroots/wlroots/-/tree/master/tinywl",
+        "wiki": null
+      },
+      {
+        "name": "Mazecompositor",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Mazecompositor is a Qt Wayland example compositor that presents applications inside a 3D maze.",
+        "url": null,
+        "wiki": "List of display servers"
+      },
+      {
+        "name": "Orbment",
+        "aliases": ["orbment compositor"],
+        "tier": 6,
+        "desc": "Orbment was an early tiling Wayland compositor built on wlc and libinput.",
+        "url": "https://github.com/Cloudef/orbment",
+        "wiki": null
+      },
+      {
+        "name": "Waylandcraft",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Waylandcraft is a Wayland compositor implemented as a Minecraft mod.",
+        "url": "https://github.com/EVV1E/waylandcraft",
+        "wiki": "List of display servers"
+      },
+      {
+        "name": "Liri Shell",
+        "aliases": ["liri", "liri compositor"],
+        "tier": 6,
+        "desc": "Liri Shell is a Wayland compositor and shell built with Qt for the Liri desktop.",
+        "url": "https://github.com/lirios/shell",
+        "wiki": null
+      },
+      {
+        "name": "Papyros Shell",
+        "aliases": ["papyros", "papyros compositor"],
+        "tier": 6,
+        "desc": "Papyros Shell was a Material Design Wayland compositor and shell for the Papyros desktop.",
+        "url": "https://github.com/papyros/papyros-shell",
+        "wiki": null
+      }
+    ],
+    "bootloader": [
+      {
+        "name": "Limine",
+        "aliases": ["limine bootloader"],
+        "tier": 4,
+        "desc": "Limine is a modern portable bootloader supporting BIOS and UEFI, known for its graphical menu and Linux support.",
+        "url": "https://limine-bootloader.org/",
+        "wiki": null
+      },
+      {
+        "name": "EXTLINUX",
+        "aliases": ["extlinux bootloader"],
+        "tier": 5,
+        "desc": "EXTLINUX is the SYSLINUX bootloader variant for ext2, ext3, ext4, btrfs and XFS filesystems.",
+        "url": "https://wiki.syslinux.org/wiki/index.php?title=EXTLINUX",
+        "wiki": "SYSLINUX"
+      },
+      {
+        "name": "PXELINUX",
+        "aliases": ["pxelinux bootloader"],
+        "tier": 5,
+        "desc": "PXELINUX is the SYSLINUX variant that boots over the network using PXE.",
+        "url": "https://wiki.syslinux.org/wiki/index.php?title=PXELINUX",
+        "wiki": "SYSLINUX"
+      },
+      {
+        "name": "ISOLINUX",
+        "aliases": ["isolinux bootloader"],
+        "tier": 5,
+        "desc": "ISOLINUX is the SYSLINUX variant for booting from CD-ROM and ISO images.",
+        "url": "https://wiki.syslinux.org/wiki/index.php?title=ISOLINUX",
+        "wiki": "SYSLINUX"
+      },
+      {
+        "name": "System Commander",
+        "aliases": ["system commander boot manager"],
+        "tier": 5,
+        "desc": "System Commander was a commercial boot manager for running multiple operating systems on one PC.",
+        "url": null,
+        "wiki": "System Commander"
+      },
+      {
+        "name": "BootIt Bare Metal",
+        "aliases": ["bootit bm", "bootit"],
+        "tier": 5,
+        "desc": "BootIt Bare Metal is a partition manager and boot manager for BIOS and UEFI systems.",
+        "url": "https://www.terabyteunlimited.com/bootit-bare-metal/",
+        "wiki": null
+      },
+      {
+        "name": "Ranish Partition Manager",
+        "aliases": ["ranish", "rpm boot manager"],
+        "tier": 6,
+        "desc": "Ranish Partition Manager is a freeware partition editor and boot manager for multi-boot systems.",
+        "url": "https://sourceforge.net/projects/ranish/",
+        "wiki": "Ranish Partition Manager"
+      },
+      {
+        "name": "Acronis OS Selector",
+        "aliases": ["os selector"],
+        "tier": 6,
+        "desc": "Acronis OS Selector was a commercial boot manager for choosing between installed operating systems.",
+        "url": null,
+        "wiki": "Comparison of bootloaders"
+      },
+      {
+        "name": "BootMagic",
+        "aliases": ["powerquest bootmagic"],
+        "tier": 6,
+        "desc": "BootMagic was PowerQuest's graphical boot manager for switching between installed operating systems.",
+        "url": null,
+        "wiki": "PowerQuest"
+      },
+      {
+        "name": "EFISTUB",
+        "aliases": ["efi boot stub"],
+        "tier": 5,
+        "desc": "EFISTUB is the Linux kernel's built-in EFI boot stub, allowing the kernel to be launched directly by UEFI firmware.",
+        "url": "https://docs.kernel.org/admin-guide/efi-stub.html",
+        "wiki": null
+      }
+    ],
+    "filesystem": [
+      {
+        "name": "VxFS",
+        "aliases": ["veritas file system"],
+        "tier": 5,
+        "desc": "VxFS is Veritas's journaling filesystem for Unix and Linux, used in enterprise and clustered storage.",
+        "url": null,
+        "wiki": "Veritas File System"
+      },
+      {
+        "name": "AdvFS",
+        "aliases": ["advanced file system"],
+        "tier": 5,
+        "desc": "AdvFS was Digital's advanced filesystem for Tru64 UNIX, known for its domain-based volume management.",
+        "url": null,
+        "wiki": "AdvFS"
+      },
+      {
+        "name": "PVFS",
+        "aliases": ["parallel virtual file system"],
+        "tier": 5,
+        "desc": "PVFS is an open-source parallel filesystem for high-performance computing clusters.",
+        "url": null,
+        "wiki": "Parallel Virtual File System"
+      },
+      {
+        "name": "QFS",
+        "aliases": ["quick file system", "sam-qfs"],
+        "tier": 5,
+        "desc": "QFS is Sun's Quick File System, a high-performance filesystem for Solaris and SAM-QFS storage.",
+        "url": null,
+        "wiki": "QFS"
+      },
+      {
+        "name": "OCFS",
+        "aliases": ["oracle cluster file system"],
+        "tier": 6,
+        "desc": "OCFS was Oracle's first cluster filesystem for Linux, superseded by OCFS2.",
+        "url": null,
+        "wiki": "OCFS2"
+      },
+      {
+        "name": "LFS",
+        "aliases": ["log-structured file system"],
+        "tier": 5,
+        "desc": "LFS is the log-structured filesystem design from Berkeley that writes all changes sequentially to a log.",
+        "url": null,
+        "wiki": "Log-structured file system"
+      },
+      {
+        "name": "NWFS",
+        "aliases": ["netware file system"],
+        "tier": 5,
+        "desc": "NWFS is Novell NetWare's traditional file system, supporting FAT-style and NetWare-specific volumes.",
+        "url": null,
+        "wiki": "NetWare File System"
+      },
+      {
+        "name": "NSS",
+        "aliases": ["novell storage services"],
+        "tier": 5,
+        "desc": "NSS is Novell's storage services filesystem for NetWare and Open Enterprise Server.",
+        "url": null,
+        "wiki": "Novell Storage Services"
+      },
+      {
+        "name": "PFS",
+        "aliases": ["professional file system"],
+        "tier": 6,
+        "desc": "PFS is a filesystem for Amiga systems, designed as a faster replacement for the original Amiga filesystem.",
+        "url": null,
+        "wiki": "Professional File System"
+      },
+      {
+        "name": "SFS",
+        "aliases": ["smart file system"],
+        "tier": 6,
+        "desc": "SFS is a journaling filesystem for Amiga systems, known for its speed and robustness.",
+        "url": null,
+        "wiki": "Smart File System"
+      },
+      {
+        "name": "OFS",
+        "aliases": ["original file system", "amiga ofs"],
+        "tier": 6,
+        "desc": "OFS was the original Amiga filesystem, using a flat block structure before the Fast File System.",
+        "url": null,
+        "wiki": "Amiga Fast File System"
+      },
+      {
+        "name": "ADFS",
+        "aliases": ["advanced disc filing system"],
+        "tier": 5,
+        "desc": "ADFS is Acorn's hierarchical filesystem for RISC OS and BBC Micro systems.",
+        "url": null,
+        "wiki": "Advanced Disc Filing System"
+      },
+      {
+        "name": "DFS",
+        "aliases": ["disc filing system"],
+        "tier": 5,
+        "desc": "DFS is Acorn's original flat filesystem for the BBC Micro and early Acorn computers.",
+        "url": null,
+        "wiki": "Disc Filing System"
+      },
+      {
+        "name": "FileCore",
+        "aliases": ["filecore filesystem"],
+        "tier": 6,
+        "desc": "FileCore is the RISC OS filesystem that underlies ADFS and other Acorn storage formats.",
+        "url": "https://www.riscosopen.org/wiki/documentation/show/FileCore",
+        "wiki": null
+      },
+      {
+        "name": "JFS2",
+        "aliases": ["jfs2 aix"],
+        "tier": 6,
+        "desc": "JFS2 is IBM's enhanced journaling filesystem for AIX, adding support for larger volumes and files.",
+        "url": null,
+        "wiki": "JFS (file system)"
+      }
+    ]
+  }
+}

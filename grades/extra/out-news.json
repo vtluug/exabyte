@@ -1,0 +1,635 @@
+{
+  "category": "news",
+  "prompt": "Name a tech news outlet",
+  "short": "Tech news outlet",
+  "answers": [
+    {
+      "name": "Ars Technica",
+      "aliases": [
+        "Ars"
+      ],
+      "tier": 1,
+      "desc": "Ars Technica is a technology news site known for in-depth reporting on hardware, software, science, and policy.",
+      "wiki": "Ars Technica",
+      "url": "https://arstechnica.com"
+    },
+    {
+      "name": "The Verge",
+      "aliases": [
+        "Verge"
+      ],
+      "tier": 1,
+      "desc": "The Verge is a technology, science, and culture news site owned by Vox Media.",
+      "wiki": "The Verge",
+      "url": "https://www.theverge.com"
+    },
+    {
+      "name": "Wired",
+      "aliases": [
+        "Wired Magazine"
+      ],
+      "tier": 1,
+      "desc": "Wired is a technology and culture magazine and website covering computing, science, and digital society.",
+      "wiki": "Wired (magazine)",
+      "url": "https://www.wired.com"
+    },
+    {
+      "name": "TechCrunch",
+      "aliases": [
+        "TC"
+      ],
+      "tier": 1,
+      "desc": "TechCrunch is a technology news site focused on startups, venture capital, and the tech industry.",
+      "wiki": "TechCrunch",
+      "url": "https://techcrunch.com"
+    },
+    {
+      "name": "Engadget",
+      "aliases": [],
+      "tier": 1,
+      "desc": "Engadget is a technology news and reviews site covering consumer electronics and gadgets.",
+      "wiki": "Engadget",
+      "url": "https://www.engadget.com"
+    },
+    {
+      "name": "ZDNet",
+      "aliases": [
+        "ZD Net"
+      ],
+      "tier": 3,
+      "desc": "ZDNet is a business technology news site covering enterprise IT, security, and hardware.",
+      "wiki": "ZDNet",
+      "url": "https://www.zdnet.com"
+    },
+    {
+      "name": "CNET",
+      "aliases": [
+        "CNet"
+      ],
+      "tier": 3,
+      "desc": "CNET is a consumer technology news and reviews site covering gadgets, software, and services.",
+      "wiki": "CNET",
+      "url": "https://www.cnet.com"
+    },
+    {
+      "name": "The Register",
+      "aliases": [
+        "The Reg"
+      ],
+      "tier": 1,
+      "desc": "The Register is a British technology news site known for irreverent coverage of enterprise IT and security.",
+      "wiki": "The Register",
+      "url": "https://www.theregister.com"
+    },
+    {
+      "name": "Phoronix",
+      "aliases": [],
+      "tier": 1,
+      "desc": "Phoronix is a Linux-focused hardware and software news site known for benchmarks and kernel coverage.",
+      "wiki": "Phoronix",
+      "url": "https://www.phoronix.com"
+    },
+    {
+      "name": "Hackaday",
+      "aliases": [],
+      "tier": 3,
+      "desc": "Hackaday is a hardware hacking and maker news site covering electronics, reverse engineering, and DIY projects.",
+      "wiki": "Hackaday",
+      "url": "https://hackaday.com"
+    },
+    {
+      "name": "Tom's Hardware",
+      "aliases": [
+        "Toms Hardware"
+      ],
+      "tier": 3,
+      "desc": "Tom's Hardware is a PC hardware news and reviews site covering CPUs, GPUs, and building.",
+      "wiki": "Tom's Hardware",
+      "url": "https://www.tomshardware.com"
+    },
+    {
+      "name": "Slashdot",
+      "aliases": [],
+      "tier": 3,
+      "desc": "Slashdot is a long-running technology news and discussion site with user-submitted stories.",
+      "wiki": "Slashdot",
+      "url": "https://slashdot.org"
+    },
+    {
+      "name": "LWN.net",
+      "aliases": [
+        "LWN",
+        "Linux Weekly News"
+      ],
+      "tier": 3,
+      "desc": "LWN.net is a Linux and free-software news site known for deep kernel and development coverage.",
+      "wiki": "LWN.net",
+      "url": "https://lwn.net"
+    },
+    {
+      "name": "PCWorld",
+      "aliases": [
+        "PC World"
+      ],
+      "tier": 3,
+      "desc": "PCWorld is a consumer PC and technology news and reviews publication.",
+      "wiki": "PCWorld",
+      "url": "https://www.pcworld.com"
+    },
+    {
+      "name": "Gizmodo",
+      "aliases": [],
+      "tier": 3,
+      "desc": "Gizmodo is a technology and science news site covering gadgets, internet culture, and consumer tech.",
+      "wiki": "Gizmodo",
+      "url": "https://gizmodo.com"
+    },
+    {
+      "name": "DistroWatch",
+      "aliases": [
+        "Distro Watch"
+      ],
+      "tier": 2,
+      "desc": "DistroWatch tracks Linux distributions, releases, and news for Linux enthusiasts.",
+      "wiki": "DistroWatch",
+      "url": "https://distrowatch.com"
+    },
+    {
+      "name": "404 Media",
+      "aliases": [
+        "404"
+      ],
+      "tier": 2,
+      "desc": "404 Media is an independent technology journalism outlet focused on privacy, security, and the internet.",
+      "wiki": "404 Media",
+      "url": "https://www.404media.co"
+    },
+    {
+      "name": "It's FOSS",
+      "aliases": [
+        "Its FOSS"
+      ],
+      "tier": 2,
+      "desc": "It's FOSS is a Linux and open-source news and tutorial site aimed at desktop users.",
+      "wiki": null,
+      "url": "https://itsfoss.com"
+    },
+    {
+      "name": "AnandTech",
+      "aliases": [
+        "Anand Tech"
+      ],
+      "tier": 2,
+      "desc": "AnandTech was a respected hardware reviews and analysis site covering CPUs, GPUs, and storage.",
+      "wiki": "AnandTech",
+      "url": "https://www.anandtech.com"
+    },
+    {
+      "name": "MacRumors",
+      "aliases": [
+        "Mac Rumors"
+      ],
+      "tier": 3,
+      "desc": "MacRumors is an Apple-focused news site covering Macs, iPhones, and Apple software.",
+      "wiki": "MacRumors",
+      "url": "https://www.macrumors.com"
+    },
+    {
+      "name": "9to5Mac",
+      "aliases": [
+        "9 to 5 Mac"
+      ],
+      "tier": 3,
+      "desc": "9to5Mac is an Apple news site covering hardware, software, and the Apple ecosystem.",
+      "wiki": "9to5Mac",
+      "url": "https://9to5mac.com"
+    },
+    {
+      "name": "Android Authority",
+      "aliases": [
+        "AndroidAuthority"
+      ],
+      "tier": 3,
+      "desc": "Android Authority is an Android-focused news, reviews, and tips site.",
+      "wiki": "Android Authority",
+      "url": "https://www.androidauthority.com"
+    },
+    {
+      "name": "XDA Developers",
+      "aliases": [
+        "XDA"
+      ],
+      "tier": 3,
+      "desc": "XDA Developers is a mobile development and Android enthusiast site with news and forums.",
+      "wiki": "XDA Developers",
+      "url": "https://www.xda-developers.com"
+    },
+    {
+      "name": "BleepingComputer",
+      "aliases": [
+        "Bleeping Computer"
+      ],
+      "tier": 3,
+      "desc": "BleepingComputer is a cybersecurity and technology news site covering malware, breaches, and patches.",
+      "wiki": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com"
+    },
+    {
+      "name": "Krebs on Security",
+      "aliases": [
+        "Krebs"
+      ],
+      "tier": 2,
+      "desc": "Krebs on Security is Brian Krebs's investigative cybersecurity news site.",
+      "wiki": "Krebs on Security",
+      "url": "https://krebsonsecurity.com"
+    },
+    {
+      "name": "Macworld",
+      "aliases": [
+        "Mac World"
+      ],
+      "tier": 3,
+      "desc": "Macworld is an Apple-focused publication covering Macs, iOS, and accessories.",
+      "wiki": "Macworld",
+      "url": "https://www.macworld.com"
+    },
+    {
+      "name": "OMG! Ubuntu",
+      "aliases": [
+        "OMG Ubuntu"
+      ],
+      "tier": 3,
+      "desc": "OMG! Ubuntu! is a news site focused on Ubuntu and the Linux desktop.",
+      "wiki": null,
+      "url": "https://www.omgubuntu.co.uk"
+    },
+    {
+      "name": "9to5Linux",
+      "aliases": [
+        "9 to 5 Linux"
+      ],
+      "tier": 3,
+      "desc": "9to5Linux is a Linux news site covering distributions, releases, and desktop software.",
+      "wiki": null,
+      "url": "https://9to5linux.com"
+    },
+    {
+      "name": "The Hacker News",
+      "aliases": [
+        "THN"
+      ],
+      "tier": 3,
+      "desc": "The Hacker News is a cybersecurity news site covering vulnerabilities, breaches, and threat intelligence.",
+      "wiki": "The Hacker News (website)",
+      "url": "https://thehackernews.com"
+    },
+    {
+      "name": "Dark Reading",
+      "aliases": [],
+      "tier": 3,
+      "desc": "Dark Reading is a cybersecurity news and analysis site for security professionals.",
+      "wiki": "Dark Reading",
+      "url": "https://www.darkreading.com"
+    },
+    {
+      "name": "SecurityWeek",
+      "aliases": [
+        "Security Week"
+      ],
+      "tier": 3,
+      "desc": "SecurityWeek is a cybersecurity news publication covering vulnerabilities, policy, and enterprise security.",
+      "wiki": "SecurityWeek",
+      "url": "https://www.securityweek.com"
+    },
+    {
+      "name": "Digital Trends",
+      "aliases": [],
+      "tier": 3,
+      "desc": "Digital Trends is a consumer technology news and reviews site covering gadgets and entertainment.",
+      "wiki": "Digital Trends",
+      "url": "https://www.digitaltrends.com"
+    },
+    {
+      "name": "The Next Web",
+      "aliases": [
+        "TNW"
+      ],
+      "tier": 3,
+      "desc": "The Next Web is a technology and startup news site based in the Netherlands.",
+      "wiki": "The Next Web",
+      "url": "https://thenextweb.com"
+    },
+    {
+      "name": "VentureBeat",
+      "aliases": [
+        "VB"
+      ],
+      "tier": 3,
+      "desc": "VentureBeat is a technology news site focused on enterprise AI, startups, and venture capital.",
+      "wiki": "VentureBeat",
+      "url": "https://venturebeat.com"
+    },
+    {
+      "name": "InfoWorld",
+      "aliases": [
+        "Info World"
+      ],
+      "tier": 3,
+      "desc": "InfoWorld is an enterprise technology publication covering software development, cloud, and IT.",
+      "wiki": "InfoWorld",
+      "url": "https://www.infoworld.com"
+    },
+    {
+      "name": "Computerworld",
+      "aliases": [
+        "Computer World"
+      ],
+      "tier": 3,
+      "desc": "Computerworld is an enterprise IT news publication covering business technology and careers.",
+      "wiki": "Computerworld",
+      "url": "https://www.computerworld.com"
+    },
+    {
+      "name": "TechRadar",
+      "aliases": [
+        "Tech Radar"
+      ],
+      "tier": 3,
+      "desc": "TechRadar is a consumer technology news and reviews site covering devices and services.",
+      "wiki": "TechRadar",
+      "url": "https://www.techradar.com"
+    },
+    {
+      "name": "Linux Journal",
+      "aliases": [
+        "LinuxJournal"
+      ],
+      "tier": 3,
+      "desc": "Linux Journal was a long-running Linux and open-source magazine and website.",
+      "wiki": "Linux Journal",
+      "url": "https://www.linuxjournal.com"
+    },
+    {
+      "name": "Heise Online",
+      "aliases": [
+        "Heise"
+      ],
+      "tier": 3,
+      "desc": "Heise Online is a German technology news site covering IT, security, and digital culture.",
+      "wiki": "Heise online",
+      "url": "https://www.heise.de"
+    },
+    {
+      "name": "TechSpot",
+      "aliases": [
+        "Tech Spot"
+      ],
+      "tier": 3,
+      "desc": "TechSpot is a technology news and reviews site covering hardware, software, and gaming.",
+      "wiki": "TechSpot",
+      "url": "https://www.techspot.com"
+    },
+    {
+      "name": "PCMag",
+      "aliases": [
+        "PC Magazine"
+      ],
+      "tier": 3,
+      "desc": "PCMag is a consumer technology reviews and news publication.",
+      "wiki": "PC Magazine",
+      "url": "https://www.pcmag.com"
+    },
+    {
+      "name": "The Information",
+      "aliases": [],
+      "tier": 3,
+      "desc": "The Information is a subscription technology news outlet focused on the tech industry.",
+      "wiki": "The Information (company)",
+      "url": "https://www.theinformation.com"
+    },
+    {
+      "name": "Rest of World",
+      "aliases": [
+        "Rest of the World"
+      ],
+      "tier": 3,
+      "desc": "Rest of World is a nonprofit publication covering technology outside the Western tech bubble.",
+      "wiki": "Rest of World",
+      "url": "https://restofworld.org"
+    },
+    {
+      "name": "9to5Google",
+      "aliases": [
+        "9 to 5 Google"
+      ],
+      "tier": 3,
+      "desc": "9to5Google is a Google-focused news site covering Android, Chrome, and Google services.",
+      "wiki": "9to5Google",
+      "url": "https://9to5google.com"
+    },
+    {
+      "name": "Windows Central",
+      "aliases": [
+        "WindowsCentral"
+      ],
+      "tier": 3,
+      "desc": "Windows Central is a Microsoft-focused news and reviews site covering Windows and Xbox.",
+      "wiki": "Windows Central",
+      "url": "https://www.windowscentral.com"
+    },
+    {
+      "name": "Linuxiac",
+      "aliases": [
+        "Linuxiac"
+      ],
+      "tier": 4,
+      "desc": "Linuxiac is an independent Linux news and tutorial site covering distributions and desktop software.",
+      "wiki": null,
+      "url": "https://linuxiac.com"
+    },
+    {
+      "name": "Liliputing",
+      "aliases": [],
+      "tier": 4,
+      "desc": "Liliputing is a small-form-factor computing news site covering mini PCs, handhelds, and Linux devices.",
+      "wiki": null,
+      "url": "https://liliputing.com"
+    },
+    {
+      "name": "SiliconANGLE",
+      "aliases": [
+        "Silicon Angle"
+      ],
+      "tier": 4,
+      "desc": "SiliconANGLE is an enterprise technology news site focused on cloud, AI, and data.",
+      "wiki": "SiliconANGLE",
+      "url": "https://siliconangle.com"
+    },
+    {
+      "name": "The New Stack",
+      "aliases": [
+        "TNS"
+      ],
+      "tier": 4,
+      "desc": "The New Stack is a cloud-native and DevOps news and analysis publication.",
+      "wiki": "The New Stack",
+      "url": "https://thenewstack.io"
+    },
+    {
+      "name": "Linux Magazine",
+      "aliases": [
+        "LinuxMagazine"
+      ],
+      "tier": 4,
+      "desc": "Linux Magazine is a print and online publication for Linux administrators and enthusiasts.",
+      "wiki": "Linux Magazine",
+      "url": "https://www.linux-magazine.com"
+    },
+    {
+      "name": "FOSS Force",
+      "aliases": [
+        "FOSSForce"
+      ],
+      "tier": 4,
+      "desc": "FOSS Force is an independent news site covering free and open-source software.",
+      "wiki": null,
+      "url": "https://fossforce.com"
+    },
+    {
+      "name": "Neowin",
+      "aliases": [
+        "NeoWin"
+      ],
+      "tier": 4,
+      "desc": "Neowin is a technology news site covering Microsoft, Windows, and consumer software.",
+      "wiki": "Neowin",
+      "url": "https://www.neowin.net"
+    },
+    {
+      "name": "OSNews",
+      "aliases": [
+        "OS News"
+      ],
+      "tier": 4,
+      "desc": "OSNews is a long-running operating-system and computing news site.",
+      "wiki": "OSNews",
+      "url": "https://www.osnews.com"
+    },
+    {
+      "name": "BetaNews",
+      "aliases": [
+        "Beta News"
+      ],
+      "tier": 4,
+      "desc": "BetaNews is a technology news site covering software, hardware, and the internet.",
+      "wiki": "BetaNews",
+      "url": "https://betanews.com"
+    },
+    {
+      "name": "Fedora Magazine",
+      "aliases": [
+        "Fedora Mag"
+      ],
+      "tier": 4,
+      "desc": "Fedora Magazine is the official news and tutorial site for the Fedora Linux community.",
+      "wiki": null,
+      "url": "https://fedoramagazine.org"
+    },
+    {
+      "name": "Ubuntu Blog",
+      "aliases": [
+        "Ubuntu News"
+      ],
+      "tier": 4,
+      "desc": "The Ubuntu Blog is Canonical's official news site for Ubuntu and related products.",
+      "wiki": null,
+      "url": "https://ubuntu.com/blog"
+    },
+    {
+      "name": "KDE.news",
+      "aliases": [
+        "KDE News"
+      ],
+      "tier": 5,
+      "desc": "KDE.news is the KDE community's news site for releases and desktop development.",
+      "wiki": null,
+      "url": "https://kde.org/announcements/"
+    },
+    {
+      "name": "GNOME News",
+      "aliases": [
+        "GNOME Blog"
+      ],
+      "tier": 5,
+      "desc": "GNOME News is the GNOME project's official news and release blog.",
+      "wiki": null,
+      "url": "https://blogs.gnome.org"
+    },
+    {
+      "name": "The Changelog",
+      "aliases": [
+        "Changelog"
+      ],
+      "tier": 5,
+      "desc": "The Changelog is a long-running open-source and software-development news and podcast site.",
+      "wiki": null,
+      "url": "https://changelog.com"
+    }
+  ],
+  "invalid": [
+    {
+      "match": [
+        "hacker news",
+        "hn"
+      ],
+      "message": "Hacker News is a link aggregator and forum, not a tech news outlet."
+    },
+    {
+      "match": [
+        "techmeme"
+      ],
+      "message": "Techmeme is a news aggregator, not an original tech news outlet."
+    },
+    {
+      "match": [
+        "reddit"
+      ],
+      "message": "Reddit is a forum and social platform, not a tech news outlet."
+    },
+    {
+      "match": [
+        "twitter",
+        "x"
+      ],
+      "message": "X is a social media platform, not a tech news outlet."
+    },
+    {
+      "match": [
+        "youtube"
+      ],
+      "message": "YouTube is a video platform, not a tech news outlet."
+    },
+    {
+      "match": [
+        "wikipedia"
+      ],
+      "message": "Wikipedia is an encyclopedia, not a tech news outlet."
+    },
+    {
+      "match": [
+        "medium"
+      ],
+      "message": "Medium is a blogging platform, not a tech news outlet."
+    },
+    {
+      "match": [
+        "new york times",
+        "nyt",
+        "bbc",
+        "cnn"
+      ],
+      "message": "That is a general news outlet, not a dedicated tech news outlet."
+    }
+  ]
+}

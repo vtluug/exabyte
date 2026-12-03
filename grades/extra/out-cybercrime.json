@@ -1,0 +1,331 @@
+{
+  "category": "cybercrime",
+  "prompt": "Name a cybercrime group",
+  "short": "Cybercrime group",
+  "answers": [
+    {
+      "name": "Anonymous",
+      "aliases": ["Anonymous collective", "Anon"],
+      "tier": 1,
+      "desc": "Anonymous is a decentralized hacktivist collective known for coordinated cyberattacks, leaks, and public campaigns.",
+      "wiki": "Anonymous (hacker group)"
+    },
+    {
+      "name": "LockBit",
+      "aliases": ["LockBit ransomware", "Lock Bit"],
+      "tier": 1,
+      "desc": "LockBit is a ransomware group that ran a large ransomware-as-a-service operation and a data leak site.",
+      "wiki": "LockBit"
+    },
+    {
+      "name": "Lazarus Group",
+      "aliases": ["Lazarus", "Hidden Cobra"],
+      "tier": 1,
+      "desc": "Lazarus Group is a North Korean state-linked cyber threat group associated with financial theft and destructive attacks.",
+      "wiki": "Lazarus Group"
+    },
+    {
+      "name": "REvil",
+      "aliases": ["Sodinokibi", "Sodin"],
+      "tier": 1,
+      "desc": "REvil, also known as Sodinokibi, was a Russian-speaking ransomware group active in ransomware-as-a-service operations.",
+      "wiki": "REvil"
+    },
+    {
+      "name": "Lapsus$",
+      "aliases": ["Lapsus"],
+      "tier": 2,
+      "desc": "Lapsus$ was a loosely organized group of young hackers known for high-profile data theft and extortion.",
+      "wiki": "Lapsus$"
+    },
+    {
+      "name": "Scattered Spider",
+      "aliases": ["Octo Tempest", "UNC3944"],
+      "tier": 2,
+      "desc": "Scattered Spider is an English-speaking cybercrime group known for social engineering and ransomware intrusions.",
+      "wiki": "Scattered Spider"
+    },
+    {
+      "name": "ShinyHunters",
+      "aliases": ["Shiny Hunters"],
+      "tier": 2,
+      "desc": "ShinyHunters is a cybercrime collective known for large-scale data breaches and the sale of stolen databases.",
+      "wiki": "ShinyHunters"
+    },
+    {
+      "name": "Conti",
+      "aliases": ["Conti ransomware group"],
+      "tier": 3,
+      "desc": "Conti was a Russian-speaking ransomware group that operated a ransomware-as-a-service model and leaked victim data.",
+      "wiki": "Conti (ransomware)"
+    },
+    {
+      "name": "Cl0p",
+      "aliases": ["Clop", "Cl0p ransomware"],
+      "tier": 3,
+      "desc": "Cl0p is a Russian-linked extortion group known for exploiting file-transfer software and stealing data.",
+      "wiki": null
+    },
+    {
+      "name": "BlackCat",
+      "aliases": ["ALPHV", "ALPHV/BlackCat"],
+      "tier": 3,
+      "desc": "BlackCat, also known as ALPHV, was a ransomware group that operated a ransomware-as-a-service program.",
+      "wiki": null
+    },
+    {
+      "name": "RansomHub",
+      "aliases": ["Ransom Hub"],
+      "tier": 3,
+      "desc": "RansomHub is a ransomware group and ransomware-as-a-service operation that emerged in 2024.",
+      "wiki": null
+    },
+    {
+      "name": "DarkSide",
+      "aliases": ["Dark Side"],
+      "tier": 3,
+      "desc": "DarkSide was a ransomware group known for a 2021 pipeline attack and for running a ransomware-as-a-service model.",
+      "wiki": null
+    },
+    {
+      "name": "APT28",
+      "aliases": ["Fancy Bear", "Sofacy", "Forest Blizzard"],
+      "tier": 3,
+      "desc": "APT28, also known as Fancy Bear, is a Russian state-linked cyber espionage group.",
+      "wiki": "Fancy Bear"
+    },
+    {
+      "name": "APT29",
+      "aliases": ["Cozy Bear", "Midnight Blizzard", "The Dukes"],
+      "tier": 3,
+      "desc": "APT29, also known as Cozy Bear, is a Russian state-linked cyber espionage group.",
+      "wiki": "Cozy Bear"
+    },
+    {
+      "name": "Sandworm",
+      "aliases": ["Sandworm Team", "Voodoo Bear"],
+      "tier": 3,
+      "desc": "Sandworm is a Russian state-linked cyber threat group known for destructive attacks on infrastructure.",
+      "wiki": "Sandworm (hacker group)"
+    },
+    {
+      "name": "FIN7",
+      "aliases": ["FIN7 group"],
+      "tier": 3,
+      "desc": "FIN7 is a financially motivated cybercrime group known for targeting payment systems and retail organizations.",
+      "wiki": "FIN7"
+    },
+    {
+      "name": "Maze",
+      "aliases": ["Maze ransomware group"],
+      "tier": 4,
+      "desc": "Maze was a ransomware group that popularized double extortion by stealing data before encrypting systems.",
+      "wiki": null
+    },
+    {
+      "name": "Hive",
+      "aliases": ["Hive ransomware group"],
+      "tier": 4,
+      "desc": "Hive was a ransomware group that operated a ransomware-as-a-service program and leaked stolen data.",
+      "wiki": null
+    },
+    {
+      "name": "Black Basta",
+      "aliases": ["BlackBasta"],
+      "tier": 4,
+      "desc": "Black Basta is a ransomware group believed to have emerged from the Conti ecosystem.",
+      "wiki": null
+    },
+    {
+      "name": "Wizard Spider",
+      "aliases": ["UNC1878"],
+      "tier": 4,
+      "desc": "Wizard Spider is a Russian cybercrime group associated with TrickBot and Ryuk ransomware operations.",
+      "wiki": "Wizard Spider"
+    },
+    {
+      "name": "Evil Corp",
+      "aliases": ["EvilCorp", "Indrik Spider"],
+      "tier": 4,
+      "desc": "Evil Corp is a Russian cybercrime group known for banking trojans and ransomware, sanctioned by several governments.",
+      "wiki": "Evil Corp"
+    },
+    {
+      "name": "Carbanak",
+      "aliases": ["Carbanak Group", "Anunak"],
+      "tier": 4,
+      "desc": "Carbanak is a cybercrime group known for targeting financial institutions and payment systems.",
+      "wiki": "Carbanak"
+    },
+    {
+      "name": "Cobalt Group",
+      "aliases": ["Cobalt Gang", "Cobalt Spider"],
+      "tier": 4,
+      "desc": "Cobalt Group is a cybercrime group known for targeting banks and financial organizations.",
+      "wiki": null
+    },
+    {
+      "name": "Akira",
+      "aliases": ["Akira ransomware group"],
+      "tier": 4,
+      "desc": "Akira is a ransomware group active since 2023 and known for double-extortion attacks.",
+      "wiki": null
+    },
+    {
+      "name": "Turla",
+      "aliases": ["Turla Group", "Venomous Bear"],
+      "tier": 4,
+      "desc": "Turla is a Russian state-linked cyber espionage group known for long-running espionage campaigns.",
+      "wiki": "Turla"
+    },
+    {
+      "name": "Equation Group",
+      "aliases": ["EquationGroup"],
+      "tier": 4,
+      "desc": "Equation Group is an advanced cyber espionage group widely attributed to the United States National Security Agency.",
+      "wiki": "Equation Group"
+    },
+    {
+      "name": "The Shadow Brokers",
+      "aliases": ["Shadow Brokers", "ShadowBrokers"],
+      "tier": 5,
+      "desc": "The Shadow Brokers is a group that leaked tools attributed to the Equation Group in 2016 and 2017.",
+      "wiki": "The Shadow Brokers"
+    },
+    {
+      "name": "Ragnar Locker",
+      "aliases": ["RagnarLocker"],
+      "tier": 5,
+      "desc": "Ragnar Locker was a ransomware group known for targeting critical infrastructure and large organizations.",
+      "wiki": null
+    },
+    {
+      "name": "GandCrab",
+      "aliases": ["Gand Crab"],
+      "tier": 5,
+      "desc": "GandCrab was a ransomware group that operated a ransomware-as-a-service program before retiring in 2019.",
+      "wiki": "GandCrab"
+    },
+    {
+      "name": "FIN8",
+      "aliases": ["FIN8 group"],
+      "tier": 5,
+      "desc": "FIN8 is a financially motivated cybercrime group known for targeting retail and hospitality systems.",
+      "wiki": null
+    },
+    {
+      "name": "TA505",
+      "aliases": ["TA-505"],
+      "tier": 5,
+      "desc": "TA505 is a cybercrime group known for large-scale phishing and malware distribution campaigns.",
+      "wiki": null
+    },
+    {
+      "name": "APT41",
+      "aliases": ["Double Dragon", "Wicked Panda", "Barium"],
+      "tier": 5,
+      "desc": "APT41 is a Chinese state-linked group that carries out both espionage and financially motivated intrusions.",
+      "wiki": "APT41"
+    },
+    {
+      "name": "Charming Kitten",
+      "aliases": ["APT35", "Phosphorus", "Mint Sandstorm"],
+      "tier": 5,
+      "desc": "Charming Kitten is an Iranian state-linked cyber espionage group also tracked as APT35.",
+      "wiki": "Charming Kitten"
+    },
+    {
+      "name": "MuddyWater",
+      "aliases": ["Seedworm", "Static Kitten", "Mango Sandstorm"],
+      "tier": 5,
+      "desc": "MuddyWater is an Iranian state-linked cyber espionage group known for targeting government and telecom organizations.",
+      "wiki": "MuddyWater"
+    },
+    {
+      "name": "Kimsuky",
+      "aliases": ["APT43"],
+      "tier": 5,
+      "desc": "Kimsuky is a North Korean state-linked cyber espionage group that targets think tanks, academics, and government entities.",
+      "wiki": null
+    },
+    {
+      "name": "DarkHotel",
+      "aliases": ["Dark Hotel"],
+      "tier": 5,
+      "desc": "DarkHotel is a cyber espionage group known for targeting business travelers and executives through hotel networks.",
+      "wiki": "DarkHotel"
+    },
+    {
+      "name": "LulzSec",
+      "aliases": ["Lulz Security"],
+      "tier": 5,
+      "desc": "LulzSec was a short-lived hacking collective known for high-profile breaches and attention-seeking campaigns in 2011.",
+      "wiki": "LulzSec"
+    },
+    {
+      "name": "Legion of Doom",
+      "aliases": ["LoD"],
+      "tier": 6,
+      "desc": "Legion of Doom was an early hacking group active in the 1980s and 1990s, known for phone-system intrusion.",
+      "wiki": "Legion of Doom (hacker group)"
+    },
+    {
+      "name": "Masters of Deception",
+      "aliases": ["MoD"],
+      "tier": 6,
+      "desc": "Masters of Deception was a New York hacking group active in the 1990s and a rival of the Legion of Doom.",
+      "wiki": "Masters of Deception"
+    },
+    {
+      "name": "NoName057(16)",
+      "aliases": ["NoName05716", "NoName 057(16)"],
+      "tier": 6,
+      "desc": "NoName057(16) is a pro-Russian hacktivist group known for distributed denial-of-service campaigns.",
+      "wiki": null
+    },
+    {
+      "name": "Comment Crew",
+      "aliases": ["APT1", "Comment Panda"],
+      "tier": 6,
+      "desc": "Comment Crew is a Chinese cyber espionage group also tracked as APT1 and exposed in a 2013 report.",
+      "wiki": null
+    },
+    {
+      "name": "Elderwood",
+      "aliases": ["Elderwood Group"],
+      "tier": 6,
+      "desc": "Elderwood is a cyber espionage group known for watering-hole attacks and zero-day exploits.",
+      "wiki": null
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["russia", "russian government"],
+      "message": "A country or government is not a cybercrime group; name a specific group or collective."
+    },
+    {
+      "match": ["hacker", "hackers"],
+      "message": "Hacker is a broad label, not a specific group name."
+    },
+    {
+      "match": ["ransomware"],
+      "message": "Ransomware is a type of malware, not a cybercrime group."
+    },
+    {
+      "match": ["4chan"],
+      "message": "4chan is an imageboard, not a cybercrime group."
+    },
+    {
+      "match": ["wikileaks"],
+      "message": "WikiLeaks is a publishing organization, not a cybercrime group."
+    },
+    {
+      "match": ["nsa", "national security agency"],
+      "message": "The NSA is a government intelligence agency, not a cybercrime group."
+    },
+    {
+      "match": ["dark web"],
+      "message": "The dark web is an online environment, not a cybercrime group."
+    }
+  ]
+}

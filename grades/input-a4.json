@@ -1,0 +1,2020 @@
+{
+  "task": "a4",
+  "categories": [
+    {
+      "category": "os",
+      "prompt": "Name a non-Linux-based OS",
+      "items": [
+        {
+          "id": "os-479",
+          "name": "9front",
+          "views": 20654,
+          "tier": 1,
+          "desc": "Plan 9 from Bell Labs is an operating system designed by the Computing Science Research Center (CSRC) at Bell Labs in the mid-1980s, built on the UNIX concepts first developed there in the late 1960s. Since 2000, Plan 9 "
+        },
+        {
+          "id": "os-16",
+          "name": "Apple II",
+          "views": 36267,
+          "tier": 1,
+          "desc": "The Apple II was a series of microcomputers manufactured by Apple Computer, Inc. from 1977 to 1993. The original model, designed by Steve Wozniak, first went on sale on June 10, 1977. The series included the Apple II Plu"
+        },
+        {
+          "id": "os-44",
+          "name": "Apple TV",
+          "views": 71021,
+          "tier": 1,
+          "desc": "Apple TV is a line of digital media players developed and manufactured by Apple Inc. Similarly to competing devices, they are capable of playing media content streamed from online services (including Apple TV, Apple Musi"
+        },
+        {
+          "id": "os-47",
+          "name": "Apple Vision Pro",
+          "views": 15451,
+          "tier": 1,
+          "desc": "The Apple Vision Pro is a head-worn computer developed by Apple. It was announced on June 5, 2023, at Apple's Worldwide Developers Conference (WWDC) and was released first in the US, then in global territories throughout"
+        },
+        {
+          "id": "os-549",
+          "name": "Azumanga daioh",
+          "views": 23991,
+          "tier": 1,
+          "desc": "Azumanga Daioh (Japanese: \u3042\u305a\u307e\u3093\u304c\u5927\u738b, Hepburn: Azumanga Dai\u014d) is a Japanese yonkoma manga series written and illustrated by Kiyohiko Azuma. It was serialized from February 1999 to May 2002 in the monthly sh\u014dnen manga magazi"
+        },
+        {
+          "id": "os-57",
+          "name": "BeOS",
+          "views": 14752,
+          "tier": 1,
+          "desc": "BeOS is a discontinued operating system for personal computers that was developed by Be Inc. It was conceived for the company's BeBox personal computer which was released in 1995. BeOS was designed for multitasking, mult"
+        },
+        {
+          "id": "os-59",
+          "name": "BeOS r5.1d0",
+          "views": 14752,
+          "tier": 1,
+          "desc": "BeOS is a discontinued operating system for personal computers that was developed by Be Inc. It was conceived for the company's BeBox personal computer which was released in 1995. BeOS was designed for multitasking, mult"
+        },
+        {
+          "id": "os-441",
+          "name": "Berkeley Software Distribution",
+          "views": 20357,
+          "tier": 1,
+          "desc": "The Berkeley Software Distribution (BSD) or Berkeley UNIX is a discontinued Unix based operating system developed and distributed by the Computer Systems Research Group at the University of California, Berkeley. In conte"
+        },
+        {
+          "id": "os-411",
+          "name": "Buran",
+          "views": 41514,
+          "tier": 1,
+          "desc": "Buran (Russian: \u0411\u0443\u0440\u0430\u043d, IPA: [b\u028a\u02c8ran], lit. 'blizzard'; GRAU: 11F35 1K, construction number: 1.01, DoD: RAM-R) was the first flight orbiter to be produced as part of the Soviet/Russian Buran programme. The Buran orbiters "
+        },
+        {
+          "id": "os-26",
+          "name": "Classic Mac OS",
+          "views": 18495,
+          "tier": 1,
+          "desc": "Mac OS (originally System Software; retronymically Classic Mac OS) is a discontinued series of operating systems developed for the Motorola 68k and PowerPC architectures. It is owned by Apple Computer, Inc. and developed"
+        },
+        {
+          "id": "os-93",
+          "name": "CP/M",
+          "views": 13478,
+          "tier": 1,
+          "desc": "CP/M, originally standing for Control Program/Monitor and later Control Program for Microcomputers, is a mass-market operating system created in 1974 for Intel 8080-based microcomputers by Gary Kildall of Digital Researc"
+        },
+        {
+          "id": "os-13",
+          "name": "CP/M 2.2",
+          "views": 13478,
+          "tier": 1,
+          "desc": "CP/M, originally standing for Control Program/Monitor and later Control Program for Microcomputers, is a mass-market operating system created in 1974 for Intel 8080-based microcomputers by Gary Kildall of Digital Researc"
+        },
+        {
+          "id": "os-14",
+          "name": "CP/M Plus",
+          "views": 13478,
+          "tier": 1,
+          "desc": "CP/M, originally standing for Control Program/Monitor and later Control Program for Microcomputers, is a mass-market operating system created in 1974 for Intel 8080-based microcomputers by Gary Kildall of Digital Researc"
+        },
+        {
+          "id": "os-95",
+          "name": "CP/M-68K",
+          "views": 13478,
+          "tier": 1,
+          "desc": "CP/M, originally standing for Control Program/Monitor and later Control Program for Microcomputers, is a mass-market operating system created in 1974 for Intel 8080-based microcomputers by Gary Kildall of Digital Researc"
+        },
+        {
+          "id": "os-96",
+          "name": "CP/M-8000",
+          "views": 13478,
+          "tier": 1,
+          "desc": "CP/M, originally standing for Control Program/Monitor and later Control Program for Microcomputers, is a mass-market operating system created in 1974 for Intel 8080-based microcomputers by Gary Kildall of Digital Researc"
+        },
+        {
+          "id": "os-449",
+          "name": "Darwin",
+          "views": 22782,
+          "tier": 1,
+          "desc": "Darwin is the core Unix-like operating system of macOS, iOS, watchOS, tvOS, iPadOS, audioOS, visionOS, and bridgeOS. It previously existed as an independent open-source operating system, first released by Apple in 2000. "
+        },
+        {
+          "id": "os-108",
+          "name": "DOS",
+          "views": 20845,
+          "tier": 1,
+          "desc": "DOS (, ) is a family of disk-based operating systems for IBM PC compatible computers. It primarily consists of IBM PC DOS and a rebranded version, Microsoft's MS-DOS, both of which were introduced in 1981. Later, compati"
+        },
+        {
+          "id": "os-344",
+          "name": "ES",
+          "views": 15530,
+          "tier": 1,
+          "desc": "The history of Nintendo, a Japanese video game company based in Kyoto, starts in 1889 when Fusajiro Yamauchi founded \"Yamauchi Nintendo\", a producer of hanafuda playing cards. Sekiryo Kaneda was company president from 19"
+        },
+        {
+          "id": "os-442",
+          "name": "FreeBSD",
+          "views": 32878,
+          "tier": 1,
+          "desc": "FreeBSD is a free and open-source Unix-like operating system descended from the Berkeley Software Distribution (BSD). The first version was released in 1993 developed from 386BSD, one of the first fully functional and fr"
+        },
+        {
+          "id": "os-468",
+          "name": "Haiku",
+          "views": 14655,
+          "tier": 1,
+          "desc": "Haiku, originally OpenBeOS, is a free and open-source operating system for personal computers. It is a community-driven continuation of BeOS and aims to be binary-compatible with it, but is largely a reimplementation wit"
+        },
+        {
+          "id": "os-540",
+          "name": "Hitachi",
+          "views": 37932,
+          "tier": 1,
+          "desc": "Hitachi, Ltd. (Japanese pronunciation: [\u00e7i\u0325ta\ua71ct\u0255i]) is a Japanese multinational conglomerate founded in 1910 and headquartered in Chiyoda, Tokyo. The company is active in various industries, including digital systems, po"
+        },
+        {
+          "id": "os-253",
+          "name": "IBM AS/400",
+          "views": 13149,
+          "tier": 1,
+          "desc": "The IBM AS/400 (Application System/400) is a family of midrange computers from IBM announced in June 1988 and released in August 1988. It was the successor to the System/36 and System/38 platforms, and ran the OS/400 ope"
+        },
+        {
+          "id": "os-25",
+          "name": "Mac",
+          "views": 41290,
+          "tier": 1,
+          "desc": "Mac is a brand of personal computers designed and marketed by Apple since 1984. The name is short for Macintosh (its official name until 1999), a reference to the McIntosh apple. As of 2026, the product lineup includes t"
+        },
+        {
+          "id": "os-271",
+          "name": "MS-DOS",
+          "views": 53254,
+          "tier": 1,
+          "desc": "MS-DOS ( em-ess-DOSS; acronym for Microsoft Disk Operating System, also known as Microsoft DOS) is an operating system for x86-based personal computers mostly developed by Microsoft. Collectively, MS-DOS, its alternate b"
+        },
+        {
+          "id": "os-500",
+          "name": "86-DOS",
+          "views": 4741,
+          "tier": 3,
+          "desc": "86-DOS (known internally as QDOS, for Quick and Dirty Operating System) is a discontinued operating system developed and marketed by Seattle Computer Products (SCP) for its Intel 8086-based computer kit. 86-DOS shared a "
+        },
+        {
+          "id": "os-27",
+          "name": "A/UX",
+          "views": 2749,
+          "tier": 3,
+          "desc": "A/UX is a Unix-based operating system from Apple Computer for Macintosh computers, integrated with System 7's graphical interface and application compatibility. It is Apple's first official Unix-based operating system, l"
+        },
+        {
+          "id": "os-7",
+          "name": "AmigaOS",
+          "views": 8814,
+          "tier": 3,
+          "desc": "AmigaOS is a family of proprietary native operating systems of the Amiga and AmigaOne personal computers. It was developed first by Commodore International and introduced with the launch of the first Amiga, the Amiga 100"
+        },
+        {
+          "id": "os-9",
+          "name": "AmigaOS 4",
+          "views": 3817,
+          "tier": 3,
+          "desc": "AmigaOS 4 (abbreviated as OS4 or AOS4) is a line of Amiga operating systems that runs on PowerPC microprocessors. It is mainly based on AmigaOS 3.1 source code developed by Commodore, and partially on version 3.9 develop"
+        },
+        {
+          "id": "os-22",
+          "name": "Apple III",
+          "views": 8574,
+          "tier": 3,
+          "desc": "The Apple III (stylized as apple ///) is a business-oriented personal computer that was produced by Apple Computer and released in 1980. It was intended as the successor to the Apple II with features business users wante"
+        },
+        {
+          "id": "os-36",
+          "name": "Apple MessagePad",
+          "views": 2993,
+          "tier": 3,
+          "desc": "The MessagePad is a series of personal digital assistant devices developed by Apple Computer for the Newton platform, first released in 1993. Some electronic engineering and the manufacture of Apple's MessagePad devices "
+        },
+        {
+          "id": "os-34",
+          "name": "Apple Network Server",
+          "views": 8160,
+          "tier": 3,
+          "desc": "The Apple Network Server (ANS) was a line of PowerPC-based server computers designed, manufactured and sold by Apple Computer, Inc. from February 1996 to April 1997. It was codenamed \"Shiner\" and originally consisted of "
+        },
+        {
+          "id": "os-236",
+          "name": "ArcaOS",
+          "views": 5470,
+          "tier": 3,
+          "desc": "ArcaOS is a proprietary operating system based on OS/2, developed and marketed by Arca Noae, LLC under license from IBM. It was first released in 2017 and builds on OS/2 Warp 4.52 by adding support for new hardware, fixi"
+        },
+        {
+          "id": "os-544",
+          "name": "AROS",
+          "views": 3292,
+          "tier": 3,
+          "desc": "AROS Research Operating System (AROS, pronounced \"AR-OS\") is a free and open-source multi media centric implementation of the AmigaOS 3.1 application programming interface (API) which is designed to be portable and flexi"
+        },
+        {
+          "id": "os-76",
+          "name": "AROS Research Operating System",
+          "views": 3292,
+          "tier": 3,
+          "desc": "AROS Research Operating System (AROS, pronounced \"AR-OS\") is a free and open-source multi media centric implementation of the AmigaOS 3.1 application programming interface (API) which is designed to be portable and flexi"
+        },
+        {
+          "id": "os-582",
+          "name": "BlackBerry OS",
+          "views": 4952,
+          "tier": 3,
+          "desc": "BlackBerry OS is a discontinued proprietary mobile operating system developed by Canadian company Research In Motion (now BlackBerry Limited) for its BlackBerry line of smartphone handheld devices."
+        },
+        {
+          "id": "os-509",
+          "name": "Cisco IOS",
+          "views": 3463,
+          "tier": 3,
+          "desc": "The Internetworking Operating System (IOS) is a family of proprietary network operating systems used on several router and network switch models manufactured by Cisco Systems. The system is a package of routing, switchin"
+        },
+        {
+          "id": "os-185",
+          "name": "Compatible Time-Sharing System",
+          "views": 2378,
+          "tier": 3,
+          "desc": "The Compatible Time-Sharing System (CTSS) was the first general purpose time-sharing operating system. Compatible Time Sharing is time sharing which is compatible with batch processing, in that they operate concurrently."
+        },
+        {
+          "id": "os-12",
+          "name": "Contiki",
+          "views": 3125,
+          "tier": 3,
+          "desc": "Contiki is an operating system for networked, memory-constrained systems with a focus on low-power wireless Internet of Things (IoT) devices. Contiki is used for systems for street lighting, sound monitoring for smart ci"
+        },
+        {
+          "id": "os-28",
+          "name": "Copland",
+          "views": 4152,
+          "tier": 3,
+          "desc": "Copland is an operating system developed by Apple for Macintosh computers between 1994 and 1996 but never commercially released. It was intended to be released with the name System 8, and later after changing their namin"
+        },
+        {
+          "id": "os-134",
+          "name": "DR-DOS",
+          "views": 3428,
+          "tier": 3,
+          "desc": "DR-DOS /\u02c8di\u02d0 \u02c8\u0251\u0279 d\u0251s/ is a disk operating system for IBM PC compatibles, originally developed by Gary A. Kildall's Digital Research and derived from Concurrent PC DOS 6.0, which was an advanced successor of CP/M-86. Upon"
+        },
+        {
+          "id": "os-502",
+          "name": "DR-DOS \"WinBolt\"",
+          "views": 3428,
+          "tier": 3,
+          "desc": "DR-DOS /\u02c8di\u02d0 \u02c8\u0251\u0279 d\u0251s/ is a disk operating system for IBM PC compatibles, originally developed by Gary A. Kildall's Digital Research and derived from Concurrent PC DOS 6.0, which was an advanced successor of CP/M-86. Upon"
+        },
+        {
+          "id": "os-443",
+          "name": "DragonFly BSD",
+          "views": 5030,
+          "tier": 3,
+          "desc": "DragonFly BSD is a free and open-source Unix-like operating system forked from FreeBSD 4.8. Matthew Dillon, an Amiga developer in the late 1980s and early 1990s, and FreeBSD developer between 1994 and 2003, began working"
+        },
+        {
+          "id": "os-261",
+          "name": "Executive",
+          "views": 3054,
+          "tier": 3,
+          "desc": "International Computers Limited (ICL) was a British computer hardware, computer software and computer services company that operated from 1968 until 2002. It was formed through a merger of International Computers and Tab"
+        },
+        {
+          "id": "os-513",
+          "name": "ExtremeWare",
+          "views": 3008,
+          "tier": 3,
+          "desc": "Extreme Networks, Inc. is an American networking company based in Morrisville, North Carolina. Extreme Networks designs, develops, and manufactures wired and wireless network infrastructure equipment and develops the sof"
+        },
+        {
+          "id": "os-466",
+          "name": "FreeDOS",
+          "views": 5798,
+          "tier": 3,
+          "desc": "FreeDOS (formerly PD-DOS) is a free software operating system for IBM PC compatible computers. It intends to provide a complete MS-DOS-compatible environment for running legacy software and supporting embedded systems."
+        },
+        {
+          "id": "os-75",
+          "name": "GEOS",
+          "views": 3443,
+          "tier": 3,
+          "desc": "GEOS (Graphic Environment Operating System) is a discontinued operating system from Berkeley Softworks (later GeoWorks). Originally designed for the Commodore 64 with its version being released in 1986, enhanced versions"
+        },
+        {
+          "id": "os-445",
+          "name": "GhostBSD",
+          "views": 3610,
+          "tier": 3,
+          "desc": "GhostBSD is a Unix-like operating system based on FreeBSD for x86-64, with MATE (previously GNOME) as its default desktop environment and an Xfce-desktop community based edition. It aims to be easy to install, ready-to-u"
+        },
+        {
+          "id": "os-524",
+          "name": "Graphics Environment Manager",
+          "views": 2832,
+          "tier": 3,
+          "desc": "GEM (Graphics Environment Manager) is a discontinued operating environment released by Digital Research in 1985. GEM is known primarily as the native graphical user interface of the Atari ST series of computers, providin"
+        },
+        {
+          "id": "os-176",
+          "name": "HP-UX",
+          "views": 5491,
+          "tier": 3,
+          "desc": "HP-UX (from \"Hewlett Packard Unix\") is a discontinued proprietary implementation of the Unix operating system developed by Hewlett Packard Enterprise, now out of standard support (Mature Support on HPE Integrity without "
+        },
+        {
+          "id": "os-35",
+          "name": "IBM AIX",
+          "views": 9367,
+          "tier": 3,
+          "desc": "AIX (pronounced ay-eye-EKS) is a series of proprietary Unix operating systems developed and sold by IBM since 1986. The name stands for \"Advanced Interactive eXecutive\". Current versions are designed to work with Power I"
+        },
+        {
+          "id": "os-254",
+          "name": "IBM i",
+          "views": 6167,
+          "tier": 3,
+          "desc": "IBM i, the i standing for integrated, is an operating system developed by IBM for IBM Power Systems. It was originally released in 1988 as OS/400, as the sole operating system of the IBM AS/400 line of systems. It was re"
+        },
+        {
+          "id": "os-72",
+          "name": "Inferno",
+          "views": 5548,
+          "tier": 3,
+          "desc": "Inferno is a MIT Licensed distributed operating system started in 1995 at Bell Labs, which is now held by Vita Nuova Holdings and maintained by Terzarima Systems. Inferno was based on the experience gained with Plan 9 fr"
+        },
+        {
+          "id": "os-424",
+          "name": "IRIX",
+          "views": 5122,
+          "tier": 3,
+          "desc": "IRIX (, EYE-ricks, a portmanteau of IRIS and UNIX) is a discontinued operating system developed by Silicon Graphics (SGI) to run on the company's proprietary MIPS workstations and servers. It is based on UNIX System V wi"
+        },
+        {
+          "id": "os-328",
+          "name": "KIN OS",
+          "views": 3228,
+          "tier": 3,
+          "desc": "Kin was a line of mobile phones that was briefly marketed by Microsoft in 2010. Aimed at people between ages 15 and 30, they were designed for social networking. Microsoft invested two years and about US$1 billion develo"
+        },
+        {
+          "id": "os-548",
+          "name": "KolibriOS",
+          "views": 5742,
+          "tier": 3,
+          "desc": "KolibriOS is an open-source operating system for x86 computers, written completely in FASM assembly language. It has been developed since 2004, forked from MenuetOS, and supports i586 CPUs or newer. KolibriOS is small si"
+        },
+        {
+          "id": "os-490",
+          "name": "L4",
+          "views": 4435,
+          "tier": 3,
+          "desc": "L4 is a family of second-generation microkernels, used to implement a variety of types of operating systems (OS), though mostly for Unix-like, Portable Operating System Interface (POSIX) compliant types. L4, like its pre"
+        },
+        {
+          "id": "os-593",
+          "name": "List of wireless router firmware projects",
+          "views": 2405,
+          "tier": 3,
+          "desc": "List of software created and maintained by people other than the manufacturer of the product. The extent of support for (and testing on) particular hardware varies from project to project."
+        },
+        {
+          "id": "os-491",
+          "name": "Mach",
+          "views": 7253,
+          "tier": 3,
+          "desc": "Mach () is an operating system kernel developed at Carnegie Mellon University by Richard Rashid and Avie Tevanian to support operating system research, primarily distributed and parallel computing. Mach is often consider"
+        },
+        {
+          "id": "os-547",
+          "name": "MenuetOS",
+          "views": 2761,
+          "tier": 3,
+          "desc": "MenuetOS is an operating system with a monolithic preemptive, real-time kernel written in FASM assembly language. The system also includes video drivers. It runs on 64-bit and 32-bit x86 architecture computers. Its autho"
+        },
+        {
+          "id": "os-440",
+          "name": "MINIX",
+          "views": 10112,
+          "tier": 3,
+          "desc": "MINIX is a family of Unix-like operating systems based on a microkernel architecture, written by American-Dutch computer scientist Andrew S. Tanenbaum. First released in 1987, it was designed as a clone of the Unix opera"
+        },
+        {
+          "id": "os-530",
+          "name": "MorphOS",
+          "views": 3129,
+          "tier": 3,
+          "desc": "MorphOS is an AmigaOS-like operating system designed for Power and PowerPC based computers. The core, based on the Quark microkernel, is proprietary; however, several libraries and other parts are open source, such as th"
+        },
+        {
+          "id": "os-160",
+          "name": "Multics",
+          "views": 6009,
+          "tier": 3,
+          "desc": "Multics (\"Multiplexed Information and Computing Service\") is an influential early time-sharing operating system based on the concept of a single-level memory. It has been written that Multics \"has influenced all modern o"
+        },
+        {
+          "id": "os-136",
+          "name": "\"Star Trek\"",
+          "views": 1243,
+          "tier": 4,
+          "desc": "Star Trek is the code name that was given to a secret prototype project, running a port of Macintosh System 7 and its applications on Intel-compatible x86 personal computers. The project, announced in February 1992, was "
+        },
+        {
+          "id": "os-519",
+          "name": "A2",
+          "views": 956,
+          "tier": 4,
+          "desc": "A2 (formerly named Active Object System (AOS), and then Bluebottle) is a modular, object-oriented operating system with features including automatic garbage-collected memory management, and a zooming user interface. It w"
+        },
+        {
+          "id": "os-337",
+          "name": "Altair DOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-483",
+          "name": "Amoeba",
+          "views": 1298,
+          "tier": 4,
+          "desc": "Amoeba is a distributed operating system developed by Andrew S. Tanenbaum and others at the Vrije Universiteit Amsterdam. The aim of the Amoeba project was to build a timesharing system that makes an entire network of co"
+        },
+        {
+          "id": "os-17",
+          "name": "Apple DOS",
+          "views": 2301,
+          "tier": 4,
+          "desc": "Apple DOS is a disk operating system (DOS) used by the Apple II series from 1978 until 1983, when it was superseded by Apple ProDOS. It had three major releases: versions 3.1, 3.2, and 3.3. When Apple Computer introduced"
+        },
+        {
+          "id": "os-23",
+          "name": "Apple SOS",
+          "views": 1447,
+          "tier": 4,
+          "desc": "The Sophisticated Operating System, or SOS (), is the primary operating system of the Apple III computer. SOS was developed by Apple Computer and released in October 1980. In 1985, Steve Wozniak, while critical of the Ap"
+        },
+        {
+          "id": "os-53",
+          "name": "Atari DOS",
+          "views": 949,
+          "tier": 4,
+          "desc": "Atari DOS is the disk operating system used with the Atari 8-bit computers. Operating system extensions loaded into memory were required in order for an Atari computer to manage files stored on a disk drive. These extens"
+        },
+        {
+          "id": "os-55",
+          "name": "Atari MultiTOS",
+          "views": 1044,
+          "tier": 4,
+          "desc": "MiNT (MiNT is Now TOS) is a free software alternative operating system kernel for the Atari ST series. It offers a partially preemptive, multi-tasking alternative to TOS and MagiC, with some memory protection. Together w"
+        },
+        {
+          "id": "os-54",
+          "name": "Atari TOS",
+          "views": 2149,
+          "tier": 4,
+          "desc": "TOS (The Operating System) is the operating system of the Atari ST range of computers. This range includes the 520ST and 1040ST, their STF/M/FM and STE variants and the Mega ST/STE. Later, 32-bit machines (TT, Falcon030)"
+        },
+        {
+          "id": "os-545",
+          "name": "AtheOS",
+          "views": 1345,
+          "tier": 4,
+          "desc": "Syllable Desktop is a discontinued free and open-source lightweight hobbyist operating system for Pentium and compatible processors. Its purpose was to create an easy-to-use desktop operating system for the home and smal"
+        },
+        {
+          "id": "os-335",
+          "name": "Azure Sphere",
+          "views": 1037,
+          "tier": 4,
+          "desc": "Azure Sphere is an application platform with integrated communications and security features developed and managed by Microsoft for Internet Connected Devices. It combines a purpose-built system on a chip, the Azure Sphe"
+        },
+        {
+          "id": "os-507",
+          "name": "Banyan VINES",
+          "views": 854,
+          "tier": 4,
+          "desc": "Banyan VINES is a discontinued network operating system developed by Banyan Systems for computers running AT&T's UNIX System V. VINES is an acronym for Virtual Integrated NEtwork Service. Like Novell NetWare, VINES's net"
+        },
+        {
+          "id": "os-618",
+          "name": "brickOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-46",
+          "name": "bridgeOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-520",
+          "name": "BS1000",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-522",
+          "name": "BS3000",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-73",
+          "name": "Burroughs MCP",
+          "views": 939,
+          "tier": 4,
+          "desc": "The MCP (Master Control Program) is the operating system of the Burroughs B5000/B5500/B5700 and the B6500 and successors, including the Unisys Clearpath/MCP systems. MCP was originally written in 1961 in ESPOL (Executive"
+        },
+        {
+          "id": "os-585",
+          "name": "CatOS",
+          "views": 1374,
+          "tier": 4,
+          "desc": "Catalyst is the brand for a variety of network switches, wireless controllers, and wireless access points sold by Cisco Systems. While commonly associated with Ethernet switches, a number of different types of network in"
+        },
+        {
+          "id": "os-419",
+          "name": "Coherent",
+          "views": 1135,
+          "tier": 4,
+          "desc": "Coherent is a clone of the Unix operating system for IBM PC compatibles and other microcomputers, developed and sold by the now-defunct Mark Williams Company (MWC). Historically, the operating system was a proprietary pr"
+        },
+        {
+          "id": "os-104",
+          "name": "Concurrent CP/M",
+          "views": 1229,
+          "tier": 4,
+          "desc": "MP/M (Multi-Programming Monitor Control Program) is a discontinued multi-user version of the CP/M operating system, created by Digital Research developer Tom Rolander in 1979. It allowed multiple users to connect to a si"
+        },
+        {
+          "id": "os-107",
+          "name": "Concurrent CP/M-68K",
+          "views": 1229,
+          "tier": 4,
+          "desc": "MP/M (Multi-Programming Monitor Control Program) is a discontinued multi-user version of the CP/M operating system, created by Digital Research developer Tom Rolander in 1979. It allowed multiple users to connect to a si"
+        },
+        {
+          "id": "os-105",
+          "name": "Concurrent CP/M-86",
+          "views": 1229,
+          "tier": 4,
+          "desc": "MP/M (Multi-Programming Monitor Control Program) is a discontinued multi-user version of the CP/M operating system, created by Digital Research developer Tom Rolander in 1979. It allowed multiple users to connect to a si"
+        },
+        {
+          "id": "os-163",
+          "name": "Container-Optimized OS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-597",
+          "name": "CoRTOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-464",
+          "name": "Cosmos",
+          "views": 948,
+          "tier": 4,
+          "desc": "C# Open Source Managed Operating System (Cosmos) is a toolkit for building GUI and command-line based operating systems, written mostly in the programming language C# and small amounts of a high-level assembly language n"
+        },
+        {
+          "id": "os-97",
+          "name": "CP/M-86",
+          "views": 1557,
+          "tier": 4,
+          "desc": "CP/M-86 is a discontinued version of the CP/M operating system that Digital Research (DR) made for the Intel 8086 and Intel 8088. The system commands are the same as in CP/M-80. Executable files used the relocatable .CMD"
+        },
+        {
+          "id": "os-98",
+          "name": "CP/M-86 Plus",
+          "views": 1557,
+          "tier": 4,
+          "desc": "CP/M-86 is a discontinued version of the CP/M operating system that Digital Research (DR) made for the Intel 8086 and Intel 8088. The system commands are the same as in CP/M-80. Executable files used the relocatable .CMD"
+        },
+        {
+          "id": "os-172",
+          "name": "CX/UX",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-512",
+          "name": "Data ONTAP",
+          "views": 900,
+          "tier": 4,
+          "desc": "ONTAP, Data ONTAP, Clustered Data ONTAP (cDOT), or Data ONTAP 7-Mode is NetApp's proprietary operating system used in storage disk arrays such as NetApp FAS and AFF, ONTAP Select, and Cloud Volumes ONTAP. With the releas"
+        },
+        {
+          "id": "os-90",
+          "name": "Datapoint",
+          "views": 1378,
+          "tier": 4,
+          "desc": "Datapoint Corporation, originally known as Computer Terminal Corporation (CTC), was a computer company based in San Antonio, Texas, United States. Founded in July 1968 by Phil Ray and Gus Roche, its first products were, "
+        },
+        {
+          "id": "os-89",
+          "name": "Datapoint 2200",
+          "views": 2093,
+          "tier": 4,
+          "desc": "The Datapoint 2200 was a mass-produced programmable terminal usable as a computer, designed by Computer Terminal Corporation (CTC) founders Phil Ray and Gus Roche and announced by CTC in June 1970 (with units shipping in"
+        },
+        {
+          "id": "os-505",
+          "name": "DESQview",
+          "views": 1403,
+          "tier": 4,
+          "desc": "DESQview (DV) is a text mode multitasking operating environment released by Quarterdeck Office Systems in 1985 which enjoyed modest popularity in the late 1980s and early 1990s. Running on top of DOS, it allows users to "
+        },
+        {
+          "id": "os-148",
+          "name": "Digital UNIX",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-554",
+          "name": "DIP DOS",
+          "views": 2144,
+          "tier": 4,
+          "desc": "The Atari Portfolio is the world's first IBM PC-compatible palmtop PC, released by Atari Corporation in June 1989."
+        },
+        {
+          "id": "os-52",
+          "name": "Domain/OS",
+          "views": 1299,
+          "tier": 4,
+          "desc": "Domain/OS is the discontinued operating system used by the Apollo/Domain line of workstations manufactured by Apollo Computer. It was originally launched in 1981 as AEGIS, and was rebranded to Domain/OS in 1988 when Unix"
+        },
+        {
+          "id": "os-501",
+          "name": "DR DOS \"StarTrek\"",
+          "views": 1243,
+          "tier": 4,
+          "desc": "Star Trek is the code name that was given to a secret prototype project, running a port of Macintosh System 7 and its applications on Intel-compatible x86 personal computers. The project, announced in February 1992, was "
+        },
+        {
+          "id": "os-235",
+          "name": "eComStation",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-599",
+          "name": "eCos",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-407",
+          "name": "Elxsi",
+          "views": 1101,
+          "tier": 4,
+          "desc": "Elxsi Corporation was a minicomputer manufacturing company established in the late 1970s in Silicon Valley, US, along with a host of competitors (Trilogy Systems, Sequent, Convex Computer). The Elxsi processor was an Emi"
+        },
+        {
+          "id": "os-465",
+          "name": "EmuTOS",
+          "views": 2149,
+          "tier": 4,
+          "desc": "TOS (The Operating System) is the operating system of the Atari ST range of computers. This range includes the 520ST and 1040ST, their STF/M/FM and STE variants and the Mega ST/STE. Later, 32-bit machines (TT, Falcon030)"
+        },
+        {
+          "id": "os-576",
+          "name": "EPOC",
+          "views": 1673,
+          "tier": 4,
+          "desc": "EPOC is a mobile operating system developed by Psion, a British company founded in 1980. It began as a 16-bit operating system (OS) for Psion's own x86-compatible devices, and was later replaced by a 32-bit system for x8"
+        },
+        {
+          "id": "os-409",
+          "name": "ES EVM",
+          "views": 1354,
+          "tier": 4,
+          "desc": "The ES EVM (Russian: \u0415\u0434\u0438\u043d\u0430\u044f \u0441\u0438\u0441\u0442\u0435\u043c\u0430 \u044d\u043b\u0435\u043a\u0442\u0440\u043e\u043d\u043d\u044b\u0445 \u0432\u044b\u0447\u0438\u0441\u043b\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0445 \u043c\u0430\u0448\u0438\u043d (\u0415\u0421 \u042d\u0412\u041c), romanized: Yedinaya sistema electronnykh vytchislitel'nykh mashin (ES EVM), \"Unified System of Electronic Computing Machines\"), or YeS EVM, a"
+        },
+        {
+          "id": "os-385",
+          "name": "EXEC I",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-386",
+          "name": "EXEC II",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-523",
+          "name": "FLEX9",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-117",
+          "name": "FlexOS",
+          "views": 901,
+          "tier": 4,
+          "desc": "FlexOS is a discontinued modular real-time multiuser multitasking operating system (RTOS) designed for computer-integrated manufacturing, laboratory, retail and financial markets. It was developed by Digital Research's F"
+        },
+        {
+          "id": "os-118",
+          "name": "FlexOS 186",
+          "views": 901,
+          "tier": 4,
+          "desc": "FlexOS is a discontinued modular real-time multiuser multitasking operating system (RTOS) designed for computer-integrated manufacturing, laboratory, retail and financial markets. It was developed by Digital Research's F"
+        },
+        {
+          "id": "os-119",
+          "name": "FlexOS 286",
+          "views": 901,
+          "tier": 4,
+          "desc": "FlexOS is a discontinued modular real-time multiuser multitasking operating system (RTOS) designed for computer-integrated manufacturing, laboratory, retail and financial markets. It was developed by Digital Research's F"
+        },
+        {
+          "id": "os-124",
+          "name": "FlexOS 386",
+          "views": 901,
+          "tier": 4,
+          "desc": "FlexOS is a discontinued modular real-time multiuser multitasking operating system (RTOS) designed for computer-integrated manufacturing, laboratory, retail and financial markets. It was developed by Digital Research's F"
+        },
+        {
+          "id": "os-125",
+          "name": "FlexOS 68K",
+          "views": 901,
+          "tier": 4,
+          "desc": "FlexOS is a discontinued modular real-time multiuser multitasking operating system (RTOS) designed for computer-integrated manufacturing, laboratory, retail and financial markets. It was developed by Digital Research's F"
+        },
+        {
+          "id": "os-602",
+          "name": "freeRTOS, openRTOS, safeRTOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-159",
+          "name": "GCOS",
+          "views": 1107,
+          "tier": 4,
+          "desc": "General Comprehensive Operating System (GCOS, ; originally GECOS, General Electric Comprehensive Operating Supervisor) is a family of operating systems oriented toward the 36-bit GE-600 series and Honeywell 6000 series m"
+        },
+        {
+          "id": "os-467",
+          "name": "Genode",
+          "views": 2171,
+          "tier": 4,
+          "desc": "Genode is a novel OS architecture that aims to improve software safety by applying a strict organizational structure to all software components including device drivers, system services, and applications. Within the Geno"
+        },
+        {
+          "id": "os-187",
+          "name": "GM OS & GM-NAA I/O",
+          "views": 1701,
+          "tier": 4,
+          "desc": "The GM-NAA I/O input/output system of General Motors and North American Aviation was the first operating system for the IBM 704 computer. It was created in 1956 by Robert L. Patrick of General Motors Research and Owen Mo"
+        },
+        {
+          "id": "os-20",
+          "name": "GS/OS",
+          "views": 1135,
+          "tier": 4,
+          "desc": "GS/OS is an operating system developed by Apple Computer for its Apple IIGS personal computer. It provides facilities for accessing the file system, controlling input/output devices, loading and running program files, an"
+        },
+        {
+          "id": "os-488",
+          "name": "HelenOS",
+          "views": 1043,
+          "tier": 4,
+          "desc": "HelenOS is an operating system based on a multiserver microkernel design. The source code of HelenOS is written in C and published under the BSD-3-Clause license. The system is described as a \"research development open-s"
+        },
+        {
+          "id": "os-239",
+          "name": "IBM 1130",
+          "views": 2042,
+          "tier": 4,
+          "desc": "The IBM 1130 Computing System, introduced in 1965, was IBM's least expensive computer at that time. A binary 16-bit machine, it was marketed to price-sensitive, computing-intensive technical markets, like education and e"
+        },
+        {
+          "id": "os-121",
+          "name": "IBM 4680 OS",
+          "views": 901,
+          "tier": 4,
+          "desc": "FlexOS is a discontinued modular real-time multiuser multitasking operating system (RTOS) designed for computer-integrated manufacturing, laboratory, retail and financial markets. It was developed by Digital Research's F"
+        },
+        {
+          "id": "os-186",
+          "name": "IBM 709",
+          "views": 1182,
+          "tier": 4,
+          "desc": "The IBM 709 is a computer system that was announced by IBM in January 1957 and first installed during August 1958. The 709 was an improved version of its predecessor, the IBM 704, and was the third of the IBM 700/7000 se"
+        },
+        {
+          "id": "os-237",
+          "name": "IBM Series/1",
+          "views": 1023,
+          "tier": 4,
+          "desc": "The IBM Series/1 is a 16-bit minicomputer, introduced in 1976, that in many respects competed with other minicomputers of the time, such as the PDP-11 from Digital Equipment Corporation and similar offerings from Data Ge"
+        },
+        {
+          "id": "os-246",
+          "name": "IBM System/3",
+          "views": 1120,
+          "tier": 4,
+          "desc": "The IBM System/3 is an IBM midrange computer that was introduced in 1969, and marketed until 1985. It was produced by IBM Rochester in Minnesota as a low-end business computer aimed at smaller organizations that still us"
+        },
+        {
+          "id": "os-249",
+          "name": "IBM System/38",
+          "views": 1036,
+          "tier": 4,
+          "desc": "The System/38 is a discontinued minicomputer and midrange computer manufactured and sold by IBM. The system was announced in 1978. The System/38 has 48-bit addressing, which was unique for the time, and a novel integrate"
+        },
+        {
+          "id": "os-251",
+          "name": "IBM System/88",
+          "views": 929,
+          "tier": 4,
+          "desc": "Stratus Technologies, Inc. is a major producer of fault tolerant computer servers and software. The company was founded in 1980 as Stratus Computer, Inc. in Natick, Massachusetts, and adopted its present name in 1999. Th"
+        },
+        {
+          "id": "os-189",
+          "name": "IJMON",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-453",
+          "name": "illumos",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-184",
+          "name": "iMAX 432",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-341",
+          "name": "IMOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-469",
+          "name": "Incompatible Timesharing System",
+          "views": 1426,
+          "tier": 4,
+          "desc": "Incompatible Timesharing System (ITS) is a time-sharing operating system developed principally by the MIT Artificial Intelligence Laboratory, with help from Project MAC. The name is the jocular complement of the MIT Comp"
+        },
+        {
+          "id": "os-168",
+          "name": "INTEGRITY",
+          "views": 1276,
+          "tier": 4,
+          "desc": "INTEGRITY and INTEGRITY-178B are real-time operating systems (RTOSes) produced and marketed by Green Hills Software."
+        },
+        {
+          "id": "os-169",
+          "name": "INTEGRITY-178B",
+          "views": 1276,
+          "tier": 4,
+          "desc": "INTEGRITY and INTEGRITY-178B are real-time operating systems (RTOSes) produced and marketed by Green Hills Software."
+        },
+        {
+          "id": "os-39",
+          "name": "iOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-40",
+          "name": "iPad",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-41",
+          "name": "iPadOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-38",
+          "name": "iPhone",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-50",
+          "name": "iPod software",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-580",
+          "name": "iriver clix",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-182",
+          "name": "iRMX",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-258",
+          "name": "J",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-525",
+          "name": "JavaOS",
+          "views": 1572,
+          "tier": 4,
+          "desc": "JavaOS is a discontinued operating system based on a Java virtual machine. It was originally developed by Sun Microsystems. Unlike Windows, macOS, Unix, or Unix-like systems which are primarily written in the C or C++ pr"
+        },
+        {
+          "id": "os-526",
+          "name": "JNode",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-528",
+          "name": "KERNAL",
+          "views": 1831,
+          "tier": 4,
+          "desc": "KERNAL is Commodore's name for the ROM-resident operating system core used in its 8-bit home computers, from the PET in 1977 to its successors the VIC-20, Commodore 64, Plus/4, Commodore 16, and Commodore 128, all of whi"
+        },
+        {
+          "id": "os-278",
+          "name": "LAN Manager",
+          "views": 1977,
+          "tier": 4,
+          "desc": "LAN Manager is a discontinued network operating system (NOS) available from multiple vendors and developed by Microsoft in cooperation with 3Com Corporation. It was designed to succeed 3Com's 3+Share network server softw"
+        },
+        {
+          "id": "os-588",
+          "name": "LANCOM Systems",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-619",
+          "name": "leJOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-180",
+          "name": "LiteOS",
+          "views": 1992,
+          "tier": 4,
+          "desc": "Huawei LiteOS is a discontinued lightweight real-time operating system (RTOS) developed by Huawei. It is a POSIX compliant operating system for Internet of things (IoT) devices, and free and open-source software, release"
+        },
+        {
+          "id": "os-268",
+          "name": "LynxOS",
+          "views": 2127,
+          "tier": 4,
+          "desc": "The LynxOS RTOS is a Unix-like real-time operating system from Lynx Software Technologies (formerly \"LynuxWorks\"). Sometimes known as the Lynx Operating System, LynxOS features full POSIX conformance and, more recently, "
+        },
+        {
+          "id": "os-590",
+          "name": "m0n0wall",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-32",
+          "name": "macOS",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-33",
+          "name": "macOS Server",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-570",
+          "name": "Magic Cap",
+          "views": 1971,
+          "tier": 4,
+          "desc": "Magic Cap (short for Magic Communicating Applications Platform) is a discontinued object-oriented operating system for PDAs developed by General Magic. Tony Fadell was a contributor to the platform, and Darin Adler was a"
+        },
+        {
+          "id": "os-60",
+          "name": "magnussoft ZETA",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-553",
+          "name": "Managarm",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-195",
+          "name": "MFT",
+          "views": 1716,
+          "tier": 4,
+          "desc": "OS/360, officially known as IBM System/360 Operating System, is a discontinued batch processing operating system developed by IBM for their then-new System/360 mainframe computer, announced in 1964;"
+        },
+        {
+          "id": "os-444",
+          "name": "MidnightBSD",
+          "views": 1832,
+          "tier": 4,
+          "desc": "MidnightBSD is a formerly free Unix-like, desktop-oriented operating system originally forked from FreeBSD 6.1, and periodically updated with code and drivers from later FreeBSD releases. Its default desktop environment,"
+        },
+        {
+          "id": "os-333",
+          "name": "Midori",
+          "views": 1046,
+          "tier": 4,
+          "desc": "Midori (which means green in Japanese) is an experimental managed code operating system (OS) that was in development until 2015. A joint effort by Microsoft and Microsoft Research, it had been reported to be a possible c"
+        },
+        {
+          "id": "os-471",
+          "name": "MiNT",
+          "views": 1044,
+          "tier": 4,
+          "desc": "MiNT (MiNT is Now TOS) is a free software alternative operating system kernel for the Atari ST series. It offers a partially preemptive, multi-tasking alternative to TOS and MagiC, with some memory protection. Together w"
+        },
+        {
+          "id": "os-100",
+          "name": "MP/M",
+          "views": 1229,
+          "tier": 4,
+          "desc": "MP/M (Multi-Programming Monitor Control Program) is a discontinued multi-user version of the CP/M operating system, created by Digital Research developer Tom Rolander in 1979. It allowed multiple users to connect to a si"
+        },
+        {
+          "id": "os-103",
+          "name": "MP/M 8-16",
+          "views": 1229,
+          "tier": 4,
+          "desc": "MP/M (Multi-Programming Monitor Control Program) is a discontinued multi-user version of the CP/M operating system, created by Digital Research developer Tom Rolander in 1979. It allowed multiple users to connect to a si"
+        },
+        {
+          "id": "os-101",
+          "name": "MP/M II",
+          "views": 1229,
+          "tier": 4,
+          "desc": "MP/M (Multi-Programming Monitor Control Program) is a discontinued multi-user version of the CP/M operating system, created by Digital Research developer Tom Rolander in 1979. It allowed multiple users to connect to a si"
+        },
+        {
+          "id": "os-102",
+          "name": "MP/M-86",
+          "views": 1229,
+          "tier": 4,
+          "desc": "MP/M (Multi-Programming Monitor Control Program) is a discontinued multi-user version of the CP/M operating system, created by Digital Research developer Tom Rolander in 1979. It allowed multiple users to connect to a si"
+        },
+        {
+          "id": "os-242",
+          "name": "MPX",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-274",
+          "name": "MS-DOS 4.0",
+          "views": 988,
+          "tier": 4,
+          "desc": "MS-DOS 4.0 was a multitasking release of MS-DOS developed by Microsoft based on MS-DOS 2.0. Lack of interest from OEMs, particularly IBM (who previously gave Microsoft multitasking code on IBM PC DOS included with TopVie"
+        },
+        {
+          "id": "os-275",
+          "name": "MS-DOS 7",
+          "views": 1122,
+          "tier": 4,
+          "desc": "MS-DOS 7 is a real-mode operating system for IBM PC compatibles. Unlike earlier versions of MS-DOS, it was not released separately by Microsoft, but included in the Windows 9x family of operating systems. Windows 95 RTM "
+        },
+        {
+          "id": "os-155",
+          "name": "MSP",
+          "views": 2175,
+          "tier": 4,
+          "desc": "Multiple Virtual Storage (MVS) is the most commonly used operating system on the System/370, System/390 and IBM Z IBM mainframe computers. IBM developed MVS, along with OS/VS1 and SVS, as a successor to OS/360. It is unr"
+        },
+        {
+          "id": "os-156",
+          "name": "MSP-EX",
+          "views": 0,
+          "tier": 4,
+          "desc": ""
+        },
+        {
+          "id": "os-276",
+          "name": "MSX-DOS",
+          "views": 1257,
+          "tier": 4,
+          "desc": "MSX-DOS is a discontinued disk operating system developed by Microsoft's Japan subsidiary for the 8-bit home computer standard MSX, and is a cross between MS-DOS v1.25 and CP/M-80 v2.2."
+        },
+        {
+          "id": "os-200",
+          "name": "Multiple Virtual Storage",
+          "views": 2175,
+          "tier": 4,
+          "desc": "Multiple Virtual Storage (MVS) is the most commonly used operating system on the System/370, System/390 and IBM Z IBM mainframe computers. IBM developed MVS, along with OS/VS1 and SVS, as a successor to OS/360. It is unr"
+        },
+        {
+          "id": "os-202",
+          "name": "MVS/ESA",
+          "views": 2175,
+          "tier": 4,
+          "desc": "Multiple Virtual Storage (MVS) is the most commonly used operating system on the System/370, System/390 and IBM Z IBM mainframe computers. IBM developed MVS, along with OS/VS1 and SVS, as a successor to OS/360. It is unr"
+        },
+        {
+          "id": "os-201",
+          "name": "MVS/XA",
+          "views": 2175,
+          "tier": 4,
+          "desc": "Multiple Virtual Storage (MVS) is the most commonly used operating system on the System/370, System/390 and IBM Z IBM mainframe computers. IBM developed MVS, along with OS/VS1 and SVS, as a successor to OS/360. It is unr"
+        },
+        {
+          "id": "os-196",
+          "name": "MVT",
+          "views": 1716,
+          "tier": 4,
+          "desc": "OS/360, officially known as IBM System/360 Operating System, is a discontinued batch processing operating system developed by IBM for their then-new System/360 mainframe computer, announced in 1964;"
+        },
+        {
+          "id": "os-190",
+          "name": "1410",
+          "views": 257,
+          "tier": 5,
+          "desc": "The IBM 1410, a member of the IBM 1400 series, was a decimal computer with a variable word length that was announced by IBM on September 12, 1960 and marketed as a midrange business computer. It was withdrawn on March 30"
+        },
+        {
+          "id": "os-10",
+          "name": "Amiga Unix",
+          "views": 636,
+          "tier": 5,
+          "desc": "Amiga Unix (informally known as Amix) is a discontinued full port of AT&T Unix System V Release 4 operating system developed by Commodore-Amiga, Inc. in 1990 for the Amiga computer family as an alternative to AmigaOS, wh"
+        },
+        {
+          "id": "os-8",
+          "name": "AmigaOS 1.0-3.9",
+          "views": 808,
+          "tier": 5,
+          "desc": "AmigaOS is the proprietary native operating system of the Amiga personal computer. Since its introduction with the launch of the Amiga 1000 in 1985, there have been four major versions and several minor revisions of the "
+        },
+        {
+          "id": "os-11",
+          "name": "AMSDOS",
+          "views": 352,
+          "tier": 5,
+          "desc": "AMSDOS is a disk operating system for the 8-bit Amstrad CPC Computer (and various clones). The name is a contraction of Amstrad Disk Operating System. AMSDOS first appeared in 1984 on the CPC 464, with added 3 inch disk "
+        },
+        {
+          "id": "os-595",
+          "name": "Apache Mynewt",
+          "views": 302,
+          "tier": 5,
+          "desc": "Apache Mynewt is a modular real-time operating system for connected Internet of things (IoT) devices that must operate for long times under power, memory, and storage constraints. It is free and open-source software incu"
+        },
+        {
+          "id": "os-18",
+          "name": "Apple Pascal",
+          "views": 790,
+          "tier": 5,
+          "desc": "Apple Pascal is an implementation of Pascal for the Apple II and Apple III computer series, based on UCSD Pascal. Just like other UCSD Pascal implementations, it runs on its own operating system (Apple Pascal Operating S"
+        },
+        {
+          "id": "os-1",
+          "name": "Arthur",
+          "views": 265,
+          "tier": 5,
+          "desc": "RISC OS, the computer operating system developed by Acorn Computers for their ARM-based Acorn Archimedes range, was originally released in 1987 as Arthur 0.20, and soon followed by Arthur 0.30, and Arthur 1.20. The next "
+        },
+        {
+          "id": "os-2",
+          "name": "ARX",
+          "views": 439,
+          "tier": 5,
+          "desc": "ARX was an unreleased Mach-like operating system written in Modula-2+ developed by Acorn Computers Ltd in the Acorn Research Centre in Palo Alto for Acorn's new Archimedes personal computers based on the ARM architecture"
+        },
+        {
+          "id": "os-546",
+          "name": "BareMetal",
+          "views": 760,
+          "tier": 5,
+          "desc": "BareMetal is an exokernel-based single address space operating system (OS) created by Return Infinity. It is written in assembly to achieve high-performance computing with minimal footprint with a \"just enough operating "
+        },
+        {
+          "id": "os-484",
+          "name": "Barrelfish",
+          "views": 488,
+          "tier": 5,
+          "desc": "Barrelfish is a discontinued, open-source distributed operating system, which was developed by researchers at ETH Zurich and Microsoft Research. The original motivation for the operating system was formed in 2006 by Timo"
+        },
+        {
+          "id": "os-139",
+          "name": "Batch-11/DOS-11",
+          "views": 396,
+          "tier": 5,
+          "desc": "BATCH-11/DOS-11, also known simply as DOS-11, is a discontinued operating system by Digital Equipment Corporation (DEC) of Maynard, Massachusetts. The first version of DOS-11 (V08-02) was released in 1970 and was the fir"
+        },
+        {
+          "id": "os-58",
+          "name": "BeIA",
+          "views": 510,
+          "tier": 5,
+          "desc": "BeIA (BeOS for Internet Appliances) is a discontinued operating system for embedded systems, developed by Be Inc. from 2000 to 2001. It was a minimized version of their BeOS operating system and was developed for the x86"
+        },
+        {
+          "id": "os-70",
+          "name": "BESYS",
+          "views": 297,
+          "tier": 5,
+          "desc": "BESYS (Bell Operating System) was an early computing environment originally implemented as a batch processing operating system in 1957 at Bell Labs for the IBM 704 computer."
+        },
+        {
+          "id": "os-207",
+          "name": "BOS/360",
+          "views": 363,
+          "tier": 5,
+          "desc": "Basic Operating System/360 (BOS/360) was an early IBM System/360 operating system."
+        },
+        {
+          "id": "os-521",
+          "name": "BS2000",
+          "views": 847,
+          "tier": 5,
+          "desc": "BS2000 is an operating system for IBM 390-compatible mainframe computers developed in the 1970s by Siemens (Data Processing Department EDV) and from early 2000s onward by Fujitsu Technology Solutions. Unlike other mainfr"
+        },
+        {
+          "id": "os-405",
+          "name": "Business Operating System",
+          "views": 311,
+          "tier": 5,
+          "desc": "The Business Operating System, or BOS, was initially developed as an early cross-platform operating system, originally for Intel 8080 and Motorola 6800 microprocessors and then for actual businesses and business models."
+        },
+        {
+          "id": "os-508",
+          "name": "Cambridge Ring",
+          "views": 260,
+          "tier": 5,
+          "desc": "The Cambridge Ring was an experimental local area network (LAN) architecture developed at the Computer Laboratory, University of Cambridge starting in 1974 and continuing into the 1980s."
+        },
+        {
+          "id": "os-127",
+          "name": "CCI Multiuser DOS",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-596",
+          "name": "ChibiOS/RT",
+          "views": 622,
+          "tier": 5,
+          "desc": "ChibiOS/RT is a compact and fast real-time operating system for microcontrollers supporting multiple architectures and released under a mix of the GNU General Public License version 3 (GPL3) and the Apache License 2.0 (d"
+        },
+        {
+          "id": "os-418",
+          "name": "ChorusOS",
+          "views": 493,
+          "tier": 5,
+          "desc": "ChorusOS is a microkernel real-time operating system designed as a message passing computing model. ChorusOS began as the Chorus distributed real-time operating system research project at the French Institute for Researc"
+        },
+        {
+          "id": "os-510",
+          "name": "Cisco NX-OS",
+          "views": 609,
+          "tier": 5,
+          "desc": "NX-OS is a network operating system for the Nexus-series Ethernet switches and MDS-series Fibre Channel storage area network switches made by Cisco Systems. It evolved from the Cisco operating system SAN-OS, originally d"
+        },
+        {
+          "id": "os-378",
+          "name": "Color BASIC",
+          "views": 358,
+          "tier": 5,
+          "desc": "Color BASIC is the implementation of Microsoft BASIC that is included in the ROM of the Tandy/Radio Shack TRS-80 Color Computers manufactured between 1980 and 1991. BASIC (Beginner's All-purpose Symbolic Instruction Code"
+        },
+        {
+          "id": "os-106",
+          "name": "Concurrent CP/M 8-16",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-109",
+          "name": "Concurrent DOS",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-112",
+          "name": "Concurrent DOS 286",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-114",
+          "name": "Concurrent DOS 386",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-115",
+          "name": "Concurrent DOS 386/MGE",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-116",
+          "name": "Concurrent DOS 68K",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-111",
+          "name": "Concurrent DOS 8-16",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-113",
+          "name": "Concurrent DOS XM",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-110",
+          "name": "Concurrent PC DOS",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-83",
+          "name": "Convergent Technologies Operating System",
+          "views": 390,
+          "tier": 5,
+          "desc": "The Convergent Technologies Operating System, also known variously as CTOS, BTOS and STARSYS, is a discontinued modular, message-passing, multiprocess-based operating system. It was sold by Convergent Technologies, and f"
+        },
+        {
+          "id": "os-529",
+          "name": "Corvus Concept",
+          "views": 384,
+          "tier": 5,
+          "desc": "Corvus Systems was a computer technology company that offered, at various points in its history, computer hardware, software, and complete PC systems."
+        },
+        {
+          "id": "os-214",
+          "name": "CP-40",
+          "views": 340,
+          "tier": 5,
+          "desc": "CP-40 was a research precursor to CP-67, which in turn was part of IBM's then-revolutionary CP[-67]/CMS \u2013 a virtual machine/virtual memory time-sharing operating system for the IBM System/360 Model 67, and the parent of "
+        },
+        {
+          "id": "os-215",
+          "name": "CP-67",
+          "views": 269,
+          "tier": 5,
+          "desc": "CP-67 is a hypervisor, or Virtual Machine Monitor, from IBM for its System/360 Model 67 computer. CP-67 is the control program portion of CP/CMS, a virtual machine operating system developed by IBM's Cambridge Scientific"
+        },
+        {
+          "id": "os-213",
+          "name": "CP/CMS",
+          "views": 600,
+          "tier": 5,
+          "desc": "CP/CMS (Control Program/Cambridge Monitor System) is a discontinued time-sharing operating system of the late 1960s and early 1970s. It is known for its excellent performance and advanced features. Among its three versio"
+        },
+        {
+          "id": "os-250",
+          "name": "CPF",
+          "views": 287,
+          "tier": 5,
+          "desc": "Control Program Facility (CPF) is the operating system of the IBM System/38. CPF represented an independent line of development at IBM Rochester, and was unrelated to the earlier and more widely used System Support Progr"
+        },
+        {
+          "id": "os-485",
+          "name": "Croquet",
+          "views": 601,
+          "tier": 5,
+          "desc": "The Croquet Project is a software project that was intended to promote the continued development of the Croquet open-source software development kit to create and deliver collaborative multi-user online applications. Cro"
+        },
+        {
+          "id": "os-511",
+          "name": "CTOS",
+          "views": 390,
+          "tier": 5,
+          "desc": "The Convergent Technologies Operating System, also known variously as CTOS, BTOS and STARSYS, is a discontinued modular, message-passing, multiprocess-based operating system. It was sold by Convergent Technologies, and f"
+        },
+        {
+          "id": "os-128",
+          "name": "Datapac Multiuser DOS",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-129",
+          "name": "Datapac System Manager",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-147",
+          "name": "DEC MICA",
+          "views": 592,
+          "tier": 5,
+          "desc": "MICA is the codename of the operating system developed for the DEC PRISM architecture. MICA was designed by a team at Digital Equipment Corporation led by Dave Cutler. MICA's design was driven by Digital's need to provid"
+        },
+        {
+          "id": "os-91",
+          "name": "Deos",
+          "views": 371,
+          "tier": 5,
+          "desc": "DDC-I, Inc. is a privately held company providing software development of real-time operating systems, software development tools, and software services for safety-critical embedded applications, headquartered in Phoenix"
+        },
+        {
+          "id": "os-380",
+          "name": "DeskMate",
+          "views": 764,
+          "tier": 5,
+          "desc": "DeskMate is a software application that provides a graphical operating environment. It originally was for Tandy Corporation's TRSDOS Operating System for their TRS-80 line of computers, but eventually shifted to MS-DOS. "
+        },
+        {
+          "id": "os-87",
+          "name": "DG/UX",
+          "views": 373,
+          "tier": 5,
+          "desc": "DG/UX is a discontinued Unix operating system developed by Data General for its Eclipse MV minicomputer line, and later the AViiON workstation and server line (both Motorola 88000 and Intel IA-32-based variants)."
+        },
+        {
+          "id": "os-133",
+          "name": "DOS Plus",
+          "views": 369,
+          "tier": 5,
+          "desc": "DOS Plus (erroneously also known as DOS+) was the first operating system developed by Digital Research's OEM Support Group in Newbury, Berkshire, UK, first released in 1985. DOS Plus 1.0 was based on CP/M-86 Plus combine"
+        },
+        {
+          "id": "os-206",
+          "name": "DOS/360 and successors",
+          "views": 727,
+          "tier": 5,
+          "desc": "Disk Operating System/360, also DOS/360, or simply DOS, is the discontinued first member of a sequence of operating systems for IBM System/360, System/370 and later mainframes. It was announced by IBM on the last day of "
+        },
+        {
+          "id": "os-277",
+          "name": "DOS/V",
+          "views": 793,
+          "tier": 5,
+          "desc": "DOS/V is a Japanese computing initiative starting in 1990 to allow DOS on IBM PC compatibles with VGA cards to handle double-byte (DBCS) Japanese text via software alone. It was initially developed from PC DOS by IBM for"
+        },
+        {
+          "id": "os-208",
+          "name": "DOS/VS",
+          "views": 727,
+          "tier": 5,
+          "desc": "Disk Operating System/360, also DOS/360, or simply DOS, is the discontinued first member of a sequence of operating systems for IBM System/360, System/370 and later mainframes. It was announced by IBM on the last day of "
+        },
+        {
+          "id": "os-209",
+          "name": "DOS/VSE",
+          "views": 627,
+          "tier": 5,
+          "desc": "VSEn (Virtual Storage Extended) is an operating system for IBM mainframe computers, the latest one in the DOS/360 lineage, which originated in 1965. It is less common than z/OS and is mostly used on smaller machines. DOS"
+        },
+        {
+          "id": "os-586",
+          "name": "DriveNets",
+          "views": 722,
+          "tier": 5,
+          "desc": "DriveNets is an Israeli networking software company headquartered in Ra'anana. It develops network infrastructure software for organizations building AI systems, including AI labs, cloud providers and enterprises, and fo"
+        },
+        {
+          "id": "os-257",
+          "name": "Dynix",
+          "views": 319,
+          "tier": 5,
+          "desc": "DYNIX (DYNamic UnIX) was a Unix-like operating system developed by Sequent Computer Systems, based on 4.2BSD and modified to run on Intel-based symmetric multiprocessor hardware. The third major (Dynix 3.0) version was r"
+        },
+        {
+          "id": "os-406",
+          "name": "EOS",
+          "views": 256,
+          "tier": 5,
+          "desc": "The ETA10 is a vector supercomputer designed, manufactured, and marketed by ETA Systems, a spin-off division of Control Data Corporation (CDC). The ETA10 was an evolution of the CDC Cyber 205, which can trace its origins"
+        },
+        {
+          "id": "os-486",
+          "name": "EROS",
+          "views": 844,
+          "tier": 5,
+          "desc": "Extremely Reliable Operating System (EROS) is an operating system developed starting in 1991 at the University of Pennsylvania, and then Johns Hopkins University, and The EROS Group, LLC. Features include automatic data "
+        },
+        {
+          "id": "os-387",
+          "name": "EXEC 8",
+          "views": 600,
+          "tier": 5,
+          "desc": "OS 2200 is the operating system for the Unisys ClearPath Dorado family of mainframe systems. The operating system kernel of OS 2200 is a lineal descendant of Exec 8 for the UNIVAC 1108 and was previously known as OS 1100"
+        },
+        {
+          "id": "os-515",
+          "name": "Fabric OS",
+          "views": 441,
+          "tier": 5,
+          "desc": "In storage area networking, Fabric OS (FOS) is the firmware for Brocade's Fibre Channel switches and directors."
+        },
+        {
+          "id": "os-259",
+          "name": "GEORGE",
+          "views": 332,
+          "tier": 5,
+          "desc": "GEORGE was the name given to a series of operating systems released by International Computers and Tabulators (ICT) in the 1960s, for the ICT 1900 series of computers. These included GEORGE 1, GEORGE 2, GEORGE 3, and GEO"
+        },
+        {
+          "id": "os-21",
+          "name": "GNO/ME",
+          "views": 370,
+          "tier": 5,
+          "desc": "The GNO Multitasking Environment, also known as GNO/ME or GNO for short, is a Unix-like operating system for the Apple IIGS computer. It was developed by Procyon Enterprises and sold commercially from 1991 through August"
+        },
+        {
+          "id": "os-487",
+          "name": "Harmony",
+          "views": 377,
+          "tier": 5,
+          "desc": "Harmony is an experimental computer operating system (OS) developed at the National Research Council Canada in Ottawa. It is a second-generation message passing system that was also used as the basis for several research"
+        },
+        {
+          "id": "os-92",
+          "name": "HeartOS",
+          "views": 371,
+          "tier": 5,
+          "desc": "DDC-I, Inc. is a privately held company providing software development of real-time operating systems, software development tools, and software services for safety-critical embedded applications, headquartered in Phoenix"
+        },
+        {
+          "id": "os-422",
+          "name": "HeliOS",
+          "views": 360,
+          "tier": 5,
+          "desc": "Helios is a discontinued Unix-like operating system for parallel computers. It was developed and published by Perihelion Software. Its primary architecture is the Inmos Transputer. Helios' microkernel implements a distri"
+        },
+        {
+          "id": "os-175",
+          "name": "HP Multi-Programming Executive",
+          "views": 291,
+          "tier": 5,
+          "desc": "MPE (Multi-Programming Executive) is a discontinued business-oriented mainframe computer real-time operating system developed by Hewlett-Packard for their HP 3000 computers. While the HP 3000s were initially mini-mainfra"
+        },
+        {
+          "id": "os-122",
+          "name": "IBM 4690 OS",
+          "views": 584,
+          "tier": 5,
+          "desc": "4690 Operating System (sometimes shortened to 4690 OS or 4690) is a specially designed point of sale (POS) operating system, originally sold by IBM. In 2012, IBM sold its retail business, including this product, to Toshi"
+        },
+        {
+          "id": "os-243",
+          "name": "IBM 8100",
+          "views": 256,
+          "tier": 5,
+          "desc": "The IBM 8100 Information System, announced Oct. 3, 1978, was at one time IBM\u2019s principal distributed processing engine, providing local processing capability under two incompatible operating systems (DPPX and DPCX) and w"
+        },
+        {
+          "id": "os-247",
+          "name": "IBM System/34",
+          "views": 724,
+          "tier": 5,
+          "desc": "The IBM System/34 was an IBM midrange computer introduced in 1977. It was withdrawn from marketing in February 1985. It was a multi-user, multi-tasking successor to the single-user System/32. It included two processors, "
+        },
+        {
+          "id": "os-188",
+          "name": "IBSYS",
+          "views": 471,
+          "tier": 5,
+          "desc": "IBSYS is a discontinued tape-based operating system that IBM supplied with its IBM 709, IBM 7090 and IBM 7094 computers, and a significantly different, though similar operating system provided with IBM 7040 and IBM 7044 "
+        },
+        {
+          "id": "os-263",
+          "name": "ICL VME",
+          "views": 564,
+          "tier": 5,
+          "desc": "VME (Virtual Machine Environment) is a mainframe computer operating system developed by the UK company International Computers Limited (ICL, now part of the Fujitsu group). Originally developed in the 1970s (as VME/B, la"
+        },
+        {
+          "id": "os-130",
+          "name": "IMS Multiuser DOS",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-423",
+          "name": "Interactive Unix",
+          "views": 449,
+          "tier": 5,
+          "desc": "Interactive Systems Corporation (styled INTERACTIVE Systems Corporation, abbreviated ISC) was a US-based software company and the first vendor of the Unix operating system outside AT&T, operating from Santa Monica, Calif"
+        },
+        {
+          "id": "os-587",
+          "name": "IOS-XR",
+          "views": 477,
+          "tier": 5,
+          "desc": "IOS XR is a release train of Cisco Systems' widely deployed Internetwork Operating System (IOS), used on their high-end Network Convergence System (NCS) and carrier-grade routers such as the ASR 9000 series and Carrier R"
+        },
+        {
+          "id": "os-183",
+          "name": "ISIS",
+          "views": 389,
+          "tier": 5,
+          "desc": "ISIS, short for Intel System Implementation Supervisor, was an operating system for early Intel microprocessors like the 8080. It was originally developed by Ken Burgett and Jim Stein under the management of Steve Hanna "
+        },
+        {
+          "id": "os-527",
+          "name": "JX",
+          "views": 360,
+          "tier": 5,
+          "desc": "JX is a free, open source, microkernel operating system developed by the University of Erlangen with both the kernel and applications implemented using the Java programming language."
+        },
+        {
+          "id": "os-623",
+          "name": "KeyKOS",
+          "views": 341,
+          "tier": 5,
+          "desc": "KeyKOS is a persistent, pure capability-based operating system for the IBM S/370 mainframe computers. It allows emulating the environments of VM, MVS, and Portable Operating System Interface (POSIX). It is a predecessor "
+        },
+        {
+          "id": "os-395",
+          "name": "Lisp Machines, Inc.",
+          "views": 560,
+          "tier": 5,
+          "desc": "Lisp Machines, Inc. was a company formed in 1979 by Richard Greenblatt of MIT's Artificial Intelligence Laboratory to build Lisp machines. It was based in Cambridge, Massachusetts. By 1979, the Lisp Machine Project at MI"
+        },
+        {
+          "id": "os-470",
+          "name": "MagiC",
+          "views": 347,
+          "tier": 5,
+          "desc": "MagiC is a third party and now open-sourced multitasking-capable TOS-compatible operating system for Atari ST (32-bit) computers, including some newer clone systems manufactured later. There are also variants that run as"
+        },
+        {
+          "id": "os-408",
+          "name": "MAI Basic Four",
+          "views": 285,
+          "tier": 5,
+          "desc": "Basic/Four is a variety of Business Basic which originally ran on computers of the same name introduced in 1971. The company that produced the system, Management Assistance, Inc., was later known as Basic/Four Corporatio"
+        },
+        {
+          "id": "os-369",
+          "name": "Micrium OS",
+          "views": 688,
+          "tier": 5,
+          "desc": "Micro-Controller Operating Systems (MicroC/OS, stylized as \u03bcC/OS, or Micrium OS) is a real-time operating system (RTOS) designed by Jean J. Labrosse in 1991. It is a priority-based preemptive real-time kernel for micropr"
+        },
+        {
+          "id": "os-3",
+          "name": "MOS",
+          "views": 702,
+          "tier": 5,
+          "desc": "The Machine Operating System (MOS) or OS is a discontinued computer operating system (OS) used in Acorn Computers' BBC computer range. It included support for four-channel sound, graphics, file system abstraction, and di"
+        },
+        {
+          "id": "os-273",
+          "name": "MS-Net",
+          "views": 348,
+          "tier": 5,
+          "desc": "MS-Net, sometimes stylized as MS-NET, is a network operating system (NOS) sold by Microsoft in the 1980s."
+        },
+        {
+          "id": "os-226",
+          "name": "MTS",
+          "views": 485,
+          "tier": 5,
+          "desc": "The Michigan Terminal System (MTS) is one of the first time-sharing computer operating systems. Created in 1967 at the University of Michigan for use on IBM S/360-67, S/370 and compatible mainframe computers, it was deve"
+        },
+        {
+          "id": "os-126",
+          "name": "Multiuser DOS",
+          "views": 685,
+          "tier": 5,
+          "desc": "Multiuser DOS is a real-time multi-user multi-tasking operating system for IBM PC-compatible microcomputers. An evolution of the older Concurrent CP/M-86, Concurrent DOS and Concurrent DOS 386 operating systems, it was o"
+        },
+        {
+          "id": "os-230",
+          "name": "MUSIC/SP",
+          "views": 386,
+          "tier": 5,
+          "desc": "MUSIC/SP (Multi-User System for Interactive Computing/System Product; originally McGill University System for Interactive Computing) was developed at McGill University in the 1970s from an early IBM time-sharing system c"
+        },
+        {
+          "id": "os-49",
+          "name": "A/ROSE",
+          "views": 208,
+          "tier": 6,
+          "desc": "A/ROSE (Apple Real-time Operating System Environment) is a small embedded operating system that runs on Apple Computer's \"Macintosh Coprocessor Platform\", an expansion card for the Macintosh."
+        },
+        {
+          "id": "os-482",
+          "name": "Accent",
+          "views": 215,
+          "tier": 6,
+          "desc": "Accent is an operating system kernel, most notable for being the predecessor to the Mach kernel. Originally developed at Carnegie Mellon University (CMU), Accent was influenced by the Aleph kernel developed at the Univer"
+        },
+        {
+          "id": "os-218",
+          "name": "ACP",
+          "views": 250,
+          "tier": 6,
+          "desc": "IBM Airline Control Program, or ACP, is a discontinued operating system developed by IBM beginning about 1965. In contrast to previous airline transaction processing systems, the most notable aspect of ACP is that it was"
+        },
+        {
+          "id": "os-399",
+          "name": "ANDOS",
+          "views": 186,
+          "tier": 6,
+          "desc": "ANDOS is a Russian operating system for Electronika BK series computers: BK-0010, BK-0011, and BK-0011M. They were based on the PDP-11 architecture by Digital Equipment Corporation. ANDOS was created in 1990 and released"
+        },
+        {
+          "id": "os-86",
+          "name": "AOS",
+          "views": 214,
+          "tier": 6,
+          "desc": "Data General AOS (an abbreviation for Advanced Operating System) was the name of a family of operating systems for Data General 16-bit Eclipse C, M, and S minicomputers, followed by AOS/VS and AOS/RT32 (1980) and later A"
+        },
+        {
+          "id": "os-363",
+          "name": "Berkeley Timesharing System",
+          "views": 240,
+          "tier": 6,
+          "desc": "The Berkeley Timesharing System was a pioneering time-sharing operating system implemented between 1964 and 1967 at the University of California, Berkeley. It was designed as part of Project Genie and marketed by Scienti"
+        },
+        {
+          "id": "os-448",
+          "name": "Bitrig",
+          "views": 149,
+          "tier": 6,
+          "desc": "Bitrig was an OpenBSD-based operating system targeted exclusively at the amd64 and armv7 platforms. It is no longer being developed, and some of the work that it had done was merged back into OpenBSD. Some of its achieve"
+        },
+        {
+          "id": "os-518",
+          "name": "BLIS/COBOL",
+          "views": 104,
+          "tier": 6,
+          "desc": "BLIS/COBOL is a discontinued operating system that was written in COBOL. It was optimised to compile business applications written in COBOL. BLIS was available on a range of Data General Nova and Data General Eclipse 16-"
+        },
+        {
+          "id": "os-620",
+          "name": "Cambridge CAP computer",
+          "views": 216,
+          "tier": 6,
+          "desc": "The Cambridge CAP computer was the first successful experimental computer that demonstrated the use of security capabilities, both in hardware and software. It was developed at the University of Cambridge Computer Labora"
+        },
+        {
+          "id": "os-63",
+          "name": "CB Unix",
+          "views": 160,
+          "tier": 6,
+          "desc": "Columbus UNIX, or CB UNIX, is a discontinued variant of the UNIX operating system used internally at Bell Labs for administrative databases and transaction processing. It was developed at the Columbus, Ohio branch, based"
+        },
+        {
+          "id": "os-78",
+          "name": "Chippewa Operating System",
+          "views": 213,
+          "tier": 6,
+          "desc": "The Chippewa Operating System (COS) is a discontinued operating system developed by Control Data Corporation in 1964 for the CDC 6600, generally considered the first supercomputer in the world. The Chippewa was initially"
+        },
+        {
+          "id": "os-177",
+          "name": "CP-6",
+          "views": 204,
+          "tier": 6,
+          "desc": "CP-6 is a discontinued computer operating system, developed by Honeywell, Inc. in 1976, which was a backward-compatible work-alike of the Xerox CP-V, fully rewritten for Honeywell Level/66 hardware. CP-6 was a command li"
+        },
+        {
+          "id": "os-84",
+          "name": "Cromemco DOS",
+          "views": 127,
+          "tier": 6,
+          "desc": "Cromemco DOS or CDOS (an abbreviation for Cromemco Disk Operating System) is a CP/M-like operating system by Cromemco designed to allow users of Cromemco microcomputer systems to create and manipulate disk files using sy"
+        },
+        {
+          "id": "os-400",
+          "name": "CSI-DOS",
+          "views": 90,
+          "tier": 6,
+          "desc": "CSI-DOS is an operating system, created in Samara, for the Soviet Elektronika BK-0011M and Elektronika BK-0011 microcomputers. CSI-DOS did not support the earlier BK-0010. CSI-DOS used its own unique file system and only"
+        },
+        {
+          "id": "os-420",
+          "name": "DC/OSx",
+          "views": 131,
+          "tier": 6,
+          "desc": "DC/OSx (DataCenter/OSx) is a discontinued Unix operating system for MIPS based systems developed by Pyramid Technology in 1989. It ran on its Nile series of SMP machines and was a port of AT&T System V Release 4 (SVR4). "
+        },
+        {
+          "id": "os-225",
+          "name": "Distributed Processing Programming Executive/370",
+          "views": 64,
+          "tier": 6,
+          "desc": "Distributed Processing Programming Executive is a discontinued operating system introduced by IBM, pre-installed on the IBM 8100 and later ported to the ES/9370."
+        },
+        {
+          "id": "os-421",
+          "name": "DNIX",
+          "views": 220,
+          "tier": 6,
+          "desc": "DNIX (original spelling: D-Nix) is a discontinued Unix-like real-time operating system from the Swedish company Dataindustrier AB (DIAB). A version named ABCenix was developed for the ABC 1600 computer from Luxor."
+        },
+        {
+          "id": "os-244",
+          "name": "DPCX",
+          "views": 76,
+          "tier": 6,
+          "desc": "DPCX (Distributed Processing Control eXecutive) was an operating system for the IBM 8100 small computer system. IBM hoped it would help its installed base of IBM 3790 customers migrate to the 8100 and the DPPX operating "
+        },
+        {
+          "id": "os-245",
+          "name": "DPPX",
+          "views": 64,
+          "tier": 6,
+          "desc": "Distributed Processing Programming Executive is a discontinued operating system introduced by IBM, pre-installed on the IBM 8100 and later ported to the ES/9370."
+        },
+        {
+          "id": "os-417",
+          "name": "DX10",
+          "views": 212,
+          "tier": 6,
+          "desc": "DX10 was a general purpose international, multitasking operating system designed to operate with the Texas Instruments 990/10, 990/10A and 990/12 minicomputers using the memory mapping feature."
+        },
+        {
+          "id": "os-260",
+          "name": "Edinburgh Multiple Access System",
+          "views": 126,
+          "tier": 6,
+          "desc": "The Edinburgh Multi-Access System (EMAS) was a mainframe computer operating system at the University of Edinburgh. The system went online in 1971."
+        },
+        {
+          "id": "os-381",
+          "name": "Edos",
+          "views": 131,
+          "tier": 6,
+          "desc": "Edos is a discontinued operating system based upon IBM's mainframe DOS/360. The name stands for extended (or enhanced) disk operating system. It was later purchased by the West German computer company Nixdorf, who rename"
+        },
+        {
+          "id": "os-598",
+          "name": "ERIKA Enterprise",
+          "views": 198,
+          "tier": 6,
+          "desc": "ERIKA Enterprise is a real-time operating system (RTOS) kernel for embedded systems, which is OSEK/VDX certified. It is free and open source software released under a GNU General Public License (GPL). The RTOS also inclu"
+        },
+        {
+          "id": "os-211",
+          "name": "ESA/390",
+          "views": 186,
+          "tier": 6,
+          "desc": "IBM Enterprise Systems Architecture is an instruction set architecture introduced by IBM as Enterprise Systems Architecture/370 (ESA/370) in 1988. It is based on the IBM System/370-XA architecture."
+        },
+        {
+          "id": "os-621",
+          "name": "Flex machine",
+          "views": 193,
+          "tier": 6,
+          "desc": "The Flex Computer System was developed by Michael Foster and Ian Currie of Royal Signals and Radar Establishment (RSRE) in Malvern, England, during the late 1970s and 1980s. It used a tagged storage scheme to implement a"
+        },
+        {
+          "id": "os-589",
+          "name": "FTOS",
+          "views": 128,
+          "tier": 6,
+          "desc": "FTOS or Force10 Operating System is a discontinued firmware family used on Force10 Ethernet switches. It has a similar functionality as Cisco's NX-OS or Juniper's Junos. FTOS 10 is running on Debian. As part of a re-bran"
+        },
+        {
+          "id": "os-173",
+          "name": "HDOS",
+          "views": 233,
+          "tier": 6,
+          "desc": "HDOS is a microcomputer disk operating system, originally written for the 1977 Heathkit H8 computer system and later also available for the Heathkit H89 and Zenith Z-89 computers. The author was Heath Company employee Go"
+        },
+        {
+          "id": "os-622",
+          "name": "HYDRA",
+          "views": 255,
+          "tier": 6,
+          "desc": "Hydra (stylized as HYDRA) is an early, discontinued, capability-based, object-oriented microkernel designed to support a wide range of possible operating systems to run on it. Hydra was created as part of the C.mmp proje"
+        },
+        {
+          "id": "os-240",
+          "name": "IBM 1800",
+          "views": 212,
+          "tier": 6,
+          "desc": "The IBM 1800 Data Acquisition and Control System (DACS) was a process control variant of the IBM 1130 with two extra instructions (CMP and DCM), extra I/O capabilities, 'selector channel like' cycle-stealing capability a"
+        },
+        {
+          "id": "os-489",
+          "name": "ILIOS",
+          "views": 146,
+          "tier": 6,
+          "desc": "ILIOS is an acronym of InterLink Internet Operating System. It is an attempt to create a router-only operating system; one specifically oriented towards computer networking purposes, especially routing. It supports IPv4 "
+        },
+        {
+          "id": "os-256",
+          "name": "K42",
+          "views": 156,
+          "tier": 6,
+          "desc": "K42 is a discontinued open-source research operating system (OS) for cache-coherent 64-bit multiprocessor systems. It was developed primarily at IBM Thomas J. Watson Research Center in collaboration with the University o"
+        },
+        {
+          "id": "os-79",
+          "name": "Kronos",
+          "views": 241,
+          "tier": 6,
+          "desc": "Kronos is an operating system with time-sharing capabilities, written by Control Data Corporation in 1971. Kronos ran on the 60-bit CDC 6000 series mainframe computers and their successors. CDC replaced Kronos with the N"
+        },
+        {
+          "id": "os-401",
+          "name": "MK-DOS",
+          "views": 103,
+          "tier": 6,
+          "desc": "MK-DOS was one of the most widespread operating systems for Elektronika BK personal computers, developed by Mikhail Korolev and Dmitriy Butyrskiy from 1993. Like ANDOS, the system provided full compatibility for all mode"
+        }
+      ]
+    }
+  ]
+}

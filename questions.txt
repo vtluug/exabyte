@@ -1,0 +1,1 @@
+Name a image formats? (JXL, WEBP, AVIF, BPM, https://en.wikipedia.org/wiki/Image_file_format)

@@ -1,0 +1,472 @@
+{
+  "category": "org",
+  "prompt": "Name an open-source organization",
+  "short": "Open-source organization",
+  "answers": [
+    {
+      "name": "Free Software Foundation",
+      "aliases": ["FSF"],
+      "tier": 1,
+      "desc": "The Free Software Foundation, founded by Richard Stallman in 1985, promotes free software and stewards the GNU Project.",
+      "wiki": "Free Software Foundation",
+      "url": "https://www.fsf.org"
+    },
+    {
+      "name": "Linux Foundation",
+      "aliases": ["LF"],
+      "tier": 1,
+      "desc": "The Linux Foundation is a nonprofit founded in 2000 that supports Linux and hosts many open-source projects and funds.",
+      "wiki": "Linux Foundation",
+      "url": "https://www.linuxfoundation.org"
+    },
+    {
+      "name": "Apache Software Foundation",
+      "aliases": ["ASF", "Apache Foundation"],
+      "tier": 1,
+      "desc": "The Apache Software Foundation, incorporated in 1999, is a nonprofit umbrella for Apache open-source projects such as the HTTP Server and Hadoop.",
+      "wiki": "Apache Software Foundation",
+      "url": "https://www.apache.org"
+    },
+    {
+      "name": "Mozilla Foundation",
+      "aliases": ["Mozilla"],
+      "tier": 1,
+      "desc": "The Mozilla Foundation is a nonprofit founded in 2003 that supports the open web and oversees Mozilla projects including Firefox.",
+      "wiki": "Mozilla Foundation",
+      "url": "https://foundation.mozilla.org"
+    },
+    {
+      "name": "Open Source Initiative",
+      "aliases": ["OSI"],
+      "tier": 2,
+      "desc": "The Open Source Initiative, founded in 1998, maintains the Open Source Definition and approves open-source licenses.",
+      "wiki": "Open Source Initiative",
+      "url": "https://opensource.org"
+    },
+    {
+      "name": "GNU Project",
+      "aliases": ["GNU"],
+      "tier": 2,
+      "desc": "The GNU Project, launched by Richard Stallman in 1983, develops the GNU operating system and tools such as GCC, Emacs, and Bash.",
+      "wiki": "GNU",
+      "url": "https://www.gnu.org"
+    },
+    {
+      "name": "KDE",
+      "aliases": ["KDE Community", "KDE e.V."],
+      "tier": 2,
+      "desc": "KDE is an international free-software community that develops the Plasma desktop and a large family of applications.",
+      "wiki": "KDE",
+      "url": "https://kde.org"
+    },
+    {
+      "name": "GNOME Foundation",
+      "aliases": ["GNOME"],
+      "tier": 2,
+      "desc": "The GNOME Foundation is a nonprofit that supports the GNOME desktop environment and its free-software community.",
+      "wiki": "GNOME Foundation",
+      "url": "https://foundation.gnome.org"
+    },
+    {
+      "name": "Software Freedom Conservancy",
+      "aliases": ["SFC", "Conservancy"],
+      "tier": 3,
+      "desc": "Software Freedom Conservancy, founded in 2006, provides fiscal sponsorship and legal support to free-software projects.",
+      "wiki": "Software Freedom Conservancy",
+      "url": "https://sfconservancy.org"
+    },
+    {
+      "name": "Eclipse Foundation",
+      "aliases": ["Eclipse"],
+      "tier": 3,
+      "desc": "The Eclipse Foundation, founded in 2004, is a nonprofit umbrella for Eclipse IDE-related and other open-source projects.",
+      "wiki": "Eclipse Foundation",
+      "url": "https://www.eclipse.org"
+    },
+    {
+      "name": "Cloud Native Computing Foundation",
+      "aliases": ["CNCF"],
+      "tier": 3,
+      "desc": "The Cloud Native Computing Foundation, founded in 2015 under the Linux Foundation, hosts Kubernetes, Prometheus, and other cloud-native projects.",
+      "wiki": "Cloud Native Computing Foundation",
+      "url": "https://www.cncf.io"
+    },
+    {
+      "name": "Python Software Foundation",
+      "aliases": ["PSF"],
+      "tier": 3,
+      "desc": "The Python Software Foundation is a nonprofit founded in 2001 that holds Python's intellectual property and supports its community.",
+      "wiki": "Python Software Foundation",
+      "url": "https://www.python.org/psf/"
+    },
+    {
+      "name": "Rust Foundation",
+      "tier": 3,
+      "desc": "The Rust Foundation, incorporated in 2021, is a nonprofit that supports the Rust programming language and its ecosystem.",
+      "wiki": "Rust Foundation",
+      "url": "https://foundation.rust-lang.org"
+    },
+    {
+      "name": "VideoLAN",
+      "aliases": ["VideoLAN Organization"],
+      "tier": 3,
+      "desc": "VideoLAN is a French nonprofit organization best known for the VLC media player and the x264 and x265 codecs.",
+      "wiki": "VideoLAN",
+      "url": "https://www.videolan.org"
+    },
+    {
+      "name": "The Document Foundation",
+      "aliases": ["TDF", "Document Foundation"],
+      "tier": 3,
+      "desc": "The Document Foundation, founded in 2010, is the nonprofit behind LibreOffice and the Open Document Format ecosystem.",
+      "wiki": "The Document Foundation",
+      "url": "https://www.documentfoundation.org"
+    },
+    {
+      "name": "FreeBSD Foundation",
+      "aliases": ["FreeBSD Foundation"],
+      "tier": 3,
+      "desc": "The FreeBSD Foundation is a nonprofit that funds development and advocacy for the FreeBSD operating system.",
+      "wiki": "FreeBSD Foundation",
+      "url": "https://freebsdfoundation.org"
+    },
+    {
+      "name": "X.Org Foundation",
+      "aliases": ["X.Org", "XOrg Foundation"],
+      "tier": 3,
+      "desc": "The X.Org Foundation is a nonprofit that develops and maintains the X Window System and related graphics software.",
+      "wiki": "X.Org Foundation",
+      "url": "https://www.x.org"
+    },
+    {
+      "name": "Open Source Geospatial Foundation",
+      "aliases": ["OSGeo"],
+      "tier": 3,
+      "desc": "The Open Source Geospatial Foundation, founded in 2006, supports open-source geospatial projects such as QGIS and GDAL.",
+      "wiki": "Open Source Geospatial Foundation",
+      "url": "https://www.osgeo.org"
+    },
+    {
+      "name": "Software in the Public Interest",
+      "aliases": ["SPI"],
+      "tier": 4,
+      "desc": "Software in the Public Interest, founded in 1997, is a nonprofit fiscal sponsor for Debian and other free-software projects.",
+      "wiki": "Software in the Public Interest",
+      "url": "https://www.spi-inc.org"
+    },
+    {
+      "name": "Free Software Foundation Europe",
+      "aliases": ["FSFE"],
+      "tier": 4,
+      "desc": "The Free Software Foundation Europe, founded in 2001, advocates for software freedom and supports free-software communities across Europe.",
+      "wiki": "Free Software Foundation Europe",
+      "url": "https://fsfe.org"
+    },
+    {
+      "name": "Software Freedom Law Center",
+      "aliases": ["SFLC"],
+      "tier": 4,
+      "desc": "The Software Freedom Law Center provides pro bono legal services to free- and open-source software projects and organizations.",
+      "wiki": "Software Freedom Law Center",
+      "url": "https://www.softwarefreedom.org"
+    },
+    {
+      "name": "Open Infrastructure Foundation",
+      "aliases": ["OpenInfra Foundation", "OpenStack Foundation"],
+      "tier": 4,
+      "desc": "The Open Infrastructure Foundation, formerly the OpenStack Foundation, supports OpenStack and other open infrastructure projects.",
+      "wiki": "Open Infrastructure Foundation",
+      "url": "https://openinfra.dev"
+    },
+    {
+      "name": "OpenJS Foundation",
+      "aliases": ["OpenJS"],
+      "tier": 4,
+      "desc": "The OpenJS Foundation, formed in 2019, is a Linux Foundation umbrella for JavaScript projects including Node.js and jQuery.",
+      "wiki": "OpenJS Foundation",
+      "url": "https://openjsf.org"
+    },
+    {
+      "name": "Open Source Security Foundation",
+      "aliases": ["OpenSSF"],
+      "tier": 4,
+      "desc": "The Open Source Security Foundation, launched in 2020, works to improve the security of open-source software.",
+      "wiki": "Open Source Security Foundation",
+      "url": "https://openssf.org"
+    },
+    {
+      "name": "NumFOCUS",
+      "aliases": ["NumFOCUS Foundation"],
+      "tier": 4,
+      "desc": "NumFOCUS is a nonprofit fiscal sponsor for open-source scientific computing projects such as NumPy, Jupyter, and pandas.",
+      "wiki": "NumFOCUS",
+      "url": "https://numfocus.org"
+    },
+    {
+      "name": "NLnet",
+      "aliases": ["NLnet Foundation"],
+      "tier": 4,
+      "desc": "NLnet is a Dutch foundation that funds open-source and open-internet projects through programs such as NGI Zero.",
+      "wiki": "NLnet",
+      "url": "https://nlnet.nl"
+    },
+    {
+      "name": "Matrix.org Foundation",
+      "aliases": ["Matrix Foundation", "Matrix.org"],
+      "tier": 4,
+      "desc": "The Matrix.org Foundation is a UK nonprofit that stewards the Matrix open communications protocol and its ecosystem.",
+      "wiki": null,
+      "url": "https://matrix.org/foundation/"
+    },
+    {
+      "name": "RISC-V International",
+      "aliases": ["RISC-V Foundation"],
+      "tier": 4,
+      "desc": "RISC-V International is a nonprofit standards body that maintains the open RISC-V instruction set architecture.",
+      "wiki": "RISC-V International",
+      "url": "https://riscv.org"
+    },
+    {
+      "name": "Open Container Initiative",
+      "aliases": ["OCI"],
+      "tier": 4,
+      "desc": "The Open Container Initiative, founded in 2015, defines open standards for container formats and runtimes.",
+      "wiki": "Open Container Initiative",
+      "url": "https://opencontainers.org"
+    },
+    {
+      "name": "Open Source Lab",
+      "aliases": ["OSU Open Source Lab", "OSL"],
+      "tier": 4,
+      "desc": "The Open Source Lab at Oregon State University provides hosting and infrastructure for open-source projects.",
+      "wiki": "Open Source Lab",
+      "url": "https://osuosl.org"
+    },
+    {
+      "name": "Open Bioinformatics Foundation",
+      "aliases": ["OBF"],
+      "tier": 4,
+      "desc": "The Open Bioinformatics Foundation supports open-source bioinformatics projects such as Biopython, BioPerl, and BioJava.",
+      "wiki": "Open Bioinformatics Foundation",
+      "url": "https://www.open-bio.org"
+    },
+    {
+      "name": "Open Source Matters",
+      "aliases": ["OSM"],
+      "tier": 4,
+      "desc": "Open Source Matters is the nonprofit that provides legal and financial support to the Joomla project.",
+      "wiki": "Open Source Matters",
+      "url": "https://www.opensourcematters.org"
+    },
+    {
+      "name": "Drupal Association",
+      "tier": 5,
+      "desc": "The Drupal Association is a nonprofit that supports the Drupal content management system and its community.",
+      "wiki": "Drupal Association",
+      "url": "https://www.drupal.org/association"
+    },
+    {
+      "name": "Open Invention Network",
+      "aliases": ["OIN"],
+      "tier": 5,
+      "desc": "The Open Invention Network is a patent-sharing consortium that protects Linux and open-source software from patent aggression.",
+      "wiki": "Open Invention Network",
+      "url": "https://openinventionnetwork.com"
+    },
+    {
+      "name": "Open Compute Project",
+      "aliases": ["OCP"],
+      "tier": 5,
+      "desc": "The Open Compute Project, started by Facebook in 2011, shares open hardware designs for data-center equipment.",
+      "wiki": "Open Compute Project",
+      "url": "https://www.opencompute.org"
+    },
+    {
+      "name": "OpenPOWER Foundation",
+      "aliases": ["OpenPOWER"],
+      "tier": 5,
+      "desc": "The OpenPOWER Foundation promotes open development around the Power instruction set architecture.",
+      "wiki": "OpenPOWER Foundation",
+      "url": "https://openpowerfoundation.org"
+    },
+    {
+      "name": "Open Networking Foundation",
+      "aliases": ["ONF"],
+      "tier": 5,
+      "desc": "The Open Networking Foundation is a nonprofit promoting open standards and software for software-defined networking.",
+      "wiki": "Open Networking Foundation",
+      "url": "https://opennetworking.org"
+    },
+    {
+      "name": "Django Software Foundation",
+      "aliases": ["DSF"],
+      "tier": 5,
+      "desc": "The Django Software Foundation is a nonprofit that supports development and community around the Django web framework.",
+      "wiki": "Django Software Foundation",
+      "url": "https://www.djangoproject.com/foundation/"
+    },
+    {
+      "name": "Plone Foundation",
+      "tier": 5,
+      "desc": "The Plone Foundation is a nonprofit that holds trademarks and supports the Plone content management system.",
+      "wiki": "Plone Foundation",
+      "url": "https://plone.org/foundation"
+    },
+    {
+      "name": "The Perl Foundation",
+      "aliases": ["Perl Foundation", "TPF"],
+      "tier": 5,
+      "desc": "The Perl Foundation is a nonprofit that supports the Perl and Raku programming language communities.",
+      "wiki": "The Perl Foundation",
+      "url": "https://www.perlfoundation.org"
+    },
+    {
+      "name": "PHP Foundation",
+      "aliases": ["The PHP Foundation"],
+      "tier": 5,
+      "desc": "The PHP Foundation, established in 2021, funds maintainers and development of the PHP language.",
+      "wiki": "PHP Foundation",
+      "url": "https://thephp.foundation"
+    },
+    {
+      "name": "OpenSSL Software Foundation",
+      "aliases": ["OSF OpenSSL"],
+      "tier": 5,
+      "desc": "The OpenSSL Software Foundation is a nonprofit that raises funds and supports development of the OpenSSL toolkit.",
+      "wiki": "OpenSSL Software Foundation",
+      "url": "https://www.openssl.org"
+    },
+    {
+      "name": "Open Source Hardware Association",
+      "aliases": ["OSHWA"],
+      "tier": 5,
+      "desc": "The Open Source Hardware Association promotes open hardware and maintains the Open Source Hardware Definition and certification.",
+      "wiki": "Open Source Hardware Association",
+      "url": "https://www.oshwa.org"
+    },
+    {
+      "name": "Open Software Foundation",
+      "aliases": ["OSF"],
+      "tier": 5,
+      "desc": "The Open Software Foundation was a 1988 industry consortium that developed OSF/1 and Motif before merging into The Open Group.",
+      "wiki": "Open Software Foundation"
+    },
+    {
+      "name": "Open Source Development Labs",
+      "aliases": ["OSDL"],
+      "tier": 5,
+      "desc": "Open Source Development Labs was a 2000 consortium that employed Linus Torvalds and later merged into the Linux Foundation.",
+      "wiki": "Open Source Development Labs"
+    },
+    {
+      "name": "Free Standards Group",
+      "aliases": ["FSG"],
+      "tier": 5,
+      "desc": "The Free Standards Group was a nonprofit that promoted Linux standards such as the Linux Standard Base before merging into the Linux Foundation.",
+      "wiki": "Free Standards Group"
+    },
+    {
+      "name": "Sovereign Tech Fund",
+      "aliases": ["STF"],
+      "tier": 5,
+      "desc": "The Sovereign Tech Fund is a German government-backed fund that finances maintenance of critical open-source infrastructure.",
+      "wiki": "Sovereign Tech Fund",
+      "url": "https://www.sovereigntechfund.de"
+    },
+    {
+      "name": "Open Technology Fund",
+      "aliases": ["OTF"],
+      "tier": 5,
+      "desc": "The Open Technology Fund is a US nonprofit that funds open-source privacy, security, and internet-freedom technology.",
+      "wiki": "Open Technology Fund",
+      "url": "https://www.opentech.fund"
+    },
+    {
+      "name": "NetBSD Foundation",
+      "aliases": ["The NetBSD Foundation"],
+      "tier": 5,
+      "desc": "The NetBSD Foundation is a nonprofit that supports the NetBSD operating system and its community.",
+      "wiki": "NetBSD Foundation",
+      "url": "https://www.netbsd.org/foundation/"
+    },
+    {
+      "name": "The OpenBSD Foundation",
+      "aliases": ["OpenBSD Foundation"],
+      "tier": 5,
+      "desc": "The OpenBSD Foundation is a Canadian nonprofit that funds the OpenBSD operating system and related projects such as OpenSSH.",
+      "wiki": "The OpenBSD Foundation",
+      "url": "https://www.openbsdfoundation.org"
+    },
+    {
+      "name": "X Consortium",
+      "aliases": ["X Consortium Inc."],
+      "tier": 6,
+      "desc": "The X Consortium was a 1993 nonprofit that managed the X Window System before the X.Org Foundation took over.",
+      "wiki": "X Consortium"
+    },
+    {
+      "name": "Open Source Applications Foundation",
+      "aliases": ["OSAF"],
+      "tier": 6,
+      "desc": "The Open Source Applications Foundation, founded in 2002, developed the Chandler personal information manager.",
+      "wiki": "Open Source Applications Foundation"
+    },
+    {
+      "name": "Open Source Technology Group",
+      "aliases": ["OSTG"],
+      "tier": 6,
+      "desc": "The Open Source Technology Group was the company behind SourceForge and Slashdot in the 2000s, later renamed Geeknet.",
+      "wiki": "Open Source Technology Group"
+    },
+    {
+      "name": "Open Source Business Alliance",
+      "aliases": ["OSBA"],
+      "tier": 6,
+      "desc": "The Open Source Business Alliance is a German industry association promoting open-source software in business and government.",
+      "wiki": "Open Source Business Alliance",
+      "url": "https://osb-alliance.de"
+    },
+    {
+      "name": "Free Software Foundation Latin America",
+      "aliases": ["FSFLA"],
+      "tier": 6,
+      "desc": "The Free Software Foundation Latin America is a regional sister organization of the FSF that promotes software freedom in Latin America.",
+      "wiki": "Free Software Foundation Latin America",
+      "url": "https://www.fsfla.org"
+    },
+    {
+      "name": "Free Software Foundation India",
+      "aliases": ["FSF India", "FSFI"],
+      "tier": 6,
+      "desc": "The Free Software Foundation India is a regional nonprofit that promotes free software and digital freedom in India.",
+      "wiki": null,
+      "url": "https://fsf.org.in"
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["linux"],
+      "message": "Linux is a kernel and project; the Linux Foundation is the organization."
+    },
+    {
+      "match": ["kubernetes", "k8s"],
+      "message": "Kubernetes is a project hosted by the CNCF, not an organization itself."
+    },
+    {
+      "match": ["firefox"],
+      "message": "Firefox is a browser project; the Mozilla Foundation is the organization behind it."
+    },
+    {
+      "match": ["wordpress"],
+      "message": "WordPress is a project; the WordPress Foundation is the organization."
+    },
+    {
+      "match": ["vlc"],
+      "message": "VLC is a project; VideoLAN is the organization that develops it."
+    },
+    {
+      "match": ["red hat"],
+      "message": "Red Hat is a commercial company, not an open-source foundation or community organization."
+    }
+  ]
+}

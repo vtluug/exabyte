@@ -1,0 +1,329 @@
+{
+  "category": "bootloader",
+  "prompt": "Name a bootloader",
+  "short": "Bootloader",
+  "answers": [
+    {
+      "name": "GRUB",
+      "aliases": ["grub2", "grub legacy", "gnu grub", "grand unified bootloader"],
+      "tier": 1,
+      "desc": "GRUB (the GRand Unified Bootloader) is the default bootloader on most Linux distributions, able to load Linux, other Unix-like systems and Windows from many filesystems.",
+      "wiki": "GNU GRUB",
+      "url": "https://www.gnu.org/software/grub/"
+    },
+    {
+      "name": "systemd-boot",
+      "aliases": ["gummiboot"],
+      "tier": 2,
+      "desc": "systemd-boot is a minimalist UEFI boot manager from the systemd project, formerly known as gummiboot, that boots EFI executables such as Linux kernels and UKIs.",
+      "wiki": "Systemd-boot",
+      "url": "https://www.freedesktop.org/wiki/Software/systemd/systemd-boot/"
+    },
+    {
+      "name": "rEFInd",
+      "aliases": ["rEFIt"],
+      "tier": 2,
+      "desc": "rEFInd is a graphical UEFI boot manager forked from rEFIt, widely used for dual-booting macOS, Windows and Linux.",
+      "wiki": "REFInd",
+      "url": "https://www.rodsbooks.com/refind/"
+    },
+    {
+      "name": "LILO",
+      "aliases": ["lilo bootloader", "linux loader"],
+      "tier": 3,
+      "desc": "LILO (the LInux LOader) is a classic Linux bootloader that predates GRUB and relies on a map file written by the lilo command.",
+      "wiki": "LILO (bootloader)",
+      "url": null
+    },
+    {
+      "name": "SYSLINUX",
+      "aliases": ["syslinux bootloader"],
+      "tier": 3,
+      "desc": "SYSLINUX is a family of lightweight bootloaders for FAT, ext, ISO and PXE media, commonly used on live CDs and USB installers.",
+      "wiki": "SYSLINUX",
+      "url": "https://www.syslinux.org/"
+    },
+    {
+      "name": "U-Boot",
+      "aliases": ["das u-boot", "universal bootloader"],
+      "tier": 3,
+      "desc": "Das U-Boot is the dominant bootloader for embedded Linux and Android devices, supporting ARM, MIPS, PowerPC, RISC-V and other architectures.",
+      "wiki": "Das U-Boot",
+      "url": "https://www.denx.de/wiki/U-Boot"
+    },
+    {
+      "name": "Windows Boot Manager",
+      "aliases": ["bootmgr", "windows bootloader"],
+      "tier": 3,
+      "desc": "Windows Boot Manager (BOOTMGR) is the boot manager for modern Windows, reading the BCD store to choose between installed operating systems.",
+      "wiki": "Windows Boot Manager",
+      "url": null
+    },
+    {
+      "name": "NTLDR",
+      "aliases": ["nt loader", "windows nt loader"],
+      "tier": 3,
+      "desc": "NTLDR is the bootloader for Windows NT through Windows XP, infamous for the 'NTLDR is missing' boot error.",
+      "wiki": "NTLDR",
+      "url": null
+    },
+    {
+      "name": "OpenCore",
+      "aliases": ["opencore bootloader"],
+      "tier": 4,
+      "desc": "OpenCore is a modular bootloader from the Acidanthera project, used for Hackintosh builds and supported Macs as a replacement for Clover.",
+      "wiki": null,
+      "url": "https://github.com/acidanthera/OpenCorePkg"
+    },
+    {
+      "name": "Clover",
+      "aliases": ["clover bootloader", "clover efi"],
+      "tier": 4,
+      "desc": "Clover is a Hackintosh bootloader that emulates Mac firmware and applies kext and ACPI patches to boot macOS on generic PCs.",
+      "wiki": null,
+      "url": "https://github.com/CloverHackyColor/CloverBootloader"
+    },
+    {
+      "name": "Petitboot",
+      "aliases": ["petitboot bootloader"],
+      "tier": 4,
+      "desc": "Petitboot is a kexec-based bootloader used on PlayStation 3 Linux and OpenPOWER systems, offering a menu of kernels, installers and boot devices.",
+      "wiki": null,
+      "url": "https://github.com/open-power/petitboot"
+    },
+    {
+      "name": "Barebox",
+      "aliases": ["barebox bootloader"],
+      "tier": 4,
+      "desc": "Barebox is an embedded Linux bootloader that began as U-Boot v2 and is now an independent project with a device-tree-driven design.",
+      "wiki": "Barebox",
+      "url": "https://barebox.org/"
+    },
+    {
+      "name": "RedBoot",
+      "aliases": ["redboot bootloader"],
+      "tier": 4,
+      "desc": "RedBoot is Red Hat's embedded bootloader and debug environment, long used on ARM, MIPS and PowerPC development boards.",
+      "wiki": "RedBoot",
+      "url": null
+    },
+    {
+      "name": "iPXE",
+      "aliases": ["ipxe bootloader", "ipxe boot"],
+      "tier": 4,
+      "desc": "iPXE is an open-source network boot firmware and bootloader that extends PXE with HTTP, iSCSI, AoE and other protocols.",
+      "wiki": "IPXE",
+      "url": "https://ipxe.org/"
+    },
+    {
+      "name": "GRUB4DOS",
+      "aliases": ["grub for dos", "grub4dos bootloader"],
+      "tier": 5,
+      "desc": "GRUB4DOS is a GRUB-derived bootloader for DOS and Windows that is popular for booting from USB drives and legacy BIOS systems.",
+      "wiki": null,
+      "url": "https://github.com/chenall/grub4dos"
+    },
+    {
+      "name": "GAG",
+      "aliases": ["gag boot manager", "gag bootloader"],
+      "tier": 5,
+      "desc": "GAG (Graphical Boot Manager) is a small graphical boot menu that can chainload up to nine operating systems from different partitions.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "ELILO",
+      "aliases": ["efi lilo", "elilo bootloader"],
+      "tier": 5,
+      "desc": "ELILO is an EFI port of LILO used to boot Linux on IA-64 Itanium systems and early EFI machines.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "SILO",
+      "aliases": ["silo bootloader", "sparc linux loader"],
+      "tier": 5,
+      "desc": "SILO (SPARC Improved bootLOader) is the Linux bootloader for Sun SPARC systems and can also replace the standard Solaris loader.",
+      "wiki": "SILO (bootloader)",
+      "url": null
+    },
+    {
+      "name": "Yaboot",
+      "aliases": ["yaboot bootloader"],
+      "tier": 5,
+      "desc": "Yaboot is the traditional Linux bootloader on New World Power Macs and other Open Firmware PowerPC systems.",
+      "wiki": "Yaboot",
+      "url": null
+    },
+    {
+      "name": "BURG",
+      "aliases": ["burg bootloader", "burg boot manager"],
+      "tier": 5,
+      "desc": "BURG is a GRUB fork with a graphical, themeable boot menu that was popular in the late 2000s and early 2010s.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Chameleon",
+      "aliases": ["chameleon bootloader", "chameleon boot"],
+      "tier": 5,
+      "desc": "Chameleon is an older Hackintosh bootloader derived from Apple's boot.efi, used before Clover and OpenCore became common.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Plop Boot Manager",
+      "aliases": ["plop", "plop bootloader"],
+      "tier": 5,
+      "desc": "Plop Boot Manager is a compact boot manager that lets older PCs boot from USB, CD or network devices when the BIOS cannot.",
+      "wiki": "Plop Boot Manager",
+      "url": "https://www.plop.at/en/bootmanager/"
+    },
+    {
+      "name": "OS/2 Boot Manager",
+      "aliases": ["ibm boot manager"],
+      "tier": 5,
+      "desc": "OS/2 Boot Manager is IBM's partition-based boot menu for choosing between OS/2, DOS, Windows and other operating systems.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "FreeBSD loader",
+      "aliases": ["freebsd boot loader", "loader(8)"],
+      "tier": 5,
+      "desc": "The FreeBSD loader is the BTX-based bootloader that presents the beastie menu and loads the FreeBSD kernel and modules.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "kexecboot",
+      "aliases": ["kexecboot bootloader"],
+      "tier": 5,
+      "desc": "kexecboot is a Linux bootloader that uses kexec to start another kernel directly, commonly used on embedded and handheld devices.",
+      "wiki": null,
+      "url": "https://github.com/antonblanchard/kexecboot"
+    },
+    {
+      "name": "Little Kernel",
+      "aliases": ["lk", "little kernel bootloader"],
+      "tier": 5,
+      "desc": "Little Kernel (LK) is a small embedded bootloader and kernel that became the basis of Qualcomm's Android boot chain and Google's Zircon.",
+      "wiki": null,
+      "url": "https://github.com/littlekernel/lk"
+    },
+    {
+      "name": "gPXE",
+      "aliases": ["gpxe bootloader"],
+      "tier": 5,
+      "desc": "gPXE is an open-source network bootloader derived from Etherboot and the direct predecessor of iPXE, adding HTTP, iSCSI and AoE.",
+      "wiki": "GPXE",
+      "url": null
+    },
+    {
+      "name": "PALO",
+      "aliases": ["palo bootloader"],
+      "tier": 6,
+      "desc": "PALO is the Linux bootloader for HP PA-RISC workstations and servers.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Quik",
+      "aliases": ["quik bootloader"],
+      "tier": 6,
+      "desc": "Quik is a bootloader for PowerPC Linux on Apple Macintosh and CHRP systems, predating Yaboot.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "MILO",
+      "aliases": ["milo bootloader"],
+      "tier": 6,
+      "desc": "MILO is a Linux bootloader for DEC Alpha systems, loading the kernel from SRM or ARC firmware.",
+      "wiki": "MILO (bootloader)",
+      "url": null
+    },
+    {
+      "name": "BootX",
+      "aliases": ["bootx bootloader"],
+      "tier": 6,
+      "desc": "BootX is a Linux bootloader for Old World Power Macs that runs as a Mac OS application before starting Linux.",
+      "wiki": "BootX (Linux)",
+      "url": null
+    },
+    {
+      "name": "Smart Boot Manager",
+      "aliases": ["sbm"],
+      "tier": 6,
+      "desc": "Smart Boot Manager (SBM) is a tiny boot manager that can boot from floppy, CD or hard disk, often used to bootstrap machines with limited BIOS support.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "XOSL",
+      "aliases": ["xosl boot manager", "extended operating system loader"],
+      "tier": 6,
+      "desc": "XOSL (Extended Operating System Loader) is a graphical x86 boot manager that can manage many operating systems and partitions.",
+      "wiki": "XOSL",
+      "url": null
+    },
+    {
+      "name": "AiR-BOOT",
+      "aliases": [],
+      "tier": 6,
+      "desc": "AiR-BOOT is a compact x86 boot manager designed to fit in the master boot record while supporting many partitions and operating systems.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Gujin",
+      "aliases": ["gujin bootloader"],
+      "tier": 6,
+      "desc": "Gujin is a graphical Linux bootloader with a mouse-driven menu that can boot from many filesystems and devices.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Etherboot",
+      "aliases": ["etherboot bootloader"],
+      "tier": 6,
+      "desc": "Etherboot is an early open-source network boot ROM that loads operating systems over a network and was later forked into gPXE.",
+      "wiki": null,
+      "url": null
+    },
+    {
+      "name": "Tow-Boot",
+      "aliases": [],
+      "tier": 6,
+      "desc": "Tow-Boot is an opinionated U-Boot distribution that provides a consistent bootloader experience across many ARM devices.",
+      "wiki": null,
+      "url": "https://tow-boot.org/"
+    }
+  ],
+  "invalid": [
+    {
+      "match": ["uefi", "bios", "seabios", "coreboot", "libreboot"],
+      "message": "UEFI, BIOS, SeaBIOS, coreboot and Libreboot are firmware; they initialize hardware and then hand off to a bootloader such as GRUB."
+    },
+    {
+      "match": ["linux", "linux kernel", "vmlinuz", "vmlinux"],
+      "message": "Linux and its kernel image are the operating system being loaded, not a bootloader; a bootloader loads them."
+    },
+    {
+      "match": ["systemd", "init"],
+      "message": "systemd and init are init systems and service managers, not bootloaders; systemd-boot is the boot manager that ships with systemd."
+    },
+    {
+      "match": ["efibootmgr", "bootctl", "easybcd", "bcdedit"],
+      "message": "efibootmgr, bootctl, EasyBCD and bcdedit configure or manage boot entries; they are not bootloaders themselves."
+    },
+    {
+      "match": ["kexec"],
+      "message": "kexec is a Linux kernel mechanism for loading another kernel at runtime, not a bootloader, though tools like kexecboot build on it."
+    },
+    {
+      "match": ["fastboot"],
+      "message": "Fastboot is an Android flashing and debug protocol implemented by some bootloaders, not a bootloader itself."
+    }
+  ]
+}

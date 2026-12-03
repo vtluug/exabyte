@@ -1,0 +1,926 @@
+{
+  "categories": {
+    "privacy": [
+      {
+        "name": "Proxigram",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Proxigram is an open-source privacy frontend for Instagram.",
+        "url": "https://codeberg.org/Proxigram/Proxigram",
+        "wiki": null
+      },
+      {
+        "name": "Yattee",
+        "aliases": [
+          "Yattee app"
+        ],
+        "tier": 5,
+        "desc": "Yattee is a privacy-oriented video player for iOS, tvOS, and macOS.",
+        "url": "https://github.com/yattee/yattee",
+        "wiki": null
+      },
+      {
+        "name": "CloudTube",
+        "aliases": [],
+        "tier": 5,
+        "desc": "CloudTube is an open-source privacy frontend for watching YouTube.",
+        "url": "https://git.sr.ht/~cadence/cloudtube",
+        "wiki": null
+      },
+      {
+        "name": "Materialious",
+        "aliases": [
+          "Materialious app"
+        ],
+        "tier": 6,
+        "desc": "Materialious is an open-source Material Design client for YouTube and Invidious.",
+        "url": "https://github.com/Materialious/Materialious",
+        "wiki": null
+      },
+      {
+        "name": "Organic Maps",
+        "aliases": [
+          "OrganicMaps"
+        ],
+        "tier": 4,
+        "desc": "Organic Maps is an open-source offline maps and navigation app built on OpenStreetMap data.",
+        "url": "https://organicmaps.app/",
+        "wiki": null
+      },
+      {
+        "name": "OsmAnd",
+        "aliases": [
+          "OsmAnd Maps"
+        ],
+        "tier": 4,
+        "desc": "OsmAnd is an open-source offline maps and navigation app for Android and iOS.",
+        "url": "https://osmand.net/",
+        "wiki": null
+      },
+      {
+        "name": "OpenStreetMap",
+        "aliases": [],
+        "tier": 3,
+        "desc": "OpenStreetMap is a collaborative open map of the world that serves as a privacy-friendly alternative to Google Maps.",
+        "url": "https://www.openstreetmap.org/",
+        "wiki": null
+      },
+      {
+        "name": "LibreTranslate",
+        "aliases": [],
+        "tier": 4,
+        "desc": "LibreTranslate is an open-source, self-hostable machine translation service.",
+        "url": "https://github.com/LibreTranslate/LibreTranslate",
+        "wiki": null
+      },
+      {
+        "name": "Mozhi",
+        "aliases": [
+          "Mozhi Translate"
+        ],
+        "tier": 6,
+        "desc": "Mozhi is an open-source alternative frontend for multiple translation engines.",
+        "url": "https://codeberg.org/aryak/mozhi",
+        "wiki": null
+      },
+      {
+        "name": "Proton Mail",
+        "aliases": [
+          "ProtonMail"
+        ],
+        "tier": 2,
+        "desc": "Proton Mail is an end-to-end encrypted email service based in Switzerland.",
+        "url": "https://proton.me/mail",
+        "wiki": null
+      },
+      {
+        "name": "Tuta",
+        "aliases": [
+          "Tutanota"
+        ],
+        "tier": 3,
+        "desc": "Tuta is a German encrypted email service formerly known as Tutanota.",
+        "url": "https://tuta.com/",
+        "wiki": null
+      },
+      {
+        "name": "Posteo",
+        "aliases": [
+          "Posteo email"
+        ],
+        "tier": 4,
+        "desc": "Posteo is a German email provider focused on privacy, security, and sustainability.",
+        "url": "https://posteo.de/en",
+        "wiki": null
+      },
+      {
+        "name": "Mailfence",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Mailfence is a Belgian encrypted email and collaboration service.",
+        "url": "https://mailfence.com/",
+        "wiki": null
+      },
+      {
+        "name": "Proton Drive",
+        "aliases": [
+          "ProtonDrive"
+        ],
+        "tier": 3,
+        "desc": "Proton Drive is an end-to-end encrypted cloud storage service from Proton.",
+        "url": "https://proton.me/drive",
+        "wiki": null
+      },
+      {
+        "name": "Tresorit",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Tresorit is a Swiss end-to-end encrypted cloud storage and collaboration service.",
+        "url": "https://tresorit.com/",
+        "wiki": null
+      }
+    ],
+    "messaging": [
+      {
+        "name": "Molly",
+        "aliases": [
+          "Molly IM",
+          "Molly Signal"
+        ],
+        "tier": 4,
+        "desc": "Molly is a hardened open-source Signal fork for Android with encrypted local storage.",
+        "url": "https://molly.im/",
+        "wiki": null
+      },
+      {
+        "name": "Quiet",
+        "aliases": [
+          "Quiet chat",
+          "TryQuiet"
+        ],
+        "tier": 5,
+        "desc": "Quiet is an open-source peer-to-peer team chat that uses Tor and requires no central server.",
+        "url": "https://tryquiet.org/",
+        "wiki": null
+      },
+      {
+        "name": "qTox",
+        "aliases": [],
+        "tier": 4,
+        "desc": "qTox is an open-source Tox client built with Qt.",
+        "url": "https://qtox.github.io/",
+        "wiki": null
+      },
+      {
+        "name": "uTox",
+        "aliases": [],
+        "tier": 4,
+        "desc": "uTox is a lightweight open-source Tox client.",
+        "url": "https://github.com/uTox/uTox",
+        "wiki": null
+      },
+      {
+        "name": "Kaidan",
+        "aliases": [
+          "Kaidan XMPP"
+        ],
+        "tier": 5,
+        "desc": "Kaidan is an open-source XMPP client built with Qt and Kirigami.",
+        "url": "https://kaidan.im/",
+        "wiki": null
+      },
+      {
+        "name": "Beagle IM",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Beagle IM is an open-source XMPP client for macOS.",
+        "url": "https://beagle.im/",
+        "wiki": null
+      },
+      {
+        "name": "Siskin IM",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Siskin IM is an open-source XMPP client for iOS.",
+        "url": "https://siskin.im/",
+        "wiki": null
+      },
+      {
+        "name": "Moxxy",
+        "aliases": [
+          "Moxxy XMPP"
+        ],
+        "tier": 6,
+        "desc": "Moxxy is an experimental open-source XMPP client for Android built with Flutter.",
+        "url": "https://codeberg.org/moxxy/moxxy",
+        "wiki": null
+      },
+      {
+        "name": "Poezio",
+        "aliases": [
+          "Poezio XMPP"
+        ],
+        "tier": 6,
+        "desc": "Poezio is a console-based XMPP client written in Python.",
+        "url": "https://poez.io/",
+        "wiki": null
+      },
+      {
+        "name": "Gomuks",
+        "aliases": [
+          "Gomuks Matrix"
+        ],
+        "tier": 5,
+        "desc": "Gomuks is a terminal-based Matrix client written in Go.",
+        "url": "https://github.com/gomuks/gomuks",
+        "wiki": null
+      },
+      {
+        "name": "Convos",
+        "aliases": [
+          "Convos IRC"
+        ],
+        "tier": 5,
+        "desc": "Convos is a web-based IRC client that keeps connections alive.",
+        "url": "https://convos.chat/",
+        "wiki": null
+      },
+      {
+        "name": "Hydrogen",
+        "aliases": [
+          "Hydrogen Matrix"
+        ],
+        "tier": 5,
+        "desc": "Hydrogen is a lightweight Matrix web client maintained by Element.",
+        "url": "https://github.com/element-hq/hydrogen-web",
+        "wiki": null
+      }
+    ],
+    "selfhosted": [
+      {
+        "name": "Seerr",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Seerr is a self-hosted media discovery and request manager for Jellyfin, Plex, and Emby.",
+        "url": "https://seerr.dev/",
+        "wiki": null
+      },
+      {
+        "name": "Kyoo",
+        "aliases": [
+          "Kyoo media server"
+        ],
+        "tier": 6,
+        "desc": "Kyoo is a self-hosted media server for movies, TV series, and anime.",
+        "url": "https://github.com/zoriya/Kyoo",
+        "wiki": null
+      },
+      {
+        "name": "Bazarr",
+        "aliases": [
+          "Bazarr subtitles"
+        ],
+        "tier": 4,
+        "desc": "Bazarr is a self-hosted companion app for Sonarr and Radarr that manages subtitles.",
+        "url": "https://www.bazarr.media/",
+        "wiki": null
+      },
+      {
+        "name": "Mylar3",
+        "aliases": [
+          "Mylar"
+        ],
+        "tier": 5,
+        "desc": "Mylar3 is a self-hosted comic book downloader and organizer for CBZ and CBR files.",
+        "url": "https://github.com/mylar3/mylar3",
+        "wiki": null
+      },
+      {
+        "name": "Ubooquity",
+        "aliases": [
+          "Ubooquity server"
+        ],
+        "tier": 5,
+        "desc": "Ubooquity is a self-hosted comic book and ebook server with a web reader.",
+        "url": "https://vaemendis.net/ubooquity/",
+        "wiki": null
+      },
+      {
+        "name": "Suwayomi",
+        "aliases": [
+          "Tachidesk",
+          "Suwayomi Server"
+        ],
+        "tier": 5,
+        "desc": "Suwayomi is a self-hosted manga server and reader, formerly known as Tachidesk.",
+        "url": "https://github.com/Suwayomi/Suwayomi-Server",
+        "wiki": null
+      },
+      {
+        "name": "Lanraragi",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Lanraragi is a self-hosted web application for archiving and reading manga and doujinshi.",
+        "url": "https://github.com/Difegue/LANraragi",
+        "wiki": null
+      },
+      {
+        "name": "Gonic",
+        "aliases": [
+          "Gonic music server"
+        ],
+        "tier": 6,
+        "desc": "Gonic is a self-hosted music streaming server that implements the Subsonic API.",
+        "url": "https://github.com/sentriz/gonic",
+        "wiki": null
+      },
+      {
+        "name": "mStream",
+        "aliases": [
+          "mStream music"
+        ],
+        "tier": 5,
+        "desc": "mStream is a self-hosted music streaming server with a web player.",
+        "url": "https://mstream.io/",
+        "wiki": null
+      },
+      {
+        "name": "Photoview",
+        "aliases": [
+          "Photoview gallery"
+        ],
+        "tier": 5,
+        "desc": "Photoview is a self-hosted photo gallery that scans local folders and serves them in a web interface.",
+        "url": "https://photoview.github.io/",
+        "wiki": null
+      },
+      {
+        "name": "Teedy",
+        "aliases": [
+          "Teedy DMS"
+        ],
+        "tier": 6,
+        "desc": "Teedy is a self-hosted document management system with OCR and full-text search.",
+        "url": "https://teedy.io/",
+        "wiki": null
+      },
+      {
+        "name": "HedgeDoc",
+        "aliases": [],
+        "tier": 4,
+        "desc": "HedgeDoc is a self-hosted collaborative Markdown editor with real-time editing.",
+        "url": "https://hedgedoc.org/",
+        "wiki": null
+      },
+      {
+        "name": "CryptPad",
+        "aliases": [],
+        "tier": 4,
+        "desc": "CryptPad is a self-hosted end-to-end encrypted collaborative document suite.",
+        "url": "https://cryptpad.org/",
+        "wiki": null
+      },
+      {
+        "name": "Docmost",
+        "aliases": [
+          "Docmost wiki"
+        ],
+        "tier": 5,
+        "desc": "Docmost is a self-hosted collaborative wiki and documentation platform.",
+        "url": "https://docmost.com/",
+        "wiki": null
+      },
+      {
+        "name": "Memos",
+        "aliases": [
+          "Memos app"
+        ],
+        "tier": 4,
+        "desc": "Memos is a self-hosted note-taking app that presents notes as a personal timeline.",
+        "url": "https://usememos.com/",
+        "wiki": null
+      }
+    ],
+    "dns": [
+      {
+        "name": "Akamai Edge DNS",
+        "aliases": [
+          "Akamai DNS",
+          "Edge DNS"
+        ],
+        "tier": 4,
+        "desc": "Akamai Edge DNS is Akamai's managed authoritative DNS service.",
+        "url": "https://www.akamai.com/products/edge-dns",
+        "wiki": null
+      },
+      {
+        "name": "Oracle Cloud DNS",
+        "aliases": [
+          "OCI DNS",
+          "Oracle DNS"
+        ],
+        "tier": 4,
+        "desc": "Oracle Cloud DNS is the managed DNS service in Oracle Cloud Infrastructure.",
+        "url": "https://www.oracle.com/cloud/networking/dns/",
+        "wiki": null
+      },
+      {
+        "name": "DNS Made Easy",
+        "aliases": [],
+        "tier": 4,
+        "desc": "DNS Made Easy is a managed DNS provider owned by DigiCert.",
+        "url": "https://dnsmadeeasy.com/",
+        "wiki": null
+      },
+      {
+        "name": "ClouDNS",
+        "aliases": [],
+        "tier": 4,
+        "desc": "ClouDNS is a managed DNS and dynamic DNS provider based in Bulgaria.",
+        "url": "https://www.cloudns.net/",
+        "wiki": null
+      },
+      {
+        "name": "Bunny DNS",
+        "aliases": [
+          "Bunny.net DNS"
+        ],
+        "tier": 5,
+        "desc": "Bunny DNS is a scriptable DNS hosting service from Bunny.net.",
+        "url": "https://bunny.net/dns/",
+        "wiki": null
+      },
+      {
+        "name": "deSEC",
+        "aliases": [
+          "desec.io"
+        ],
+        "tier": 5,
+        "desc": "deSEC is a free DNS hosting service focused on DNSSEC.",
+        "url": "https://desec.io/",
+        "wiki": null
+      },
+      {
+        "name": "FreeDNS",
+        "aliases": [
+          "afraid.org"
+        ],
+        "tier": 4,
+        "desc": "FreeDNS is a free dynamic and static DNS hosting service run by afraid.org.",
+        "url": "https://freedns.afraid.org/",
+        "wiki": null
+      },
+      {
+        "name": "Duck DNS",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Duck DNS is a free dynamic DNS service for pointing a hostname at a changing IP address.",
+        "url": "https://www.duckdns.org/",
+        "wiki": null
+      },
+      {
+        "name": "DNS.WATCH",
+        "aliases": [],
+        "tier": 5,
+        "desc": "DNS.WATCH is a free public recursive DNS resolver based in Germany.",
+        "url": "https://dns.watch/",
+        "wiki": null
+      },
+      {
+        "name": "Nominet",
+        "aliases": [
+          "Nominet UK"
+        ],
+        "tier": 5,
+        "desc": "Nominet is the registry operator for .uk domain names.",
+        "url": "https://www.nominet.uk/",
+        "wiki": null
+      },
+      {
+        "name": "DENIC",
+        "aliases": [
+          "DENIC eG"
+        ],
+        "tier": 5,
+        "desc": "DENIC is the registry operator for .de domain names.",
+        "url": "https://www.denic.de/en/",
+        "wiki": null
+      },
+      {
+        "name": "SIDN",
+        "aliases": [
+          "SIDN.nl"
+        ],
+        "tier": 5,
+        "desc": "SIDN is the registry operator for .nl domain names.",
+        "url": "https://www.sidn.nl/en",
+        "wiki": null
+      }
+    ],
+    "registrar": [
+      {
+        "name": "Spaceship",
+        "aliases": [
+          "Spaceship Domains"
+        ],
+        "tier": 4,
+        "desc": "Spaceship is a domain registrar and web services brand from Namecheap.",
+        "url": "https://www.spaceship.com/",
+        "wiki": null
+      },
+      {
+        "name": "101domain",
+        "aliases": [],
+        "tier": 4,
+        "desc": "101domain is an international domain registrar specializing in country-code domains.",
+        "url": "https://www.101domain.com/",
+        "wiki": null
+      },
+      {
+        "name": "EuroDNS",
+        "aliases": [],
+        "tier": 4,
+        "desc": "EuroDNS is a European domain registrar based in Luxembourg.",
+        "url": "https://www.eurodns.com/",
+        "wiki": null
+      },
+      {
+        "name": "Blacknight",
+        "aliases": [
+          "Blacknight Solutions"
+        ],
+        "tier": 5,
+        "desc": "Blacknight is an Irish domain registrar and web hosting company.",
+        "url": "https://www.blacknight.com/",
+        "wiki": null
+      },
+      {
+        "name": "Marcaria",
+        "aliases": [
+          "Marcaria.com"
+        ],
+        "tier": 5,
+        "desc": "Marcaria is an international domain and trademark registration service.",
+        "url": "https://www.marcaria.com/",
+        "wiki": null
+      },
+      {
+        "name": "SafeNames",
+        "aliases": [],
+        "tier": 5,
+        "desc": "SafeNames is a corporate domain registrar and brand protection service.",
+        "url": "https://www.safenames.com/",
+        "wiki": null
+      },
+      {
+        "name": "Com Laude",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Com Laude is a corporate domain name management and brand protection registrar.",
+        "url": "https://www.comlaude.com/",
+        "wiki": null
+      },
+      {
+        "name": "MarkMonitor",
+        "aliases": [],
+        "tier": 4,
+        "desc": "MarkMonitor is a corporate domain registrar and brand protection company.",
+        "url": "https://www.markmonitor.com/",
+        "wiki": null
+      },
+      {
+        "name": "CSC Domains",
+        "aliases": [
+          "CSC Corporate Domains"
+        ],
+        "tier": 5,
+        "desc": "CSC Domains is a corporate domain name management and brand protection service.",
+        "url": "https://www.cscdbs.com/",
+        "wiki": null
+      },
+      {
+        "name": "Crazy Domains",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Crazy Domains is an Australian domain registrar and web hosting company.",
+        "url": "https://www.crazydomains.com/",
+        "wiki": null
+      },
+      {
+        "name": "Realtime Register",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Realtime Register is a wholesale domain registrar based in the Netherlands.",
+        "url": "https://www.realtimeregister.com/",
+        "wiki": null
+      },
+      {
+        "name": "Openprovider",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Openprovider is a wholesale domain registrar based in the Netherlands.",
+        "url": "https://www.openprovider.com/",
+        "wiki": null
+      }
+    ],
+    "license": [
+      {
+        "name": "SIL Open Font License",
+        "aliases": [
+          "OFL",
+          "Open Font License"
+        ],
+        "tier": 3,
+        "desc": "The SIL Open Font License is a free license for fonts that permits use, modification, and redistribution.",
+        "url": "https://openfontlicense.org/",
+        "wiki": null
+      },
+      {
+        "name": "GNU Free Documentation License",
+        "aliases": [
+          "GFDL",
+          "GNU FDL"
+        ],
+        "tier": 3,
+        "desc": "The GNU Free Documentation License is a copyleft license from the Free Software Foundation for documentation.",
+        "url": "https://www.gnu.org/licenses/fdl-1.3.html",
+        "wiki": null
+      },
+      {
+        "name": "Open Database License",
+        "aliases": [
+          "ODbL",
+          "Open Data Commons ODbL"
+        ],
+        "tier": 4,
+        "desc": "The Open Database License is an open license for databases that requires attribution and share-alike.",
+        "url": "https://opendatacommons.org/licenses/odbl/",
+        "wiki": null
+      },
+      {
+        "name": "LaTeX Project Public License",
+        "aliases": [
+          "LPPL"
+        ],
+        "tier": 5,
+        "desc": "The LaTeX Project Public License is the license used by the LaTeX project for packages and related software.",
+        "url": "https://www.latex-project.org/lppl/",
+        "wiki": null
+      },
+      {
+        "name": "Apple Public Source License",
+        "aliases": [
+          "APSL"
+        ],
+        "tier": 5,
+        "desc": "The Apple Public Source License is Apple's open-source license used for some of its software.",
+        "url": "https://opensource.apple.com/apsl/",
+        "wiki": null
+      },
+      {
+        "name": "Blue Oak Model License",
+        "aliases": [
+          "Blue Oak"
+        ],
+        "tier": 5,
+        "desc": "The Blue Oak Model License is a permissive open-source license designed as a modern alternative to MIT and Apache.",
+        "url": "https://blueoakcouncil.org/license/1.0.0",
+        "wiki": null
+      },
+      {
+        "name": "PostgreSQL License",
+        "aliases": [
+          "Postgres License"
+        ],
+        "tier": 5,
+        "desc": "The PostgreSQL License is a permissive license similar to MIT used by PostgreSQL.",
+        "url": "https://www.postgresql.org/about/licence/",
+        "wiki": null
+      },
+      {
+        "name": "NCSA Open Source License",
+        "aliases": [
+          "NCSA License"
+        ],
+        "tier": 5,
+        "desc": "The NCSA Open Source License is a permissive license developed at the University of Illinois.",
+        "url": "https://opensource.org/license/ncsa",
+        "wiki": null
+      },
+      {
+        "name": "CeCILL",
+        "aliases": [
+          "CeCILL 2.1"
+        ],
+        "tier": 5,
+        "desc": "CeCILL is a French free software license compatible with the GNU GPL.",
+        "url": "https://opensource.org/license/CeCILL-2.1",
+        "wiki": null
+      },
+      {
+        "name": "Hippocratic License",
+        "aliases": [
+          "Hippocratic License 3.0",
+          "HL3"
+        ],
+        "tier": 4,
+        "desc": "The Hippocratic License is a source-available license that adds ethical use restrictions.",
+        "url": "https://firstdonoharm.dev/",
+        "wiki": null
+      },
+      {
+        "name": "Mulan Permissive Software License",
+        "aliases": [
+          "MulanPSL",
+          "Mulan PSL 2.0"
+        ],
+        "tier": 5,
+        "desc": "The Mulan Permissive Software License is a permissive license developed in China and approved by OSI.",
+        "url": "https://opensource.org/license/MulanPSL-2.0",
+        "wiki": null
+      },
+      {
+        "name": "BSD-1-Clause",
+        "aliases": [
+          "BSD 1-Clause"
+        ],
+        "tier": 5,
+        "desc": "The BSD-1-Clause license is a permissive BSD license that requires only retention of the copyright notice.",
+        "url": "https://opensource.org/license/bsd-1-clause",
+        "wiki": null
+      }
+    ],
+    "social": [
+      {
+        "name": "Telegram",
+        "aliases": [
+          "Telegram Messenger"
+        ],
+        "tier": 1,
+        "desc": "Telegram is a cloud-based messaging app known for channels, groups, and bots.",
+        "url": "https://telegram.org/",
+        "wiki": null
+      },
+      {
+        "name": "WhatsApp",
+        "aliases": [
+          "Whats App"
+        ],
+        "tier": 1,
+        "desc": "WhatsApp is a messaging app owned by Meta Platforms.",
+        "url": "https://www.whatsapp.com/",
+        "wiki": null
+      },
+      {
+        "name": "Gab",
+        "aliases": [
+          "Gab Social"
+        ],
+        "tier": 3,
+        "desc": "Gab is a social network launched in 2016 and known for its free-speech stance.",
+        "url": "https://gab.com/",
+        "wiki": null
+      },
+      {
+        "name": "Parler",
+        "aliases": [
+          "Parler Social"
+        ],
+        "tier": 3,
+        "desc": "Parler is a social network launched in 2018 and popular with US conservatives.",
+        "url": "https://www.parler.com/",
+        "wiki": null
+      },
+      {
+        "name": "Gettr",
+        "aliases": [],
+        "tier": 3,
+        "desc": "Gettr is a social media platform launched in 2021 by allies of Donald Trump.",
+        "url": "https://gettr.com/",
+        "wiki": null
+      },
+      {
+        "name": "Minds",
+        "aliases": [
+          "Minds.com"
+        ],
+        "tier": 4,
+        "desc": "Minds is an open-source social network focused on free speech and creator monetization.",
+        "url": "https://www.minds.com/",
+        "wiki": null
+      },
+      {
+        "name": "MeWe",
+        "aliases": [
+          "MeWe Social"
+        ],
+        "tier": 3,
+        "desc": "MeWe is a social network marketed as privacy-focused and ad-free.",
+        "url": "https://mewe.com/",
+        "wiki": null
+      },
+      {
+        "name": "Odnoklassniki",
+        "aliases": [
+          "OK.ru",
+          "Odnoklassniki.ru"
+        ],
+        "tier": 3,
+        "desc": "Odnoklassniki is a Russian social network for classmates and friends.",
+        "url": "https://ok.ru/",
+        "wiki": null
+      },
+      {
+        "name": "Quora",
+        "aliases": [
+          "Quora.com"
+        ],
+        "tier": 2,
+        "desc": "Quora is a question-and-answer platform where users ask and answer questions.",
+        "url": "https://www.quora.com/",
+        "wiki": null
+      },
+      {
+        "name": "9GAG",
+        "aliases": [
+          "9GAG.com"
+        ],
+        "tier": 3,
+        "desc": "9GAG is a social content platform for user-posted memes and images.",
+        "url": "https://9gag.com/",
+        "wiki": null
+      },
+      {
+        "name": "Xiaohongshu",
+        "aliases": [
+          "RedNote",
+          "Little Red Book"
+        ],
+        "tier": 3,
+        "desc": "Xiaohongshu is a Chinese social commerce app known internationally as RedNote.",
+        "url": "https://en.wikipedia.org/wiki/Xiaohongshu",
+        "wiki": null
+      },
+      {
+        "name": "Firefish",
+        "aliases": [
+          "Calckey"
+        ],
+        "tier": 5,
+        "desc": "Firefish is an open-source federated social network, formerly known as Calckey.",
+        "url": "https://joinfirefish.org/",
+        "wiki": null
+      }
+    ],
+    "pride": [
+      {
+        "name": "Sarah Jamie Lewis",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Sarah Jamie Lewis is a privacy and anonymity researcher and executive director of the Open Privacy Research Society.",
+        "url": "https://en.wikipedia.org/wiki/Sarah_Jamie_Lewis",
+        "wiki": null
+      },
+      {
+        "name": "Kate Starbird",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Kate Starbird is an American computer scientist at the University of Washington who studies online misinformation and crisis informatics.",
+        "url": "https://en.wikipedia.org/wiki/Kate_Starbird",
+        "wiki": null
+      },
+      {
+        "name": "Pamela Zave",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Pamela Zave is an American computer scientist at Princeton University known for work on networking, protocol modeling, and requirements engineering.",
+        "url": "https://en.wikipedia.org/wiki/Pamela_Zave",
+        "wiki": null
+      },
+      {
+        "name": "Luca Trevisan",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Luca Trevisan was an Italian computer scientist known for contributions to theoretical computer science and pseudorandomness.",
+        "url": "https://en.wikipedia.org/wiki/Luca_Trevisan",
+        "wiki": null
+      },
+      {
+        "name": "Christopher Wylie",
+        "aliases": [],
+        "tier": 3,
+        "desc": "Christopher Wylie is a British-Canadian data consultant and the whistleblower who exposed Cambridge Analytica's data harvesting.",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Wylie",
+        "wiki": null
+      },
+      {
+        "name": "Peter Scott-Morgan",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Peter Scott-Morgan was an English-American robotics expert and author known for using technology to extend his life after an ALS diagnosis.",
+        "url": "https://en.wikipedia.org/wiki/Peter_Scott-Morgan",
+        "wiki": null
+      }
+    ]
+  }
+}
