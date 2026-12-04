@@ -1,0 +1,15 @@
+{
+  "name": "Egg",
+  "aliases": [
+    "Python egg"
+  ],
+  "trap": false,
+  "desc": "Egg is a legacy Python package format that preceded the wheel format.",
+  "wiki": null,
+  "url": "https://setuptools.pypa.io/en/latest/deprecated/python_eggs.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-20"
+}

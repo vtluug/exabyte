@@ -1,0 +1,13 @@
+{
+  "name": "Xplico",
+  "aliases": [],
+  "trap": false,
+  "desc": "Xplico is an open-source network forensics tool that extracts application data from packet captures.",
+  "wiki": "Xplico",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-22"
+}

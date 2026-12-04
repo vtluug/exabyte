@@ -1,0 +1,17 @@
+{
+  "id": "cdn",
+  "prompt": "Name a CDN",
+  "short": "CDN",
+  "invalid": [
+    {
+      "match": [
+        "cdn",
+        "content delivery network",
+        "content distribution network",
+        "edge network",
+        "network"
+      ],
+      "message": "That is not a specific CDN."
+    }
+  ]
+}

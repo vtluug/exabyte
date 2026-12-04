@@ -1,0 +1,15 @@
+{
+  "name": "EAR",
+  "aliases": [
+    "Enterprise Archive"
+  ],
+  "trap": false,
+  "desc": "EAR is a Java archive that packages enterprise applications for application servers.",
+  "wiki": "EAR (file format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-19"
+}

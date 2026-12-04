@@ -1,0 +1,17 @@
+{
+  "name": "Daisy chain topology",
+  "aliases": [
+    "daisy chain",
+    "daisy-chain network",
+    "Daisy chain"
+  ],
+  "trap": false,
+  "desc": "A daisy chain topology connects devices in series, with each device linked to the next.",
+  "wiki": "Daisy chain (electrical engineering)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-7"
+}

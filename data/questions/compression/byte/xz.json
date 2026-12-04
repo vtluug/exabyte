@@ -1,0 +1,15 @@
+{
+  "name": "XZ",
+  "aliases": [
+    "xz utils"
+  ],
+  "trap": false,
+  "desc": "XZ is a compressed file format and utility that typically uses LZMA2.",
+  "wiki": "XZ Utils",
+  "url": "https://tukaani.org/xz/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "compression-5"
+}

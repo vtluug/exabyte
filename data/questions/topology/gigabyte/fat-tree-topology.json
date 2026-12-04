@@ -1,0 +1,17 @@
+{
+  "name": "Fat tree topology",
+  "aliases": [
+    "fat tree",
+    "fat tree network",
+    "Fat tree"
+  ],
+  "trap": false,
+  "desc": "A fat tree topology increases bandwidth toward the root of a switch tree to avoid bottlenecks.",
+  "wiki": "Fat tree",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-10"
+}

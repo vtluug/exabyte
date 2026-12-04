@@ -1,0 +1,15 @@
+{
+  "name": "XML",
+  "aliases": [
+    "Extensible Markup Language"
+  ],
+  "trap": false,
+  "desc": "XML is a markup language that uses nested elements to represent structured configuration data.",
+  "wiki": "XML",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-4"
+}

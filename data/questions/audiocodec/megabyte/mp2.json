@@ -1,0 +1,15 @@
+{
+  "name": "MP2",
+  "aliases": [
+    "MPEG-1 Audio Layer II"
+  ],
+  "trap": false,
+  "desc": "MP2 is the MPEG-1 Audio Layer II lossy codec used in broadcasting and video.",
+  "wiki": "MPEG-1 Audio Layer II",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-16"
+}

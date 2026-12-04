@@ -1,0 +1,15 @@
+{
+  "name": "Materialize",
+  "aliases": [
+    "Materialize CSS"
+  ],
+  "trap": false,
+  "desc": "Materialize is a responsive CSS framework based on Google's Material Design guidelines.",
+  "wiki": null,
+  "url": "https://materializecss.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-6"
+}

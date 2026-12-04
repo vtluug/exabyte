@@ -1,0 +1,15 @@
+{
+  "name": "video/mp4",
+  "aliases": [
+    "MP4"
+  ],
+  "trap": false,
+  "desc": "video/mp4 is the standard MIME type for MP4 video files.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/video/mp4",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-18"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "960 Grid System",
+  "aliases": [
+    "960.gs",
+    "960 Grid"
+  ],
+  "trap": false,
+  "desc": "The 960 Grid System is an early CSS framework that provides a fixed 960-pixel grid for page layouts.",
+  "wiki": null,
+  "url": "https://960.gs/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-14"
+}

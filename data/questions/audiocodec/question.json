@@ -1,0 +1,24 @@
+{
+  "id": "audiocodec",
+  "prompt": "Name an audio codec",
+  "short": "Audio codec",
+  "invalid": [
+    {
+      "match": [
+        "audio",
+        "codec",
+        "format",
+        "compression",
+        "sound",
+        "music",
+        "container",
+        "file",
+        "extension",
+        "streaming",
+        "bitrate",
+        "bluetooth"
+      ],
+      "message": "That is not a specific audio codec."
+    }
+  ]
+}

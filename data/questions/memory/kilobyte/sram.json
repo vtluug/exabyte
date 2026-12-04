@@ -1,0 +1,15 @@
+{
+  "name": "SRAM",
+  "aliases": [
+    "static random-access memory"
+  ],
+  "trap": false,
+  "desc": "SRAM stores each bit in a bistable flip-flop circuit and does not need periodic refresh.",
+  "wiki": "Static random-access memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-12"
+}

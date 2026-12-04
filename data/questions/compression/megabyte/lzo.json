@@ -1,0 +1,15 @@
+{
+  "name": "LZO",
+  "aliases": [
+    "LZO compression"
+  ],
+  "trap": false,
+  "desc": "LZO is a lossless compression algorithm designed for fast decompression with a small memory footprint.",
+  "wiki": null,
+  "url": "https://www.oberhumer.com/opensource/lzo/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-16"
+}

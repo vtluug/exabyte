@@ -1,0 +1,15 @@
+{
+  "name": "AAC",
+  "aliases": [
+    "Advanced Audio Coding"
+  ],
+  "trap": false,
+  "desc": "AAC is a lossy audio codec standardized by ISO/IEC and widely used in streaming and mobile devices.",
+  "wiki": "Advanced Audio Coding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-1"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Point-to-point topology",
+  "aliases": [
+    "point to point network",
+    "point-to-point link",
+    "Point-to-point"
+  ],
+  "trap": false,
+  "desc": "A point-to-point topology provides a dedicated link between exactly two communicating devices.",
+  "wiki": "Point-to-point (telecommunications)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-9"
+}

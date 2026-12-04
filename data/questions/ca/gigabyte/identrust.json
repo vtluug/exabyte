@@ -1,0 +1,13 @@
+{
+  "name": "IdenTrust",
+  "aliases": [],
+  "trap": false,
+  "desc": "IdenTrust is a certificate authority known for cross-signing Let's Encrypt's root certificate.",
+  "wiki": "IdenTrust",
+  "url": "https://www.identrust.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-15"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Thread",
+  "aliases": [
+    "Thread protocol",
+    "Thread networking"
+  ],
+  "trap": false,
+  "desc": "Thread is an IPv6-based low-power wireless mesh networking standard for smart home devices.",
+  "wiki": "Thread (network protocol)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-15"
+}

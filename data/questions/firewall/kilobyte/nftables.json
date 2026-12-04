@@ -1,0 +1,15 @@
+{
+  "name": "nftables",
+  "aliases": [
+    "nf tables"
+  ],
+  "trap": false,
+  "desc": "nftables is the modern Linux kernel packet filtering framework that replaces iptables.",
+  "wiki": "Nftables",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-11"
+}

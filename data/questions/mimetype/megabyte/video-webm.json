@@ -1,0 +1,15 @@
+{
+  "name": "video/webm",
+  "aliases": [
+    "WebM"
+  ],
+  "trap": false,
+  "desc": "video/webm is the standard MIME type for WebM video files.",
+  "wiki": null,
+  "url": "https://www.webmproject.org/docs/container/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-30"
+}

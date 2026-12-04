@@ -1,0 +1,13 @@
+{
+  "name": "Markdown",
+  "aliases": [],
+  "trap": false,
+  "desc": "Markdown is a lightweight markup language for creating formatted text using a plain-text editor.",
+  "wiki": "Markdown",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-2"
+}

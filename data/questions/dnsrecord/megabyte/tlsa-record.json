@@ -1,0 +1,16 @@
+{
+  "name": "TLSA record",
+  "aliases": [
+    "TLS Association record",
+    "TLSA"
+  ],
+  "trap": false,
+  "desc": "A TLSA record associates a TLS certificate or public key with a domain name for DANE.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc6698",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-20"
+}

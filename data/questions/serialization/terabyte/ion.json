@@ -1,0 +1,15 @@
+{
+  "name": "Ion",
+  "aliases": [
+    "Amazon Ion"
+  ],
+  "trap": false,
+  "desc": "Amazon Ion is a richly typed data serialization format with both text and binary representations.",
+  "wiki": null,
+  "url": "https://amazon-ion.github.io/ion-docs/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-23"
+}

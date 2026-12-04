@@ -1,0 +1,15 @@
+{
+  "name": "Bencode",
+  "aliases": [
+    "bencoding"
+  ],
+  "trap": false,
+  "desc": "Bencode is a simple binary encoding format used by BitTorrent for metadata and torrent files.",
+  "wiki": "Bencode",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-18"
+}

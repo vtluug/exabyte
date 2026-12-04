@@ -1,0 +1,13 @@
+{
+  "name": "mdBook",
+  "aliases": [],
+  "trap": false,
+  "desc": "mdBook is a documentation generator that creates online books and docs from Markdown files.",
+  "wiki": null,
+  "url": "https://rust-lang.github.io/mdBook/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-11"
+}

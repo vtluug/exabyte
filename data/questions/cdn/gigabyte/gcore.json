@@ -1,0 +1,15 @@
+{
+  "name": "Gcore",
+  "aliases": [
+    "Gcore CDN"
+  ],
+  "trap": false,
+  "desc": "Gcore is a cloud and edge provider offering a global CDN along with cloud computing and security services.",
+  "wiki": "Gcore",
+  "url": "https://gcore.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-14"
+}

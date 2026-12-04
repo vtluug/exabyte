@@ -1,0 +1,15 @@
+{
+  "name": "Embedded OpenType",
+  "aliases": [
+    "EOT"
+  ],
+  "trap": false,
+  "desc": "EOT is Microsoft's embedded font format for Internet Explorer.",
+  "wiki": "Embedded OpenType",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-7"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Entrust",
+  "aliases": [
+    "Entrust Datacard"
+  ],
+  "trap": false,
+  "desc": "Entrust is a cybersecurity company that operates a certificate authority and provides PKI and identity services.",
+  "wiki": "Entrust",
+  "url": "https://www.entrust.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-3"
+}

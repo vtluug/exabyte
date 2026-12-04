@@ -1,0 +1,16 @@
+{
+  "name": "MX record",
+  "aliases": [
+    "Mail Exchange record",
+    "MX"
+  ],
+  "trap": false,
+  "desc": "An MX record specifies the mail servers responsible for receiving email for a domain.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1035#section-3.3.9",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-4"
+}

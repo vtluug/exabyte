@@ -1,0 +1,15 @@
+{
+  "name": "C-V2X",
+  "aliases": [
+    "Cellular V2X"
+  ],
+  "trap": false,
+  "desc": "C-V2X is a cellular vehicle-to-everything communication standard.",
+  "wiki": "Cellular V2X",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "wireless-19"
+}

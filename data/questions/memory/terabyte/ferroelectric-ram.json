@@ -1,0 +1,16 @@
+{
+  "name": "Ferroelectric RAM",
+  "aliases": [
+    "FeRAM",
+    "ferroelectric random-access memory"
+  ],
+  "trap": false,
+  "desc": "FeRAM stores data using the polarization of a ferroelectric material and is non-volatile and fast.",
+  "wiki": "Ferroelectric RAM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-24"
+}

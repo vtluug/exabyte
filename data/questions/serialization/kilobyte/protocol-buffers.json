@@ -1,0 +1,16 @@
+{
+  "name": "Protocol Buffers",
+  "aliases": [
+    "protobuf",
+    "protobufs"
+  ],
+  "trap": false,
+  "desc": "Protocol Buffers is a language-neutral binary serialization format developed by Google.",
+  "wiki": null,
+  "url": "https://protobuf.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-6"
+}

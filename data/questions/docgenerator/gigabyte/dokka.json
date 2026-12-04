@@ -1,0 +1,13 @@
+{
+  "name": "Dokka",
+  "aliases": [],
+  "trap": false,
+  "desc": "Dokka is JetBrains' documentation engine for Kotlin that generates API docs in HTML and other formats.",
+  "wiki": "Dokka",
+  "url": "https://kotlinlang.org/docs/dokka-introduction.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-15"
+}

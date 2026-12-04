@@ -1,0 +1,16 @@
+{
+  "name": "VMware Blast",
+  "aliases": [
+    "Blast Extreme",
+    "VMware Blast Extreme"
+  ],
+  "trap": false,
+  "desc": "VMware Blast Extreme is a remote display protocol used by Omnissa Horizon for virtual desktops and applications.",
+  "wiki": "Omnissa Horizon",
+  "url": "https://en.wikipedia.org/wiki/Omnissa_Horizon",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-10"
+}

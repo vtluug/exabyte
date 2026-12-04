@@ -1,0 +1,16 @@
+{
+  "name": "RRSIG record",
+  "aliases": [
+    "Resource Record Signature record",
+    "RRSIG"
+  ],
+  "trap": false,
+  "desc": "An RRSIG record contains a DNSSEC signature covering a set of resource records.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4034#section-3",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-17"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "DNxHD",
+  "aliases": [
+    "Avid DNxHD"
+  ],
+  "trap": false,
+  "desc": "DNxHD is Avid's intermediate video codec for professional editing.",
+  "wiki": "Avid DNxHD",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-7"
+}

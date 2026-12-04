@@ -1,0 +1,15 @@
+{
+  "name": "WAR",
+  "aliases": [
+    "Web Application Archive"
+  ],
+  "trap": false,
+  "desc": "WAR is a Java web application archive deployed to servlet containers.",
+  "wiki": "WAR (file format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-17"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Thin-film transistor",
+  "aliases": [
+    "TFT",
+    "TFT display"
+  ],
+  "trap": false,
+  "desc": "A thin-film transistor is a field-effect transistor used as the switching element in active-matrix displays.",
+  "wiki": "Thin-film transistor",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-14"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "HTML",
+  "aliases": [
+    "HyperText Markup Language"
+  ],
+  "trap": false,
+  "desc": "HTML is the standard markup language for creating web pages and web applications.",
+  "wiki": "HTML",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-1"
+}

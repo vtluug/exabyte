@@ -1,0 +1,16 @@
+{
+  "name": "Star topology",
+  "aliases": [
+    "star network",
+    "Star"
+  ],
+  "trap": false,
+  "desc": "A star topology connects every node to a central device such as a switch or hub.",
+  "wiki": "Star network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-3"
+}

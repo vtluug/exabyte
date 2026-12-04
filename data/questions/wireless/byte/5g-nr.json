@@ -1,0 +1,17 @@
+{
+  "name": "5G NR",
+  "aliases": [
+    "5G",
+    "New Radio",
+    "5G New Radio"
+  ],
+  "trap": false,
+  "desc": "5G NR is the radio access technology standard for fifth-generation cellular networks.",
+  "wiki": "5G NR",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-1"
+}

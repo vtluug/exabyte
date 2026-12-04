@@ -1,0 +1,13 @@
+{
+  "name": "Javadoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "Javadoc is Oracle's documentation generator that produces HTML API documentation from Java source comments.",
+  "wiki": "Javadoc",
+  "url": "https://docs.oracle.com/en/java/javase/21/docs/specs/man/javadoc.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-2"
+}

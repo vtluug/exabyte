@@ -1,0 +1,15 @@
+{
+  "name": "LZFSE",
+  "aliases": [
+    "LZFSE compression"
+  ],
+  "trap": false,
+  "desc": "LZFSE is a lossless compression algorithm developed by Apple that combines LZ77 with entropy coding.",
+  "wiki": null,
+  "url": "https://github.com/lzfse/lzfse",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-19"
+}

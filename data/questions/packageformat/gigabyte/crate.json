@@ -1,0 +1,15 @@
+{
+  "name": "Crate",
+  "aliases": [
+    "Rust crate"
+  ],
+  "trap": false,
+  "desc": "A crate is Rust's package format, containing source code and a manifest.",
+  "wiki": null,
+  "url": "https://doc.rust-lang.org/book/ch07-01-packages-and-crates.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-18"
+}

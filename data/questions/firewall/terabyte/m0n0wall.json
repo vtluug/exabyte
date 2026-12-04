@@ -1,0 +1,16 @@
+{
+  "name": "m0n0wall",
+  "aliases": [
+    "Monowall",
+    "m0n0wall firewall"
+  ],
+  "trap": false,
+  "desc": "m0n0wall is a discontinued FreeBSD-based embedded firewall distribution that inspired pfSense.",
+  "wiki": "M0n0wall",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-25"
+}

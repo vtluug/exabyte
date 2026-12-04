@@ -1,0 +1,16 @@
+{
+  "name": "RFB",
+  "aliases": [
+    "Remote Framebuffer",
+    "Remote Framebuffer Protocol"
+  ],
+  "trap": false,
+  "desc": "Remote Framebuffer is the protocol used by VNC to transmit screen updates and input events.",
+  "wiki": "RFB (protocol)",
+  "url": "https://en.wikipedia.org/wiki/RFB_protocol",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-13"
+}

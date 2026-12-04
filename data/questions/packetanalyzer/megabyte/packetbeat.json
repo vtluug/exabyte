@@ -1,0 +1,13 @@
+{
+  "name": "Packetbeat",
+  "aliases": [],
+  "trap": false,
+  "desc": "Packetbeat is an Elastic lightweight shipper that analyzes network packet data and protocols.",
+  "wiki": null,
+  "url": "https://www.elastic.co/beats/packetbeat",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-15"
+}

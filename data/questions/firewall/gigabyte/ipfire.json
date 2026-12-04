@@ -1,0 +1,15 @@
+{
+  "name": "IPFire",
+  "aliases": [
+    "IPFire firewall"
+  ],
+  "trap": false,
+  "desc": "IPFire is an open-source Linux distribution that provides a firewall and router appliance.",
+  "wiki": "IPFire",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-22"
+}

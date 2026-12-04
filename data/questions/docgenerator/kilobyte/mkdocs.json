@@ -1,0 +1,13 @@
+{
+  "name": "MkDocs",
+  "aliases": [],
+  "trap": false,
+  "desc": "MkDocs is a static site generator designed for building project documentation from Markdown files.",
+  "wiki": "MkDocs",
+  "url": "https://www.mkdocs.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-7"
+}

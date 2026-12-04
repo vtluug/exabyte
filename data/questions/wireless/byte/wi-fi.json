@@ -1,0 +1,16 @@
+{
+  "name": "Wi-Fi",
+  "aliases": [
+    "IEEE 802.11",
+    "WiFi"
+  ],
+  "trap": false,
+  "desc": "Wi-Fi is a family of IEEE 802.11 wireless networking standards for local area networks.",
+  "wiki": "Wi-Fi",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-3"
+}

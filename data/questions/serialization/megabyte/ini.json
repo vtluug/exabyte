@@ -1,0 +1,16 @@
+{
+  "name": "INI",
+  "aliases": [
+    "initialization file",
+    "INI file"
+  ],
+  "trap": false,
+  "desc": "INI is a simple text configuration format organized into sections of key-value pairs.",
+  "wiki": "INI file",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-13"
+}

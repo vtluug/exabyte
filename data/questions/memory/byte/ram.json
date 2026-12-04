@@ -1,0 +1,15 @@
+{
+  "name": "RAM",
+  "aliases": [
+    "random-access memory"
+  ],
+  "trap": false,
+  "desc": "RAM is computer memory that can be read and changed in any order while programs are running.",
+  "wiki": "Random-access memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-5"
+}

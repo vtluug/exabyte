@@ -1,0 +1,15 @@
+{
+  "name": "text/html",
+  "aliases": [
+    "HTML"
+  ],
+  "trap": false,
+  "desc": "text/html is the standard MIME type for HTML documents served on the web.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/text/html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-7"
+}

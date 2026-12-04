@@ -1,0 +1,15 @@
+{
+  "name": "Snort",
+  "aliases": [
+    "Snort IDS"
+  ],
+  "trap": false,
+  "desc": "Snort is an open-source intrusion detection and prevention system that analyzes network packets in real time.",
+  "wiki": "Snort (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-4"
+}

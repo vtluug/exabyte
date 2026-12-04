@@ -1,0 +1,13 @@
+{
+  "name": "AppImage",
+  "aliases": [],
+  "trap": false,
+  "desc": "AppImage is a portable Linux application package that runs without installation.",
+  "wiki": "AppImage",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-6"
+}

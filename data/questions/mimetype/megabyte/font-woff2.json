@@ -1,0 +1,16 @@
+{
+  "name": "font/woff2",
+  "aliases": [
+    "WOFF2",
+    "Web Open Font Format 2"
+  ],
+  "trap": false,
+  "desc": "font/woff2 is the standard MIME type for WOFF2 web fonts.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/font/woff2",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-26"
+}

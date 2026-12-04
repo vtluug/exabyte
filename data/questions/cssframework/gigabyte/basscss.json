@@ -1,0 +1,15 @@
+{
+  "name": "Basscss",
+  "aliases": [
+    "Bass CSS"
+  ],
+  "trap": false,
+  "desc": "Basscss is a low-level CSS toolkit built around immutable utility classes and a modular design.",
+  "wiki": null,
+  "url": "https://basscss.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-15"
+}

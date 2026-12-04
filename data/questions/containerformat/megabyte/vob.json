@@ -1,0 +1,16 @@
+{
+  "name": "VOB",
+  "aliases": [
+    "Video Object",
+    "VOB file"
+  ],
+  "trap": false,
+  "desc": "VOB is the container used for video, audio, and subtitles on DVD-Video discs.",
+  "wiki": "VOB",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-13"
+}

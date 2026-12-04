@@ -1,0 +1,15 @@
+{
+  "name": "BDF",
+  "aliases": [
+    "Glyph Bitmap Distribution Format"
+  ],
+  "trap": false,
+  "desc": "BDF is a bitmap font format used by X11 and early Unix systems.",
+  "wiki": "Glyph Bitmap Distribution Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-10"
+}

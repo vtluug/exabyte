@@ -1,0 +1,13 @@
+{
+  "name": "Amazon Trust Services",
+  "aliases": [],
+  "trap": false,
+  "desc": "Amazon Trust Services is Amazon's certificate authority that issues certificates for AWS services and ACM.",
+  "wiki": null,
+  "url": "https://www.amazontrust.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-13"
+}

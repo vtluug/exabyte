@@ -1,0 +1,15 @@
+{
+  "name": "Liquid-crystal display",
+  "aliases": [
+    "LCD"
+  ],
+  "trap": false,
+  "desc": "A liquid-crystal display uses liquid crystals and polarized light to create images without emitting light directly.",
+  "wiki": "Liquid-crystal display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-2"
+}

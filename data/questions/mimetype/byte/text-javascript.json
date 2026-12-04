@@ -1,0 +1,16 @@
+{
+  "name": "text/javascript",
+  "aliases": [
+    "JavaScript",
+    "JS"
+  ],
+  "trap": false,
+  "desc": "text/javascript is the standard MIME type for JavaScript source code.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/text/javascript",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-8"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "DSRC",
+  "aliases": [
+    "Dedicated Short Range Communications"
+  ],
+  "trap": false,
+  "desc": "DSRC is a short-range wireless standard for vehicle-to-vehicle and roadside communications.",
+  "wiki": "Dedicated short-range communications",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "wireless-20"
+}

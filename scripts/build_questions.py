@@ -308,7 +308,10 @@ def norm(value):
     x = x.replace("c*", " cstar ").replace("f*", " fstar ").replace("a+", " aplus ").replace("&", " and ")
     x = re.sub(r"['’`]", "", x)
     x = re.sub(r"[^a-z0-9]+", " ", x).strip()
-    return " ".join(w for w in x.split() if w not in {"a", "an", "the"})
+    words = x.split()
+    if len(words) == 1 and words[0] == "a":
+        return "a"
+    return " ".join(w for w in words if w not in {"a", "an", "the"})
 
 
 def load_input_names():

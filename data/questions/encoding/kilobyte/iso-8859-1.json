@@ -1,0 +1,15 @@
+{
+  "name": "ISO-8859-1",
+  "aliases": [
+    "Latin-1"
+  ],
+  "trap": false,
+  "desc": "ISO-8859-1 is an 8-bit character encoding covering Western European languages.",
+  "wiki": "ISO/IEC 8859-1",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-3"
+}

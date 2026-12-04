@@ -1,0 +1,15 @@
+{
+  "name": "QEMU",
+  "aliases": [
+    "Quick Emulator"
+  ],
+  "trap": false,
+  "desc": "QEMU is an open-source emulator and virtualizer that can run operating systems for many architectures.",
+  "wiki": "QEMU",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-8"
+}

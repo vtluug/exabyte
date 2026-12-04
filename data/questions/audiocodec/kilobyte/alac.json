@@ -1,0 +1,16 @@
+{
+  "name": "ALAC",
+  "aliases": [
+    "Apple Lossless",
+    "Apple Lossless Audio Codec"
+  ],
+  "trap": false,
+  "desc": "ALAC is Apple's lossless audio codec used in iTunes and Apple Music.",
+  "wiki": "Apple Lossless Audio Codec",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-5"
+}

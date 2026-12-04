@@ -1,0 +1,55 @@
+{
+  "id": "encoding",
+  "prompt": "Name a character encoding",
+  "short": "Character encoding",
+  "invalid": [
+    {
+      "match": [
+        "encoding",
+        "character encoding",
+        "charset",
+        "character set",
+        "code page",
+        "format",
+        "text",
+        "file"
+      ],
+      "message": "That is not a specific character encoding."
+    },
+    {
+      "match": [
+        "unicode",
+        "utf",
+        "ansi",
+        "extended ascii"
+      ],
+      "message": "That is too vague; name a specific character encoding."
+    },
+    {
+      "match": [
+        "base64",
+        "base32",
+        "hex",
+        "hexadecimal",
+        "url encoding",
+        "percent encoding",
+        "quoted printable",
+        "punycode"
+      ],
+      "message": "That is a transfer or representation encoding, not a character encoding."
+    },
+    {
+      "match": [
+        "compression",
+        "encryption",
+        "cipher",
+        "font",
+        "glyph",
+        "locale",
+        "language",
+        "mojibake"
+      ],
+      "message": "That is not a character encoding."
+    }
+  ]
+}

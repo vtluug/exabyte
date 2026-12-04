@@ -1,0 +1,13 @@
+{
+  "name": "tshark",
+  "aliases": [],
+  "trap": false,
+  "desc": "tshark is the command-line version of Wireshark for capturing and analyzing network packets.",
+  "wiki": null,
+  "url": "https://www.wireshark.org/docs/man-pages/tshark.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-6"
+}

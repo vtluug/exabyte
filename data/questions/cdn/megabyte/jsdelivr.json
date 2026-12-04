@@ -1,0 +1,13 @@
+{
+  "name": "jsDelivr",
+  "aliases": [],
+  "trap": false,
+  "desc": "jsDelivr is a free open-source CDN for JavaScript and npm packages that also serves GitHub and WordPress assets.",
+  "wiki": null,
+  "url": "https://www.jsdelivr.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-9"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cssframework",
+  "prompt": "Name a CSS framework",
+  "short": "CSS framework",
+  "invalid": [
+    {
+      "match": [
+        "css",
+        "stylesheet",
+        "style sheet",
+        "style",
+        "framework",
+        "grid",
+        "layout",
+        "sass",
+        "scss",
+        "less",
+        "postcss",
+        "normalize.css",
+        "reset css",
+        "animate.css",
+        "font awesome",
+        "bootswatch",
+        "tailwind ui",
+        "material design",
+        "bootstrap studio"
+      ],
+      "message": "That is not a specific CSS framework."
+    }
+  ]
+}

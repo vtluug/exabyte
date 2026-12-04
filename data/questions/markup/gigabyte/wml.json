@@ -1,0 +1,15 @@
+{
+  "name": "WML",
+  "aliases": [
+    "Wireless Markup Language"
+  ],
+  "trap": false,
+  "desc": "WML is an XML-based markup language for displaying content on mobile devices.",
+  "wiki": "Wireless Markup Language",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-17"
+}

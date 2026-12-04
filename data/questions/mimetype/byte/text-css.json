@@ -1,0 +1,15 @@
+{
+  "name": "text/css",
+  "aliases": [
+    "CSS"
+  ],
+  "trap": false,
+  "desc": "text/css is the standard MIME type for Cascading Style Sheets.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/text/css",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-6"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "MJPEG",
+  "aliases": [
+    "Motion JPEG"
+  ],
+  "trap": false,
+  "desc": "MJPEG is a video codec that compresses each frame as a separate JPEG image.",
+  "wiki": "Motion JPEG",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-9"
+}

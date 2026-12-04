@@ -1,0 +1,15 @@
+{
+  "name": "Thunderbolt",
+  "aliases": [
+    "Thunderbolt interface"
+  ],
+  "trap": false,
+  "desc": "Thunderbolt is a hardware interface that carries PCI Express and DisplayPort signals for fast external storage and displays.",
+  "wiki": "Thunderbolt (interface)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-7"
+}

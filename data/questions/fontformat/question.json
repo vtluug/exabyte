@@ -1,0 +1,24 @@
+{
+  "id": "fontformat",
+  "prompt": "Name a font format",
+  "short": "Font format",
+  "invalid": [
+    {
+      "match": [
+        "font",
+        "typeface",
+        "format",
+        "file",
+        "extension",
+        "typography",
+        "glyph",
+        "glyphs",
+        "character",
+        "letter",
+        "font file",
+        "font format"
+      ],
+      "message": "That is not a specific font format."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Firecracker",
+  "aliases": [],
+  "trap": false,
+  "desc": "Firecracker is a lightweight open-source virtual machine monitor designed for microVMs.",
+  "wiki": "Firecracker (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-17"
+}

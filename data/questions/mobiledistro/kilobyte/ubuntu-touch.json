@@ -1,0 +1,15 @@
+{
+  "name": "Ubuntu Touch",
+  "aliases": [
+    "Ubuntu Phone"
+  ],
+  "trap": false,
+  "desc": "Ubuntu Touch is a mobile version of Ubuntu maintained by the UBports community.",
+  "wiki": "Ubuntu Touch",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-6"
+}

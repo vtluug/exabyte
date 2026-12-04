@@ -1,0 +1,13 @@
+{
+  "name": "Mini-LED",
+  "aliases": [],
+  "trap": false,
+  "desc": "Mini-LED is an LCD backlight technology that uses many small LEDs for finer local dimming.",
+  "wiki": "LED-backlit LCD",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-12"
+}

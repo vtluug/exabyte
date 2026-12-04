@@ -1,0 +1,15 @@
+{
+  "name": "Arkime",
+  "aliases": [
+    "Moloch"
+  ],
+  "trap": false,
+  "desc": "Arkime is an open-source large-scale packet capture and analysis system formerly known as Moloch.",
+  "wiki": null,
+  "url": "https://arkime.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-9"
+}

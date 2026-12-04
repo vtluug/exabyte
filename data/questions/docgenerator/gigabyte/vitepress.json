@@ -1,0 +1,13 @@
+{
+  "name": "VitePress",
+  "aliases": [],
+  "trap": false,
+  "desc": "VitePress is a Vite-powered static site generator for documentation sites built with Vue.",
+  "wiki": null,
+  "url": "https://vitepress.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-18"
+}

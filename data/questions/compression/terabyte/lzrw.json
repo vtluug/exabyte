@@ -1,0 +1,15 @@
+{
+  "name": "LZRW",
+  "aliases": [
+    "Lempel-Ziv-Ross Williams"
+  ],
+  "trap": false,
+  "desc": "LZRW is a family of lossless dictionary compression algorithms designed by Ross Williams.",
+  "wiki": "LZRW",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-26"
+}

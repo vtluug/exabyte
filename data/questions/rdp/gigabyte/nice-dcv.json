@@ -1,0 +1,15 @@
+{
+  "name": "NICE DCV",
+  "aliases": [
+    "DCV"
+  ],
+  "trap": false,
+  "desc": "NICE DCV is a remote display protocol from Amazon used for virtual desktops and high-performance applications.",
+  "wiki": null,
+  "url": "https://aws.amazon.com/hpc/dcv/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-12"
+}

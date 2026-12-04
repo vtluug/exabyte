@@ -1,0 +1,15 @@
+{
+  "name": "SCSI",
+  "aliases": [
+    "Small Computer System Interface"
+  ],
+  "trap": false,
+  "desc": "SCSI is a set of standards for connecting computers to disks, tape drives, and other peripherals.",
+  "wiki": "SCSI",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-5"
+}

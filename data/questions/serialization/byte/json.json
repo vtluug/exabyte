@@ -1,0 +1,15 @@
+{
+  "name": "JSON",
+  "aliases": [
+    "JavaScript Object Notation"
+  ],
+  "trap": false,
+  "desc": "JSON is a text-based data interchange format built on JavaScript object syntax.",
+  "wiki": null,
+  "url": "https://www.json.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-2"
+}

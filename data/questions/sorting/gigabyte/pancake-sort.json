@@ -1,0 +1,16 @@
+{
+  "name": "Pancake sort",
+  "aliases": [
+    "pancake sorting",
+    "Pancake"
+  ],
+  "trap": false,
+  "desc": "Pancake sort sorts by repeatedly reversing prefixes of the list.",
+  "wiki": "Pancake sorting",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-20"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "FBX",
+  "aliases": [
+    "Autodesk FBX",
+    "Filmbox"
+  ],
+  "trap": false,
+  "desc": "FBX is Autodesk's proprietary 3D model and animation exchange format.",
+  "wiki": "FBX",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-3"
+}

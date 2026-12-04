@@ -1,0 +1,15 @@
+{
+  "name": "MessagePack",
+  "aliases": [
+    "msgpack"
+  ],
+  "trap": false,
+  "desc": "MessagePack is a compact binary serialization format for efficient data exchange between languages.",
+  "wiki": null,
+  "url": "https://msgpack.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-5"
+}

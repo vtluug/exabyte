@@ -1,0 +1,15 @@
+{
+  "name": "EDN",
+  "aliases": [
+    "Extensible Data Notation"
+  ],
+  "trap": false,
+  "desc": "EDN is a Clojure-friendly data notation similar to JSON but with richer scalar types.",
+  "wiki": null,
+  "url": "https://github.com/edn-format/edn",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-16"
+}

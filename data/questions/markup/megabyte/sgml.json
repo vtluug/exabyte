@@ -1,0 +1,15 @@
+{
+  "name": "SGML",
+  "aliases": [
+    "Standard Generalized Markup Language"
+  ],
+  "trap": false,
+  "desc": "SGML is a standard generalized markup language that served as the basis for HTML and XML.",
+  "wiki": "Standard Generalized Markup Language",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-8"
+}

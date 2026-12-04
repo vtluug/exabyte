@@ -1,0 +1,13 @@
+{
+  "name": "HEAD",
+  "aliases": [],
+  "trap": false,
+  "desc": "HEAD is an HTTP method identical to GET but returns only the response headers.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-head",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-7"
+}

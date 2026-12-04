@@ -1,0 +1,13 @@
+{
+  "name": "DocFX",
+  "aliases": [],
+  "trap": false,
+  "desc": "DocFX is Microsoft's documentation generator for.NET projects and Markdown-based documentation sites.",
+  "wiki": null,
+  "url": "https://dotnet.github.io/docfx/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-10"
+}

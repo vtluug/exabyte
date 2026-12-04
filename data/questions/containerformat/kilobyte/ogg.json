@@ -1,0 +1,16 @@
+{
+  "name": "Ogg",
+  "aliases": [
+    "Ogg container",
+    "Ogg media"
+  ],
+  "trap": false,
+  "desc": "Ogg is a free, open container format maintained by the Xiph.Org Foundation for multimedia streams.",
+  "wiki": "Ogg",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-6"
+}

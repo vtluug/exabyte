@@ -1,0 +1,15 @@
+{
+  "name": "Argon2",
+  "aliases": [
+    "Argon2id"
+  ],
+  "trap": false,
+  "desc": "Argon2 is a memory-hard password hashing function and the winner of the Password Hashing Competition.",
+  "wiki": "Argon2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-8"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Skeleton",
+  "aliases": [
+    "Skeleton CSS"
+  ],
+  "trap": false,
+  "desc": "Skeleton is a lightweight CSS framework for quickly building responsive websites with a small set of styles.",
+  "wiki": null,
+  "url": "https://github.com/dhg/Skeleton",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-9"
+}

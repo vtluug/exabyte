@@ -1,0 +1,13 @@
+{
+  "name": "Sphinx",
+  "aliases": [],
+  "trap": false,
+  "desc": "Sphinx is a documentation generator that converts reStructuredText sources into HTML, PDF, and other formats.",
+  "wiki": "Sphinx (documentation generator)",
+  "url": "https://www.sphinx-doc.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-3"
+}

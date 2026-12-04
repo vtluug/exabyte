@@ -1,0 +1,15 @@
+{
+  "name": "UBJSON",
+  "aliases": [
+    "Universal Binary JSON"
+  ],
+  "trap": false,
+  "desc": "UBJSON is a binary serialization format designed as a compact counterpart to JSON.",
+  "wiki": null,
+  "url": "https://ubjson.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-25"
+}

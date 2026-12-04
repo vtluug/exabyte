@@ -1,0 +1,17 @@
+{
+  "name": "application/octet-stream",
+  "aliases": [
+    "binary data",
+    "binary file",
+    "octet stream"
+  ],
+  "trap": false,
+  "desc": "application/octet-stream is the standard MIME type for arbitrary binary data.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/octet-stream",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-10"
+}

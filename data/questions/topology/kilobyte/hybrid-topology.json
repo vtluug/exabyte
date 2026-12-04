@@ -1,0 +1,16 @@
+{
+  "name": "Hybrid topology",
+  "aliases": [
+    "hybrid network",
+    "Hybrid"
+  ],
+  "trap": false,
+  "desc": "A hybrid topology combines two or more different topologies, such as star and mesh, in one network.",
+  "wiki": "Network topology",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-4"
+}

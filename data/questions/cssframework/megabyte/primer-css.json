@@ -1,0 +1,15 @@
+{
+  "name": "Primer CSS",
+  "aliases": [
+    "Primer"
+  ],
+  "trap": false,
+  "desc": "Primer CSS is GitHub's design system and CSS framework for building consistent GitHub-style interfaces.",
+  "wiki": null,
+  "url": "https://primer.style/css/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-7"
+}

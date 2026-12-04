@@ -1,0 +1,15 @@
+{
+  "name": "UFW",
+  "aliases": [
+    "Uncomplicated Firewall"
+  ],
+  "trap": false,
+  "desc": "UFW is a simplified front end for managing iptables firewall rules on Ubuntu and other Linux systems.",
+  "wiki": "Uncomplicated Firewall",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-15"
+}

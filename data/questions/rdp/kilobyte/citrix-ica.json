@@ -1,0 +1,16 @@
+{
+  "name": "Citrix ICA",
+  "aliases": [
+    "ICA",
+    "Independent Computing Architecture"
+  ],
+  "trap": false,
+  "desc": "Citrix ICA is a proprietary protocol for delivering remote Windows applications and desktops to thin clients.",
+  "wiki": "Independent Computing Architecture",
+  "url": "https://en.wikipedia.org/wiki/Independent_Computing_Architecture",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-4"
+}

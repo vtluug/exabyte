@@ -1,0 +1,16 @@
+{
+  "name": "BLAKE2",
+  "aliases": [
+    "BLAKE2b",
+    "BLAKE2s"
+  ],
+  "trap": false,
+  "desc": "BLAKE2 is a fast cryptographic hash function that improves on the original BLAKE design.",
+  "wiki": "BLAKE (hash function)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-13"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SVG",
+  "aliases": [
+    "Scalable Vector Graphics"
+  ],
+  "trap": false,
+  "desc": "SVG is an XML-based vector image format and markup language for two-dimensional graphics.",
+  "wiki": "SVG",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-9"
+}

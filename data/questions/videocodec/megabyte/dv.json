@@ -1,0 +1,13 @@
+{
+  "name": "DV",
+  "aliases": [],
+  "trap": false,
+  "desc": "DV is a digital video codec and tape format used in early camcorders.",
+  "wiki": "DV (video format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-8"
+}

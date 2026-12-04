@@ -1,0 +1,16 @@
+{
+  "name": "Bootstrap",
+  "aliases": [
+    "Bootstrap CSS",
+    "Twitter Bootstrap"
+  ],
+  "trap": false,
+  "desc": "Bootstrap is a widely used open-source CSS framework for building responsive, mobile-first websites.",
+  "wiki": "Bootstrap (front-end framework)",
+  "url": "https://getbootstrap.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-1"
+}

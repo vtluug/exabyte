@@ -1,0 +1,16 @@
+{
+  "name": "glTF",
+  "aliases": [
+    "GL Transmission Format",
+    "GLB"
+  ],
+  "trap": false,
+  "desc": "glTF is an open JSON-based 3D scene and model format for web and real-time use.",
+  "wiki": "GlTF",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-4"
+}

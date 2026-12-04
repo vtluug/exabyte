@@ -1,0 +1,15 @@
+{
+  "name": "Liquid crystal on silicon",
+  "aliases": [
+    "LCoS"
+  ],
+  "trap": false,
+  "desc": "Liquid crystal on silicon is a reflective display technology that controls liquid crystals on a silicon backplane.",
+  "wiki": "Liquid crystal on silicon",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-18"
+}

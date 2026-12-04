@@ -1,0 +1,16 @@
+{
+  "name": "Mesh topology",
+  "aliases": [
+    "mesh network",
+    "Mesh"
+  ],
+  "trap": false,
+  "desc": "A mesh topology connects nodes through multiple paths, providing redundancy when links fail.",
+  "wiki": "Mesh networking",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-5"
+}

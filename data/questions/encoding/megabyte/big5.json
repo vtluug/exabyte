@@ -1,0 +1,13 @@
+{
+  "name": "Big5",
+  "aliases": [],
+  "trap": false,
+  "desc": "Big5 is a traditional Chinese character encoding widely used in Taiwan and Hong Kong.",
+  "wiki": "Big5",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-7"
+}

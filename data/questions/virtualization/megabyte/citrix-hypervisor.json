@@ -1,0 +1,16 @@
+{
+  "name": "Citrix Hypervisor",
+  "aliases": [
+    "XenServer",
+    "Citrix XenServer"
+  ],
+  "trap": false,
+  "desc": "Citrix Hypervisor is a commercial Xen-based hypervisor for server virtualization.",
+  "wiki": null,
+  "url": "https://www.citrix.com/products/citrix-hypervisor/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-11"
+}

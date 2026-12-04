@@ -1,0 +1,15 @@
+{
+  "name": "Patience sorting",
+  "aliases": [
+    "patience sort"
+  ],
+  "trap": false,
+  "desc": "Patience sorting is a card-based algorithm used to compute longest increasing subsequences.",
+  "wiki": "Patience sorting",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-24"
+}

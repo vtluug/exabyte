@@ -1,0 +1,13 @@
+{
+  "name": "XCP-ng",
+  "aliases": [],
+  "trap": false,
+  "desc": "XCP-ng is an open-source Xen-based server virtualization platform.",
+  "wiki": "XCP-ng",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-19"
+}

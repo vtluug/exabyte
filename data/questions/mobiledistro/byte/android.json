@@ -1,0 +1,13 @@
+{
+  "name": "Android",
+  "aliases": [],
+  "trap": false,
+  "desc": "Android is a mobile operating system based on the Linux kernel and developed by Google.",
+  "wiki": "Android (operating system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-1"
+}

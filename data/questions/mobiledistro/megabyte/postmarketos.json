@@ -1,0 +1,15 @@
+{
+  "name": "postmarketOS",
+  "aliases": [
+    "pmOS"
+  ],
+  "trap": false,
+  "desc": "postmarketOS is a Linux distribution for mobile devices based on Alpine Linux.",
+  "wiki": null,
+  "url": "https://postmarketos.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-14"
+}

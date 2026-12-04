@@ -1,0 +1,15 @@
+{
+  "name": "Brotli",
+  "aliases": [
+    "Brotli compression"
+  ],
+  "trap": false,
+  "desc": "Brotli is a lossless compression algorithm developed by Google for web content.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc7932",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-6"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "SSHFP record",
+  "aliases": [
+    "SSH Fingerprint record",
+    "SSHFP"
+  ],
+  "trap": false,
+  "desc": "An SSHFP record publishes SSH host key fingerprints for verification through DNSSEC.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4255",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-18"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "LED display",
+  "aliases": [
+    "LED",
+    "LED screen"
+  ],
+  "trap": false,
+  "desc": "An LED display uses light-emitting diodes as pixels or as the backlight for an LCD panel.",
+  "wiki": "LED display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-7"
+}

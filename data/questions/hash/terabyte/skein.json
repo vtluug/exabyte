@@ -1,0 +1,13 @@
+{
+  "name": "Skein",
+  "aliases": [],
+  "trap": false,
+  "desc": "Skein is a cryptographic hash function finalist in the NIST SHA-3 competition.",
+  "wiki": "Skein (hash function)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-21"
+}

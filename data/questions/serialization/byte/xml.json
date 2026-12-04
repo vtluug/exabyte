@@ -1,0 +1,15 @@
+{
+  "name": "XML",
+  "aliases": [
+    "eXtensible Markup Language"
+  ],
+  "trap": false,
+  "desc": "XML is a text-based markup language for encoding structured documents and data.",
+  "wiki": null,
+  "url": "https://www.w3.org/XML/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-3"
+}

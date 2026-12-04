@@ -1,0 +1,13 @@
+{
+  "name": "UTF-16",
+  "aliases": [],
+  "trap": false,
+  "desc": "UTF-16 is a variable-width Unicode encoding that uses one or two 16-bit code units per character.",
+  "wiki": "UTF-16",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-4"
+}

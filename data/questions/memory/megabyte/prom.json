@@ -1,0 +1,15 @@
+{
+  "name": "PROM",
+  "aliases": [
+    "programmable read-only memory"
+  ],
+  "trap": false,
+  "desc": "PROM is read-only memory that can be programmed once after manufacture, often by blowing fuses.",
+  "wiki": "Programmable ROM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-19"
+}

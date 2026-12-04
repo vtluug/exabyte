@@ -1,0 +1,21 @@
+{
+  "id": "serialization",
+  "prompt": "Name a data serialization format",
+  "short": "Data serialization format",
+  "invalid": [
+    {
+      "match": [
+        "format",
+        "serialization",
+        "serializer",
+        "encoding",
+        "file",
+        "data",
+        "text",
+        "binary",
+        "base64"
+      ],
+      "message": "That is not a specific data serialization format."
+    }
+  ]
+}

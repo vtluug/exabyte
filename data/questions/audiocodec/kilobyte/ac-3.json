@@ -1,0 +1,16 @@
+{
+  "name": "AC-3",
+  "aliases": [
+    "Dolby Digital",
+    "Dolby AC-3"
+  ],
+  "trap": false,
+  "desc": "AC-3 is the Dolby Digital lossy audio codec used in cinema, DVD, and broadcast.",
+  "wiki": "Dolby Digital",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-4"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "configformat",
+  "prompt": "Name a configuration file format",
+  "short": "Config format",
+  "invalid": [
+    {
+      "match": [
+        "config",
+        "configuration",
+        "configuration file",
+        "format",
+        "file",
+        "settings",
+        "preferences"
+      ],
+      "message": "That is not a specific configuration file format."
+    },
+    {
+      "match": [
+        "schema",
+        "json schema",
+        "yaml schema",
+        "xsd",
+        "xml schema"
+      ],
+      "message": "That is a schema, not a configuration file format."
+    },
+    {
+      "match": [
+        "csv",
+        "tsv",
+        "sql",
+        "database",
+        "spreadsheet",
+        "log",
+        "binary"
+      ],
+      "message": "That is not a configuration file format."
+    },
+    {
+      "match": [
+        "environment variable",
+        "env var",
+        "setting"
+      ],
+      "message": "That is a setting, not a configuration file format."
+    }
+  ]
+}

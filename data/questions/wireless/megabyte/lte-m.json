@@ -1,0 +1,17 @@
+{
+  "name": "LTE-M",
+  "aliases": [
+    "LTE Cat-M1",
+    "Cat-M1",
+    "LTE Machine Type Communication"
+  ],
+  "trap": false,
+  "desc": "LTE-M is a cellular LPWAN standard for machine-to-machine and IoT communication.",
+  "wiki": "LTE-M",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-13"
+}

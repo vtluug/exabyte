@@ -1,0 +1,22 @@
+{
+  "id": "compression",
+  "prompt": "Name a compression algorithm",
+  "short": "Compression algorithm",
+  "invalid": [
+    {
+      "match": [
+        "algorithm",
+        "compression",
+        "codec",
+        "format",
+        "encoding",
+        "archive",
+        "file",
+        "zip",
+        "rar",
+        "7z"
+      ],
+      "message": "That is not a specific compression algorithm."
+    }
+  ]
+}

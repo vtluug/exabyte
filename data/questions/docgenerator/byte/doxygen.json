@@ -1,0 +1,13 @@
+{
+  "name": "Doxygen",
+  "aliases": [],
+  "trap": false,
+  "desc": "Doxygen is a documentation generator for C, C++, and other languages that extracts comments into formatted docs.",
+  "wiki": "Doxygen",
+  "url": "https://www.doxygen.nl/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-1"
+}

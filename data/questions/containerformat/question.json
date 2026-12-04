@@ -1,0 +1,22 @@
+{
+  "id": "containerformat",
+  "prompt": "Name a media container format",
+  "short": "Media container format",
+  "invalid": [
+    {
+      "match": [
+        "container",
+        "format",
+        "media",
+        "video",
+        "file",
+        "file format",
+        "codec",
+        "encoding",
+        "extension",
+        "player"
+      ],
+      "message": "That is not a specific media container format."
+    }
+  ]
+}

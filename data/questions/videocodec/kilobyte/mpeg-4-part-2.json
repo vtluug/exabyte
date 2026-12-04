@@ -1,0 +1,16 @@
+{
+  "name": "MPEG-4 Part 2",
+  "aliases": [
+    "MPEG-4 Visual",
+    "MPEG-4 ASP"
+  ],
+  "trap": false,
+  "desc": "MPEG-4 Part 2 is an older block-based video codec used by DivX and Xvid.",
+  "wiki": "MPEG-4 Part 2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-5"
+}

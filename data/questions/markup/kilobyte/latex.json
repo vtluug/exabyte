@@ -1,0 +1,15 @@
+{
+  "name": "LaTeX",
+  "aliases": [
+    "LaTeX2e"
+  ],
+  "trap": false,
+  "desc": "LaTeX is a document preparation system and markup language widely used for technical and scientific writing.",
+  "wiki": "LaTeX",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-4"
+}

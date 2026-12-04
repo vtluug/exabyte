@@ -1,0 +1,13 @@
+{
+  "name": "Ganeti",
+  "aliases": [],
+  "trap": false,
+  "desc": "Ganeti is a cluster virtual server management tool built on Xen and KVM.",
+  "wiki": "Ganeti",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-20"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "sorting",
+  "prompt": "Name a sorting algorithm",
+  "short": "Sorting algorithm",
+  "invalid": [
+    {
+      "match": [
+        "sort",
+        "sorting",
+        "sorting algorithm",
+        "algorithm",
+        "order",
+        "ordering",
+        "arrange"
+      ],
+      "message": "That is not a specific sorting algorithm."
+    },
+    {
+      "match": [
+        "binary search",
+        "linear search",
+        "search",
+        "search algorithm",
+        "hash table"
+      ],
+      "message": "That is a search method, not a sorting algorithm."
+    },
+    {
+      "match": [
+        "qsort",
+        "std sort",
+        "array sort",
+        "sort function",
+        "library function"
+      ],
+      "message": "That is a library function, not a sorting algorithm."
+    }
+  ]
+}

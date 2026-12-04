@@ -1,0 +1,16 @@
+{
+  "name": "MicroLED",
+  "aliases": [
+    "micro-LED",
+    "mLED"
+  ],
+  "trap": false,
+  "desc": "MicroLED uses microscopic light-emitting diodes as individual pixels for high brightness and contrast.",
+  "wiki": "MicroLED",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-11"
+}

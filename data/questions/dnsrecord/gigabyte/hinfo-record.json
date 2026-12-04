@@ -1,0 +1,16 @@
+{
+  "name": "HINFO record",
+  "aliases": [
+    "Host Information record",
+    "HINFO"
+  ],
+  "trap": false,
+  "desc": "An HINFO record identifies the hardware and operating system of a host.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1035#section-3.3.2",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-22"
+}

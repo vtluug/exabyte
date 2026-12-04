@@ -1,0 +1,13 @@
+{
+  "name": "DigiCert",
+  "aliases": [],
+  "trap": false,
+  "desc": "DigiCert is a commercial certificate authority that issues TLS/SSL certificates and related PKI services.",
+  "wiki": "DigiCert",
+  "url": "https://www.digicert.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-1"
+}

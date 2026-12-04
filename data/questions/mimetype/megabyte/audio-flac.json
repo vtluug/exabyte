@@ -1,0 +1,15 @@
+{
+  "name": "audio/flac",
+  "aliases": [
+    "FLAC"
+  ],
+  "trap": false,
+  "desc": "audio/flac is the standard MIME type for FLAC lossless audio.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/audio/flac",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-24"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "High Bandwidth Memory",
+  "aliases": [
+    "HBM",
+    "HBM memory"
+  ],
+  "trap": false,
+  "desc": "High Bandwidth Memory stacks DRAM dies vertically and connects them through a silicon interposer.",
+  "wiki": "High Bandwidth Memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-16"
+}

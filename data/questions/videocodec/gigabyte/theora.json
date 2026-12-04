@@ -1,0 +1,15 @@
+{
+  "name": "Theora",
+  "aliases": [
+    "Ogg Theora"
+  ],
+  "trap": false,
+  "desc": "Theora is a free lossy video codec derived from On2 VP3.",
+  "wiki": "Theora",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-18"
+}

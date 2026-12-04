@@ -1,0 +1,16 @@
+{
+  "name": "VirtualBox",
+  "aliases": [
+    "Oracle VirtualBox",
+    "Oracle VM VirtualBox"
+  ],
+  "trap": false,
+  "desc": "VirtualBox is a free and open-source hosted hypervisor for x86 and ARM virtualization.",
+  "wiki": "VirtualBox",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-3"
+}

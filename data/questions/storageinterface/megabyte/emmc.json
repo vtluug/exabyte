@@ -1,0 +1,16 @@
+{
+  "name": "eMMC",
+  "aliases": [
+    "Embedded MultiMediaCard",
+    "embedded MMC"
+  ],
+  "trap": false,
+  "desc": "eMMC is an embedded flash storage standard that packages NAND flash and a controller on one chip.",
+  "wiki": "MultiMediaCard",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-9"
+}

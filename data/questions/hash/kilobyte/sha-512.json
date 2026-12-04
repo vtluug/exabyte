@@ -1,0 +1,13 @@
+{
+  "name": "SHA-512",
+  "aliases": [],
+  "trap": false,
+  "desc": "SHA-512 is a 512-bit hash function in the SHA-2 family, commonly used for integrity checks.",
+  "wiki": "SHA-2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-7"
+}

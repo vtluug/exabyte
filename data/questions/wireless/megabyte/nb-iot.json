@@ -1,0 +1,16 @@
+{
+  "name": "NB-IoT",
+  "aliases": [
+    "Narrowband IoT",
+    "Narrowband Internet of Things"
+  ],
+  "trap": false,
+  "desc": "NB-IoT is a narrowband cellular standard designed for low-power IoT devices.",
+  "wiki": "Narrowband IoT",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-14"
+}

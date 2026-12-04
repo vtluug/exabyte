@@ -1,0 +1,15 @@
+{
+  "name": "AMR",
+  "aliases": [
+    "Adaptive Multi-Rate"
+  ],
+  "trap": false,
+  "desc": "AMR is a speech codec standardized for mobile telephony and used in 3G networks.",
+  "wiki": "Adaptive Multi-Rate audio codec",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-11"
+}

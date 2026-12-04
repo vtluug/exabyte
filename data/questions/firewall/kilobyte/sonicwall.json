@@ -1,0 +1,15 @@
+{
+  "name": "SonicWall",
+  "aliases": [
+    "SonicWall firewall"
+  ],
+  "trap": false,
+  "desc": "SonicWall is a vendor of network firewalls and security appliances for businesses.",
+  "wiki": null,
+  "url": "https://www.sonicwall.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-13"
+}

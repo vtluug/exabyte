@@ -1,0 +1,17 @@
+{
+  "name": "Satellite",
+  "aliases": [
+    "satellite communication",
+    "satellite internet",
+    "satcom"
+  ],
+  "trap": false,
+  "desc": "Satellite communication provides wireless connectivity through orbiting relay stations.",
+  "wiki": "Satellite communication",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-7"
+}

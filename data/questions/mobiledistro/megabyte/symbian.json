@@ -1,0 +1,15 @@
+{
+  "name": "Symbian",
+  "aliases": [
+    "Symbian OS"
+  ],
+  "trap": false,
+  "desc": "Symbian is a discontinued mobile operating system used mainly by Nokia smartphones.",
+  "wiki": "Symbian",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-16"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "application/wasm",
+  "aliases": [
+    "WebAssembly",
+    "WASM"
+  ],
+  "trap": false,
+  "desc": "application/wasm is the standard MIME type for WebAssembly modules.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/wasm",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-23"
+}

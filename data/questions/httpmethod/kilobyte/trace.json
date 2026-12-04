@@ -1,0 +1,13 @@
+{
+  "name": "TRACE",
+  "aliases": [],
+  "trap": false,
+  "desc": "TRACE is an HTTP method that echoes the received request back to the client for diagnostics.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-trace",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-9"
+}

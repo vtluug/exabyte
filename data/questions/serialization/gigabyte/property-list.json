@@ -1,0 +1,15 @@
+{
+  "name": "Property list",
+  "aliases": [
+    "plist"
+  ],
+  "trap": false,
+  "desc": "A property list is a serialization format used by Apple platforms to store structured configuration and data.",
+  "wiki": "Property list",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-21"
+}

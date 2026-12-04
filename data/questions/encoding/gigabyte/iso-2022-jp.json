@@ -1,0 +1,13 @@
+{
+  "name": "ISO-2022-JP",
+  "aliases": [],
+  "trap": false,
+  "desc": "ISO-2022-JP is a Japanese encoding that uses escape sequences to switch character sets.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1468.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-16"
+}

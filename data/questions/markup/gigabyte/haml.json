@@ -1,0 +1,15 @@
+{
+  "name": "Haml",
+  "aliases": [
+    "HTML Abstraction Markup Language"
+  ],
+  "trap": false,
+  "desc": "Haml is a markup language that abstracts HTML with clean, indentation-based syntax.",
+  "wiki": "Haml",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-15"
+}

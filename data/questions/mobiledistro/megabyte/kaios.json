@@ -1,0 +1,13 @@
+{
+  "name": "KaiOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "KaiOS is a mobile operating system for feature phones derived from Firefox OS.",
+  "wiki": "KaiOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-12"
+}

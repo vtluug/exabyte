@@ -1,0 +1,16 @@
+{
+  "name": "NSEC record",
+  "aliases": [
+    "Next Secure record",
+    "NSEC"
+  ],
+  "trap": false,
+  "desc": "An NSEC record proves the non-existence of a DNS name and lists the next name in the zone.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4034#section-4",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-15"
+}

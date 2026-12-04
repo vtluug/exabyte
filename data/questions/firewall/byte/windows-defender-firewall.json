@@ -1,0 +1,16 @@
+{
+  "name": "Windows Defender Firewall",
+  "aliases": [
+    "Windows Firewall",
+    "Microsoft Defender Firewall"
+  ],
+  "trap": false,
+  "desc": "Windows Defender Firewall is the built-in host firewall included with Microsoft Windows.",
+  "wiki": "Windows Firewall",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-5"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "NetworkMiner",
+  "aliases": [],
+  "trap": false,
+  "desc": "NetworkMiner is a network forensic analysis tool for extracting artifacts from captured traffic.",
+  "wiki": null,
+  "url": "https://www.netresec.com/?page=NetworkMiner",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-14"
+}

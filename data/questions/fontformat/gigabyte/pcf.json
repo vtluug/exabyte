@@ -1,0 +1,15 @@
+{
+  "name": "PCF",
+  "aliases": [
+    "Portable Compiled Format"
+  ],
+  "trap": false,
+  "desc": "PCF is a compiled bitmap font format used by the X Window System.",
+  "wiki": "Portable Compiled Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-11"
+}

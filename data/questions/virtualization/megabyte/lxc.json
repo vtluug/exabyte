@@ -1,0 +1,15 @@
+{
+  "name": "LXC",
+  "aliases": [
+    "Linux Containers"
+  ],
+  "trap": false,
+  "desc": "LXC is an OS-level virtualization technology for running Linux containers on a single host.",
+  "wiki": "LXC",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-12"
+}

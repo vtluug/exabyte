@@ -1,0 +1,17 @@
+{
+  "name": "RealMedia",
+  "aliases": [
+    "RM",
+    "RMVB",
+    "RealMedia container"
+  ],
+  "trap": false,
+  "desc": "RealMedia is a proprietary container format from RealNetworks for streaming audio and video.",
+  "wiki": "RealMedia",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-12"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "W3.CSS",
+  "aliases": [],
+  "trap": false,
+  "desc": "W3.CSS is a modern CSS framework from W3Schools with built-in responsive and material design classes.",
+  "wiki": null,
+  "url": "https://www.w3schools.com/w3css/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-13"
+}

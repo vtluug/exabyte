@@ -1,0 +1,13 @@
+{
+  "name": "LDAC",
+  "aliases": [],
+  "trap": false,
+  "desc": "LDAC is a high-bitrate Bluetooth audio codec developed by Sony.",
+  "wiki": "LDAC (codec)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-15"
+}

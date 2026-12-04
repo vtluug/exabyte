@@ -1,0 +1,15 @@
+{
+  "name": "XDMCP",
+  "aliases": [
+    "X Display Manager Control Protocol"
+  ],
+  "trap": false,
+  "desc": "X Display Manager Control Protocol is a protocol for remotely managing X display sessions.",
+  "wiki": "X display manager",
+  "url": "https://en.wikipedia.org/wiki/XDMCP",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-16"
+}

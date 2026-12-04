@@ -1,0 +1,15 @@
+{
+  "name": "SFD",
+  "aliases": [
+    "Spline Font Database"
+  ],
+  "trap": false,
+  "desc": "SFD is FontForge's native spline font source format.",
+  "wiki": null,
+  "url": "https://fontforge.org/docs/techref/sfdformat.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-12"
+}

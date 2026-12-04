@@ -1,0 +1,15 @@
+{
+  "name": "FLAC",
+  "aliases": [
+    "Free Lossless Audio Codec"
+  ],
+  "trap": false,
+  "desc": "FLAC is a lossless audio codec that compresses audio without discarding quality.",
+  "wiki": "FLAC",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-2"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "LPDDR5",
+  "aliases": [
+    "Low Power DDR5"
+  ],
+  "trap": false,
+  "desc": "LPDDR5 is a low-power mobile variant of DDR5 SDRAM.",
+  "wiki": "LPDDR",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "memory-9"
+}

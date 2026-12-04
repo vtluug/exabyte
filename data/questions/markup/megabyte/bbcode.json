@@ -1,0 +1,15 @@
+{
+  "name": "BBCode",
+  "aliases": [
+    "Bulletin Board Code"
+  ],
+  "trap": false,
+  "desc": "BBCode is a lightweight markup language used in online forums to format posts.",
+  "wiki": "BBCode",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-6"
+}

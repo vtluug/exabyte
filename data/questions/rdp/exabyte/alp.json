@@ -1,0 +1,15 @@
+{
+  "name": "ALP",
+  "aliases": [
+    "Appliance Link Protocol"
+  ],
+  "trap": false,
+  "desc": "Appliance Link Protocol is a remote display protocol used by Oracle's Sun Ray thin clients.",
+  "wiki": "Sun Ray",
+  "url": "https://en.wikipedia.org/wiki/Appliance_Link_Protocol",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-17"
+}

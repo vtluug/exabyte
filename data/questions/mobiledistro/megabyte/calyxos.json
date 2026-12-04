@@ -1,0 +1,13 @@
+{
+  "name": "CalyxOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "CalyxOS is a privacy-focused Android custom ROM maintained by the Calyx Institute.",
+  "wiki": "CalyxOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-10"
+}

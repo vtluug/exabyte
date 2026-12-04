@@ -1,0 +1,16 @@
+{
+  "name": "VRAM",
+  "aliases": [
+    "video RAM",
+    "video random-access memory"
+  ],
+  "trap": false,
+  "desc": "VRAM is memory used by a graphics processor to store frame buffers and textures.",
+  "wiki": "Video random-access memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-20"
+}

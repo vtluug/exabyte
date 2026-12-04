@@ -1,0 +1,13 @@
+{
+  "name": "RIPEMD-160",
+  "aliases": [],
+  "trap": false,
+  "desc": "RIPEMD-160 is a 160-bit cryptographic hash function used in Bitcoin address derivation.",
+  "wiki": "RIPEMD",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-15"
+}

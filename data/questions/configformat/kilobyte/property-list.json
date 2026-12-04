@@ -1,0 +1,16 @@
+{
+  "name": "Property list",
+  "aliases": [
+    "plist",
+    "Apple plist"
+  ],
+  "trap": false,
+  "desc": "A property list is an Apple configuration format that can be stored as XML or binary.",
+  "wiki": "Property list",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-9"
+}

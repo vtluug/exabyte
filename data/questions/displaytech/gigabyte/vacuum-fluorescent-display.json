@@ -1,0 +1,15 @@
+{
+  "name": "Vacuum fluorescent display",
+  "aliases": [
+    "VFD"
+  ],
+  "trap": false,
+  "desc": "A vacuum fluorescent display uses phosphor-coated anodes excited by electrons inside a vacuum tube.",
+  "wiki": "Vacuum fluorescent display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-21"
+}

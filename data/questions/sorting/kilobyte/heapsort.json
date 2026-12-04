@@ -1,0 +1,13 @@
+{
+  "name": "Heapsort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Heapsort is a comparison sort that uses a binary heap to repeatedly extract the maximum.",
+  "wiki": "Heapsort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-7"
+}

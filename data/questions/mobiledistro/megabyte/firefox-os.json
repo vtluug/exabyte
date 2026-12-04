@@ -1,0 +1,16 @@
+{
+  "name": "Firefox OS",
+  "aliases": [
+    "Boot to Gecko",
+    "B2G"
+  ],
+  "trap": false,
+  "desc": "Firefox OS is a discontinued open-source mobile operating system built on web technologies.",
+  "wiki": "Firefox OS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-11"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "PROPFIND",
+  "aliases": [],
+  "trap": false,
+  "desc": "PROPFIND is a WebDAV method that retrieves properties of a resource.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4918#section-9.1",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-11"
+}

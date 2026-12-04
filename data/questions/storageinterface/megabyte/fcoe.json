@@ -1,0 +1,15 @@
+{
+  "name": "FCoE",
+  "aliases": [
+    "Fibre Channel over Ethernet"
+  ],
+  "trap": false,
+  "desc": "FCoE carries Fibre Channel frames over Ethernet networks.",
+  "wiki": "Fibre Channel over Ethernet",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "storageinterface-11"
+}

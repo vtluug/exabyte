@@ -1,0 +1,22 @@
+{
+  "id": "storageinterface",
+  "prompt": "Name a storage interface",
+  "short": "Storage interface",
+  "invalid": [
+    {
+      "match": [
+        "interface",
+        "storage",
+        "connector",
+        "port",
+        "cable",
+        "bus",
+        "protocol",
+        "drive",
+        "hard drive",
+        "ssd"
+      ],
+      "message": "That is not a specific storage interface."
+    }
+  ]
+}

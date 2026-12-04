@@ -1,0 +1,985 @@
+{
+  "questions": [
+    {
+      "id": "markup",
+      "prompt": "Name a markup language",
+      "short": "Markup language",
+      "answers": [
+        {
+          "name": "HTML",
+          "aliases": ["HyperText Markup Language"],
+          "tier": 1,
+          "desc": "HTML is the standard markup language for creating web pages and web applications.",
+          "wiki": "HTML",
+          "url": null
+        },
+        {
+          "name": "XML",
+          "aliases": ["Extensible Markup Language"],
+          "tier": 1,
+          "desc": "XML is a markup language and file format for storing, transmitting, and reconstructing arbitrary data.",
+          "wiki": "XML",
+          "url": null
+        },
+        {
+          "name": "Markdown",
+          "aliases": [],
+          "tier": 1,
+          "desc": "Markdown is a lightweight markup language for creating formatted text using a plain-text editor.",
+          "wiki": "Markdown",
+          "url": null
+        },
+        {
+          "name": "LaTeX",
+          "aliases": ["LaTeX2e"],
+          "tier": 2,
+          "desc": "LaTeX is a document preparation system and markup language widely used for technical and scientific writing.",
+          "wiki": "LaTeX",
+          "url": null
+        },
+        {
+          "name": "RTF",
+          "aliases": ["Rich Text Format"],
+          "tier": 2,
+          "desc": "Rich Text Format is a proprietary document file format with markup for formatted text across word processors.",
+          "wiki": "Rich Text Format",
+          "url": null
+        },
+        {
+          "name": "SGML",
+          "aliases": ["Standard Generalized Markup Language"],
+          "tier": 3,
+          "desc": "SGML is a standard generalized markup language that served as the basis for HTML and XML.",
+          "wiki": "Standard Generalized Markup Language",
+          "url": null
+        },
+        {
+          "name": "XHTML",
+          "aliases": ["Extensible HyperText Markup Language"],
+          "tier": 3,
+          "desc": "XHTML is an XML-based reformulation of HTML used for structured web documents.",
+          "wiki": "XHTML",
+          "url": null
+        },
+        {
+          "name": "SVG",
+          "aliases": ["Scalable Vector Graphics"],
+          "tier": 3,
+          "desc": "SVG is an XML-based vector image format and markup language for two-dimensional graphics.",
+          "wiki": "SVG",
+          "url": null
+        },
+        {
+          "name": "BBCode",
+          "aliases": ["Bulletin Board Code"],
+          "tier": 3,
+          "desc": "BBCode is a lightweight markup language used in online forums to format posts.",
+          "wiki": "BBCode",
+          "url": null
+        },
+        {
+          "name": "Wikitext",
+          "aliases": ["wiki markup", "wiki text", "MediaWiki markup"],
+          "tier": 3,
+          "desc": "Wikitext is the markup language used to write pages on MediaWiki-based wikis such as Wikipedia.",
+          "wiki": "Wikitext",
+          "url": null
+        },
+        {
+          "name": "reStructuredText",
+          "aliases": ["RST", "reST"],
+          "tier": 3,
+          "desc": "reStructuredText is a lightweight markup language used primarily for Python documentation.",
+          "wiki": "ReStructuredText",
+          "url": null
+        },
+        {
+          "name": "TeX",
+          "aliases": [],
+          "tier": 3,
+          "desc": "TeX is a typesetting system and markup language created by Donald Knuth for technical documents.",
+          "wiki": "TeX",
+          "url": null
+        },
+        {
+          "name": "MathML",
+          "aliases": ["Mathematical Markup Language"],
+          "tier": 4,
+          "desc": "MathML is an XML-based markup language for describing mathematical notation and expressions.",
+          "wiki": "MathML",
+          "url": null
+        },
+        {
+          "name": "XAML",
+          "aliases": ["Extensible Application Markup Language"],
+          "tier": 4,
+          "desc": "XAML is an XML-based markup language used to define user interfaces in Microsoft .NET applications.",
+          "wiki": "XAML",
+          "url": null
+        },
+        {
+          "name": "AsciiDoc",
+          "aliases": ["AsciiDoc markup"],
+          "tier": 4,
+          "desc": "AsciiDoc is a lightweight markup language for writing technical documentation and books.",
+          "wiki": "AsciiDoc",
+          "url": null
+        },
+        {
+          "name": "DocBook",
+          "aliases": ["DocBook XML"],
+          "tier": 4,
+          "desc": "DocBook is an SGML and XML markup language for technical documentation and books.",
+          "wiki": "DocBook",
+          "url": null
+        },
+        {
+          "name": "WML",
+          "aliases": ["Wireless Markup Language"],
+          "tier": 4,
+          "desc": "WML is an XML-based markup language for displaying content on mobile devices.",
+          "wiki": "Wireless Markup Language",
+          "url": null
+        },
+        {
+          "name": "Haml",
+          "aliases": ["HTML Abstraction Markup Language"],
+          "tier": 4,
+          "desc": "Haml is a markup language that abstracts HTML with clean, indentation-based syntax.",
+          "wiki": "Haml",
+          "url": null
+        },
+        {
+          "name": "DITA",
+          "aliases": ["Darwin Information Typing Architecture"],
+          "tier": 5,
+          "desc": "DITA is an XML-based markup language for authoring and publishing topic-oriented documentation.",
+          "wiki": "Darwin Information Typing Architecture",
+          "url": null
+        },
+        {
+          "name": "TEI",
+          "aliases": ["Text Encoding Initiative"],
+          "tier": 5,
+          "desc": "TEI is an XML-based markup language for representing texts in the humanities.",
+          "wiki": "Text Encoding Initiative",
+          "url": null
+        }
+      ],
+      "invalid": [
+        {
+          "match": ["markup", "markup language", "language"],
+          "message": "That is not a specific markup language."
+        },
+        {
+          "match": ["json", "yaml", "toml", "ini", "csv"],
+          "message": "That is a data serialization format, not a markup language."
+        },
+        {
+          "match": ["css", "stylesheet", "cascading style sheets"],
+          "message": "CSS is a style sheet language, not a markup language."
+        },
+        {
+          "match": ["programming language", "code", "script", "scripting language"],
+          "message": "That is a programming language, not a markup language."
+        },
+        {
+          "match": ["word", "microsoft word", "word processor", "text editor", "notepad"],
+          "message": "That is an application, not a markup language."
+        }
+      ]
+    },
+    {
+      "id": "virtualization",
+      "prompt": "Name a virtualization platform",
+      "short": "Virtualization platform",
+      "answers": [
+        {
+          "name": "VMware ESXi",
+          "aliases": ["ESXi", "vSphere", "VMware vSphere"],
+          "tier": 1,
+          "desc": "VMware ESXi is a bare-metal hypervisor that runs virtual machines directly on server hardware.",
+          "wiki": "VMware ESXi",
+          "url": null
+        },
+        {
+          "name": "VirtualBox",
+          "aliases": ["Oracle VirtualBox", "Oracle VM VirtualBox"],
+          "tier": 1,
+          "desc": "VirtualBox is a free and open-source hosted hypervisor for x86 and ARM virtualization.",
+          "wiki": "VirtualBox",
+          "url": null
+        },
+        {
+          "name": "VMware Workstation",
+          "aliases": ["VMware Workstation Pro"],
+          "tier": 1,
+          "desc": "VMware Workstation is a hosted hypervisor for running virtual machines on desktop computers.",
+          "wiki": "VMware Workstation",
+          "url": null
+        },
+        {
+          "name": "Hyper-V",
+          "aliases": ["Microsoft Hyper-V", "Windows Hyper-V"],
+          "tier": 1,
+          "desc": "Hyper-V is Microsoft's native hypervisor for creating and running virtual machines on Windows and Windows Server.",
+          "wiki": "Hyper-V",
+          "url": null
+        },
+        {
+          "name": "KVM",
+          "aliases": ["Kernel-based Virtual Machine"],
+          "tier": 1,
+          "desc": "KVM is a Linux kernel module that turns the kernel into a hypervisor for hardware-assisted virtualization.",
+          "wiki": "Kernel-based Virtual Machine",
+          "url": null
+        },
+        {
+          "name": "Xen",
+          "aliases": ["Xen Project", "Xen hypervisor"],
+          "tier": 2,
+          "desc": "Xen is an open-source type-1 hypervisor that runs multiple guest operating systems on one host.",
+          "wiki": "Xen",
+          "url": null
+        },
+        {
+          "name": "QEMU",
+          "aliases": ["Quick Emulator"],
+          "tier": 2,
+          "desc": "QEMU is an open-source emulator and virtualizer that can run operating systems for many architectures.",
+          "wiki": "QEMU",
+          "url": null
+        },
+        {
+          "name": "Proxmox VE",
+          "aliases": ["Proxmox", "Proxmox Virtual Environment"],
+          "tier": 2,
+          "desc": "Proxmox VE is an open-source virtualization platform combining KVM and LXC with web-based management.",
+          "wiki": "Proxmox Virtual Environment",
+          "url": null
+        },
+        {
+          "name": "Parallels Desktop",
+          "aliases": ["Parallels"],
+          "tier": 2,
+          "desc": "Parallels Desktop is a hypervisor for running Windows and other operating systems on macOS.",
+          "wiki": "Parallels Desktop",
+          "url": null
+        },
+        {
+          "name": "VMware Fusion",
+          "aliases": [],
+          "tier": 2,
+          "desc": "VMware Fusion is a hosted hypervisor that lets Mac users run virtual machines.",
+          "wiki": "VMware Fusion",
+          "url": null
+        },
+        {
+          "name": "Citrix Hypervisor",
+          "aliases": ["XenServer", "Citrix XenServer"],
+          "tier": 3,
+          "desc": "Citrix Hypervisor is a commercial Xen-based hypervisor for server virtualization.",
+          "wiki": null,
+          "url": "https://www.citrix.com/products/citrix-hypervisor/"
+        },
+        {
+          "name": "Nutanix AHV",
+          "aliases": ["AHV", "Acropolis Hypervisor"],
+          "tier": 3,
+          "desc": "Nutanix AHV is a native KVM-based hypervisor integrated into the Nutanix enterprise cloud platform.",
+          "wiki": "Nutanix",
+          "url": null
+        },
+        {
+          "name": "OpenVZ",
+          "aliases": [],
+          "tier": 3,
+          "desc": "OpenVZ is an OS-level virtualization technology for Linux that creates isolated containers.",
+          "wiki": "OpenVZ",
+          "url": null
+        },
+        {
+          "name": "LXC",
+          "aliases": ["Linux Containers"],
+          "tier": 3,
+          "desc": "LXC is an OS-level virtualization technology for running Linux containers on a single host.",
+          "wiki": "LXC",
+          "url": null
+        },
+        {
+          "name": "LXD",
+          "aliases": [],
+          "tier": 3,
+          "desc": "LXD is a system container and virtual machine manager built on LXC and QEMU.",
+          "wiki": "LXD",
+          "url": null
+        },
+        {
+          "name": "oVirt",
+          "aliases": [],
+          "tier": 4,
+          "desc": "oVirt is an open-source virtualization management platform built around KVM.",
+          "wiki": "oVirt",
+          "url": null
+        },
+        {
+          "name": "bhyve",
+          "aliases": [],
+          "tier": 4,
+          "desc": "bhyve is a type-2 hypervisor included with FreeBSD for running guest operating systems.",
+          "wiki": "Bhyve",
+          "url": null
+        },
+        {
+          "name": "Firecracker",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Firecracker is a lightweight open-source virtual machine monitor designed for microVMs.",
+          "wiki": "Firecracker (software)",
+          "url": null
+        },
+        {
+          "name": "XCP-ng",
+          "aliases": [],
+          "tier": 4,
+          "desc": "XCP-ng is an open-source Xen-based server virtualization platform.",
+          "wiki": "XCP-ng",
+          "url": null
+        },
+        {
+          "name": "Ganeti",
+          "aliases": [],
+          "tier": 5,
+          "desc": "Ganeti is a cluster virtual server management tool built on Xen and KVM.",
+          "wiki": "Ganeti",
+          "url": null
+        }
+      ],
+      "invalid": [
+        {
+          "match": ["virtualization", "virtualisation", "hypervisor", "virtual machine", "virtual machines", "vm"],
+          "message": "That is a generic term, not a specific virtualization platform."
+        },
+        {
+          "match": ["docker", "podman", "kubernetes", "container", "containers", "containerization"],
+          "message": "That is containerization, not a virtualization platform."
+        },
+        {
+          "match": ["aws", "azure", "google cloud", "amazon web services", "cloud", "cloud computing"],
+          "message": "That is a cloud provider or service, not a virtualization platform."
+        },
+        {
+          "match": ["windows", "linux", "freebsd", "operating system", "os"],
+          "message": "That is an operating system, not a virtualization platform."
+        },
+        {
+          "match": ["emulator", "emulation", "simulator", "simulation"],
+          "message": "That is emulation, not a virtualization platform."
+        }
+      ]
+    },
+    {
+      "id": "firewall",
+      "prompt": "Name a firewall",
+      "short": "Firewall",
+      "answers": [
+        {
+          "name": "pfSense",
+          "aliases": ["pfSense CE", "pfSense Community Edition"],
+          "tier": 1,
+          "desc": "pfSense is an open-source FreeBSD-based firewall and router distribution managed through a web interface.",
+          "wiki": "PfSense",
+          "url": null
+        },
+        {
+          "name": "OPNsense",
+          "aliases": [],
+          "tier": 1,
+          "desc": "OPNsense is an open-source FreeBSD-based firewall and routing platform derived from pfSense.",
+          "wiki": "OPNsense",
+          "url": null
+        },
+        {
+          "name": "iptables",
+          "aliases": ["ip tables"],
+          "tier": 1,
+          "desc": "iptables is a Linux command-line utility for configuring packet filtering and NAT rules.",
+          "wiki": "Iptables",
+          "url": null
+        },
+        {
+          "name": "Windows Defender Firewall",
+          "aliases": ["Windows Firewall", "Microsoft Defender Firewall"],
+          "tier": 1,
+          "desc": "Windows Defender Firewall is the built-in host firewall included with Microsoft Windows.",
+          "wiki": "Windows Firewall",
+          "url": null
+        },
+        {
+          "name": "FortiGate",
+          "aliases": ["Fortinet FortiGate"],
+          "tier": 1,
+          "desc": "FortiGate is Fortinet's line of next-generation firewalls and unified threat management appliances.",
+          "wiki": "Fortinet",
+          "url": null
+        },
+        {
+          "name": "Cisco ASA",
+          "aliases": ["Adaptive Security Appliance", "Cisco Adaptive Security Appliance", "ASA"],
+          "tier": 2,
+          "desc": "Cisco ASA is a line of adaptive security appliances that provide firewall and VPN functions.",
+          "wiki": "Cisco ASA",
+          "url": null
+        },
+        {
+          "name": "Palo Alto Networks PA-Series",
+          "aliases": ["Palo Alto firewall", "Palo Alto Networks firewall", "PA Series", "Palo Alto"],
+          "tier": 2,
+          "desc": "Palo Alto Networks PA-Series is a line of next-generation firewalls for enterprise networks.",
+          "wiki": null,
+          "url": "https://www.paloaltonetworks.com/network-security/next-generation-firewall"
+        },
+        {
+          "name": "Check Point Quantum",
+          "aliases": ["Check Point firewall", "Check Point Security Gateway", "Check Point"],
+          "tier": 2,
+          "desc": "Check Point Quantum is a line of network security gateways and firewalls from Check Point Software.",
+          "wiki": null,
+          "url": "https://www.checkpoint.com/quantum/"
+        },
+        {
+          "name": "SonicWall",
+          "aliases": ["SonicWall firewall"],
+          "tier": 2,
+          "desc": "SonicWall is a vendor of network firewalls and security appliances for businesses.",
+          "wiki": null,
+          "url": "https://www.sonicwall.com/"
+        },
+        {
+          "name": "Juniper SRX",
+          "aliases": ["SRX Series", "Juniper SRX Series"],
+          "tier": 2,
+          "desc": "Juniper SRX is a series of security gateways that combine firewall, routing, and VPN services.",
+          "wiki": null,
+          "url": "https://www.juniper.net/us/en/products/security/srx-series.html"
+        },
+        {
+          "name": "Cisco Firepower",
+          "aliases": ["Firepower Threat Defense", "FTD", "Cisco Firepower Threat Defense"],
+          "tier": 2,
+          "desc": "Cisco Firepower is a next-generation firewall platform running Firepower Threat Defense software.",
+          "wiki": null,
+          "url": "https://www.cisco.com/c/en/us/products/security/firewalls/index.html"
+        },
+        {
+          "name": "Sophos Firewall",
+          "aliases": ["Sophos XG Firewall", "XG Firewall"],
+          "tier": 2,
+          "desc": "Sophos Firewall is a network security appliance and software firewall for business networks.",
+          "wiki": null,
+          "url": "https://www.sophos.com/en-us/products/firewall"
+        },
+        {
+          "name": "nftables",
+          "aliases": ["nf tables"],
+          "tier": 2,
+          "desc": "nftables is the modern Linux kernel packet filtering framework that replaces iptables.",
+          "wiki": "Nftables",
+          "url": null
+        },
+        {
+          "name": "UFW",
+          "aliases": ["Uncomplicated Firewall"],
+          "tier": 2,
+          "desc": "UFW is a simplified front end for managing iptables firewall rules on Ubuntu and other Linux systems.",
+          "wiki": "Uncomplicated Firewall",
+          "url": null
+        },
+        {
+          "name": "firewalld",
+          "aliases": ["firewall d"],
+          "tier": 2,
+          "desc": "firewalld is a dynamic firewall manager for Linux that uses nftables or iptables backends.",
+          "wiki": "Firewalld",
+          "url": null
+        },
+        {
+          "name": "WatchGuard Firebox",
+          "aliases": ["Firebox", "WatchGuard"],
+          "tier": 3,
+          "desc": "WatchGuard Firebox is a line of network security appliances that provide firewall and VPN services.",
+          "wiki": null,
+          "url": "https://www.watchguard.com/"
+        },
+        {
+          "name": "pf",
+          "aliases": ["OpenBSD pf", "Packet Filter"],
+          "tier": 3,
+          "desc": "pf is the packet filtering firewall included with OpenBSD and other BSD operating systems.",
+          "wiki": "Pf (firewall)",
+          "url": null
+        },
+        {
+          "name": "Little Snitch",
+          "aliases": [],
+          "tier": 3,
+          "desc": "Little Snitch is a host-based application firewall for macOS developed by Objective Development.",
+          "wiki": "Little Snitch",
+          "url": null
+        },
+        {
+          "name": "ZoneAlarm",
+          "aliases": ["ZoneAlarm Firewall", "Zone Alarm"],
+          "tier": 3,
+          "desc": "ZoneAlarm is a personal firewall and internet security product for Windows.",
+          "wiki": "ZoneAlarm",
+          "url": null
+        },
+        {
+          "name": "AWS Network Firewall",
+          "aliases": ["Amazon Network Firewall", "AWS Firewall"],
+          "tier": 3,
+          "desc": "AWS Network Firewall is a managed network firewall service for Amazon Virtual Private Cloud.",
+          "wiki": null,
+          "url": "https://aws.amazon.com/network-firewall/"
+        },
+        {
+          "name": "Azure Firewall",
+          "aliases": ["Microsoft Azure Firewall"],
+          "tier": 3,
+          "desc": "Azure Firewall is a managed cloud-based network security service offered by Microsoft Azure.",
+          "wiki": null,
+          "url": "https://azure.microsoft.com/en-us/products/firewall"
+        },
+        {
+          "name": "ModSecurity",
+          "aliases": ["ModSecurity WAF", "Mod Security"],
+          "tier": 4,
+          "desc": "ModSecurity is an open-source web application firewall engine for Apache, Nginx, and other servers.",
+          "wiki": "ModSecurity",
+          "url": null
+        },
+        {
+          "name": "IPFire",
+          "aliases": ["IPFire firewall"],
+          "tier": 4,
+          "desc": "IPFire is an open-source Linux distribution that provides a firewall and router appliance.",
+          "wiki": "IPFire",
+          "url": null
+        },
+        {
+          "name": "Smoothwall",
+          "aliases": ["Smoothwall Firewall"],
+          "tier": 4,
+          "desc": "Smoothwall is a firewall distribution and commercial network security product.",
+          "wiki": "Smoothwall",
+          "url": null
+        },
+        {
+          "name": "m0n0wall",
+          "aliases": ["Monowall", "m0n0wall firewall"],
+          "tier": 5,
+          "desc": "m0n0wall is a discontinued FreeBSD-based embedded firewall distribution that inspired pfSense.",
+          "wiki": "M0n0wall",
+          "url": null
+        }
+      ],
+      "invalid": [
+        {
+          "match": ["firewall", "network firewall", "security", "network security"],
+          "message": "That is a generic term, not a specific firewall."
+        },
+        {
+          "match": ["router", "switch", "gateway", "proxy", "load balancer"],
+          "message": "That is a different type of network device, not a firewall."
+        },
+        {
+          "match": ["antivirus", "anti virus", "malware", "virus", "endpoint protection"],
+          "message": "That is endpoint security software, not a firewall."
+        },
+        {
+          "match": ["vpn", "virtual private network", "ids", "ips", "intrusion detection system"],
+          "message": "That is a VPN or intrusion detection system, not a firewall."
+        },
+        {
+          "match": ["waf", "web application firewall"],
+          "message": "That is a category of firewall, not a specific firewall."
+        }
+      ]
+    },
+    {
+      "id": "packetanalyzer",
+      "prompt": "Name a packet analyzer",
+      "short": "Packet analyzer",
+      "answers": [
+        {
+          "name": "Wireshark",
+          "aliases": ["Ethereal"],
+          "tier": 1,
+          "desc": "Wireshark is a free and open-source network protocol analyzer for capturing and inspecting packet data.",
+          "wiki": "Wireshark",
+          "url": null
+        },
+        {
+          "name": "tcpdump",
+          "aliases": ["TCP dump"],
+          "tier": 1,
+          "desc": "tcpdump is a command-line packet analyzer for capturing network traffic on Unix-like systems.",
+          "wiki": "Tcpdump",
+          "url": null
+        },
+        {
+          "name": "tshark",
+          "aliases": [],
+          "tier": 2,
+          "desc": "tshark is the command-line version of Wireshark for capturing and analyzing network packets.",
+          "wiki": null,
+          "url": "https://www.wireshark.org/docs/man-pages/tshark.html"
+        },
+        {
+          "name": "Snort",
+          "aliases": ["Snort IDS"],
+          "tier": 2,
+          "desc": "Snort is an open-source intrusion detection and prevention system that analyzes network packets in real time.",
+          "wiki": "Snort (software)",
+          "url": null
+        },
+        {
+          "name": "Suricata",
+          "aliases": ["Suricata IDS"],
+          "tier": 2,
+          "desc": "Suricata is an open-source intrusion detection, prevention, and network security monitoring engine.",
+          "wiki": "Suricata (software)",
+          "url": null
+        },
+        {
+          "name": "Zeek",
+          "aliases": ["Bro", "Bro IDS"],
+          "tier": 2,
+          "desc": "Zeek is an open-source network security monitor that analyzes traffic and produces structured logs.",
+          "wiki": "Zeek",
+          "url": null
+        },
+        {
+          "name": "Kismet",
+          "aliases": [],
+          "tier": 2,
+          "desc": "Kismet is a wireless network detector, sniffer, and intrusion detection system.",
+          "wiki": "Kismet (software)",
+          "url": null
+        },
+        {
+          "name": "NetworkMiner",
+          "aliases": [],
+          "tier": 3,
+          "desc": "NetworkMiner is a network forensic analysis tool for extracting artifacts from captured traffic.",
+          "wiki": null,
+          "url": "https://www.netresec.com/?page=NetworkMiner"
+        },
+        {
+          "name": "Arkime",
+          "aliases": ["Moloch"],
+          "tier": 3,
+          "desc": "Arkime is an open-source large-scale packet capture and analysis system formerly known as Moloch.",
+          "wiki": null,
+          "url": "https://arkime.com/"
+        },
+        {
+          "name": "Packetbeat",
+          "aliases": [],
+          "tier": 3,
+          "desc": "Packetbeat is an Elastic lightweight shipper that analyzes network packet data and protocols.",
+          "wiki": null,
+          "url": "https://www.elastic.co/beats/packetbeat"
+        },
+        {
+          "name": "Ettercap",
+          "aliases": [],
+          "tier": 3,
+          "desc": "Ettercap is a suite for man-in-the-middle attacks and network traffic sniffing on local networks.",
+          "wiki": "Ettercap (software)",
+          "url": null
+        },
+        {
+          "name": "Bettercap",
+          "aliases": [],
+          "tier": 3,
+          "desc": "Bettercap is a modular framework for network reconnaissance, man-in-the-middle attacks, and packet sniffing.",
+          "wiki": null,
+          "url": "https://www.bettercap.org/"
+        },
+        {
+          "name": "Airodump-ng",
+          "aliases": ["airodump"],
+          "tier": 3,
+          "desc": "Airodump-ng is a wireless packet capture tool included with the Aircrack-ng suite.",
+          "wiki": "Aircrack-ng",
+          "url": null
+        },
+        {
+          "name": "tcpflow",
+          "aliases": [],
+          "tier": 4,
+          "desc": "tcpflow is a command-line tool that captures TCP flows and stores them for later analysis.",
+          "wiki": null,
+          "url": "https://github.com/simsong/tcpflow"
+        },
+        {
+          "name": "ngrep",
+          "aliases": [],
+          "tier": 4,
+          "desc": "ngrep is a network packet analyzer that applies grep-style pattern matching to traffic.",
+          "wiki": "Ngrep",
+          "url": null
+        },
+        {
+          "name": "dsniff",
+          "aliases": [],
+          "tier": 4,
+          "desc": "dsniff is a collection of network auditing and packet sniffing tools for Unix-like systems.",
+          "wiki": "Dsniff",
+          "url": null
+        },
+        {
+          "name": "Colasoft Capsa",
+          "aliases": ["Capsa"],
+          "tier": 4,
+          "desc": "Colasoft Capsa is a commercial network packet analyzer for Windows.",
+          "wiki": null,
+          "url": "https://www.colasoft.com/capsa/"
+        },
+        {
+          "name": "CommView",
+          "aliases": [],
+          "tier": 4,
+          "desc": "CommView is a network monitor and packet analyzer for Windows from TamoSoft.",
+          "wiki": null,
+          "url": "https://www.tamos.com/products/commview/"
+        },
+        {
+          "name": "Omnipeek",
+          "aliases": ["Savvius Omnipeek"],
+          "tier": 4,
+          "desc": "Omnipeek is a network packet analyzer and protocol analysis tool from LiveAction.",
+          "wiki": "Omnipeek",
+          "url": null
+        },
+        {
+          "name": "Xplico",
+          "aliases": [],
+          "tier": 5,
+          "desc": "Xplico is an open-source network forensics tool that extracts application data from packet captures.",
+          "wiki": "Xplico",
+          "url": null
+        }
+      ],
+      "invalid": [
+        {
+          "match": ["packet analyzer", "packet sniffer", "sniffer", "network analyzer", "protocol analyzer"],
+          "message": "That is a generic term, not a specific packet analyzer."
+        },
+        {
+          "match": ["router", "switch", "firewall", "proxy", "vpn"],
+          "message": "That is a different type of network device, not a packet analyzer."
+        },
+        {
+          "match": ["ping", "traceroute", "tracert", "nmap", "port scanner"],
+          "message": "That is a network diagnostic or scanning tool, not a packet analyzer."
+        },
+        {
+          "match": ["netstat", "ss", "lsof", "iftop", "nethogs", "bandwidth monitor"],
+          "message": "That is a socket or bandwidth monitoring tool, not a packet analyzer."
+        },
+        {
+          "match": ["libpcap", "npcap", "winpcap", "pcap"],
+          "message": "That is a packet capture library or file format, not a packet analyzer."
+        }
+      ]
+    },
+    {
+      "id": "wireless",
+      "prompt": "Name a wireless standard",
+      "short": "Wireless standard",
+      "answers": [
+        {
+          "name": "Wi-Fi",
+          "aliases": ["IEEE 802.11", "WiFi"],
+          "tier": 1,
+          "desc": "Wi-Fi is a family of IEEE 802.11 wireless networking standards for local area networks.",
+          "wiki": "Wi-Fi",
+          "url": null
+        },
+        {
+          "name": "Bluetooth",
+          "aliases": ["IEEE 802.15.1", "Bluetooth Classic"],
+          "tier": 1,
+          "desc": "Bluetooth is a short-range wireless standard for exchanging data between nearby devices.",
+          "wiki": "Bluetooth",
+          "url": null
+        },
+        {
+          "name": "5G NR",
+          "aliases": ["5G", "New Radio", "5G New Radio"],
+          "tier": 1,
+          "desc": "5G NR is the radio access technology standard for fifth-generation cellular networks.",
+          "wiki": "5G NR",
+          "url": null
+        },
+        {
+          "name": "LoRaWAN",
+          "aliases": ["LoRa", "Long Range Wide Area Network"],
+          "tier": 2,
+          "desc": "LoRaWAN is a low-power wide-area networking standard built on LoRa radio modulation for IoT devices.",
+          "wiki": "LoRa",
+          "url": null
+        },
+        {
+          "name": "NFC",
+          "aliases": ["Near Field Communication"],
+          "tier": 2,
+          "desc": "NFC is a short-range wireless standard for contactless communication between devices a few centimeters apart.",
+          "wiki": "Near-field communication",
+          "url": null
+        },
+        {
+          "name": "Zigbee",
+          "aliases": [],
+          "tier": 2,
+          "desc": "Zigbee is a low-power wireless mesh networking standard for smart home and industrial devices.",
+          "wiki": "Zigbee",
+          "url": null
+        },
+        {
+          "name": "Z-Wave",
+          "aliases": [],
+          "tier": 2,
+          "desc": "Z-Wave is a wireless mesh networking standard for home automation devices.",
+          "wiki": "Z-Wave",
+          "url": null
+        },
+        {
+          "name": "LTE",
+          "aliases": ["4G LTE", "Long-Term Evolution"],
+          "tier": 2,
+          "desc": "LTE is the fourth-generation cellular radio standard used for mobile broadband.",
+          "wiki": "LTE (telecommunication)",
+          "url": null
+        },
+        {
+          "name": "Satellite",
+          "aliases": ["satellite communication", "satellite internet", "satcom"],
+          "tier": 2,
+          "desc": "Satellite communication provides wireless connectivity through orbiting relay stations.",
+          "wiki": "Satellite communication",
+          "url": null
+        },
+        {
+          "name": "UWB",
+          "aliases": ["Ultra-Wideband"],
+          "tier": 3,
+          "desc": "Ultra-wideband is a radio technology and wireless standard for precise short-range location and data transfer.",
+          "wiki": "Ultra-wideband",
+          "url": null
+        },
+        {
+          "name": "Thread",
+          "aliases": ["Thread protocol", "Thread networking"],
+          "tier": 3,
+          "desc": "Thread is an IPv6-based low-power wireless mesh networking standard for smart home devices.",
+          "wiki": "Thread (network protocol)",
+          "url": null
+        },
+        {
+          "name": "NB-IoT",
+          "aliases": ["Narrowband IoT", "Narrowband Internet of Things"],
+          "tier": 3,
+          "desc": "NB-IoT is a narrowband cellular standard designed for low-power IoT devices.",
+          "wiki": "Narrowband IoT",
+          "url": null
+        },
+        {
+          "name": "LTE-M",
+          "aliases": ["LTE Cat-M1", "Cat-M1", "LTE Machine Type Communication"],
+          "tier": 3,
+          "desc": "LTE-M is a cellular LPWAN standard for machine-to-machine and IoT communication.",
+          "wiki": "LTE-M",
+          "url": null
+        },
+        {
+          "name": "DECT",
+          "aliases": ["Digital Enhanced Cordless Telecommunications"],
+          "tier": 3,
+          "desc": "DECT is a wireless standard for cordless telephones and short-range voice and data communication.",
+          "wiki": "DECT",
+          "url": null
+        },
+        {
+          "name": "Li-Fi",
+          "aliases": ["Light Fidelity"],
+          "tier": 3,
+          "desc": "Li-Fi is a wireless communication standard that uses visible light to transmit data.",
+          "wiki": "Li-Fi",
+          "url": null
+        },
+        {
+          "name": "GSM",
+          "aliases": ["Global System for Mobile Communications"],
+          "tier": 3,
+          "desc": "GSM is the second-generation digital cellular standard for mobile voice and messaging.",
+          "wiki": "GSM",
+          "url": null
+        },
+        {
+          "name": "WiMAX",
+          "aliases": ["IEEE 802.16", "Worldwide Interoperability for Microwave Access"],
+          "tier": 3,
+          "desc": "WiMAX is an IEEE 802.16 wireless standard for broadband metropolitan area networks.",
+          "wiki": "WiMAX",
+          "url": null
+        },
+        {
+          "name": "WirelessHART",
+          "aliases": ["IEC 62591"],
+          "tier": 4,
+          "desc": "WirelessHART is a wireless sensor networking standard for industrial process automation.",
+          "wiki": "WirelessHART",
+          "url": null
+        },
+        {
+          "name": "ANT+",
+          "aliases": ["ANT Plus"],
+          "tier": 4,
+          "desc": "ANT+ is a wireless protocol standard for collecting and sharing sensor data from fitness devices.",
+          "wiki": "ANT+",
+          "url": null
+        },
+        {
+          "name": "Sigfox",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Sigfox is a low-power wide-area network standard for small IoT messages.",
+          "wiki": "Sigfox",
+          "url": null
+        }
+      ],
+      "invalid": [
+        {
+          "match": ["wireless", "wireless network", "wireless technology", "wireless communication", "radio", "radio wave", "rf"],
+          "message": "That is a generic term, not a specific wireless standard."
+        },
+        {
+          "match": ["ethernet", "wired", "cable", "fiber", "fibre", "fiber optic", "fibre optic"],
+          "message": "That is a wired technology, not a wireless standard."
+        },
+        {
+          "match": ["router", "access point", "modem", "antenna", "cell tower", "tower", "phone", "smartphone"],
+          "message": "That is a device, not a wireless standard."
+        },
+        {
+          "match": ["matter", "mqtt", "http", "https", "tcp", "ip", "ipv4", "ipv6", "coap"],
+          "message": "That is an application or internet protocol, not a wireless standard."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "IPK",
+  "aliases": [
+    "Itsy package",
+    "opkg package"
+  ],
+  "trap": false,
+  "desc": "IPK is a lightweight package format used by OpenWrt and embedded Linux systems.",
+  "wiki": null,
+  "url": "https://openwrt.org/docs/guide-user/additional-software/opkg",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-24"
+}

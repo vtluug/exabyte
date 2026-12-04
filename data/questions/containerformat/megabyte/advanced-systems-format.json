@@ -1,0 +1,16 @@
+{
+  "name": "Advanced Systems Format",
+  "aliases": [
+    "ASF",
+    "ASF container"
+  ],
+  "trap": false,
+  "desc": "Advanced Systems Format is a Microsoft container designed for streaming audio and video.",
+  "wiki": "Advanced Systems Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-9"
+}

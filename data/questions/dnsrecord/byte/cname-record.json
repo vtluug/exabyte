@@ -1,0 +1,16 @@
+{
+  "name": "CNAME record",
+  "aliases": [
+    "Canonical Name record",
+    "CNAME"
+  ],
+  "trap": false,
+  "desc": "A CNAME record aliases one domain name to another canonical domain name.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1035#section-3.3.1",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-3"
+}

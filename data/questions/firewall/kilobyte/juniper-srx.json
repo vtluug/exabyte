@@ -1,0 +1,16 @@
+{
+  "name": "Juniper SRX",
+  "aliases": [
+    "SRX Series",
+    "Juniper SRX Series"
+  ],
+  "trap": false,
+  "desc": "Juniper SRX is a series of security gateways that combine firewall, routing, and VPN services.",
+  "wiki": null,
+  "url": "https://www.juniper.net/us/en/products/security/srx-series.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-10"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Verisign",
+  "aliases": [],
+  "trap": false,
+  "desc": "Verisign is a historical certificate authority whose authentication business was acquired by DigiCert in 2017.",
+  "wiki": "Verisign",
+  "url": "https://www.verisign.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-7"
+}

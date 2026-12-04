@@ -1,0 +1,15 @@
+{
+  "name": "Cap'n Proto",
+  "aliases": [
+    "capnproto"
+  ],
+  "trap": false,
+  "desc": "Cap'n Proto is a binary serialization and remote procedure call protocol designed for high performance.",
+  "wiki": null,
+  "url": "https://capnproto.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-19"
+}

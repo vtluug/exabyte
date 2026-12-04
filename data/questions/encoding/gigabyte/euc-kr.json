@@ -1,0 +1,13 @@
+{
+  "name": "EUC-KR",
+  "aliases": [],
+  "trap": false,
+  "desc": "EUC-KR is a Korean encoding based on Extended Unix Code with KS X 1001 characters.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1557.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-14"
+}

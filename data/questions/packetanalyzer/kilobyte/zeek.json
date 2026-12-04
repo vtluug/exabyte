@@ -1,0 +1,16 @@
+{
+  "name": "Zeek",
+  "aliases": [
+    "Bro",
+    "Bro IDS"
+  ],
+  "trap": false,
+  "desc": "Zeek is an open-source network security monitor that analyzes traffic and produces structured logs.",
+  "wiki": "Zeek",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-7"
+}

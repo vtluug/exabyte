@@ -1,0 +1,15 @@
+{
+  "name": "PaperCSS",
+  "aliases": [
+    "Paper CSS"
+  ],
+  "trap": false,
+  "desc": "PaperCSS is a hand-drawn-style CSS framework for building playful, sketch-like interfaces.",
+  "wiki": null,
+  "url": "https://www.getpapercss.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-27"
+}

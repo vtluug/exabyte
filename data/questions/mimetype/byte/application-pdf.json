@@ -1,0 +1,15 @@
+{
+  "name": "application/pdf",
+  "aliases": [
+    "PDF"
+  ],
+  "trap": false,
+  "desc": "application/pdf is the standard MIME type for PDF documents.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/pdf",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-2"
+}

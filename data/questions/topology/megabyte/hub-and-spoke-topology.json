@@ -1,0 +1,16 @@
+{
+  "name": "Hub-and-spoke topology",
+  "aliases": [
+    "hub-and-spoke",
+    "hub and spoke"
+  ],
+  "trap": false,
+  "desc": "A hub-and-spoke topology connects every site to a central hub.",
+  "wiki": "Hub-and-spoke network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "topology-8"
+}

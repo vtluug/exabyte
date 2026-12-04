@@ -1,0 +1,16 @@
+{
+  "name": "WiMAX",
+  "aliases": [
+    "IEEE 802.16",
+    "Worldwide Interoperability for Microwave Access"
+  ],
+  "trap": false,
+  "desc": "WiMAX is an IEEE 802.16 wireless standard for broadband metropolitan area networks.",
+  "wiki": "WiMAX",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-17"
+}

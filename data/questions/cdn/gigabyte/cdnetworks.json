@@ -1,0 +1,13 @@
+{
+  "name": "CDNetworks",
+  "aliases": [],
+  "trap": false,
+  "desc": "CDNetworks is a content delivery network provider with a focus on Asia-Pacific and global edge delivery.",
+  "wiki": "CDNetworks",
+  "url": "https://www.cdnetworks.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-13"
+}

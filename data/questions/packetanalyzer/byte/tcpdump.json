@@ -1,0 +1,15 @@
+{
+  "name": "tcpdump",
+  "aliases": [
+    "TCP dump"
+  ],
+  "trap": false,
+  "desc": "tcpdump is a command-line packet analyzer for capturing network traffic on Unix-like systems.",
+  "wiki": "Tcpdump",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-1"
+}

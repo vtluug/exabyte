@@ -1,0 +1,16 @@
+{
+  "name": "audio/ogg",
+  "aliases": [
+    "Ogg audio",
+    "Ogg Vorbis"
+  ],
+  "trap": false,
+  "desc": "audio/ogg is the standard MIME type for Ogg audio such as Vorbis streams.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/audio/ogg",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-25"
+}

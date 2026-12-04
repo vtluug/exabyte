@@ -1,0 +1,16 @@
+{
+  "name": "DNSKEY record",
+  "aliases": [
+    "DNS Key record",
+    "DNSKEY"
+  ],
+  "trap": false,
+  "desc": "A DNSKEY record contains a public key used to verify DNSSEC signatures.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4034#section-2",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-11"
+}

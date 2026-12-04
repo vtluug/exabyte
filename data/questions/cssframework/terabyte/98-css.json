@@ -1,0 +1,13 @@
+{
+  "name": "98.css",
+  "aliases": [],
+  "trap": false,
+  "desc": "98.css is a CSS framework that recreates the visual style of Windows 98 user interfaces.",
+  "wiki": null,
+  "url": "https://jdan.github.io/98.css/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-24"
+}

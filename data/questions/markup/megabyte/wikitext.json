@@ -1,0 +1,17 @@
+{
+  "name": "Wikitext",
+  "aliases": [
+    "wiki markup",
+    "wiki text",
+    "MediaWiki markup"
+  ],
+  "trap": false,
+  "desc": "Wikitext is the markup language used to write pages on MediaWiki-based wikis such as Wikipedia.",
+  "wiki": "Wikitext",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-11"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Parallels Desktop",
+  "aliases": [
+    "Parallels"
+  ],
+  "trap": false,
+  "desc": "Parallels Desktop is a hypervisor for running Windows and other operating systems on macOS.",
+  "wiki": "Parallels Desktop",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-6"
+}

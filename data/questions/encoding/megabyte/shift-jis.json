@@ -1,0 +1,15 @@
+{
+  "name": "Shift JIS",
+  "aliases": [
+    "SJIS"
+  ],
+  "trap": false,
+  "desc": "Shift JIS is a Japanese encoding that combines single-byte and double-byte characters.",
+  "wiki": "Shift JIS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-11"
+}

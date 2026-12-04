@@ -1,0 +1,15 @@
+{
+  "name": "Compact Font Format",
+  "aliases": [
+    "CFF"
+  ],
+  "trap": false,
+  "desc": "CFF is a compact font format used inside OpenType fonts and PostScript workflows.",
+  "wiki": null,
+  "url": "https://adobe-type-tools.github.io/font-tech-notes/pdfs/5176.CFF.pdf",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-6"
+}

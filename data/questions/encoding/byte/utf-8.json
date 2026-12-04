@@ -1,0 +1,13 @@
+{
+  "name": "UTF-8",
+  "aliases": [],
+  "trap": false,
+  "desc": "UTF-8 is a variable-width Unicode encoding that is backward compatible with ASCII.",
+  "wiki": "UTF-8",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-2"
+}

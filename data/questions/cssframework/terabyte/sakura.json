@@ -1,0 +1,15 @@
+{
+  "name": "Sakura",
+  "aliases": [
+    "Sakura CSS"
+  ],
+  "trap": false,
+  "desc": "Sakura is a minimal classless CSS framework that styles plain HTML with a soft, simple theme.",
+  "wiki": null,
+  "url": "https://oxal.org/projects/sakura/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-28"
+}

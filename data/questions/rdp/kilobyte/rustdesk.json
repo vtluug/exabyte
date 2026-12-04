@@ -1,0 +1,15 @@
+{
+  "name": "RustDesk",
+  "aliases": [
+    "Rust Desk"
+  ],
+  "trap": false,
+  "desc": "RustDesk is an open-source remote desktop protocol and client.",
+  "wiki": null,
+  "url": "https://rustdesk.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "rdp-5"
+}

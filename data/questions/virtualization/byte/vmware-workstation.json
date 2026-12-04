@@ -1,0 +1,15 @@
+{
+  "name": "VMware Workstation",
+  "aliases": [
+    "VMware Workstation Pro"
+  ],
+  "trap": false,
+  "desc": "VMware Workstation is a hosted hypervisor for running virtual machines on desktop computers.",
+  "wiki": "VMware Workstation",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-5"
+}

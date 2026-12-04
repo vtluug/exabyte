@@ -1,0 +1,13 @@
+{
+  "name": "ngrep",
+  "aliases": [],
+  "trap": false,
+  "desc": "ngrep is a network packet analyzer that applies grep-style pattern matching to traffic.",
+  "wiki": "Ngrep",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-19"
+}

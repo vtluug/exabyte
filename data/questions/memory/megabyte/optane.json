@@ -1,0 +1,16 @@
+{
+  "name": "Optane",
+  "aliases": [
+    "Intel Optane",
+    "3D XPoint"
+  ],
+  "trap": false,
+  "desc": "Intel Optane is a discontinued persistent memory technology based on 3D XPoint.",
+  "wiki": "3D XPoint",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "memory-18"
+}

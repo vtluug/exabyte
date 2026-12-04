@@ -1,0 +1,15 @@
+{
+  "name": "DEFLATE",
+  "aliases": [
+    "deflate algorithm"
+  ],
+  "trap": false,
+  "desc": "DEFLATE is a lossless compression algorithm that combines LZ77 matching with Huffman coding.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1951",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-1"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "CONNECT",
+  "aliases": [],
+  "trap": false,
+  "desc": "CONNECT is an HTTP method that establishes a tunnel to a server, commonly for HTTPS through a proxy.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-connect",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-6"
+}

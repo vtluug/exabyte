@@ -1,0 +1,17 @@
+{
+  "name": "WorkSpaces Streaming Protocol",
+  "aliases": [
+    "WSP",
+    "Amazon WSP",
+    "Amazon WorkSpaces Streaming Protocol"
+  ],
+  "trap": false,
+  "desc": "WorkSpaces Streaming Protocol is Amazon's remote desktop protocol for streaming WorkSpaces desktops.",
+  "wiki": null,
+  "url": "https://docs.aws.amazon.com/workspaces/latest/adminguide/amazon-workspaces-protocols.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-15"
+}

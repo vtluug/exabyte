@@ -1,0 +1,16 @@
+{
+  "name": "Proxmox VE",
+  "aliases": [
+    "Proxmox",
+    "Proxmox Virtual Environment"
+  ],
+  "trap": false,
+  "desc": "Proxmox VE is an open-source virtualization platform combining KVM and LXC with web-based management.",
+  "wiki": "Proxmox Virtual Environment",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-7"
+}

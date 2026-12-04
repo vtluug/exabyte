@@ -1,0 +1,15 @@
+{
+  "name": "Omnipeek",
+  "aliases": [
+    "Savvius Omnipeek"
+  ],
+  "trap": false,
+  "desc": "Omnipeek is a network packet analyzer and protocol analysis tool from LiveAction.",
+  "wiki": "Omnipeek",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-20"
+}

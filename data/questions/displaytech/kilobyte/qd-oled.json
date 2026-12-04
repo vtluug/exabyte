@@ -1,0 +1,13 @@
+{
+  "name": "QD-OLED",
+  "aliases": [],
+  "trap": false,
+  "desc": "QD-OLED combines quantum-dot color conversion with an OLED emitter.",
+  "wiki": "QD-OLED",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "displaytech-9"
+}

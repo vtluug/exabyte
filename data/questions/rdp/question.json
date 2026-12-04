@@ -1,0 +1,30 @@
+{
+  "id": "rdp",
+  "prompt": "Name a remote desktop protocol",
+  "short": "Remote desktop protocol",
+  "invalid": [
+    {
+      "match": [
+        "protocol",
+        "remote",
+        "desktop",
+        "remote desktop"
+      ],
+      "message": "That is not a specific remote desktop protocol."
+    },
+    {
+      "match": [
+        "teamviewer",
+        "realvnc",
+        "tightvnc",
+        "tigervnc",
+        "freerdp",
+        "xrdp",
+        "guacamole",
+        "chrome remote desktop",
+        "parsec"
+      ],
+      "message": "That is remote desktop software, not a protocol."
+    }
+  ]
+}

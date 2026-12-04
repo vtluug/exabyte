@@ -1,0 +1,53 @@
+{
+  "id": "firewall",
+  "prompt": "Name a firewall",
+  "short": "Firewall",
+  "invalid": [
+    {
+      "match": [
+        "firewall",
+        "network firewall",
+        "security",
+        "network security"
+      ],
+      "message": "That is a generic term, not a specific firewall."
+    },
+    {
+      "match": [
+        "router",
+        "switch",
+        "gateway",
+        "proxy",
+        "load balancer"
+      ],
+      "message": "That is a different type of network device, not a firewall."
+    },
+    {
+      "match": [
+        "antivirus",
+        "anti virus",
+        "malware",
+        "virus",
+        "endpoint protection"
+      ],
+      "message": "That is endpoint security software, not a firewall."
+    },
+    {
+      "match": [
+        "vpn",
+        "virtual private network",
+        "ids",
+        "ips",
+        "intrusion detection system"
+      ],
+      "message": "That is a VPN or intrusion detection system, not a firewall."
+    },
+    {
+      "match": [
+        "waf",
+        "web application firewall"
+      ],
+      "message": "That is a category of firewall, not a specific firewall."
+    }
+  ]
+}

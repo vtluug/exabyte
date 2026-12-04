@@ -1,0 +1,15 @@
+{
+  "name": "HOCON",
+  "aliases": [
+    "Human-Optimized Config Object Notation"
+  ],
+  "trap": false,
+  "desc": "HOCON is a human-friendly JSON superset used by the Typesafe Config library and Scala tools.",
+  "wiki": null,
+  "url": "https://github.com/lightbend/config/blob/main/HOCON.md",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-17"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MKCOL",
+  "aliases": [],
+  "trap": false,
+  "desc": "MKCOL is a WebDAV method that creates a new collection, typically a directory.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4918#section-9.3",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-10"
+}

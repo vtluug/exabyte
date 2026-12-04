@@ -1,0 +1,16 @@
+{
+  "name": "Pacman package",
+  "aliases": [
+    "pkg.tar.zst",
+    "Arch package"
+  ],
+  "trap": false,
+  "desc": "A Pacman package is a compressed archive used by Arch Linux and its derivatives.",
+  "wiki": null,
+  "url": "https://wiki.archlinux.org/title/Pacman",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-21"
+}

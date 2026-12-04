@@ -1,0 +1,16 @@
+{
+  "name": "GDDR SDRAM",
+  "aliases": [
+    "GDDR",
+    "graphics double data rate SDRAM"
+  ],
+  "trap": false,
+  "desc": "GDDR SDRAM is graphics-oriented memory optimized for high bandwidth on graphics cards.",
+  "wiki": "GDDR SDRAM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-15"
+}

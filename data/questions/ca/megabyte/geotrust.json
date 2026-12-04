@@ -1,0 +1,13 @@
+{
+  "name": "GeoTrust",
+  "aliases": [],
+  "trap": false,
+  "desc": "GeoTrust is a certificate authority brand owned by DigiCert that issues TLS certificates.",
+  "wiki": "GeoTrust",
+  "url": "https://www.geotrust.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-8"
+}

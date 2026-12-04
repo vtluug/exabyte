@@ -1,0 +1,13 @@
+{
+  "name": "GBK",
+  "aliases": [],
+  "trap": false,
+  "desc": "GBK is a Chinese encoding that extends GB 2312 with additional characters.",
+  "wiki": null,
+  "url": "https://encoding.spec.whatwg.org/#gbk",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-10"
+}

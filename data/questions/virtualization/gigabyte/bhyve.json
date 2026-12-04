@@ -1,0 +1,13 @@
+{
+  "name": "bhyve",
+  "aliases": [],
+  "trap": false,
+  "desc": "bhyve is a type-2 hypervisor included with FreeBSD for running guest operating systems.",
+  "wiki": "Bhyve",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-16"
+}

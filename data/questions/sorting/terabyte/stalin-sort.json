@@ -1,0 +1,16 @@
+{
+  "name": "Stalin sort",
+  "aliases": [
+    "stalinsort",
+    "Stalin"
+  ],
+  "trap": false,
+  "desc": "Stalin sort is a joke sorting algorithm that removes elements which are out of order.",
+  "wiki": null,
+  "url": "https://github.com/gustavo-depaula/stalin-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "sorting-25"
+}

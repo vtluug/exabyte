@@ -1,0 +1,16 @@
+{
+  "name": "CAA record",
+  "aliases": [
+    "Certification Authority Authorization record",
+    "CAA"
+  ],
+  "trap": false,
+  "desc": "A CAA record specifies which certificate authorities may issue certificates for a domain.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc8659",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-8"
+}

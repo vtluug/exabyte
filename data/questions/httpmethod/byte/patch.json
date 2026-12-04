@@ -1,0 +1,13 @@
+{
+  "name": "PATCH",
+  "aliases": [],
+  "trap": false,
+  "desc": "PATCH is an HTTP method that applies partial modifications to a resource.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc5789",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-3"
+}

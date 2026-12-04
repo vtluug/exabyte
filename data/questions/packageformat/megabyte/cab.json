@@ -1,0 +1,16 @@
+{
+  "name": "CAB",
+  "aliases": [
+    "Cabinet",
+    "Cabinet file"
+  ],
+  "trap": false,
+  "desc": "CAB is a compressed archive format used by Windows for software installation packages.",
+  "wiki": "Cabinet (file format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-11"
+}

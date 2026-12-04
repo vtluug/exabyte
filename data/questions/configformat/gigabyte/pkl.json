@@ -1,0 +1,13 @@
+{
+  "name": "Pkl",
+  "aliases": [],
+  "trap": false,
+  "desc": "Pkl is a configuration language from Apple with typed values and programmable templates.",
+  "wiki": null,
+  "url": "https://pkl-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-18"
+}

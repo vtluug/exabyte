@@ -1,0 +1,57 @@
+{
+  "id": "packageformat",
+  "prompt": "Name a package format",
+  "short": "Package format",
+  "invalid": [
+    {
+      "match": [
+        "package",
+        "package format",
+        "format",
+        "software",
+        "file",
+        "archive",
+        "compression",
+        "installer"
+      ],
+      "message": "That is not a specific package format."
+    },
+    {
+      "match": [
+        "apt",
+        "apt-get",
+        "dnf",
+        "yum",
+        "pacman",
+        "portage",
+        "npm",
+        "pip",
+        "cargo",
+        "brew",
+        "chocolatey"
+      ],
+      "message": "That is a package manager, not a package format."
+    },
+    {
+      "match": [
+        "repository",
+        "registry",
+        "manifest",
+        "metadata",
+        "dependency",
+        "signature",
+        "checksum"
+      ],
+      "message": "That is part of package distribution, not a package format."
+    },
+    {
+      "match": [
+        "exe",
+        "setup",
+        "binary",
+        "source code"
+      ],
+      "message": "That is not a package format."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Kismet",
+  "aliases": [],
+  "trap": false,
+  "desc": "Kismet is a wireless network detector, sniffer, and intrusion detection system.",
+  "wiki": "Kismet (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-3"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Amazon CloudFront",
+  "aliases": [
+    "CloudFront",
+    "AWS CloudFront"
+  ],
+  "trap": false,
+  "desc": "Amazon CloudFront is Amazon Web Services' content delivery network for distributing content from edge locations.",
+  "wiki": "Amazon CloudFront",
+  "url": "https://aws.amazon.com/cloudfront/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-2"
+}

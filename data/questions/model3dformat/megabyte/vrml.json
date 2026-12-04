@@ -1,0 +1,15 @@
+{
+  "name": "VRML",
+  "aliases": [
+    "Virtual Reality Modeling Language"
+  ],
+  "trap": false,
+  "desc": "VRML is an early text-based format for interactive 3D scenes on the web.",
+  "wiki": "VRML",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-10"
+}

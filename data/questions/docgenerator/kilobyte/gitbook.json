@@ -1,0 +1,13 @@
+{
+  "name": "GitBook",
+  "aliases": [],
+  "trap": false,
+  "desc": "GitBook is a documentation platform that builds and publishes docs from Markdown and Git repositories.",
+  "wiki": null,
+  "url": "https://www.gitbook.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-5"
+}

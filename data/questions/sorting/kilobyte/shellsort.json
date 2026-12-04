@@ -1,0 +1,13 @@
+{
+  "name": "Shellsort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Shellsort is an insertion sort variant that compares elements separated by shrinking gaps.",
+  "wiki": "Shellsort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-9"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "PCM",
+  "aliases": [
+    "Pulse-code modulation",
+    "Linear PCM",
+    "LPCM",
+    "WAV",
+    "WAVE",
+    "WAV PCM"
+  ],
+  "trap": false,
+  "desc": "PCM is an uncompressed digital audio encoding used in CDs, telephony, and WAV files.",
+  "wiki": "Pulse-code modulation",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-9"
+}

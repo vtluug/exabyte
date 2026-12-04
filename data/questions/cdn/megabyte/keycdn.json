@@ -1,0 +1,13 @@
+{
+  "name": "KeyCDN",
+  "aliases": [],
+  "trap": false,
+  "desc": "KeyCDN is a content delivery network offering global edge caching with pay-as-you-go pricing.",
+  "wiki": null,
+  "url": "https://www.keycdn.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-10"
+}

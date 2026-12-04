@@ -1,0 +1,15 @@
+{
+  "name": "Akamai",
+  "aliases": [
+    "Akamai CDN"
+  ],
+  "trap": false,
+  "desc": "Akamai is one of the largest content delivery networks and edge platform providers.",
+  "wiki": "Akamai Technologies",
+  "url": "https://www.akamai.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-1"
+}

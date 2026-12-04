@@ -1,0 +1,15 @@
+{
+  "name": "ASN.1",
+  "aliases": [
+    "Abstract Syntax Notation One"
+  ],
+  "trap": false,
+  "desc": "ASN.1 is a standard notation for describing data structures used in telecommunications and cryptography.",
+  "wiki": "ASN.1",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-8"
+}

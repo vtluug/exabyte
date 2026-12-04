@@ -1,0 +1,15 @@
+{
+  "name": "Tree sort",
+  "aliases": [
+    "Tree"
+  ],
+  "trap": false,
+  "desc": "Tree sort inserts elements into a binary search tree and then traverses it in order.",
+  "wiki": "Tree sort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-22"
+}

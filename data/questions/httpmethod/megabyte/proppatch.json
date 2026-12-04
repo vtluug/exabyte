@@ -1,0 +1,13 @@
+{
+  "name": "PROPPATCH",
+  "aliases": [],
+  "trap": false,
+  "desc": "PROPPATCH is a WebDAV method that sets or removes properties on a resource.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4918#section-9.2",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-12"
+}

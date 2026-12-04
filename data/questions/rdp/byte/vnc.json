@@ -1,0 +1,15 @@
+{
+  "name": "VNC",
+  "aliases": [
+    "Virtual Network Computing"
+  ],
+  "trap": false,
+  "desc": "VNC is a graphical desktop-sharing system that uses the Remote Framebuffer protocol to control another computer.",
+  "wiki": "VNC",
+  "url": "https://en.wikipedia.org/wiki/VNC",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-2"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ROM",
+  "aliases": [
+    "read-only memory"
+  ],
+  "trap": false,
+  "desc": "ROM is non-volatile memory used for firmware and other data that generally cannot be changed.",
+  "wiki": "Read-only memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-6"
+}

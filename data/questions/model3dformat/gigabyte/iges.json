@@ -1,0 +1,15 @@
+{
+  "name": "IGES",
+  "aliases": [
+    "Initial Graphics Exchange Specification"
+  ],
+  "trap": false,
+  "desc": "IGES is an older CAD exchange format for 2D and 3D geometry.",
+  "wiki": "IGES",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-12"
+}

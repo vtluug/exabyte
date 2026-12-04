@@ -1,0 +1,13 @@
+{
+  "name": "tcpflow",
+  "aliases": [],
+  "trap": false,
+  "desc": "tcpflow is a command-line tool that captures TCP flows and stores them for later analysis.",
+  "wiki": null,
+  "url": "https://github.com/simsong/tcpflow",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-21"
+}

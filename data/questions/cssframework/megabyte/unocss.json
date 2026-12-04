@@ -1,0 +1,15 @@
+{
+  "name": "UnoCSS",
+  "aliases": [
+    "Uno CSS"
+  ],
+  "trap": false,
+  "desc": "UnoCSS is an atomic CSS engine with on-demand utility generation.",
+  "wiki": null,
+  "url": "https://unocss.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "cssframework-12"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Sectigo",
+  "aliases": [
+    "Comodo CA",
+    "Comodo Certificate Authority"
+  ],
+  "trap": false,
+  "desc": "Sectigo is a commercial certificate authority formerly known as Comodo CA.",
+  "wiki": "Sectigo",
+  "url": "https://www.sectigo.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-6"
+}

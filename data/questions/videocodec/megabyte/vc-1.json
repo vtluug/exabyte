@@ -1,0 +1,15 @@
+{
+  "name": "VC-1",
+  "aliases": [
+    "SMPTE 421M"
+  ],
+  "trap": false,
+  "desc": "VC-1 is a video codec standardized by SMPTE and used on Blu-ray and WMV.",
+  "wiki": "VC-1",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-12"
+}

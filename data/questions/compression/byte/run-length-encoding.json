@@ -1,0 +1,15 @@
+{
+  "name": "Run-length encoding",
+  "aliases": [
+    "RLE"
+  ],
+  "trap": false,
+  "desc": "Run-length encoding is a lossless compression algorithm that replaces runs of repeated values with a count and value.",
+  "wiki": "Run-length encoding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-4"
+}

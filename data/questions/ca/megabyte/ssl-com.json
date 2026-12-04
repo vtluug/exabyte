@@ -1,0 +1,13 @@
+{
+  "name": "SSL.com",
+  "aliases": [],
+  "trap": false,
+  "desc": "SSL.com is a commercial certificate authority that issues TLS certificates and provides PKI services.",
+  "wiki": null,
+  "url": "https://www.ssl.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-9"
+}

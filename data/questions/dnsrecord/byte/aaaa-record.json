@@ -1,0 +1,16 @@
+{
+  "name": "AAAA record",
+  "aliases": [
+    "IPv6 address record",
+    "AAAA"
+  ],
+  "trap": false,
+  "desc": "An AAAA record maps a domain name to an IPv6 address.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc3596#section-2.1",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-2"
+}

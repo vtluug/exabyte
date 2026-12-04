@@ -1,0 +1,17 @@
+{
+  "name": "Tree topology",
+  "aliases": [
+    "tree network",
+    "hierarchical topology",
+    "Tree"
+  ],
+  "trap": false,
+  "desc": "A tree topology arranges nodes hierarchically with a root node and branching levels.",
+  "wiki": "Tree network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-6"
+}

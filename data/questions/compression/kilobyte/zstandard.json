@@ -1,0 +1,15 @@
+{
+  "name": "Zstandard",
+  "aliases": [
+    "zstd"
+  ],
+  "trap": false,
+  "desc": "Zstandard is a lossless compression algorithm developed by Meta for fast compression and decompression.",
+  "wiki": null,
+  "url": "https://facebook.github.io/zstd/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-12"
+}

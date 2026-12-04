@@ -1,0 +1,16 @@
+{
+  "name": "Wheel",
+  "aliases": [
+    "Python wheel",
+    "whl"
+  ],
+  "trap": false,
+  "desc": "Wheel is the standard binary package format for Python distributions.",
+  "wiki": null,
+  "url": "https://peps.python.org/pep-0427/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-10"
+}

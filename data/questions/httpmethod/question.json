@@ -1,0 +1,23 @@
+{
+  "id": "httpmethod",
+  "prompt": "Name an HTTP method",
+  "short": "HTTP method",
+  "invalid": [
+    {
+      "match": [
+        "method",
+        "http",
+        "https",
+        "request",
+        "response",
+        "protocol",
+        "verb",
+        "header",
+        "url",
+        "endpoint",
+        "status"
+      ],
+      "message": "That is not a specific HTTP method."
+    }
+  ]
+}

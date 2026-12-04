@@ -1,0 +1,13 @@
+{
+  "name": "UTF-7",
+  "aliases": [],
+  "trap": false,
+  "desc": "UTF-7 is a Unicode encoding that represents non-ASCII characters using modified Base64.",
+  "wiki": "UTF-7",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-12"
+}

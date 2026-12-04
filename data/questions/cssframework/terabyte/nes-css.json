@@ -1,0 +1,13 @@
+{
+  "name": "NES.css",
+  "aliases": [],
+  "trap": false,
+  "desc": "NES.css is a NES-style CSS framework that recreates the look of 8-bit Nintendo interfaces.",
+  "wiki": null,
+  "url": "https://nostalgic-css.github.io/NES.css/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-26"
+}

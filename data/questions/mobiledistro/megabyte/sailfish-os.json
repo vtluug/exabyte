@@ -1,0 +1,15 @@
+{
+  "name": "Sailfish OS",
+  "aliases": [
+    "Sailfish"
+  ],
+  "trap": false,
+  "desc": "Sailfish OS is a Linux-based mobile operating system from Jolla.",
+  "wiki": "Sailfish OS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-15"
+}

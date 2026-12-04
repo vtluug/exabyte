@@ -1,0 +1,13 @@
+{
+  "name": "SHA-256",
+  "aliases": [],
+  "trap": false,
+  "desc": "SHA-256 is a 256-bit hash function in the SHA-2 family, widely used for integrity checks and signatures.",
+  "wiki": "SHA-2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-3"
+}

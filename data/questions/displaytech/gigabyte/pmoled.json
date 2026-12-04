@@ -1,0 +1,15 @@
+{
+  "name": "PMOLED",
+  "aliases": [
+    "passive-matrix OLED"
+  ],
+  "trap": false,
+  "desc": "PMOLED is a passive-matrix OLED display driven by a grid of electrodes without per-pixel transistors.",
+  "wiki": "OLED",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-20"
+}

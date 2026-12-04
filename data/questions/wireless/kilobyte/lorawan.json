@@ -1,0 +1,16 @@
+{
+  "name": "LoRaWAN",
+  "aliases": [
+    "LoRa",
+    "Long Range Wide Area Network"
+  ],
+  "trap": false,
+  "desc": "LoRaWAN is a low-power wide-area networking standard built on LoRa radio modulation for IoT devices.",
+  "wiki": "LoRa",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-4"
+}

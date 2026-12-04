@@ -1,0 +1,13 @@
+{
+  "name": "MPEG-1",
+  "aliases": [],
+  "trap": false,
+  "desc": "MPEG-1 is the early video codec used for Video CD and early digital video.",
+  "wiki": "MPEG-1",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-10"
+}

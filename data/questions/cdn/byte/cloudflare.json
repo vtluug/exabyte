@@ -1,0 +1,15 @@
+{
+  "name": "Cloudflare",
+  "aliases": [
+    "Cloudflare CDN"
+  ],
+  "trap": false,
+  "desc": "Cloudflare is a global CDN, DNS, and edge security provider used by a large share of the web.",
+  "wiki": "Cloudflare",
+  "url": "https://www.cloudflare.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-3"
+}

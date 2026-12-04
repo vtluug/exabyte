@@ -1,0 +1,15 @@
+{
+  "name": "Pearson hashing",
+  "aliases": [
+    "Pearson hash"
+  ],
+  "trap": false,
+  "desc": "Pearson hashing is a simple hash function that uses a lookup table and XOR operations.",
+  "wiki": "Pearson hashing",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-24"
+}

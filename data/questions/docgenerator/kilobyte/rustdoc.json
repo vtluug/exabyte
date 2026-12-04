@@ -1,0 +1,13 @@
+{
+  "name": "Rustdoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "Rustdoc is the official documentation generator for Rust crates and the Rust standard library.",
+  "wiki": null,
+  "url": "https://doc.rust-lang.org/rustdoc/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-8"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bunny CDN",
+  "aliases": [
+    "Bunny.net"
+  ],
+  "trap": false,
+  "desc": "Bunny CDN is a low-cost content delivery network with a global edge network and storage services.",
+  "wiki": null,
+  "url": "https://bunny.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-7"
+}

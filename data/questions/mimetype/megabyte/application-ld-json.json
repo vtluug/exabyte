@@ -1,0 +1,15 @@
+{
+  "name": "application/ld+json",
+  "aliases": [
+    "JSON-LD"
+  ],
+  "trap": false,
+  "desc": "application/ld+json is the standard MIME type for JSON-LD linked data.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/ld+json",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-22"
+}

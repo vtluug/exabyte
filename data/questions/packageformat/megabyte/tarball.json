@@ -1,0 +1,17 @@
+{
+  "name": "Tarball",
+  "aliases": [
+    "tar archive",
+    "tar.gz",
+    "tgz"
+  ],
+  "trap": false,
+  "desc": "A tarball is a tar archive, often compressed, used to distribute source code and software.",
+  "wiki": "Tar (computing)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-16"
+}

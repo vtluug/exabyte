@@ -1,0 +1,15 @@
+{
+  "name": "Dolby TrueHD",
+  "aliases": [
+    "TrueHD"
+  ],
+  "trap": false,
+  "desc": "Dolby TrueHD is a lossless surround audio codec used on Blu-ray discs.",
+  "wiki": "Dolby TrueHD",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-13"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "DDR SDRAM",
+  "aliases": [
+    "DDR",
+    "double data rate SDRAM"
+  ],
+  "trap": false,
+  "desc": "DDR SDRAM transfers data on both the rising and falling edges of the clock signal.",
+  "wiki": "DDR SDRAM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-1"
+}

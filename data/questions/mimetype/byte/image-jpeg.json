@@ -1,0 +1,16 @@
+{
+  "name": "image/jpeg",
+  "aliases": [
+    "JPEG",
+    "JPG"
+  ],
+  "trap": false,
+  "desc": "image/jpeg is the standard MIME type for JPEG images.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/image/jpeg",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-4"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "MPEG-2",
+  "aliases": [
+    "H.262",
+    "MPEG-2 Part 2"
+  ],
+  "trap": false,
+  "desc": "MPEG-2 is the video codec used for DVDs, digital television, and broadcast.",
+  "wiki": "MPEG-2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-4"
+}

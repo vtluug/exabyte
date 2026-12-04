@@ -1,0 +1,15 @@
+{
+  "name": "Li-Fi",
+  "aliases": [
+    "Light Fidelity"
+  ],
+  "trap": false,
+  "desc": "Li-Fi is a wireless communication standard that uses visible light to transmit data.",
+  "wiki": "Li-Fi",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-12"
+}

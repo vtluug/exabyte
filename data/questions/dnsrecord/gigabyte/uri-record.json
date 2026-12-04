@@ -1,0 +1,16 @@
+{
+  "name": "URI record",
+  "aliases": [
+    "Uniform Resource Identifier record",
+    "URI"
+  ],
+  "trap": false,
+  "desc": "A URI record maps a hostname to a URI for services such as email or web redirects.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc7553",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-25"
+}

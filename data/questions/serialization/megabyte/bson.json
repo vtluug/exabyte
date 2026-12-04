@@ -1,0 +1,15 @@
+{
+  "name": "BSON",
+  "aliases": [
+    "Binary JSON"
+  ],
+  "trap": false,
+  "desc": "BSON is a binary serialization format used by MongoDB to store documents with richer types than JSON.",
+  "wiki": null,
+  "url": "https://bsonspec.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-10"
+}

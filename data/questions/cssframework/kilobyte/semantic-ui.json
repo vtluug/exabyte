@@ -1,0 +1,15 @@
+{
+  "name": "Semantic UI",
+  "aliases": [
+    "Semantic"
+  ],
+  "trap": false,
+  "desc": "Semantic UI is a front-end framework that uses human-readable class names to build responsive interfaces.",
+  "wiki": null,
+  "url": "https://semantic-ui.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-5"
+}

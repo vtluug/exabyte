@@ -1,0 +1,15 @@
+{
+  "name": "NSEC3 record",
+  "aliases": [
+    "NSEC3"
+  ],
+  "trap": false,
+  "desc": "An NSEC3 record provides authenticated denial of existence using hashed domain names for DNSSEC.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc5155",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-16"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "PBKDF2",
+  "aliases": [
+    "Password-Based Key Derivation Function 2"
+  ],
+  "trap": false,
+  "desc": "PBKDF2 is a key derivation function that repeatedly applies a pseudorandom function with a salt.",
+  "wiki": "PBKDF2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-10"
+}

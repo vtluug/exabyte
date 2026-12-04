@@ -1,0 +1,16 @@
+{
+  "name": "ASCII",
+  "aliases": [
+    "US-ASCII",
+    "American Standard Code for Information Interchange"
+  ],
+  "trap": false,
+  "desc": "ASCII is a 7-bit character encoding for English letters, digits, and basic symbols.",
+  "wiki": "ASCII",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-1"
+}

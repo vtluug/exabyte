@@ -1,0 +1,15 @@
+{
+  "name": "PCoIP",
+  "aliases": [
+    "PC-over-IP"
+  ],
+  "trap": false,
+  "desc": "PC-over-IP is a remote display protocol developed by Teradici and used in virtual desktop and workstation environments.",
+  "wiki": "PC-over-IP",
+  "url": "https://en.wikipedia.org/wiki/PC-over-IP",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-9"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Insertion sort",
+  "aliases": [
+    "Insertion"
+  ],
+  "trap": false,
+  "desc": "Insertion sort builds the sorted array one element at a time by inserting into place.",
+  "wiki": "Insertion sort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-2"
+}

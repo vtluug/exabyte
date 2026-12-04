@@ -1,0 +1,16 @@
+{
+  "name": "Streebog",
+  "aliases": [
+    "GOST R 34.11-2012",
+    "GOST hash function"
+  ],
+  "trap": false,
+  "desc": "Streebog is a Russian national cryptographic hash standard defined by GOST R 34.11-2012.",
+  "wiki": "Streebog",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-25"
+}

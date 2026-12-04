@@ -1,0 +1,16 @@
+{
+  "name": "FNV",
+  "aliases": [
+    "FNV-1a",
+    "Fowler-Noll-Vo"
+  ],
+  "trap": false,
+  "desc": "FNV is a simple non-cryptographic hash function named after Fowler, Noll, and Vo.",
+  "wiki": "Fowler\u2013Noll\u2013Vo hash function",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-19"
+}

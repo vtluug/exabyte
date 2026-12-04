@@ -1,0 +1,15 @@
+{
+  "name": "Wireshark",
+  "aliases": [
+    "Ethereal"
+  ],
+  "trap": false,
+  "desc": "Wireshark is a free and open-source network protocol analyzer for capturing and inspecting packet data.",
+  "wiki": "Wireshark",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-2"
+}

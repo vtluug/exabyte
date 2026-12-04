@@ -1,0 +1,16 @@
+{
+  "name": "Phase-change memory",
+  "aliases": [
+    "PCM",
+    "PRAM"
+  ],
+  "trap": false,
+  "desc": "Phase-change memory stores data by switching a material between amorphous and crystalline states.",
+  "wiki": "Phase-change memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-22"
+}

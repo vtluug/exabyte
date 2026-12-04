@@ -1,0 +1,13 @@
+{
+  "name": "FlatBuffers",
+  "aliases": [],
+  "trap": false,
+  "desc": "FlatBuffers is a cross-platform serialization library that allows direct access to data without unpacking.",
+  "wiki": null,
+  "url": "https://flatbuffers.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-20"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "wireless",
+  "prompt": "Name a wireless standard",
+  "short": "Wireless standard",
+  "invalid": [
+    {
+      "match": [
+        "wireless",
+        "wireless network",
+        "wireless technology",
+        "wireless communication",
+        "radio",
+        "radio wave",
+        "rf"
+      ],
+      "message": "That is a generic term, not a specific wireless standard."
+    },
+    {
+      "match": [
+        "ethernet",
+        "wired",
+        "cable",
+        "fiber",
+        "fibre",
+        "fiber optic",
+        "fibre optic"
+      ],
+      "message": "That is a wired technology, not a wireless standard."
+    },
+    {
+      "match": [
+        "router",
+        "access point",
+        "modem",
+        "antenna",
+        "cell tower",
+        "tower",
+        "phone",
+        "smartphone"
+      ],
+      "message": "That is a device, not a wireless standard."
+    },
+    {
+      "match": [
+        "matter",
+        "mqtt",
+        "http",
+        "https",
+        "tcp",
+        "ip",
+        "ipv4",
+        "ipv6",
+        "coap"
+      ],
+      "message": "That is an application or internet protocol, not a wireless standard."
+    }
+  ]
+}

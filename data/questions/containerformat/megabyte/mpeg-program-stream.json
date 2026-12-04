@@ -1,0 +1,16 @@
+{
+  "name": "MPEG program stream",
+  "aliases": [
+    "MPEG-PS",
+    "program stream"
+  ],
+  "trap": false,
+  "desc": "MPEG program stream is a container designed for relatively error-free media such as DVDs.",
+  "wiki": "MPEG program stream",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-10"
+}

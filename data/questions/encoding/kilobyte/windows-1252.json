@@ -1,0 +1,15 @@
+{
+  "name": "Windows-1252",
+  "aliases": [
+    "CP1252"
+  ],
+  "trap": false,
+  "desc": "Windows-1252 is a superset of ISO-8859-1 that adds printable characters in the C1 range.",
+  "wiki": "Windows-1252",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-6"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "WatchGuard Firebox",
+  "aliases": [
+    "Firebox",
+    "WatchGuard"
+  ],
+  "trap": false,
+  "desc": "WatchGuard Firebox is a line of network security appliances that provide firewall and VPN services.",
+  "wiki": null,
+  "url": "https://www.watchguard.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-20"
+}

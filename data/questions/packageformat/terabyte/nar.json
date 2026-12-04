@@ -1,0 +1,15 @@
+{
+  "name": "NAR",
+  "aliases": [
+    "Nix Archive"
+  ],
+  "trap": false,
+  "desc": "NAR is the Nix Archive format used to serialize file system objects in the Nix store.",
+  "wiki": null,
+  "url": "https://nixos.org/manual/nix/stable/protocols/nix-archive/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-25"
+}

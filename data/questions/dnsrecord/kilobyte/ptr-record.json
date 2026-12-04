@@ -1,0 +1,16 @@
+{
+  "name": "PTR record",
+  "aliases": [
+    "Pointer record",
+    "PTR"
+  ],
+  "trap": false,
+  "desc": "A PTR record maps an IP address to a domain name for reverse DNS lookups.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1035#section-3.3.12",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-9"
+}

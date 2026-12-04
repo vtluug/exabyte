@@ -1,0 +1,16 @@
+{
+  "name": "MurmurHash",
+  "aliases": [
+    "MurmurHash3",
+    "Murmur3"
+  ],
+  "trap": false,
+  "desc": "MurmurHash is a fast non-cryptographic hash function used in hash tables and data processing.",
+  "wiki": "MurmurHash",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-9"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "STEP",
+  "aliases": [
+    "ISO 10303"
+  ],
+  "trap": false,
+  "desc": "STEP is an ISO standard CAD exchange format for 3D product models.",
+  "wiki": "ISO 10303",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-9"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GlobalSign",
+  "aliases": [
+    "Global Sign"
+  ],
+  "trap": false,
+  "desc": "GlobalSign is a commercial certificate authority that provides TLS certificates, code signing, and identity services.",
+  "wiki": "GlobalSign",
+  "url": "https://www.globalsign.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-4"
+}

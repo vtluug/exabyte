@@ -1,0 +1,13 @@
+{
+  "name": "Let's Encrypt",
+  "aliases": [],
+  "trap": false,
+  "desc": "Let's Encrypt is a free, automated, and open certificate authority operated by the Internet Security Research Group.",
+  "wiki": "Let's Encrypt",
+  "url": "https://letsencrypt.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-2"
+}

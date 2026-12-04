@@ -1,0 +1,15 @@
+{
+  "name": "Burrows-Wheeler transform",
+  "aliases": [
+    "BWT"
+  ],
+  "trap": false,
+  "desc": "The Burrows-Wheeler transform is a reversible data transform used in compression algorithms such as bzip2.",
+  "wiki": "Burrows-Wheeler transform",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-14"
+}

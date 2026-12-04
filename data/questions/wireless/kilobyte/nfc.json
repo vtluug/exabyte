@@ -1,0 +1,15 @@
+{
+  "name": "NFC",
+  "aliases": [
+    "Near Field Communication"
+  ],
+  "trap": false,
+  "desc": "NFC is a short-range wireless standard for contactless communication between devices a few centimeters apart.",
+  "wiki": "Near-field communication",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-6"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "UCL",
+  "aliases": [
+    "Universal Configuration Language"
+  ],
+  "trap": false,
+  "desc": "UCL is a configuration language that extends JSON with comments, macros, and includes.",
+  "wiki": null,
+  "url": "https://github.com/vstakhov/libucl",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-20"
+}

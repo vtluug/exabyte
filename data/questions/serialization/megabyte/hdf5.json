@@ -1,0 +1,15 @@
+{
+  "name": "HDF5",
+  "aliases": [
+    "Hierarchical Data Format 5"
+  ],
+  "trap": false,
+  "desc": "HDF5 is a hierarchical data format for storing large and complex scientific datasets.",
+  "wiki": null,
+  "url": "https://www.hdfgroup.org/solutions/hdf5/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-12"
+}

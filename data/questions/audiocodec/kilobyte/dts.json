@@ -1,0 +1,16 @@
+{
+  "name": "DTS",
+  "aliases": [
+    "Digital Theater Systems",
+    "DTS Coherent Acoustics"
+  ],
+  "trap": false,
+  "desc": "DTS is a family of digital surround audio codecs used in cinema and home theater.",
+  "wiki": "DTS (sound system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-6"
+}

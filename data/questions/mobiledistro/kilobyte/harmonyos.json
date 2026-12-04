@@ -1,0 +1,15 @@
+{
+  "name": "HarmonyOS",
+  "aliases": [
+    "Hongmeng OS"
+  ],
+  "trap": false,
+  "desc": "HarmonyOS is Huawei's distributed operating system for phones and other devices.",
+  "wiki": "HarmonyOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-4"
+}

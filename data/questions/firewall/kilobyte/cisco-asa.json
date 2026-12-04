@@ -1,0 +1,17 @@
+{
+  "name": "Cisco ASA",
+  "aliases": [
+    "Adaptive Security Appliance",
+    "Cisco Adaptive Security Appliance",
+    "ASA"
+  ],
+  "trap": false,
+  "desc": "Cisco ASA is a line of adaptive security appliances that provide firewall and VPN functions.",
+  "wiki": "Cisco ASA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-7"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "OpenVZ",
+  "aliases": [],
+  "trap": false,
+  "desc": "OpenVZ is an OS-level virtualization technology for Linux that creates isolated containers.",
+  "wiki": "OpenVZ",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-15"
+}

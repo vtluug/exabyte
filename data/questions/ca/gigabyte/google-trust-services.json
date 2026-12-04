@@ -1,0 +1,15 @@
+{
+  "name": "Google Trust Services",
+  "aliases": [
+    "Google CA"
+  ],
+  "trap": false,
+  "desc": "Google Trust Services is Google's certificate authority that issues publicly trusted TLS certificates.",
+  "wiki": null,
+  "url": "https://pki.goog/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-14"
+}

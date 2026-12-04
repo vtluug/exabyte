@@ -1,0 +1,15 @@
+{
+  "name": "iOS",
+  "aliases": [
+    "iPhone OS"
+  ],
+  "trap": false,
+  "desc": "iOS is Apple's mobile operating system for iPhone and iPod Touch devices.",
+  "wiki": "iOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-2"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Huffman coding",
+  "aliases": [
+    "Huffman code",
+    "Huffman encoding"
+  ],
+  "trap": false,
+  "desc": "Huffman coding is a lossless compression algorithm that assigns shorter codes to more frequent symbols.",
+  "wiki": "Huffman coding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-3"
+}

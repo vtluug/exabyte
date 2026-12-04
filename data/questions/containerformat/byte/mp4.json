@@ -1,0 +1,17 @@
+{
+  "name": "MP4",
+  "aliases": [
+    "MPEG-4 Part 14",
+    "MPEG-4 container",
+    "mp4 file"
+  ],
+  "trap": false,
+  "desc": "MP4 is a digital multimedia container format standardized as part of MPEG-4 Part 14.",
+  "wiki": "MP4 file format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-3"
+}

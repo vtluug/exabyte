@@ -1,0 +1,16 @@
+{
+  "name": "HTTPS record",
+  "aliases": [
+    "HTTPS service binding record",
+    "HTTPS"
+  ],
+  "trap": false,
+  "desc": "An HTTPS record provides service binding information for HTTPS and HTTP/3 endpoints.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9460",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-13"
+}

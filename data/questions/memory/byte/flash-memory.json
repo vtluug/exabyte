@@ -1,0 +1,16 @@
+{
+  "name": "Flash memory",
+  "aliases": [
+    "flash storage",
+    "flash"
+  ],
+  "trap": false,
+  "desc": "Flash memory is non-volatile semiconductor storage that can be erased and reprogrammed electrically.",
+  "wiki": "Flash memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-4"
+}

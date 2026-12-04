@@ -1,0 +1,15 @@
+{
+  "name": "Fiddler",
+  "aliases": [
+    "Telerik Fiddler"
+  ],
+  "trap": false,
+  "desc": "Fiddler is a web debugging proxy for inspecting HTTP and HTTPS traffic.",
+  "wiki": null,
+  "url": "https://www.telerik.com/fiddler",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "packetanalyzer-12"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "CUE",
+  "aliases": [
+    "CUE language"
+  ],
+  "trap": false,
+  "desc": "CUE is a configuration language that unifies types and values with constraints.",
+  "wiki": null,
+  "url": "https://cuelang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-14"
+}

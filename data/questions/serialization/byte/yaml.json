@@ -1,0 +1,15 @@
+{
+  "name": "YAML",
+  "aliases": [
+    "YAML Ain't Markup Language"
+  ],
+  "trap": false,
+  "desc": "YAML is a human-readable data serialization language often used for configuration files.",
+  "wiki": null,
+  "url": "https://yaml.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-4"
+}

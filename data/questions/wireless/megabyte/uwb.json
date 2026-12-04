@@ -1,0 +1,15 @@
+{
+  "name": "UWB",
+  "aliases": [
+    "Ultra-Wideband"
+  ],
+  "trap": false,
+  "desc": "Ultra-wideband is a radio technology and wireless standard for precise short-range location and data transfer.",
+  "wiki": "Ultra-wideband",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-16"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "TOML",
+  "aliases": [
+    "Tom's Obvious Minimal Language"
+  ],
+  "trap": false,
+  "desc": "TOML is a minimal configuration file format with explicit typing and clear semantics.",
+  "wiki": "TOML",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-3"
+}

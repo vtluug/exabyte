@@ -1,0 +1,13 @@
+{
+  "name": "OPNsense",
+  "aliases": [],
+  "trap": false,
+  "desc": "OPNsense is an open-source FreeBSD-based firewall and routing platform derived from pfSense.",
+  "wiki": "OPNsense",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-3"
+}

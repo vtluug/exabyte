@@ -1,0 +1,16 @@
+{
+  "name": "CPU cache",
+  "aliases": [
+    "cache memory",
+    "cache"
+  ],
+  "trap": false,
+  "desc": "CPU cache is a small, fast memory close to the processor that stores frequently used data.",
+  "wiki": "CPU cache",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-7"
+}

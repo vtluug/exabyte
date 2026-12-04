@@ -1,0 +1,15 @@
+{
+  "name": "Suricata",
+  "aliases": [
+    "Suricata IDS"
+  ],
+  "trap": false,
+  "desc": "Suricata is an open-source intrusion detection, prevention, and network security monitoring engine.",
+  "wiki": "Suricata (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-5"
+}

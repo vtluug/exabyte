@@ -1,0 +1,15 @@
+{
+  "name": "Citrix HDX",
+  "aliases": [
+    "HDX"
+  ],
+  "trap": false,
+  "desc": "Citrix HDX is Citrix's set of protocols and technologies that optimize remote desktop and application delivery.",
+  "wiki": null,
+  "url": "https://www.citrix.com/solutions/vdi-and-daas/hdx/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-7"
+}

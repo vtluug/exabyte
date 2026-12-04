@@ -1,0 +1,16 @@
+{
+  "name": "VVC",
+  "aliases": [
+    "H.266",
+    "Versatile Video Coding"
+  ],
+  "trap": false,
+  "desc": "VVC is the H.266 video codec standard and successor to HEVC.",
+  "wiki": "Versatile Video Coding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-19"
+}

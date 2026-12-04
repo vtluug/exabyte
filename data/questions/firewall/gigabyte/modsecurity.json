@@ -1,0 +1,16 @@
+{
+  "name": "ModSecurity",
+  "aliases": [
+    "ModSecurity WAF",
+    "Mod Security"
+  ],
+  "trap": false,
+  "desc": "ModSecurity is an open-source web application firewall engine for Apache, Nginx, and other servers.",
+  "wiki": "ModSecurity",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-23"
+}

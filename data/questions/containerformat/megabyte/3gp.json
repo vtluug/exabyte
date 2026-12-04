@@ -1,0 +1,15 @@
+{
+  "name": "3GP",
+  "aliases": [
+    "3GP container"
+  ],
+  "trap": false,
+  "desc": "3GP is a multimedia container defined by the 3GPP project for mobile phones.",
+  "wiki": "3GP and 3G2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-8"
+}

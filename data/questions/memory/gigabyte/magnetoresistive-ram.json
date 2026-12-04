@@ -1,0 +1,16 @@
+{
+  "name": "Magnetoresistive RAM",
+  "aliases": [
+    "MRAM",
+    "magnetoresistive random-access memory"
+  ],
+  "trap": false,
+  "desc": "MRAM stores data using magnetic states instead of electric charge, offering non-volatility and endurance.",
+  "wiki": "Magnetoresistive RAM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-21"
+}

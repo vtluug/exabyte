@@ -1,0 +1,15 @@
+{
+  "name": "eSATA",
+  "aliases": [
+    "external SATA"
+  ],
+  "trap": false,
+  "desc": "eSATA is an external variant of SATA designed for connecting external drives with shielded cables.",
+  "wiki": "SATA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-10"
+}

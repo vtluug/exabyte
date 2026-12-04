@@ -1,0 +1,16 @@
+{
+  "name": "NS record",
+  "aliases": [
+    "Name Server record",
+    "NS"
+  ],
+  "trap": false,
+  "desc": "An NS record delegates a DNS zone to the authoritative name servers for that zone.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1035#section-3.3.11",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-5"
+}

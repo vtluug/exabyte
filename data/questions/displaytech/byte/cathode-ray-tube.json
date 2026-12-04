@@ -1,0 +1,16 @@
+{
+  "name": "Cathode-ray tube",
+  "aliases": [
+    "CRT",
+    "CRT display"
+  ],
+  "trap": false,
+  "desc": "A cathode-ray tube creates images by steering an electron beam across a phosphor-coated screen.",
+  "wiki": "Cathode ray tube",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-1"
+}

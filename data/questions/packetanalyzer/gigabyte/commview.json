@@ -1,0 +1,13 @@
+{
+  "name": "CommView",
+  "aliases": [],
+  "trap": false,
+  "desc": "CommView is a network monitor and packet analyzer for Windows from TamoSoft.",
+  "wiki": null,
+  "url": "https://www.tamos.com/products/commview/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-17"
+}

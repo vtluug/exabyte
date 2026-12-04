@@ -1,0 +1,15 @@
+{
+  "name": "UFO",
+  "aliases": [
+    "Unified Font Object"
+  ],
+  "trap": false,
+  "desc": "UFO is a directory-based source font format used by font editors.",
+  "wiki": "Unified Font Object",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-14"
+}

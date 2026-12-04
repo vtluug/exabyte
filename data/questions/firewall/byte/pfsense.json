@@ -1,0 +1,16 @@
+{
+  "name": "pfSense",
+  "aliases": [
+    "pfSense CE",
+    "pfSense Community Edition"
+  ],
+  "trap": false,
+  "desc": "pfSense is an open-source FreeBSD-based firewall and router distribution managed through a web interface.",
+  "wiki": "PfSense",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-4"
+}

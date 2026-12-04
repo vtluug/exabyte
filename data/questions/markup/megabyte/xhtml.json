@@ -1,0 +1,15 @@
+{
+  "name": "XHTML",
+  "aliases": [
+    "Extensible HyperText Markup Language"
+  ],
+  "trap": false,
+  "desc": "XHTML is an XML-based reformulation of HTML used for structured web documents.",
+  "wiki": "XHTML",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-12"
+}

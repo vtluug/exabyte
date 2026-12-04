@@ -1,0 +1,16 @@
+{
+  "name": "AMOLED",
+  "aliases": [
+    "active-matrix OLED",
+    "active matrix organic light-emitting diode"
+  ],
+  "trap": false,
+  "desc": "AMOLED is an OLED technology that uses an active matrix of thin-film transistors to control each pixel.",
+  "wiki": "AMOLED",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-4"
+}

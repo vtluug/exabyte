@@ -1,0 +1,13 @@
+{
+  "name": "Tizen",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tizen is a Linux-based operating system used in Samsung devices and smart TVs.",
+  "wiki": "Tizen",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-17"
+}

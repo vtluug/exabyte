@@ -1,0 +1,16 @@
+{
+  "name": "MP3",
+  "aliases": [
+    "MPEG-1 Audio Layer III",
+    "MPEG Audio Layer 3"
+  ],
+  "trap": false,
+  "desc": "MP3 is the common name for MPEG-1 Audio Layer III, a widely used lossy audio codec.",
+  "wiki": "MP3",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-3"
+}

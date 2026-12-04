@@ -1,0 +1,16 @@
+{
+  "name": "reStructuredText",
+  "aliases": [
+    "RST",
+    "reST"
+  ],
+  "trap": false,
+  "desc": "reStructuredText is a lightweight markup language used primarily for Python documentation.",
+  "wiki": "ReStructuredText",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-7"
+}

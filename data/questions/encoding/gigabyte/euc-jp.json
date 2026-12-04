@@ -1,0 +1,13 @@
+{
+  "name": "EUC-JP",
+  "aliases": [],
+  "trap": false,
+  "desc": "EUC-JP is a Japanese encoding based on Extended Unix Code with JIS character sets.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1554.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-13"
+}

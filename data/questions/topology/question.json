@@ -1,0 +1,20 @@
+{
+  "id": "topology",
+  "prompt": "Name a network topology",
+  "short": "Network topology",
+  "invalid": [
+    {
+      "match": [
+        "topology",
+        "network",
+        "network topology",
+        "internet",
+        "lan",
+        "wan",
+        "protocol",
+        "ethernet"
+      ],
+      "message": "That is not a specific network topology."
+    }
+  ]
+}

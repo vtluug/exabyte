@@ -1,0 +1,15 @@
+{
+  "name": "EBCDIC",
+  "aliases": [
+    "Extended Binary Coded Decimal Interchange Code"
+  ],
+  "trap": false,
+  "desc": "EBCDIC is an 8-bit character encoding used on IBM mainframe systems.",
+  "wiki": "EBCDIC",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-8"
+}

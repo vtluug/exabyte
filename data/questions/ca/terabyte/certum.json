@@ -1,0 +1,15 @@
+{
+  "name": "Certum",
+  "aliases": [
+    "Certum CA"
+  ],
+  "trap": false,
+  "desc": "Certum is a Polish certificate authority operated by Asseco Data Systems.",
+  "wiki": null,
+  "url": "https://www.certum.eu/en/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-16"
+}

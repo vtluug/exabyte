@@ -1,0 +1,15 @@
+{
+  "name": "BlackBerry OS",
+  "aliases": [
+    "BBOS"
+  ],
+  "trap": false,
+  "desc": "BlackBerry OS is the discontinued operating system used on BlackBerry smartphones.",
+  "wiki": "BlackBerry OS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-9"
+}

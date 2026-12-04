@@ -1,0 +1,13 @@
+{
+  "name": "dsniff",
+  "aliases": [],
+  "trap": false,
+  "desc": "dsniff is a collection of network auditing and packet sniffing tools for Unix-like systems.",
+  "wiki": "Dsniff",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-18"
+}

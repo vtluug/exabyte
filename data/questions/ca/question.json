@@ -1,0 +1,22 @@
+{
+  "id": "ca",
+  "prompt": "Name a certificate authority",
+  "short": "Certificate authority",
+  "invalid": [
+    {
+      "match": [
+        "ca",
+        "certificate",
+        "cert",
+        "authority",
+        "certificate authority",
+        "certification authority",
+        "pki",
+        "ssl",
+        "tls",
+        "https"
+      ],
+      "message": "That is not a specific certificate authority."
+    }
+  ]
+}

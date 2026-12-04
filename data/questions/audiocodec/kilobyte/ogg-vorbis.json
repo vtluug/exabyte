@@ -1,0 +1,15 @@
+{
+  "name": "Ogg Vorbis",
+  "aliases": [
+    "Vorbis"
+  ],
+  "trap": false,
+  "desc": "Ogg Vorbis is an open, lossy audio codec commonly stored in an Ogg container.",
+  "wiki": "Vorbis",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-7"
+}

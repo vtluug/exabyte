@@ -1,0 +1,15 @@
+{
+  "name": "DDR5",
+  "aliases": [
+    "DDR5 SDRAM"
+  ],
+  "trap": false,
+  "desc": "DDR5 is the fifth generation of double data rate SDRAM.",
+  "wiki": "DDR5 SDRAM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "memory-8"
+}

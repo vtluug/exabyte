@@ -1,0 +1,17 @@
+{
+  "name": "Torus topology",
+  "aliases": [
+    "torus network",
+    "torus interconnect",
+    "Torus"
+  ],
+  "trap": false,
+  "desc": "A torus topology connects nodes in a multidimensional grid with wraparound links between opposite edges.",
+  "wiki": "Torus interconnect",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-11"
+}

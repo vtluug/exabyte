@@ -1,0 +1,52 @@
+{
+  "id": "markup",
+  "prompt": "Name a markup language",
+  "short": "Markup language",
+  "invalid": [
+    {
+      "match": [
+        "markup",
+        "markup language",
+        "language"
+      ],
+      "message": "That is not a specific markup language."
+    },
+    {
+      "match": [
+        "json",
+        "yaml",
+        "toml",
+        "ini",
+        "csv"
+      ],
+      "message": "That is a data serialization format, not a markup language."
+    },
+    {
+      "match": [
+        "css",
+        "stylesheet",
+        "cascading style sheets"
+      ],
+      "message": "CSS is a style sheet language, not a markup language."
+    },
+    {
+      "match": [
+        "programming language",
+        "code",
+        "script",
+        "scripting language"
+      ],
+      "message": "That is a programming language, not a markup language."
+    },
+    {
+      "match": [
+        "word",
+        "microsoft word",
+        "word processor",
+        "text editor",
+        "notepad"
+      ],
+      "message": "That is an application, not a markup language."
+    }
+  ]
+}

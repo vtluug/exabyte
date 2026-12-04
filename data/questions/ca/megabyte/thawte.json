@@ -1,0 +1,13 @@
+{
+  "name": "Thawte",
+  "aliases": [],
+  "trap": false,
+  "desc": "Thawte is a certificate authority brand owned by DigiCert that was founded by Mark Shuttleworth.",
+  "wiki": "Thawte",
+  "url": "https://www.thawte.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "ca-11"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "X11",
+  "aliases": [
+    "X Window System",
+    "X11 protocol"
+  ],
+  "trap": false,
+  "desc": "X11 is the network protocol behind the X Window System, which allows applications to display on remote machines.",
+  "wiki": "X Window System",
+  "url": "https://en.wikipedia.org/wiki/X_Window_System",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-11"
+}

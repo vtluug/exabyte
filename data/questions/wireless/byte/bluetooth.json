@@ -1,0 +1,16 @@
+{
+  "name": "Bluetooth",
+  "aliases": [
+    "IEEE 802.15.1",
+    "Bluetooth Classic"
+  ],
+  "trap": false,
+  "desc": "Bluetooth is a short-range wireless standard for exchanging data between nearby devices.",
+  "wiki": "Bluetooth",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-2"
+}

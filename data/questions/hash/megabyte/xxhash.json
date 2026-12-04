@@ -1,0 +1,15 @@
+{
+  "name": "xxHash",
+  "aliases": [
+    "XXH64"
+  ],
+  "trap": false,
+  "desc": "xxHash is a very fast non-cryptographic hash algorithm focused on speed and portability.",
+  "wiki": null,
+  "url": "https://xxhash.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-12"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "mobiledistro",
+  "prompt": "Name a mobile operating system or ROM",
+  "short": "Mobile OS or ROM",
+  "invalid": [
+    {
+      "match": [
+        "mobile",
+        "operating system",
+        "os",
+        "rom",
+        "phone",
+        "smartphone",
+        "firmware",
+        "kernel",
+        "linux",
+        "unix",
+        "app",
+        "application",
+        "launcher",
+        "bootloader",
+        "device"
+      ],
+      "message": "That is not a specific mobile OS or ROM."
+    }
+  ]
+}

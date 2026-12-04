@@ -1,0 +1,16 @@
+{
+  "name": "Remote Desktop Protocol",
+  "aliases": [
+    "RDP",
+    "Microsoft RDP"
+  ],
+  "trap": false,
+  "desc": "Remote Desktop Protocol is Microsoft's proprietary protocol for connecting to and controlling a remote Windows desktop.",
+  "wiki": "Remote Desktop Protocol",
+  "url": "https://learn.microsoft.com/en-us/windows/win32/termserv/remote-desktop-protocol",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-1"
+}

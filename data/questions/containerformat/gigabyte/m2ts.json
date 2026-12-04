@@ -1,0 +1,17 @@
+{
+  "name": "M2TS",
+  "aliases": [
+    "BDAV MPEG-2 Transport Stream",
+    "MTS",
+    "M2TS container"
+  ],
+  "trap": false,
+  "desc": "M2TS is a Blu-ray and AVCHD container based on the MPEG-2 transport stream with 192-byte packets.",
+  "wiki": ".m2ts",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-14"
+}

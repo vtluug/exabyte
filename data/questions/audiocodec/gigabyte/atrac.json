@@ -1,0 +1,15 @@
+{
+  "name": "ATRAC",
+  "aliases": [
+    "Adaptive Transform Acoustic Coding"
+  ],
+  "trap": false,
+  "desc": "ATRAC is Sony's family of lossy audio codecs used in MiniDisc and Walkman players.",
+  "wiki": "ATRAC",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-18"
+}

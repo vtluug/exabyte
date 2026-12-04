@@ -1,0 +1,15 @@
+{
+  "name": "KDL",
+  "aliases": [
+    "KDL document language"
+  ],
+  "trap": false,
+  "desc": "KDL is a small, human-friendly configuration document language with a node-based syntax.",
+  "wiki": null,
+  "url": "https://kdl.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-19"
+}

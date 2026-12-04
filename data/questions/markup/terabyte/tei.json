@@ -1,0 +1,15 @@
+{
+  "name": "TEI",
+  "aliases": [
+    "Text Encoding Initiative"
+  ],
+  "trap": false,
+  "desc": "TEI is an XML-based markup language for representing texts in the humanities.",
+  "wiki": "Text Encoding Initiative",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-20"
+}

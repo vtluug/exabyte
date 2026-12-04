@@ -1,0 +1,17 @@
+{
+  "name": "Resistive RAM",
+  "aliases": [
+    "ReRAM",
+    "RRAM",
+    "resistive random-access memory"
+  ],
+  "trap": false,
+  "desc": "ReRAM stores data by changing the electrical resistance of a material, enabling non-volatile memory.",
+  "wiki": "Resistive random-access memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-23"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "3MF",
+  "aliases": [
+    "3D Manufacturing Format"
+  ],
+  "trap": false,
+  "desc": "3MF is an open 3D printing format that stores models, materials, and metadata.",
+  "wiki": "3D Manufacturing Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-6"
+}

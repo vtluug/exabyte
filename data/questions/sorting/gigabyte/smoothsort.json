@@ -1,0 +1,13 @@
+{
+  "name": "Smoothsort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Smoothsort is an adaptive heapsort variant that runs in linear time on nearly sorted data.",
+  "wiki": "Smoothsort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-21"
+}

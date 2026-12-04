@@ -1,0 +1,15 @@
+{
+  "name": "USB",
+  "aliases": [
+    "Universal Serial Bus"
+  ],
+  "trap": false,
+  "desc": "USB is a widely used serial bus that also provides mass storage through the USB Mass Storage class.",
+  "wiki": "USB",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-8"
+}

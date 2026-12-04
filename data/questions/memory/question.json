@@ -1,0 +1,21 @@
+{
+  "id": "memory",
+  "prompt": "Name a memory type",
+  "short": "Memory type",
+  "invalid": [
+    {
+      "match": [
+        "memory",
+        "storage",
+        "computer memory",
+        "data storage",
+        "hard drive",
+        "ssd",
+        "chip",
+        "module",
+        "ram stick"
+      ],
+      "message": "That is not a specific memory type."
+    }
+  ]
+}

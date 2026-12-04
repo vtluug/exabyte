@@ -1,0 +1,16 @@
+{
+  "name": "IPS panel",
+  "aliases": [
+    "in-plane switching",
+    "IPS"
+  ],
+  "trap": false,
+  "desc": "In-plane switching is an LCD technology that aligns liquid crystals horizontally to improve color and viewing angles.",
+  "wiki": "In-plane switching",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-6"
+}

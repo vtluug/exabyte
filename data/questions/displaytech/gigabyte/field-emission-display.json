@@ -1,0 +1,15 @@
+{
+  "name": "Field-emission display",
+  "aliases": [
+    "FED"
+  ],
+  "trap": false,
+  "desc": "A field-emission display uses arrays of microtips to emit electrons that illuminate phosphor pixels.",
+  "wiki": "Field-emission display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-17"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "WOFF",
+  "aliases": [
+    "Web Open Font Format"
+  ],
+  "trap": false,
+  "desc": "WOFF is a web font format that wraps TrueType or OpenType fonts with compression.",
+  "wiki": "Web Open Font Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-4"
+}

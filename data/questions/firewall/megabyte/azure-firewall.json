@@ -1,0 +1,15 @@
+{
+  "name": "Azure Firewall",
+  "aliases": [
+    "Microsoft Azure Firewall"
+  ],
+  "trap": false,
+  "desc": "Azure Firewall is a managed cloud-based network security service offered by Microsoft Azure.",
+  "wiki": null,
+  "url": "https://azure.microsoft.com/en-us/products/firewall",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-17"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Antora",
+  "aliases": [],
+  "trap": false,
+  "desc": "Antora is a documentation site generator that assembles content from multiple AsciiDoc repositories into one site.",
+  "wiki": "Antora",
+  "url": "https://antora.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-13"
+}

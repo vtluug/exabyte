@@ -1,0 +1,17 @@
+{
+  "name": "Twisted nematic field effect",
+  "aliases": [
+    "TN",
+    "TN panel",
+    "twisted nematic"
+  ],
+  "trap": false,
+  "desc": "Twisted nematic is an LCD mode that twists liquid crystal molecules to control light transmission.",
+  "wiki": "Twisted nematic field effect",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-15"
+}

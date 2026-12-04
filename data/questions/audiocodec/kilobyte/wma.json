@@ -1,0 +1,15 @@
+{
+  "name": "WMA",
+  "aliases": [
+    "Windows Media Audio"
+  ],
+  "trap": false,
+  "desc": "WMA is Microsoft's family of proprietary audio codecs for Windows Media.",
+  "wiki": "Windows Media Audio",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-10"
+}

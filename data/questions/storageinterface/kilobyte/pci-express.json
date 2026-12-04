@@ -1,0 +1,15 @@
+{
+  "name": "PCI Express",
+  "aliases": [
+    "PCIe"
+  ],
+  "trap": false,
+  "desc": "PCI Express is a high-speed serial expansion bus commonly used as the transport for NVMe storage.",
+  "wiki": "PCI Express",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-4"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "QuickTime File Format",
+  "aliases": [
+    "MOV",
+    "QuickTime",
+    "QuickTime container"
+  ],
+  "trap": false,
+  "desc": "QuickTime File Format is Apple's container for storing synchronized audio, video, and metadata tracks.",
+  "wiki": "QuickTime File Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-4"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "NuGet",
+  "aliases": [
+    "NuGet package",
+    "nupkg"
+  ],
+  "trap": false,
+  "desc": "NuGet is the package format and manager used by the.NET ecosystem.",
+  "wiki": "NuGet",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-14"
+}

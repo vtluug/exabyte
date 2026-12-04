@@ -1,0 +1,15 @@
+{
+  "name": "Google Cloud CDN",
+  "aliases": [
+    "Google CDN"
+  ],
+  "trap": false,
+  "desc": "Google Cloud CDN is Google Cloud's content delivery network for caching web and media content at edge locations.",
+  "wiki": null,
+  "url": "https://cloud.google.com/cdn",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-6"
+}

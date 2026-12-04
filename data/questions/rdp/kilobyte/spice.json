@@ -1,0 +1,15 @@
+{
+  "name": "SPICE",
+  "aliases": [
+    "Simple Protocol for Independent Computing Environments"
+  ],
+  "trap": false,
+  "desc": "SPICE is an open remote computing protocol used by QEMU and virtual desktop platforms for display and device redirection.",
+  "wiki": "Simple Protocol for Independent Computing Environments",
+  "url": "https://www.spice-space.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-6"
+}

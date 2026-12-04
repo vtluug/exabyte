@@ -1,0 +1,13 @@
+{
+  "name": "SHA-1",
+  "aliases": [],
+  "trap": false,
+  "desc": "SHA-1 is a 160-bit hash function that is no longer considered secure against collision attacks.",
+  "wiki": "SHA-1",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-2"
+}

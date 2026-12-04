@@ -1,0 +1,13 @@
+{
+  "name": "LaTeX.css",
+  "aliases": [],
+  "trap": false,
+  "desc": "LaTeX.css is a CSS framework that makes simple HTML documents look like LaTeX typeset pages.",
+  "wiki": null,
+  "url": "https://latex.vercel.app/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-25"
+}

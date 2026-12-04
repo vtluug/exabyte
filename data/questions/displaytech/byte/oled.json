@@ -1,0 +1,16 @@
+{
+  "name": "OLED",
+  "aliases": [
+    "organic light-emitting diode",
+    "organic LED"
+  ],
+  "trap": false,
+  "desc": "An OLED display uses organic compounds that emit light when an electric current is applied.",
+  "wiki": "OLED",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-3"
+}

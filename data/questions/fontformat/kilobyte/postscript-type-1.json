@@ -1,0 +1,17 @@
+{
+  "name": "PostScript Type 1",
+  "aliases": [
+    "Type 1",
+    "PFB",
+    "PFA"
+  ],
+  "trap": false,
+  "desc": "PostScript Type 1 is Adobe's older scalable font format used with PostScript printers.",
+  "wiki": "PostScript fonts",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-3"
+}

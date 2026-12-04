@@ -1,0 +1,16 @@
+{
+  "name": "A record",
+  "aliases": [
+    "A",
+    "IPv4 address record"
+  ],
+  "trap": false,
+  "desc": "An A record maps a domain name to an IPv4 address.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1035#section-3.4.1",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-1"
+}

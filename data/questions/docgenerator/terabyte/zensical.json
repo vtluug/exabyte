@@ -1,0 +1,13 @@
+{
+  "name": "Zensical",
+  "aliases": [],
+  "trap": false,
+  "desc": "Zensical is a modern documentation site generator from the team behind Material for MkDocs.",
+  "wiki": null,
+  "url": "https://zensical.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-20"
+}

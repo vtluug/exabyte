@@ -1,0 +1,16 @@
+{
+  "name": "NOR flash",
+  "aliases": [
+    "NOR",
+    "NOR flash memory"
+  ],
+  "trap": false,
+  "desc": "NOR flash allows random access to individual cells and is often used for firmware storage.",
+  "wiki": "Flash memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-17"
+}

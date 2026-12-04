@@ -1,0 +1,16 @@
+{
+  "name": "multipart/form-data",
+  "aliases": [
+    "multipart form",
+    "form data"
+  ],
+  "trap": false,
+  "desc": "multipart/form-data is the standard MIME type for forms that upload files or binary data.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/multipart/form-data",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-17"
+}

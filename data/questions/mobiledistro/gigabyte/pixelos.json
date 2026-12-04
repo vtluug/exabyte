@@ -1,0 +1,15 @@
+{
+  "name": "PixelOS",
+  "aliases": [
+    "Pixel OS"
+  ],
+  "trap": false,
+  "desc": "PixelOS is an Android ROM based on AOSP with Pixel-style features.",
+  "wiki": null,
+  "url": "https://pixelos.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "mobiledistro-21"
+}

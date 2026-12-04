@@ -1,0 +1,15 @@
+{
+  "name": "Thrift",
+  "aliases": [
+    "Apache Thrift"
+  ],
+  "trap": false,
+  "desc": "Apache Thrift is a serialization and remote procedure call framework that supports multiple programming languages.",
+  "wiki": null,
+  "url": "https://thrift.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-17"
+}

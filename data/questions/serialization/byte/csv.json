@@ -1,0 +1,15 @@
+{
+  "name": "CSV",
+  "aliases": [
+    "comma-separated values"
+  ],
+  "trap": false,
+  "desc": "CSV is a tabular text format that stores rows of values separated by commas.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4180",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-1"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GB 2312",
+  "aliases": [],
+  "trap": false,
+  "desc": "GB 2312 is a Chinese character encoding standard for simplified Chinese.",
+  "wiki": "GB 2312",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-9"
+}

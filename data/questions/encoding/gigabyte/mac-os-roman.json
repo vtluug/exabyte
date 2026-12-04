@@ -1,0 +1,15 @@
+{
+  "name": "Mac OS Roman",
+  "aliases": [
+    "MacRoman"
+  ],
+  "trap": false,
+  "desc": "Mac OS Roman is Apple's legacy 8-bit encoding for Western European languages.",
+  "wiki": "Mac OS Roman",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-18"
+}

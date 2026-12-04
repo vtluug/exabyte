@@ -1,0 +1,15 @@
+{
+  "name": "/e/OS",
+  "aliases": [
+    "eOS"
+  ],
+  "trap": false,
+  "desc": "/e/OS is a de-Googled Android-based mobile operating system from Murena.",
+  "wiki": null,
+  "url": "https://e.foundation/e-os/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-8"
+}

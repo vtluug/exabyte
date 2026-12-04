@@ -1,0 +1,16 @@
+{
+  "name": "DNAME record",
+  "aliases": [
+    "Delegation Name record",
+    "DNAME"
+  ],
+  "trap": false,
+  "desc": "A DNAME record redirects an entire subtree of domain names to another domain.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc6672",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-21"
+}

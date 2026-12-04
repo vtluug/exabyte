@@ -1,0 +1,13 @@
+{
+  "name": "GB 18030",
+  "aliases": [],
+  "trap": false,
+  "desc": "GB 18030 is a Chinese encoding standard that covers all Unicode code points.",
+  "wiki": "GB 18030",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-15"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Ring topology",
+  "aliases": [
+    "ring network",
+    "Ring"
+  ],
+  "trap": false,
+  "desc": "A ring topology connects nodes in a closed loop where each device links to two neighbors.",
+  "wiki": "Ring network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-2"
+}

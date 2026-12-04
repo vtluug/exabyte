@@ -1,0 +1,15 @@
+{
+  "name": "KVM",
+  "aliases": [
+    "Kernel-based Virtual Machine"
+  ],
+  "trap": false,
+  "desc": "KVM is a Linux kernel module that turns the kernel into a hypervisor for hardware-assisted virtualization.",
+  "wiki": "Kernel-based Virtual Machine",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-2"
+}

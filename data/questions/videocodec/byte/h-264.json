@@ -1,0 +1,17 @@
+{
+  "name": "H.264",
+  "aliases": [
+    "AVC",
+    "Advanced Video Coding",
+    "MPEG-4 Part 10"
+  ],
+  "trap": false,
+  "desc": "H.264 is the widely used AVC video codec standardized by ITU-T and ISO/IEC.",
+  "wiki": "Advanced Video Coding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-1"
+}

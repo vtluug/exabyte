@@ -1,0 +1,17 @@
+{
+  "name": "Check Point Quantum",
+  "aliases": [
+    "Check Point firewall",
+    "Check Point Security Gateway",
+    "Check Point"
+  ],
+  "trap": false,
+  "desc": "Check Point Quantum is a line of network security gateways and firewalls from Check Point Software.",
+  "wiki": null,
+  "url": "https://www.checkpoint.com/quantum/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-6"
+}

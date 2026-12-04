@@ -1,0 +1,16 @@
+{
+  "name": "NVMe",
+  "aliases": [
+    "NVM Express",
+    "Non-Volatile Memory Express"
+  ],
+  "trap": false,
+  "desc": "NVMe is a logical device interface for accessing non-volatile storage over PCI Express and other transports.",
+  "wiki": "NVM Express",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-1"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "AnyDesk",
+  "aliases": [
+    "Any Desk"
+  ],
+  "trap": false,
+  "desc": "AnyDesk is a proprietary remote desktop protocol and client.",
+  "wiki": null,
+  "url": "https://anydesk.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "rdp-3"
+}

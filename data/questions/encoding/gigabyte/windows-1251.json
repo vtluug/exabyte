@@ -1,0 +1,15 @@
+{
+  "name": "Windows-1251",
+  "aliases": [
+    "CP1251"
+  ],
+  "trap": false,
+  "desc": "Windows-1251 is an 8-bit encoding for Cyrillic languages used on Windows.",
+  "wiki": "Windows-1251",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-19"
+}

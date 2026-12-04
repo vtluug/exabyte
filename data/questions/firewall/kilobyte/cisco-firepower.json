@@ -1,0 +1,17 @@
+{
+  "name": "Cisco Firepower",
+  "aliases": [
+    "Firepower Threat Defense",
+    "FTD",
+    "Cisco Firepower Threat Defense"
+  ],
+  "trap": false,
+  "desc": "Cisco Firepower is a next-generation firewall platform running Firepower Threat Defense software.",
+  "wiki": null,
+  "url": "https://www.cisco.com/c/en/us/products/security/firewalls/index.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-8"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SM3",
+  "aliases": [
+    "ShangMi 3"
+  ],
+  "trap": false,
+  "desc": "SM3 is a Chinese national cryptographic hash standard that produces a 256-bit digest.",
+  "wiki": "SM3 (hash function)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-22"
+}

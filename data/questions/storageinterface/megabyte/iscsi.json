@@ -1,0 +1,15 @@
+{
+  "name": "iSCSI",
+  "aliases": [
+    "Internet Small Computer Systems Interface"
+  ],
+  "trap": false,
+  "desc": "iSCSI carries SCSI commands over TCP/IP networks to provide block-level storage access.",
+  "wiki": null,
+  "url": "https://datatracker.ietf.org/doc/html/rfc7143",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-14"
+}

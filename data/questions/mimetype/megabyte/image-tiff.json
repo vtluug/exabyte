@@ -1,0 +1,16 @@
+{
+  "name": "image/tiff",
+  "aliases": [
+    "TIFF",
+    "TIF"
+  ],
+  "trap": false,
+  "desc": "image/tiff is the standard MIME type for TIFF images.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/image/tiff",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-28"
+}

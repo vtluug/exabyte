@@ -1,0 +1,15 @@
+{
+  "name": "Pico CSS",
+  "aliases": [
+    "Pico"
+  ],
+  "trap": false,
+  "desc": "Pico CSS is a minimal CSS framework that styles semantic HTML elements with very little markup.",
+  "wiki": null,
+  "url": "https://picocss.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-20"
+}

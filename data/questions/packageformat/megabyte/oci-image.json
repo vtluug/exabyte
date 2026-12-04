@@ -1,0 +1,16 @@
+{
+  "name": "OCI image",
+  "aliases": [
+    "OCI image format",
+    "OCI artifact"
+  ],
+  "trap": false,
+  "desc": "OCI image is a standardized container image format from the Open Container Initiative.",
+  "wiki": null,
+  "url": "https://opencontainers.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "packageformat-15"
+}

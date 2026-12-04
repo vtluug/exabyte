@@ -1,0 +1,17 @@
+{
+  "name": "MPEG transport stream",
+  "aliases": [
+    "MPEG-TS",
+    "TS",
+    "transport stream"
+  ],
+  "trap": false,
+  "desc": "MPEG transport stream is a standard container for sending audio, video, and data over unreliable networks.",
+  "wiki": "MPEG transport stream",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-11"
+}

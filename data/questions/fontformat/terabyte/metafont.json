@@ -1,0 +1,15 @@
+{
+  "name": "Metafont",
+  "aliases": [
+    "MF"
+  ],
+  "trap": false,
+  "desc": "Metafont is a font description language and file format created by Donald Knuth.",
+  "wiki": "Metafont",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-15"
+}

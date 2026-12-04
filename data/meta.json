@@ -1,8 +1,8 @@
 {
   "generated": "2026-12-02",
   "method": "Wikipedia 60-day pageviews + independent editorial grading",
-  "answerCount": 6497,
-  "promptCount": 62,
+  "answerCount": 7118,
+  "promptCount": 92,
   "tiers": {
     "1": {
       "name": "Byte",
@@ -97,6 +97,36 @@
     "modeling3d",
     "videoeditor",
     "cable",
-    "imageformat"
+    "imageformat",
+    "serialization",
+    "compression",
+    "httpmethod",
+    "mimetype",
+    "dnsrecord",
+    "hash",
+    "packageformat",
+    "encoding",
+    "sorting",
+    "configformat",
+    "markup",
+    "virtualization",
+    "firewall",
+    "packetanalyzer",
+    "wireless",
+    "cdn",
+    "ca",
+    "rdp",
+    "cssframework",
+    "docgenerator",
+    "mobiledistro",
+    "audiocodec",
+    "videocodec",
+    "fontformat",
+    "model3dformat",
+    "containerformat",
+    "displaytech",
+    "memory",
+    "storageinterface",
+    "topology"
   ]
 }

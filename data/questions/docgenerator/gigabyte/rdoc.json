@@ -1,0 +1,13 @@
+{
+  "name": "RDoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "RDoc is Ruby's documentation generator that extracts comments from source code and produces HTML docs.",
+  "wiki": "RDoc",
+  "url": "https://ruby.github.io/rdoc/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-17"
+}

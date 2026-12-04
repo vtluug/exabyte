@@ -1,0 +1,16 @@
+{
+  "name": "text/plain",
+  "aliases": [
+    "plain text",
+    "txt"
+  ],
+  "trap": false,
+  "desc": "text/plain is the standard MIME type for unformatted plain text.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/text/plain",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-9"
+}

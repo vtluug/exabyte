@@ -1,0 +1,13 @@
+{
+  "name": "JSON5",
+  "aliases": [],
+  "trap": false,
+  "desc": "JSON5 is a JSON superset that allows comments, trailing commas, and other conveniences.",
+  "wiki": null,
+  "url": "https://json5.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-10"
+}

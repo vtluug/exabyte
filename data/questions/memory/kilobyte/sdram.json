@@ -1,0 +1,15 @@
+{
+  "name": "SDRAM",
+  "aliases": [
+    "synchronous dynamic random-access memory"
+  ],
+  "trap": false,
+  "desc": "SDRAM is DRAM synchronized with the system clock, allowing pipelined access to multiple memory banks.",
+  "wiki": "Synchronous dynamic random-access memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-11"
+}

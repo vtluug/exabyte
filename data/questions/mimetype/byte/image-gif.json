@@ -1,0 +1,15 @@
+{
+  "name": "image/gif",
+  "aliases": [
+    "GIF"
+  ],
+  "trap": false,
+  "desc": "image/gif is the standard MIME type for GIF images.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/image/gif",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-3"
+}

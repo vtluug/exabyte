@@ -1,0 +1,16 @@
+{
+  "name": "DS record",
+  "aliases": [
+    "Delegation Signer record",
+    "DS"
+  ],
+  "trap": false,
+  "desc": "A DS record holds a hash of a delegated zone's DNSKEY record to establish a DNSSEC chain of trust.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4034#section-5",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-12"
+}

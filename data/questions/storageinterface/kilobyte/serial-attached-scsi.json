@@ -1,0 +1,15 @@
+{
+  "name": "Serial Attached SCSI",
+  "aliases": [
+    "SAS"
+  ],
+  "trap": false,
+  "desc": "SAS is a serial storage protocol that carries SCSI commands and supports enterprise drives and expanders.",
+  "wiki": "Serial Attached SCSI",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-6"
+}

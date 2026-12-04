@@ -1,0 +1,16 @@
+{
+  "name": "E-AC-3",
+  "aliases": [
+    "Dolby Digital Plus",
+    "DD+"
+  ],
+  "trap": false,
+  "desc": "E-AC-3, also called Dolby Digital Plus, is an enhanced lossy surround audio codec.",
+  "wiki": "Dolby Digital Plus",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-14"
+}

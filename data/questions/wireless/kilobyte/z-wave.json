@@ -1,0 +1,13 @@
+{
+  "name": "Z-Wave",
+  "aliases": [],
+  "trap": false,
+  "desc": "Z-Wave is a wireless mesh networking standard for home automation devices.",
+  "wiki": "Z-Wave",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-8"
+}

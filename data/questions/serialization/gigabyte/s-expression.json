@@ -1,0 +1,16 @@
+{
+  "name": "S-expression",
+  "aliases": [
+    "sexp",
+    "symbolic expression"
+  ],
+  "trap": false,
+  "desc": "An S-expression is a parenthesized notation for nested lists and symbols used in Lisp languages.",
+  "wiki": "S-expression",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-22"
+}

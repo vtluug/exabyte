@@ -1,0 +1,15 @@
+{
+  "name": "FortiGate",
+  "aliases": [
+    "Fortinet FortiGate"
+  ],
+  "trap": false,
+  "desc": "FortiGate is Fortinet's line of next-generation firewalls and unified threat management appliances.",
+  "wiki": "Fortinet",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-1"
+}

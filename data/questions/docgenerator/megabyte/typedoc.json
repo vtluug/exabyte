@@ -1,0 +1,13 @@
+{
+  "name": "TypeDoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "TypeDoc is a documentation generator for TypeScript projects that builds API docs from type annotations and comments.",
+  "wiki": null,
+  "url": "https://typedoc.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-12"
+}

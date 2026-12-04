@@ -1,0 +1,13 @@
+{
+  "name": "Windows Mobile",
+  "aliases": [],
+  "trap": false,
+  "desc": "Windows Mobile is Microsoft's older mobile operating system for Pocket PCs and smartphones.",
+  "wiki": "Windows Mobile",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-19"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "application/atom+xml",
+  "aliases": [
+    "Atom",
+    "Atom feed"
+  ],
+  "trap": false,
+  "desc": "application/atom+xml is the standard MIME type for Atom feeds.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/atom+xml",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-19"
+}

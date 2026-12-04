@@ -1,0 +1,15 @@
+{
+  "name": "Avro",
+  "aliases": [
+    "Apache Avro"
+  ],
+  "trap": false,
+  "desc": "Apache Avro is a row-oriented data serialization framework that stores schemas alongside data.",
+  "wiki": null,
+  "url": "https://avro.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-9"
+}

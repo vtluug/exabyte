@@ -1,0 +1,16 @@
+{
+  "name": "application/gzip",
+  "aliases": [
+    "GZIP",
+    "gzip file"
+  ],
+  "trap": false,
+  "desc": "application/gzip is the standard MIME type for gzip-compressed files.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/gzip",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-21"
+}

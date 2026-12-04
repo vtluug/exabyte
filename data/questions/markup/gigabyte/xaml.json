@@ -1,0 +1,15 @@
+{
+  "name": "XAML",
+  "aliases": [
+    "Extensible Application Markup Language"
+  ],
+  "trap": false,
+  "desc": "XAML is an XML-based markup language used to define user interfaces in Microsoft.NET applications.",
+  "wiki": "XAML",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-18"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Universal Flash Storage",
+  "aliases": [
+    "UFS"
+  ],
+  "trap": false,
+  "desc": "UFS is a flash storage specification with a high-speed serial interface for mobile and embedded devices.",
+  "wiki": "Universal Flash Storage",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-15"
+}

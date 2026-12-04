@@ -1,0 +1,13 @@
+{
+  "name": "Windows Phone",
+  "aliases": [],
+  "trap": false,
+  "desc": "Windows Phone is Microsoft's discontinued mobile operating system with a tile-based interface.",
+  "wiki": "Windows Phone",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mobiledistro-7"
+}

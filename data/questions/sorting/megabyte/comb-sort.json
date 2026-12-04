@@ -1,0 +1,15 @@
+{
+  "name": "Comb sort",
+  "aliases": [
+    "Comb"
+  ],
+  "trap": false,
+  "desc": "Comb sort improves bubble sort by comparing elements separated by a shrinking gap.",
+  "wiki": "Comb sort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-14"
+}

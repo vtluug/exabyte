@@ -1,0 +1,17 @@
+{
+  "name": "VMware ESXi",
+  "aliases": [
+    "ESXi",
+    "vSphere",
+    "VMware vSphere"
+  ],
+  "trap": false,
+  "desc": "VMware ESXi is a bare-metal hypervisor that runs virtual machines directly on server hardware.",
+  "wiki": "VMware ESXi",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-4"
+}

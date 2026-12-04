@@ -1,0 +1,15 @@
+{
+  "name": "ISA100.11a",
+  "aliases": [
+    "ISA100"
+  ],
+  "trap": false,
+  "desc": "ISA100.11a is an industrial wireless standard for process automation.",
+  "wiki": "ISA100.11a",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "wireless-23"
+}

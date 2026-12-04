@@ -1,0 +1,15 @@
+{
+  "name": "image/png",
+  "aliases": [
+    "PNG"
+  ],
+  "trap": false,
+  "desc": "image/png is the standard MIME type for PNG images.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/image/png",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-5"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Asciidoctor",
+  "aliases": [],
+  "trap": false,
+  "desc": "Asciidoctor is a text processor that converts AsciiDoc documents into HTML, PDF, and other formats.",
+  "wiki": null,
+  "url": "https://asciidoctor.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-9"
+}

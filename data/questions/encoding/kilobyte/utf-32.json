@@ -1,0 +1,13 @@
+{
+  "name": "UTF-32",
+  "aliases": [],
+  "trap": false,
+  "desc": "UTF-32 is a fixed-width Unicode encoding that uses four bytes per code point.",
+  "wiki": "UTF-32",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-5"
+}

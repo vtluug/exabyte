@@ -1,0 +1,15 @@
+{
+  "name": "StackPath",
+  "aliases": [
+    "Stack Path"
+  ],
+  "trap": false,
+  "desc": "StackPath is a CDN and edge computing provider.",
+  "wiki": null,
+  "url": "https://www.stackpath.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "cdn-11"
+}

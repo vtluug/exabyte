@@ -1,0 +1,16 @@
+{
+  "name": "Nix",
+  "aliases": [
+    "Nix language",
+    "Nix expression language"
+  ],
+  "trap": false,
+  "desc": "The Nix language is a purely functional configuration language used by the Nix package manager.",
+  "wiki": null,
+  "url": "https://nixos.org/manual/nix/stable/language/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-13"
+}

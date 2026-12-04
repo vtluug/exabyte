@@ -1,0 +1,13 @@
+{
+  "name": "PUT",
+  "aliases": [],
+  "trap": false,
+  "desc": "PUT is an HTTP method that replaces a target resource with the request payload.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-put",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-5"
+}

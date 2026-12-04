@@ -1,0 +1,16 @@
+{
+  "name": "audio/mpeg",
+  "aliases": [
+    "MP3",
+    "MPEG audio"
+  ],
+  "trap": false,
+  "desc": "audio/mpeg is the standard MIME type for MPEG audio such as MP3 files.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/audio/mpeg",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-14"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "FireWire",
+  "aliases": [
+    "IEEE 1394",
+    "i.LINK"
+  ],
+  "trap": false,
+  "desc": "FireWire is a serial bus standard, also known as IEEE 1394, for connecting external drives and media devices.",
+  "wiki": "FireWire",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-13"
+}

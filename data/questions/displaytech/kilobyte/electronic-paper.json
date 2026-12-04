@@ -1,0 +1,17 @@
+{
+  "name": "Electronic paper",
+  "aliases": [
+    "e-paper",
+    "electronic paper display",
+    "E Ink"
+  ],
+  "trap": false,
+  "desc": "Electronic paper reflects ambient light and holds an image without power, resembling ink on paper.",
+  "wiki": "Electronic paper",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-5"
+}

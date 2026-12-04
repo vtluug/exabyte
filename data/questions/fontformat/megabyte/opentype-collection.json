@@ -1,0 +1,15 @@
+{
+  "name": "OpenType Collection",
+  "aliases": [
+    "OTC"
+  ],
+  "trap": false,
+  "desc": "OTC is a file format that bundles multiple OpenType fonts into one file.",
+  "wiki": null,
+  "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/otff#font-collections",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-8"
+}

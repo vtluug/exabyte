@@ -1,0 +1,16 @@
+{
+  "name": "ZoneAlarm",
+  "aliases": [
+    "ZoneAlarm Firewall",
+    "Zone Alarm"
+  ],
+  "trap": false,
+  "desc": "ZoneAlarm is a personal firewall and internet security product for Windows.",
+  "wiki": "ZoneAlarm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-21"
+}

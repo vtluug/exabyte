@@ -1,0 +1,17 @@
+{
+  "name": "JSON Lines",
+  "aliases": [
+    "NDJSON",
+    "JSONL",
+    "newline-delimited JSON"
+  ],
+  "trap": false,
+  "desc": "JSON Lines is a text format that stores one JSON value per line, commonly called NDJSON.",
+  "wiki": null,
+  "url": "https://jsonlines.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-14"
+}

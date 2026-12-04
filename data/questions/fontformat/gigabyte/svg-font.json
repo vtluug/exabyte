@@ -1,0 +1,15 @@
+{
+  "name": "SVG font",
+  "aliases": [
+    "SVG fonts"
+  ],
+  "trap": false,
+  "desc": "SVG font is an XML-based font format that stores glyphs as vector shapes.",
+  "wiki": null,
+  "url": "https://www.w3.org/TR/SVG11/fonts.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-13"
+}

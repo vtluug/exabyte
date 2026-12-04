@@ -1,0 +1,13 @@
+{
+  "name": "Jsonnet",
+  "aliases": [],
+  "trap": false,
+  "desc": "Jsonnet is a data templating language that extends JSON with functions, imports, and variables.",
+  "wiki": null,
+  "url": "https://jsonnet.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-12"
+}

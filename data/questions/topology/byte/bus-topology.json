@@ -1,0 +1,16 @@
+{
+  "name": "Bus topology",
+  "aliases": [
+    "bus network",
+    "Bus"
+  ],
+  "trap": false,
+  "desc": "A bus topology connects all nodes to a single shared backbone cable.",
+  "wiki": "Bus network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "topology-1"
+}

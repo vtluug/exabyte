@@ -1,0 +1,15 @@
+{
+  "name": "Quicksort",
+  "aliases": [
+    "partition-exchange sort"
+  ],
+  "trap": false,
+  "desc": "Quicksort is a divide-and-conquer algorithm that partitions an array around a pivot.",
+  "wiki": "Quicksort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-4"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "LTE",
+  "aliases": [
+    "4G LTE",
+    "Long-Term Evolution"
+  ],
+  "trap": false,
+  "desc": "LTE is the fourth-generation cellular radio standard used for mobile broadband.",
+  "wiki": "LTE (telecommunication)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-5"
+}

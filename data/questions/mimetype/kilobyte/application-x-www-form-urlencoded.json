@@ -1,0 +1,16 @@
+{
+  "name": "application/x-www-form-urlencoded",
+  "aliases": [
+    "URL-encoded form",
+    "form URL encoding"
+  ],
+  "trap": false,
+  "desc": "application/x-www-form-urlencoded is the standard MIME type for URL-encoded HTML form data.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/x-www-form-urlencoded",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-11"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "displaytech",
+  "prompt": "Name a display technology",
+  "short": "Display technology",
+  "invalid": [
+    {
+      "match": [
+        "display",
+        "screen",
+        "technology",
+        "panel",
+        "monitor",
+        "television",
+        "tv",
+        "pixel",
+        "resolution"
+      ],
+      "message": "That is not a specific display technology."
+    }
+  ]
+}

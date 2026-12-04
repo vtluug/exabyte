@@ -1,0 +1,17 @@
+{
+  "name": "image/vnd.microsoft.icon",
+  "aliases": [
+    "ICO",
+    "image/x-icon",
+    "favicon"
+  ],
+  "trap": false,
+  "desc": "image/vnd.microsoft.icon is the standard MIME type for Windows icon files.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/image/vnd.microsoft.icon",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-29"
+}

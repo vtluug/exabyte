@@ -1,0 +1,15 @@
+{
+  "name": "application/epub+zip",
+  "aliases": [
+    "EPUB"
+  ],
+  "trap": false,
+  "desc": "application/epub+zip is the standard MIME type for EPUB ebooks.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/epub+zip",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-20"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Spectre.css",
+  "aliases": [
+    "Spectre"
+  ],
+  "trap": false,
+  "desc": "Spectre.css is a lightweight, responsive CSS framework for modern browsers with a flexible grid system.",
+  "wiki": null,
+  "url": "https://picturepan2.github.io/spectre/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-22"
+}

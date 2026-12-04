@@ -1,0 +1,13 @@
+{
+  "name": "DELETE",
+  "aliases": [],
+  "trap": false,
+  "desc": "DELETE is an HTTP method that requests removal of a specified resource.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-delete",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-1"
+}

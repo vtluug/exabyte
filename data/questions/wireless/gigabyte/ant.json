@@ -1,0 +1,15 @@
+{
+  "name": "ANT+",
+  "aliases": [
+    "ANT Plus"
+  ],
+  "trap": false,
+  "desc": "ANT+ is a wireless protocol standard for collecting and sharing sensor data from fitness devices.",
+  "wiki": "ANT+",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-18"
+}

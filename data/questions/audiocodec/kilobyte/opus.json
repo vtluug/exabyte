@@ -1,0 +1,13 @@
+{
+  "name": "Opus",
+  "aliases": [],
+  "trap": false,
+  "desc": "Opus is a low-latency open audio codec designed for speech and music over the internet.",
+  "wiki": "Opus (audio format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-8"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "SATA",
+  "aliases": [
+    "Serial ATA",
+    "SATA interface"
+  ],
+  "trap": false,
+  "desc": "SATA is a serial interface for connecting host controllers to hard drives, SSDs, and optical drives.",
+  "wiki": "SATA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-2"
+}

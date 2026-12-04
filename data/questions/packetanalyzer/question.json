@@ -1,0 +1,57 @@
+{
+  "id": "packetanalyzer",
+  "prompt": "Name a packet analyzer",
+  "short": "Packet analyzer",
+  "invalid": [
+    {
+      "match": [
+        "packet analyzer",
+        "packet sniffer",
+        "sniffer",
+        "network analyzer",
+        "protocol analyzer"
+      ],
+      "message": "That is a generic term, not a specific packet analyzer."
+    },
+    {
+      "match": [
+        "router",
+        "switch",
+        "firewall",
+        "proxy",
+        "vpn"
+      ],
+      "message": "That is a different type of network device, not a packet analyzer."
+    },
+    {
+      "match": [
+        "ping",
+        "traceroute",
+        "tracert",
+        "nmap",
+        "port scanner"
+      ],
+      "message": "That is a network diagnostic or scanning tool, not a packet analyzer."
+    },
+    {
+      "match": [
+        "netstat",
+        "ss",
+        "lsof",
+        "iftop",
+        "nethogs",
+        "bandwidth monitor"
+      ],
+      "message": "That is a socket or bandwidth monitoring tool, not a packet analyzer."
+    },
+    {
+      "match": [
+        "libpcap",
+        "npcap",
+        "winpcap",
+        "pcap"
+      ],
+      "message": "That is a packet capture library or file format, not a packet analyzer."
+    }
+  ]
+}

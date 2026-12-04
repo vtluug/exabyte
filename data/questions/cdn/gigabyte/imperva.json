@@ -1,0 +1,15 @@
+{
+  "name": "Imperva",
+  "aliases": [
+    "Imperva CDN"
+  ],
+  "trap": false,
+  "desc": "Imperva is a cybersecurity company that provides a CDN and web application firewall through its cloud platform.",
+  "wiki": "Imperva",
+  "url": "https://www.imperva.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-15"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "POST",
+  "aliases": [],
+  "trap": false,
+  "desc": "POST is an HTTP method that submits data to a server, often creating or changing a resource.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-post",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-4"
+}

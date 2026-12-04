@@ -1,0 +1,17 @@
+{
+  "name": "H.265",
+  "aliases": [
+    "HEVC",
+    "High Efficiency Video Coding",
+    "MPEG-H Part 2"
+  ],
+  "trap": false,
+  "desc": "H.265 is the HEVC video codec that roughly doubles compression efficiency over H.264.",
+  "wiki": "High Efficiency Video Coding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-2"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Bettercap",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bettercap is a modular framework for network reconnaissance, man-in-the-middle attacks, and packet sniffing.",
+  "wiki": null,
+  "url": "https://www.bettercap.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-10"
+}

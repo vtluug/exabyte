@@ -1,0 +1,16 @@
+{
+  "name": "SPF record",
+  "aliases": [
+    "Sender Policy Framework record",
+    "SPF"
+  ],
+  "trap": false,
+  "desc": "An SPF record was a deprecated DNS record type used to publish SPF email authentication policy.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc7208",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-24"
+}

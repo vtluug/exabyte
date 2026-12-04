@@ -1,0 +1,15 @@
+{
+  "name": "Open Props",
+  "aliases": [
+    "OpenProps"
+  ],
+  "trap": false,
+  "desc": "Open Props is a collection of CSS custom properties for design systems.",
+  "wiki": null,
+  "url": "https://open-props.style/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "cssframework-19"
+}

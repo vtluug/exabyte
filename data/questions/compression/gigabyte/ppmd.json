@@ -1,0 +1,15 @@
+{
+  "name": "PPMd",
+  "aliases": [
+    "Prediction by Partial Matching"
+  ],
+  "trap": false,
+  "desc": "PPMd is a lossless compression algorithm based on prediction by partial matching and used in 7z and RAR.",
+  "wiki": "Prediction by partial matching",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-24"
+}

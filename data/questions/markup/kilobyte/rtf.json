@@ -1,0 +1,15 @@
+{
+  "name": "RTF",
+  "aliases": [
+    "Rich Text Format"
+  ],
+  "trap": false,
+  "desc": "Rich Text Format is a proprietary document file format with markup for formatted text across word processors.",
+  "wiki": "Rich Text Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-5"
+}

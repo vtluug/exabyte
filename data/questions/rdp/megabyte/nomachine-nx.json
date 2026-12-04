@@ -1,0 +1,16 @@
+{
+  "name": "NoMachine NX",
+  "aliases": [
+    "NX",
+    "NX protocol"
+  ],
+  "trap": false,
+  "desc": "NoMachine NX is a remote desktop protocol and software suite designed for efficient low-bandwidth connections.",
+  "wiki": "NX technology",
+  "url": "https://www.nomachine.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-8"
+}

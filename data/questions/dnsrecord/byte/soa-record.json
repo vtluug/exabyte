@@ -1,0 +1,16 @@
+{
+  "name": "SOA record",
+  "aliases": [
+    "Start of Authority record",
+    "SOA"
+  ],
+  "trap": false,
+  "desc": "An SOA record contains administrative information about a DNS zone, including its primary name server.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1035#section-3.3.13",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-6"
+}

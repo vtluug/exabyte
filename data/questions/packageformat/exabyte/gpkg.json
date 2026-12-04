@@ -1,0 +1,15 @@
+{
+  "name": "GPKG",
+  "aliases": [
+    "Gentoo binary package"
+  ],
+  "trap": false,
+  "desc": "GPKG is the binary package format used by Gentoo Linux's Portage package manager.",
+  "wiki": null,
+  "url": "https://wiki.gentoo.org/wiki/Binary_package_guide",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-26"
+}

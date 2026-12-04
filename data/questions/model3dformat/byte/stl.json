@@ -1,0 +1,13 @@
+{
+  "name": "STL",
+  "aliases": [],
+  "trap": false,
+  "desc": "STL is a 3D format that stores triangulated surfaces for stereolithography and 3D printing.",
+  "wiki": "STL (file format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-2"
+}

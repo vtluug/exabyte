@@ -1,0 +1,16 @@
+{
+  "name": "AVI",
+  "aliases": [
+    "Audio Video Interleave",
+    "AVI file"
+  ],
+  "trap": false,
+  "desc": "AVI is a Microsoft container format from 1992 that stores audio and video in a single file.",
+  "wiki": "Audio Video Interleave",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-1"
+}

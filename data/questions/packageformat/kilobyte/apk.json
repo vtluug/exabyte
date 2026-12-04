@@ -1,0 +1,15 @@
+{
+  "name": "APK",
+  "aliases": [
+    "Android package"
+  ],
+  "trap": false,
+  "desc": "APK is the package format used to install applications on Android.",
+  "wiki": "APK (file format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-5"
+}

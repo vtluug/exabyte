@@ -1,0 +1,15 @@
+{
+  "name": "Material Exchange Format",
+  "aliases": [
+    "MXF"
+  ],
+  "trap": false,
+  "desc": "Material Exchange Format is a professional container standard for exchanging audio and video in broadcast production.",
+  "wiki": "Material Exchange Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-15"
+}

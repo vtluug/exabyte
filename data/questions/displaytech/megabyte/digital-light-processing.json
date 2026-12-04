@@ -1,0 +1,15 @@
+{
+  "name": "Digital Light Processing",
+  "aliases": [
+    "DLP"
+  ],
+  "trap": false,
+  "desc": "Digital Light Processing uses a digital micromirror device to reflect light through a color wheel or LEDs.",
+  "wiki": "Digital light processing",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-10"
+}

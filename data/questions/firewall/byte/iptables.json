@@ -1,0 +1,15 @@
+{
+  "name": "iptables",
+  "aliases": [
+    "ip tables"
+  ],
+  "trap": false,
+  "desc": "iptables is a Linux command-line utility for configuring packet filtering and NAT rules.",
+  "wiki": "Iptables",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-2"
+}

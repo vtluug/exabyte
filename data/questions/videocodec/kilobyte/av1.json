@@ -1,0 +1,15 @@
+{
+  "name": "AV1",
+  "aliases": [
+    "AOMedia Video 1"
+  ],
+  "trap": false,
+  "desc": "AV1 is a royalty-free video codec developed by the Alliance for Open Media.",
+  "wiki": "AV1",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-3"
+}

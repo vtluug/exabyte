@@ -1,0 +1,13 @@
+{
+  "name": "JSDoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "JSDoc is a documentation generator for JavaScript that creates API documentation from source comments.",
+  "wiki": "JSDoc",
+  "url": "https://jsdoc.app/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-6"
+}

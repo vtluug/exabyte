@@ -1,0 +1,15 @@
+{
+  "name": "LZP",
+  "aliases": [
+    "Lempel-Ziv prediction"
+  ],
+  "trap": false,
+  "desc": "LZP is a lossless compression algorithm that predicts repeated patterns using a context hash.",
+  "wiki": "LZP",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-22"
+}

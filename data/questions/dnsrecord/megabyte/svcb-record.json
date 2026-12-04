@@ -1,0 +1,16 @@
+{
+  "name": "SVCB record",
+  "aliases": [
+    "Service Binding record",
+    "SVCB"
+  ],
+  "trap": false,
+  "desc": "An SVCB record provides service binding information such as alternative endpoints and parameters.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9460",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-19"
+}

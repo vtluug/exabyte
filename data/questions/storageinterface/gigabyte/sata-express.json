@@ -1,0 +1,15 @@
+{
+  "name": "SATA Express",
+  "aliases": [
+    "SATAe"
+  ],
+  "trap": false,
+  "desc": "SATA Express is a storage interface that combines SATA and PCI Express lanes for faster solid-state drives.",
+  "wiki": "SATA Express",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-16"
+}

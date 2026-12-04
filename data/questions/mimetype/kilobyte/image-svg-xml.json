@@ -1,0 +1,15 @@
+{
+  "name": "image/svg+xml",
+  "aliases": [
+    "SVG"
+  ],
+  "trap": false,
+  "desc": "image/svg+xml is the standard MIME type for SVG images.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/image/svg+xml",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-15"
+}

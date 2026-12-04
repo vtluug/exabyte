@@ -1,0 +1,17 @@
+{
+  "name": "Parallel ATA",
+  "aliases": [
+    "PATA",
+    "IDE",
+    "ATA"
+  ],
+  "trap": false,
+  "desc": "Parallel ATA is an older standard that moves data between the motherboard and drives over a parallel ribbon cable.",
+  "wiki": "Parallel ATA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-3"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Docsify",
+  "aliases": [],
+  "trap": false,
+  "desc": "Docsify is a client-side documentation site generator that renders Markdown files directly in the browser.",
+  "wiki": null,
+  "url": "https://docsify.js.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-14"
+}

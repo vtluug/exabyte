@@ -20,10 +20,9 @@
       .replace(/&/g, " and ")
       .replace(/['’`]/g, "");
     x = x.replace(/[^a-z0-9]+/g, " ").trim();
-    return x
-      .split(/\s+/)
-      .filter((w) => w && !ARTICLES.has(w))
-      .join(" ");
+    const words = x.split(/\s+/).filter(Boolean);
+    if (words.length === 1 && words[0] === "a") return "a";
+    return words.filter((w) => !ARTICLES.has(w)).join(" ");
   }
 
   function compact(s) {

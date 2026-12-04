@@ -1,0 +1,15 @@
+{
+  "name": "JSONC",
+  "aliases": [
+    "JSON with Comments"
+  ],
+  "trap": false,
+  "desc": "JSONC is JSON with comment support, used by tools such as VS Code and TypeScript.",
+  "wiki": null,
+  "url": "https://code.visualstudio.com/docs/languages/json#_json-with-comments",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-11"
+}

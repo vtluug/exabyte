@@ -1,0 +1,13 @@
+{
+  "name": "cdnjs",
+  "aliases": [],
+  "trap": false,
+  "desc": "cdnjs is a free CDN hosted by Cloudflare that serves popular open-source JavaScript and CSS libraries.",
+  "wiki": "Cdnjs",
+  "url": "https://cdnjs.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-8"
+}

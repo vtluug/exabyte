@@ -1,0 +1,16 @@
+{
+  "name": "AWS Network Firewall",
+  "aliases": [
+    "Amazon Network Firewall",
+    "AWS Firewall"
+  ],
+  "trap": false,
+  "desc": "AWS Network Firewall is a managed network firewall service for Amazon Virtual Private Cloud.",
+  "wiki": null,
+  "url": "https://aws.amazon.com/network-firewall/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-16"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Airodump-ng",
+  "aliases": [
+    "airodump"
+  ],
+  "trap": false,
+  "desc": "Airodump-ng is a wireless packet capture tool included with the Aircrack-ng suite.",
+  "wiki": "Aircrack-ng",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-8"
+}

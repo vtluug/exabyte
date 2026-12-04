@@ -1,0 +1,15 @@
+{
+  "name": "Fastly",
+  "aliases": [
+    "Fastly CDN"
+  ],
+  "trap": false,
+  "desc": "Fastly is a CDN and edge computing platform known for real-time purging and Varnish-based caching.",
+  "wiki": "Fastly",
+  "url": "https://www.fastly.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-5"
+}

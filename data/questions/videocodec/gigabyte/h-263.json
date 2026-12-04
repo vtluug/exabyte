@@ -1,0 +1,13 @@
+{
+  "name": "H.263",
+  "aliases": [],
+  "trap": false,
+  "desc": "H.263 is a video codec standardized for low-bitrate video conferencing and mobile video.",
+  "wiki": "H.263",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "videocodec-16"
+}

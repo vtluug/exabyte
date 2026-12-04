@@ -1,0 +1,16 @@
+{
+  "name": "Bucket sort",
+  "aliases": [
+    "bin sort",
+    "Bucket"
+  ],
+  "trap": false,
+  "desc": "Bucket sort distributes elements into buckets and sorts each bucket individually.",
+  "wiki": "Bucket sort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "sorting-12"
+}

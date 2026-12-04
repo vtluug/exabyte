@@ -1,0 +1,15 @@
+{
+  "name": "Smoothwall",
+  "aliases": [
+    "Smoothwall Firewall"
+  ],
+  "trap": false,
+  "desc": "Smoothwall is a firewall distribution and commercial network security product.",
+  "wiki": "Smoothwall",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-24"
+}

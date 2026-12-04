@@ -1,0 +1,15 @@
+{
+  "name": "image/avif",
+  "aliases": [
+    "AVIF"
+  ],
+  "trap": false,
+  "desc": "image/avif is the standard MIME type for AVIF images.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/image/avif",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "mimetype-27"
+}

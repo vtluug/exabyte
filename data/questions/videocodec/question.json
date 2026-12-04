@@ -1,0 +1,26 @@
+{
+  "id": "videocodec",
+  "prompt": "Name a video codec",
+  "short": "Video codec",
+  "invalid": [
+    {
+      "match": [
+        "video",
+        "codec",
+        "format",
+        "compression",
+        "container",
+        "file",
+        "extension",
+        "streaming",
+        "bitrate",
+        "resolution",
+        "frame rate",
+        "mp4",
+        "mkv",
+        "mpeg"
+      ],
+      "message": "That is not a specific video codec."
+    }
+  ]
+}

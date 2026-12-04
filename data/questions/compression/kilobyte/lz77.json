@@ -1,0 +1,16 @@
+{
+  "name": "LZ77",
+  "aliases": [
+    "Lempel-Ziv 77",
+    "LZ-77"
+  ],
+  "trap": false,
+  "desc": "LZ77 is a lossless dictionary-based compression algorithm that replaces repeated strings with references to earlier occurrences.",
+  "wiki": "LZ77 and LZ78",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-9"
+}

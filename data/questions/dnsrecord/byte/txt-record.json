@@ -1,0 +1,16 @@
+{
+  "name": "TXT record",
+  "aliases": [
+    "Text record",
+    "TXT"
+  ],
+  "trap": false,
+  "desc": "A TXT record holds arbitrary text data, often used for verification and email security policies.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1035#section-3.3.14",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-7"
+}

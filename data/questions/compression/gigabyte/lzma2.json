@@ -1,0 +1,15 @@
+{
+  "name": "LZMA2",
+  "aliases": [
+    "LZMA 2"
+  ],
+  "trap": false,
+  "desc": "LZMA2 is a variant of LZMA used in the xz container format with improved multithreading support.",
+  "wiki": null,
+  "url": "https://tukaani.org/xz/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-21"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "NAND flash",
+  "aliases": [
+    "NAND",
+    "NAND flash memory"
+  ],
+  "trap": false,
+  "desc": "NAND flash connects memory cells in series, enabling dense and inexpensive storage for SSDs and memory cards.",
+  "wiki": "Flash memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-10"
+}

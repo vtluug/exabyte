@@ -1,0 +1,16 @@
+{
+  "name": "Azure CDN",
+  "aliases": [
+    "Microsoft Azure CDN",
+    "Azure Content Delivery Network"
+  ],
+  "trap": false,
+  "desc": "Azure CDN is Microsoft's content delivery network for caching and accelerating content delivered from Azure services.",
+  "wiki": null,
+  "url": "https://azure.microsoft.com/en-us/products/cdn",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-4"
+}

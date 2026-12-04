@@ -1,0 +1,15 @@
+{
+  "name": "RPM",
+  "aliases": [
+    "RPM Package Manager"
+  ],
+  "trap": false,
+  "desc": "RPM is a package format used by Red Hat, Fedora, SUSE, and other Linux distributions.",
+  "wiki": "RPM Package Manager",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-3"
+}

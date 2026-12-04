@@ -1,0 +1,16 @@
+{
+  "name": "PLY",
+  "aliases": [
+    "Polygon File Format",
+    "Stanford Triangle Format"
+  ],
+  "trap": false,
+  "desc": "PLY is a 3D mesh format that stores polygon geometry and vertex properties.",
+  "wiki": "PLY (file format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-8"
+}

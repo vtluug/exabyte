@@ -1,0 +1,15 @@
+{
+  "name": "Snappy",
+  "aliases": [
+    "Snappy compression"
+  ],
+  "trap": false,
+  "desc": "Snappy is a fast lossless compression algorithm developed by Google for databases and network protocols.",
+  "wiki": null,
+  "url": "https://github.com/google/snappy",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "compression-18"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "model3dformat",
+  "prompt": "Name a 3D model format",
+  "short": "3D model format",
+  "invalid": [
+    {
+      "match": [
+        "3d",
+        "model",
+        "format",
+        "file",
+        "mesh",
+        "geometry",
+        "cad",
+        "extension",
+        "render",
+        "game engine",
+        "texture",
+        "material"
+      ],
+      "message": "That is not a specific 3D model format."
+    }
+  ]
+}

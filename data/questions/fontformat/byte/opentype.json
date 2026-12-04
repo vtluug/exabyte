@@ -1,0 +1,15 @@
+{
+  "name": "OpenType",
+  "aliases": [
+    "OTF"
+  ],
+  "trap": false,
+  "desc": "OpenType is a scalable font format that extends TrueType with advanced typographic features.",
+  "wiki": "OpenType",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-1"
+}

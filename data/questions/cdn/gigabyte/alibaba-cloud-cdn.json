@@ -1,0 +1,16 @@
+{
+  "name": "Alibaba Cloud CDN",
+  "aliases": [
+    "Alibaba CDN",
+    "Aliyun CDN"
+  ],
+  "trap": false,
+  "desc": "Alibaba Cloud CDN is Alibaba Cloud's content delivery network for accelerating content across global edge nodes.",
+  "wiki": null,
+  "url": "https://www.alibabacloud.com/product/cdn",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-12"
+}

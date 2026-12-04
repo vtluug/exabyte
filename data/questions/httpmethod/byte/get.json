@@ -1,0 +1,13 @@
+{
+  "name": "GET",
+  "aliases": [],
+  "trap": false,
+  "desc": "GET is an HTTP method that requests a representation of a specified resource without changing it.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-get",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-2"
+}

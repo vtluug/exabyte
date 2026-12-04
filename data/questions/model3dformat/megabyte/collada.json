@@ -1,0 +1,15 @@
+{
+  "name": "COLLADA",
+  "aliases": [
+    "DAE"
+  ],
+  "trap": false,
+  "desc": "COLLADA is an open XML-based 3D exchange format.",
+  "wiki": "COLLADA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-7"
+}

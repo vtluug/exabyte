@@ -1,0 +1,39 @@
+{
+  "id": "docgenerator",
+  "prompt": "Name a documentation generator",
+  "short": "Documentation generator",
+  "invalid": [
+    {
+      "match": [
+        "documentation",
+        "docs",
+        "doc",
+        "generator",
+        "documentation generator",
+        "doc generator",
+        "api documentation"
+      ],
+      "message": "That is not a specific documentation generator."
+    },
+    {
+      "match": [
+        "read the docs",
+        "readthedocs",
+        "github pages",
+        "confluence",
+        "notion",
+        "google docs",
+        "microsoft word",
+        "markdown",
+        "asciidoc",
+        "restructuredtext",
+        "material for mkdocs",
+        "docsy",
+        "hugo",
+        "jekyll",
+        "astro"
+      ],
+      "message": "That is not a documentation generator."
+    }
+  ]
+}

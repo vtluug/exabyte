@@ -1,0 +1,15 @@
+{
+  "name": "CBOR",
+  "aliases": [
+    "Concise Binary Object Representation"
+  ],
+  "trap": false,
+  "desc": "CBOR is a concise binary serialization format standardized by the IETF and modeled on JSON data types.",
+  "wiki": null,
+  "url": "https://cbor.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-11"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "KOI8-R",
+  "aliases": [],
+  "trap": false,
+  "desc": "KOI8-R is an 8-bit encoding for Russian Cyrillic used in Unix systems.",
+  "wiki": "KOI8-R",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "encoding-17"
+}

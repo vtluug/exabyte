@@ -1,0 +1,16 @@
+{
+  "name": "EEPROM",
+  "aliases": [
+    "electrically erasable programmable read-only memory",
+    "E2PROM"
+  ],
+  "trap": false,
+  "desc": "EEPROM is non-volatile memory that can be erased and rewritten byte by byte with electrical signals.",
+  "wiki": "EEPROM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-13"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "hash",
+  "prompt": "Name a hash function",
+  "short": "Hash function",
+  "invalid": [
+    {
+      "match": [
+        "hash",
+        "hashing",
+        "hash function",
+        "hash algorithm",
+        "hash code"
+      ],
+      "message": "That is not a specific hash function."
+    },
+    {
+      "match": [
+        "checksum",
+        "checksum algorithm",
+        "digest",
+        "message digest"
+      ],
+      "message": "That is a generic term; name a specific hash function."
+    },
+    {
+      "match": [
+        "encryption",
+        "cryptography",
+        "cipher",
+        "password",
+        "password hashing"
+      ],
+      "message": "That is not a specific hash function."
+    },
+    {
+      "match": [
+        "base64",
+        "uuid",
+        "hmac",
+        "salt",
+        "random"
+      ],
+      "message": "That is not a hash function."
+    },
+    {
+      "match": [
+        "md5sum",
+        "sha1sum",
+        "sha256sum"
+      ],
+      "message": "That is a command-line tool, not a hash function."
+    }
+  ]
+}

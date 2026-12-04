@@ -1,0 +1,15 @@
+{
+  "name": "EPROM",
+  "aliases": [
+    "erasable programmable read-only memory"
+  ],
+  "trap": false,
+  "desc": "EPROM is non-volatile memory programmed electrically and erased by exposure to ultraviolet light.",
+  "wiki": "EPROM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "memory-14"
+}

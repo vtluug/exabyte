@@ -1,0 +1,13 @@
+{
+  "name": "Tachyons",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tachyons is a functional CSS framework that provides small, single-purpose utility classes.",
+  "wiki": null,
+  "url": "https://tachyons.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-10"
+}

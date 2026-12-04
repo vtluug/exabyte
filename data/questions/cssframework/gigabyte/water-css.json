@@ -1,0 +1,13 @@
+{
+  "name": "Water.css",
+  "aliases": [],
+  "trap": false,
+  "desc": "Water.css is a drop-in CSS framework that adds clean default styling to semantic HTML pages.",
+  "wiki": null,
+  "url": "https://watercss.kognise.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-23"
+}

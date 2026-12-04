@@ -1,0 +1,15 @@
+{
+  "name": "MD5",
+  "aliases": [
+    "Message-Digest Algorithm 5"
+  ],
+  "trap": false,
+  "desc": "MD5 is a widely used 128-bit hash function that is now considered cryptographically broken.",
+  "wiki": "MD5",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-1"
+}

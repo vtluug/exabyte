@@ -1,0 +1,15 @@
+{
+  "name": "MathML",
+  "aliases": [
+    "Mathematical Markup Language"
+  ],
+  "trap": false,
+  "desc": "MathML is an XML-based markup language for describing mathematical notation and expressions.",
+  "wiki": "MathML",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "markup-16"
+}

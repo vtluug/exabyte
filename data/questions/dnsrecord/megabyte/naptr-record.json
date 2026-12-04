@@ -1,0 +1,16 @@
+{
+  "name": "NAPTR record",
+  "aliases": [
+    "Naming Authority Pointer record",
+    "NAPTR"
+  ],
+  "trap": false,
+  "desc": "A NAPTR record provides rules for rewriting domain names and discovering services such as SIP.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc3403",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-14"
+}

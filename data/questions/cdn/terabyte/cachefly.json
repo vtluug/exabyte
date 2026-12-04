@@ -1,0 +1,13 @@
+{
+  "name": "CacheFly",
+  "aliases": [],
+  "trap": false,
+  "desc": "CacheFly is a content delivery network provider known for high-throughput media delivery and edge caching.",
+  "wiki": "CacheFly",
+  "url": "https://www.cachefly.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cdn-16"
+}

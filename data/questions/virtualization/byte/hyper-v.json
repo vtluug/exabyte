@@ -1,0 +1,16 @@
+{
+  "name": "Hyper-V",
+  "aliases": [
+    "Microsoft Hyper-V",
+    "Windows Hyper-V"
+  ],
+  "trap": false,
+  "desc": "Hyper-V is Microsoft's native hypervisor for creating and running virtual machines on Windows and Windows Server.",
+  "wiki": "Hyper-V",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "virtualization-1"
+}

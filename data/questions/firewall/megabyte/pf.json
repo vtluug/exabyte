@@ -1,0 +1,16 @@
+{
+  "name": "pf",
+  "aliases": [
+    "OpenBSD pf",
+    "Packet Filter"
+  ],
+  "trap": false,
+  "desc": "pf is the packet filtering firewall included with OpenBSD and other BSD operating systems.",
+  "wiki": "Pf (firewall)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "firewall-19"
+}

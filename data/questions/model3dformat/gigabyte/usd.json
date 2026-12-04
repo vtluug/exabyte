@@ -1,0 +1,15 @@
+{
+  "name": "USD",
+  "aliases": [
+    "Universal Scene Description"
+  ],
+  "trap": false,
+  "desc": "USD is Pixar's scene description format for composing 3D assets.",
+  "wiki": "Universal Scene Description",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-13"
+}

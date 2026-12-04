@@ -1,0 +1,15 @@
+{
+  "name": "VSIX",
+  "aliases": [
+    "VS Code extension package"
+  ],
+  "trap": false,
+  "desc": "VSIX is the package format used to distribute Visual Studio and VS Code extensions.",
+  "wiki": null,
+  "url": "https://code.visualstudio.com/api/working-with-extensions/publishing-extension",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-22"
+}

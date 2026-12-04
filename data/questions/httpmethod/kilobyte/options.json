@@ -1,0 +1,13 @@
+{
+  "name": "OPTIONS",
+  "aliases": [],
+  "trap": false,
+  "desc": "OPTIONS is an HTTP method that asks a server which communication options are available for a resource.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9110.html#name-options",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "httpmethod-8"
+}

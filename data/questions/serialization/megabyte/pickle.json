@@ -1,0 +1,15 @@
+{
+  "name": "Pickle",
+  "aliases": [
+    "Python pickle"
+  ],
+  "trap": false,
+  "desc": "Pickle is Python's built-in serialization module for converting objects to byte streams and back.",
+  "wiki": null,
+  "url": "https://docs.python.org/3/library/pickle.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-16"
+}

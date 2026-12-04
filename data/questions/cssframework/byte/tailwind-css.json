@@ -1,0 +1,15 @@
+{
+  "name": "Tailwind CSS",
+  "aliases": [
+    "Tailwind"
+  ],
+  "trap": false,
+  "desc": "Tailwind CSS is a utility-first CSS framework that provides low-level classes for building custom designs.",
+  "wiki": "Tailwind CSS",
+  "url": "https://tailwindcss.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-2"
+}

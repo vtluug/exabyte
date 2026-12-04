@@ -1,0 +1,16 @@
+{
+  "name": "Fibre Channel",
+  "aliases": [
+    "FC",
+    "Fibre Channel interface"
+  ],
+  "trap": false,
+  "desc": "Fibre Channel is a high-speed network technology used mainly for storage area networks.",
+  "wiki": "Fibre Channel",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "storageinterface-12"
+}

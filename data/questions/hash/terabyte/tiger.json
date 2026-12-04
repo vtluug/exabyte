@@ -1,0 +1,13 @@
+{
+  "name": "Tiger",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tiger is a fast cryptographic hash function designed for 64-bit processors.",
+  "wiki": "Tiger (hash function)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-23"
+}

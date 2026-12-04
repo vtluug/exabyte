@@ -1,0 +1,15 @@
+{
+  "name": "Parquet",
+  "aliases": [
+    "Apache Parquet"
+  ],
+  "trap": false,
+  "desc": "Apache Parquet is a columnar storage format designed for efficient analytics on large datasets.",
+  "wiki": null,
+  "url": "https://parquet.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "serialization-15"
+}

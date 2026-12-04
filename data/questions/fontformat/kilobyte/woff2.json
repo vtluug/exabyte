@@ -1,0 +1,15 @@
+{
+  "name": "WOFF2",
+  "aliases": [
+    "WOFF 2.0"
+  ],
+  "trap": false,
+  "desc": "WOFF2 is a more compressed web font format with broad browser support.",
+  "wiki": null,
+  "url": "https://www.w3.org/TR/WOFF2/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "fontformat-5"
+}

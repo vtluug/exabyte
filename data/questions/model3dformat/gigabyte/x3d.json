@@ -1,0 +1,13 @@
+{
+  "name": "X3D",
+  "aliases": [],
+  "trap": false,
+  "desc": "X3D is an XML-based 3D scene format and successor to VRML.",
+  "wiki": "X3D",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-15"
+}

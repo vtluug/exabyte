@@ -1,0 +1,15 @@
+{
+  "name": "Pure CSS",
+  "aliases": [
+    "Pure"
+  ],
+  "trap": false,
+  "desc": "Pure CSS is a minimal set of responsive CSS modules from Yahoo that can be used together or separately.",
+  "wiki": null,
+  "url": "https://purecss.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "cssframework-8"
+}

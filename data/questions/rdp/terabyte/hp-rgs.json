@@ -1,0 +1,17 @@
+{
+  "name": "HP RGS",
+  "aliases": [
+    "Remote Graphics Software",
+    "HP Remote Graphics Software",
+    "RGS"
+  ],
+  "trap": false,
+  "desc": "HP Remote Graphics Software is a remote desktop protocol for accessing graphics-intensive workstation applications.",
+  "wiki": "Remote Graphics Software",
+  "url": "https://en.wikipedia.org/wiki/Remote_Graphics_Software",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "rdp-14"
+}

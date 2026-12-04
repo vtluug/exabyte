@@ -1,8 +1,8 @@
 # One in an Exabyte - Tech Surf
 
 A tech/Linux rarity trivia game. You get an open-ended prompt ("Name a kernel")
-and one goal: give the **rarest valid answer** you can think of. 6,497 graded
-answers across 62 prompts, no multiple choice, no daily lock.
+and one goal: give the **rarest valid answer** you can think of. 7,118 graded
+answers across 92 prompts, no multiple choice, no daily lock.
 
 Two modes: solo surf (7 prompts, 25 seconds each) and LAN Party (live
 multiplayer hot potato at `/party.html`).

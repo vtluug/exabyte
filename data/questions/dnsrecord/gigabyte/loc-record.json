@@ -1,0 +1,16 @@
+{
+  "name": "LOC record",
+  "aliases": [
+    "Location record",
+    "LOC"
+  ],
+  "trap": false,
+  "desc": "A LOC record specifies the geographic location of a host as latitude, longitude and altitude.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1876",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-23"
+}

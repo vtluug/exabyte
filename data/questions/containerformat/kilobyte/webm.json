@@ -1,0 +1,15 @@
+{
+  "name": "WebM",
+  "aliases": [
+    "WebM container"
+  ],
+  "trap": false,
+  "desc": "WebM is a royalty-free container developed for web video, typically carrying VP8, VP9, or AV1 video.",
+  "wiki": "WebM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "containerformat-7"
+}

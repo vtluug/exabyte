@@ -1,0 +1,22 @@
+{
+  "id": "dnsrecord",
+  "prompt": "Name a DNS record type",
+  "short": "DNS record type",
+  "invalid": [
+    {
+      "match": [
+        "dns",
+        "domain",
+        "server",
+        "query",
+        "protocol",
+        "type",
+        "zone",
+        "resolver",
+        "nameserver",
+        "hostname"
+      ],
+      "message": "That is not a specific DNS record type."
+    }
+  ]
+}

@@ -1,0 +1,986 @@
+{
+  "questions": [
+    {
+      "id": "cdn",
+      "prompt": "Name a CDN",
+      "short": "CDN",
+      "answers": [
+        {
+          "name": "Cloudflare",
+          "aliases": [
+            "Cloudflare CDN"
+          ],
+          "tier": 1,
+          "desc": "Cloudflare is a global CDN, DNS, and edge security provider used by a large share of the web.",
+          "url": "https://www.cloudflare.com/",
+          "wiki": "Cloudflare"
+        },
+        {
+          "name": "Akamai",
+          "aliases": [
+            "Akamai CDN"
+          ],
+          "tier": 1,
+          "desc": "Akamai is one of the largest content delivery networks and edge platform providers.",
+          "url": "https://www.akamai.com/",
+          "wiki": "Akamai Technologies"
+        },
+        {
+          "name": "Amazon CloudFront",
+          "aliases": [
+            "CloudFront",
+            "AWS CloudFront"
+          ],
+          "tier": 1,
+          "desc": "Amazon CloudFront is Amazon Web Services' content delivery network for distributing content from edge locations.",
+          "url": "https://aws.amazon.com/cloudfront/",
+          "wiki": "Amazon CloudFront"
+        },
+        {
+          "name": "Fastly",
+          "aliases": [
+            "Fastly CDN"
+          ],
+          "tier": 2,
+          "desc": "Fastly is a CDN and edge computing platform known for real-time purging and Varnish-based caching.",
+          "url": "https://www.fastly.com/",
+          "wiki": "Fastly"
+        },
+        {
+          "name": "Google Cloud CDN",
+          "aliases": [
+            "Google CDN"
+          ],
+          "tier": 2,
+          "desc": "Google Cloud CDN is Google Cloud's content delivery network for caching web and media content at edge locations.",
+          "url": "https://cloud.google.com/cdn",
+          "wiki": null
+        },
+        {
+          "name": "Azure CDN",
+          "aliases": [
+            "Microsoft Azure CDN",
+            "Azure Content Delivery Network"
+          ],
+          "tier": 2,
+          "desc": "Azure CDN is Microsoft's content delivery network for caching and accelerating content delivered from Azure services.",
+          "url": "https://azure.microsoft.com/en-us/products/cdn",
+          "wiki": null
+        },
+        {
+          "name": "KeyCDN",
+          "aliases": [],
+          "tier": 3,
+          "desc": "KeyCDN is a content delivery network offering global edge caching with pay-as-you-go pricing.",
+          "url": "https://www.keycdn.com/",
+          "wiki": null
+        },
+        {
+          "name": "Bunny CDN",
+          "aliases": [
+            "Bunny.net"
+          ],
+          "tier": 3,
+          "desc": "Bunny CDN is a low-cost content delivery network with a global edge network and storage services.",
+          "url": "https://bunny.net/",
+          "wiki": null
+        },
+        {
+          "name": "jsDelivr",
+          "aliases": [],
+          "tier": 3,
+          "desc": "jsDelivr is a free open-source CDN for JavaScript and npm packages that also serves GitHub and WordPress assets.",
+          "url": "https://www.jsdelivr.com/",
+          "wiki": null
+        },
+        {
+          "name": "cdnjs",
+          "aliases": [],
+          "tier": 3,
+          "desc": "cdnjs is a free CDN hosted by Cloudflare that serves popular open-source JavaScript and CSS libraries.",
+          "url": "https://cdnjs.com/",
+          "wiki": "Cdnjs"
+        },
+        {
+          "name": "Imperva",
+          "aliases": [
+            "Imperva CDN"
+          ],
+          "tier": 4,
+          "desc": "Imperva is a cybersecurity company that provides a CDN and web application firewall through its cloud platform.",
+          "url": "https://www.imperva.com/",
+          "wiki": "Imperva"
+        },
+        {
+          "name": "CDNetworks",
+          "aliases": [],
+          "tier": 4,
+          "desc": "CDNetworks is a content delivery network provider with a focus on Asia-Pacific and global edge delivery.",
+          "url": "https://www.cdnetworks.com/",
+          "wiki": "CDNetworks"
+        },
+        {
+          "name": "Gcore",
+          "aliases": [
+            "Gcore CDN"
+          ],
+          "tier": 4,
+          "desc": "Gcore is a cloud and edge provider offering a global CDN along with cloud computing and security services.",
+          "url": "https://gcore.com/",
+          "wiki": "Gcore"
+        },
+        {
+          "name": "Alibaba Cloud CDN",
+          "aliases": [
+            "Alibaba CDN",
+            "Aliyun CDN"
+          ],
+          "tier": 4,
+          "desc": "Alibaba Cloud CDN is Alibaba Cloud's content delivery network for accelerating content across global edge nodes.",
+          "url": "https://www.alibabacloud.com/product/cdn",
+          "wiki": null
+        },
+        {
+          "name": "CacheFly",
+          "aliases": [],
+          "tier": 5,
+          "desc": "CacheFly is a content delivery network provider known for high-throughput media delivery and edge caching.",
+          "url": "https://www.cachefly.com/",
+          "wiki": "CacheFly"
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "cdn",
+            "content delivery network",
+            "content distribution network",
+            "edge network",
+            "network"
+          ],
+          "message": "That is not a specific CDN."
+        }
+      ]
+    },
+    {
+      "id": "ca",
+      "prompt": "Name a certificate authority",
+      "short": "Certificate authority",
+      "answers": [
+        {
+          "name": "Let's Encrypt",
+          "aliases": [],
+          "tier": 1,
+          "desc": "Let's Encrypt is a free, automated, and open certificate authority operated by the Internet Security Research Group.",
+          "url": "https://letsencrypt.org/",
+          "wiki": "Let's Encrypt"
+        },
+        {
+          "name": "DigiCert",
+          "aliases": [],
+          "tier": 1,
+          "desc": "DigiCert is a commercial certificate authority that issues TLS/SSL certificates and related PKI services.",
+          "url": "https://www.digicert.com/",
+          "wiki": "DigiCert"
+        },
+        {
+          "name": "GlobalSign",
+          "aliases": [
+            "Global Sign"
+          ],
+          "tier": 2,
+          "desc": "GlobalSign is a commercial certificate authority that provides TLS certificates, code signing, and identity services.",
+          "url": "https://www.globalsign.com/",
+          "wiki": "GlobalSign"
+        },
+        {
+          "name": "Sectigo",
+          "aliases": [
+            "Comodo CA",
+            "Comodo Certificate Authority"
+          ],
+          "tier": 2,
+          "desc": "Sectigo is a commercial certificate authority formerly known as Comodo CA.",
+          "url": "https://www.sectigo.com/",
+          "wiki": "Sectigo"
+        },
+        {
+          "name": "GoDaddy",
+          "aliases": [
+            "Go Daddy"
+          ],
+          "tier": 2,
+          "desc": "GoDaddy is a domain registrar and web hosting company that also operates a certificate authority.",
+          "url": "https://www.godaddy.com/security/ssl",
+          "wiki": "GoDaddy"
+        },
+        {
+          "name": "Entrust",
+          "aliases": [
+            "Entrust Datacard"
+          ],
+          "tier": 2,
+          "desc": "Entrust is a cybersecurity company that operates a certificate authority and provides PKI and identity services.",
+          "url": "https://www.entrust.com/",
+          "wiki": "Entrust"
+        },
+        {
+          "name": "Verisign",
+          "aliases": [],
+          "tier": 2,
+          "desc": "Verisign is a historical certificate authority whose authentication business was acquired by DigiCert in 2017.",
+          "url": "https://www.verisign.com/",
+          "wiki": "Verisign"
+        },
+        {
+          "name": "Symantec",
+          "aliases": [
+            "Symantec Corporation"
+          ],
+          "tier": 3,
+          "desc": "Symantec operated a major certificate authority before its TLS business was acquired by DigiCert amid trust issues.",
+          "url": "https://www.symantec.com/",
+          "wiki": "Symantec"
+        },
+        {
+          "name": "SSL.com",
+          "aliases": [],
+          "tier": 3,
+          "desc": "SSL.com is a commercial certificate authority that issues TLS certificates and provides PKI services.",
+          "url": "https://www.ssl.com/",
+          "wiki": null
+        },
+        {
+          "name": "GeoTrust",
+          "aliases": [],
+          "tier": 3,
+          "desc": "GeoTrust is a certificate authority brand owned by DigiCert that issues TLS certificates.",
+          "url": "https://www.geotrust.com/",
+          "wiki": "GeoTrust"
+        },
+        {
+          "name": "Thawte",
+          "aliases": [],
+          "tier": 3,
+          "desc": "Thawte is a certificate authority brand owned by DigiCert that was founded by Mark Shuttleworth.",
+          "url": "https://www.thawte.com/",
+          "wiki": "Thawte"
+        },
+        {
+          "name": "IdenTrust",
+          "aliases": [],
+          "tier": 4,
+          "desc": "IdenTrust is a certificate authority known for cross-signing Let's Encrypt's root certificate.",
+          "url": "https://www.identrust.com/",
+          "wiki": "IdenTrust"
+        },
+        {
+          "name": "Amazon Trust Services",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Amazon Trust Services is Amazon's certificate authority that issues certificates for AWS services and ACM.",
+          "url": "https://www.amazontrust.com/",
+          "wiki": null
+        },
+        {
+          "name": "Google Trust Services",
+          "aliases": [
+            "Google CA"
+          ],
+          "tier": 4,
+          "desc": "Google Trust Services is Google's certificate authority that issues publicly trusted TLS certificates.",
+          "url": "https://pki.goog/",
+          "wiki": null
+        },
+        {
+          "name": "Certum",
+          "aliases": [
+            "Certum CA"
+          ],
+          "tier": 5,
+          "desc": "Certum is a Polish certificate authority operated by Asseco Data Systems.",
+          "url": "https://www.certum.eu/en/",
+          "wiki": null
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "ca",
+            "certificate",
+            "cert",
+            "authority",
+            "certificate authority",
+            "certification authority",
+            "pki",
+            "ssl",
+            "tls",
+            "https"
+          ],
+          "message": "That is not a specific certificate authority."
+        }
+      ]
+    },
+    {
+      "id": "rdp",
+      "prompt": "Name a remote desktop protocol",
+      "short": "Remote desktop protocol",
+      "answers": [
+        {
+          "name": "Remote Desktop Protocol",
+          "aliases": [
+            "RDP",
+            "Microsoft RDP"
+          ],
+          "tier": 1,
+          "desc": "Remote Desktop Protocol is Microsoft's proprietary protocol for connecting to and controlling a remote Windows desktop.",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/termserv/remote-desktop-protocol",
+          "wiki": "Remote Desktop Protocol"
+        },
+        {
+          "name": "VNC",
+          "aliases": [
+            "Virtual Network Computing"
+          ],
+          "tier": 1,
+          "desc": "VNC is a graphical desktop-sharing system that uses the Remote Framebuffer protocol to control another computer.",
+          "url": "https://en.wikipedia.org/wiki/VNC",
+          "wiki": "VNC"
+        },
+        {
+          "name": "SPICE",
+          "aliases": [
+            "Simple Protocol for Independent Computing Environments"
+          ],
+          "tier": 2,
+          "desc": "SPICE is an open remote computing protocol used by QEMU and virtual desktop platforms for display and device redirection.",
+          "url": "https://www.spice-space.org/",
+          "wiki": "Simple Protocol for Independent Computing Environments"
+        },
+        {
+          "name": "Citrix ICA",
+          "aliases": [
+            "ICA",
+            "Independent Computing Architecture"
+          ],
+          "tier": 2,
+          "desc": "Citrix ICA is a proprietary protocol for delivering remote Windows applications and desktops to thin clients.",
+          "url": "https://en.wikipedia.org/wiki/Independent_Computing_Architecture",
+          "wiki": "Independent Computing Architecture"
+        },
+        {
+          "name": "Citrix HDX",
+          "aliases": [
+            "HDX"
+          ],
+          "tier": 3,
+          "desc": "Citrix HDX is Citrix's set of protocols and technologies that optimize remote desktop and application delivery.",
+          "url": "https://www.citrix.com/solutions/vdi-and-daas/hdx/",
+          "wiki": null
+        },
+        {
+          "name": "VMware Blast",
+          "aliases": [
+            "Blast Extreme",
+            "VMware Blast Extreme"
+          ],
+          "tier": 3,
+          "desc": "VMware Blast Extreme is a remote display protocol used by Omnissa Horizon for virtual desktops and applications.",
+          "url": "https://en.wikipedia.org/wiki/Omnissa_Horizon",
+          "wiki": "Omnissa Horizon"
+        },
+        {
+          "name": "PCoIP",
+          "aliases": [
+            "PC-over-IP"
+          ],
+          "tier": 3,
+          "desc": "PC-over-IP is a remote display protocol developed by Teradici and used in virtual desktop and workstation environments.",
+          "url": "https://en.wikipedia.org/wiki/PC-over-IP",
+          "wiki": "PC-over-IP"
+        },
+        {
+          "name": "NoMachine NX",
+          "aliases": [
+            "NX",
+            "NX protocol"
+          ],
+          "tier": 3,
+          "desc": "NoMachine NX is a remote desktop protocol and software suite designed for efficient low-bandwidth connections.",
+          "url": "https://www.nomachine.com/",
+          "wiki": "NX technology"
+        },
+        {
+          "name": "X11",
+          "aliases": [
+            "X Window System",
+            "X11 protocol"
+          ],
+          "tier": 3,
+          "desc": "X11 is the network protocol behind the X Window System, which allows applications to display on remote machines.",
+          "url": "https://en.wikipedia.org/wiki/X_Window_System",
+          "wiki": "X Window System"
+        },
+        {
+          "name": "RFB",
+          "aliases": [
+            "Remote Framebuffer",
+            "Remote Framebuffer Protocol"
+          ],
+          "tier": 4,
+          "desc": "Remote Framebuffer is the protocol used by VNC to transmit screen updates and input events.",
+          "url": "https://en.wikipedia.org/wiki/RFB_protocol",
+          "wiki": "RFB (protocol)"
+        },
+        {
+          "name": "NICE DCV",
+          "aliases": [
+            "DCV"
+          ],
+          "tier": 4,
+          "desc": "NICE DCV is a remote display protocol from Amazon used for virtual desktops and high-performance applications.",
+          "url": "https://aws.amazon.com/hpc/dcv/",
+          "wiki": null
+        },
+        {
+          "name": "WorkSpaces Streaming Protocol",
+          "aliases": [
+            "WSP",
+            "Amazon WSP",
+            "Amazon WorkSpaces Streaming Protocol"
+          ],
+          "tier": 5,
+          "desc": "WorkSpaces Streaming Protocol is Amazon's remote desktop protocol for streaming WorkSpaces desktops.",
+          "url": "https://docs.aws.amazon.com/workspaces/latest/adminguide/amazon-workspaces-protocols.html",
+          "wiki": null
+        },
+        {
+          "name": "HP RGS",
+          "aliases": [
+            "Remote Graphics Software",
+            "HP Remote Graphics Software",
+            "RGS"
+          ],
+          "tier": 5,
+          "desc": "HP Remote Graphics Software is a remote desktop protocol for accessing graphics-intensive workstation applications.",
+          "url": "https://en.wikipedia.org/wiki/Remote_Graphics_Software",
+          "wiki": "Remote Graphics Software"
+        },
+        {
+          "name": "ALP",
+          "aliases": [
+            "Appliance Link Protocol"
+          ],
+          "tier": 6,
+          "desc": "Appliance Link Protocol is a remote display protocol used by Oracle's Sun Ray thin clients.",
+          "url": "https://en.wikipedia.org/wiki/Appliance_Link_Protocol",
+          "wiki": "Sun Ray"
+        },
+        {
+          "name": "XDMCP",
+          "aliases": [
+            "X Display Manager Control Protocol"
+          ],
+          "tier": 5,
+          "desc": "X Display Manager Control Protocol is a protocol for remotely managing X display sessions.",
+          "url": "https://en.wikipedia.org/wiki/XDMCP",
+          "wiki": "X display manager"
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "protocol",
+            "remote",
+            "desktop",
+            "remote desktop"
+          ],
+          "message": "That is not a specific remote desktop protocol."
+        },
+        {
+          "match": [
+            "teamviewer",
+            "anydesk",
+            "rustdesk",
+            "realvnc",
+            "tightvnc",
+            "tigervnc",
+            "freerdp",
+            "xrdp",
+            "guacamole",
+            "chrome remote desktop",
+            "parsec"
+          ],
+          "message": "That is remote desktop software, not a protocol."
+        }
+      ]
+    },
+    {
+      "id": "cssframework",
+      "prompt": "Name a CSS framework",
+      "short": "CSS framework",
+      "answers": [
+        {
+          "name": "Bootstrap",
+          "aliases": [
+            "Bootstrap CSS",
+            "Twitter Bootstrap"
+          ],
+          "tier": 1,
+          "desc": "Bootstrap is a widely used open-source CSS framework for building responsive, mobile-first websites.",
+          "url": "https://getbootstrap.com/",
+          "wiki": "Bootstrap (front-end framework)"
+        },
+        {
+          "name": "Tailwind CSS",
+          "aliases": [
+            "Tailwind"
+          ],
+          "tier": 1,
+          "desc": "Tailwind CSS is a utility-first CSS framework that provides low-level classes for building custom designs.",
+          "url": "https://tailwindcss.com/",
+          "wiki": "Tailwind CSS"
+        },
+        {
+          "name": "Foundation",
+          "aliases": [
+            "Foundation for Sites",
+            "Zurb Foundation"
+          ],
+          "tier": 2,
+          "desc": "Foundation is a responsive front-end framework with a grid system and UI components for websites and email.",
+          "url": "https://get.foundation/",
+          "wiki": "Foundation (framework)"
+        },
+        {
+          "name": "Bulma",
+          "aliases": [],
+          "tier": 2,
+          "desc": "Bulma is a free, open-source CSS framework based on Flexbox and Sass.",
+          "url": "https://bulma.io/",
+          "wiki": null
+        },
+        {
+          "name": "Semantic UI",
+          "aliases": [
+            "Semantic"
+          ],
+          "tier": 2,
+          "desc": "Semantic UI is a front-end framework that uses human-readable class names to build responsive interfaces.",
+          "url": "https://semantic-ui.com/",
+          "wiki": null
+        },
+        {
+          "name": "Materialize",
+          "aliases": [
+            "Materialize CSS"
+          ],
+          "tier": 3,
+          "desc": "Materialize is a responsive CSS framework based on Google's Material Design guidelines.",
+          "url": "https://materializecss.com/",
+          "wiki": null
+        },
+        {
+          "name": "UIkit",
+          "aliases": [],
+          "tier": 3,
+          "desc": "UIkit is a lightweight front-end framework for developing fast and powerful web interfaces.",
+          "url": "https://getuikit.com/",
+          "wiki": null
+        },
+        {
+          "name": "Pure CSS",
+          "aliases": [
+            "Pure"
+          ],
+          "tier": 3,
+          "desc": "Pure CSS is a minimal set of responsive CSS modules from Yahoo that can be used together or separately.",
+          "url": "https://purecss.io/",
+          "wiki": null
+        },
+        {
+          "name": "Skeleton",
+          "aliases": [
+            "Skeleton CSS"
+          ],
+          "tier": 3,
+          "desc": "Skeleton is a lightweight CSS framework for quickly building responsive websites with a small set of styles.",
+          "url": "https://github.com/dhg/Skeleton",
+          "wiki": null
+        },
+        {
+          "name": "Primer CSS",
+          "aliases": [
+            "Primer"
+          ],
+          "tier": 3,
+          "desc": "Primer CSS is GitHub's design system and CSS framework for building consistent GitHub-style interfaces.",
+          "url": "https://primer.style/css/",
+          "wiki": null
+        },
+        {
+          "name": "Tachyons",
+          "aliases": [],
+          "tier": 3,
+          "desc": "Tachyons is a functional CSS framework that provides small, single-purpose utility classes.",
+          "url": "https://tachyons.io/",
+          "wiki": null
+        },
+        {
+          "name": "W3.CSS",
+          "aliases": [],
+          "tier": 3,
+          "desc": "W3.CSS is a modern CSS framework from W3Schools with built-in responsive and material design classes.",
+          "url": "https://www.w3schools.com/w3css/",
+          "wiki": null
+        },
+        {
+          "name": "Spectre.css",
+          "aliases": [
+            "Spectre"
+          ],
+          "tier": 4,
+          "desc": "Spectre.css is a lightweight, responsive CSS framework for modern browsers with a flexible grid system.",
+          "url": "https://picturepan2.github.io/spectre/",
+          "wiki": null
+        },
+        {
+          "name": "Milligram",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Milligram is a minimalist CSS framework that provides a small set of styles for fast, clean interfaces.",
+          "url": "https://milligram.io/",
+          "wiki": null
+        },
+        {
+          "name": "Basscss",
+          "aliases": [
+            "Bass CSS"
+          ],
+          "tier": 4,
+          "desc": "Basscss is a low-level CSS toolkit built around immutable utility classes and a modular design.",
+          "url": "https://basscss.com/",
+          "wiki": null
+        },
+        {
+          "name": "Pico CSS",
+          "aliases": [
+            "Pico"
+          ],
+          "tier": 4,
+          "desc": "Pico CSS is a minimal CSS framework that styles semantic HTML elements with very little markup.",
+          "url": "https://picocss.com/",
+          "wiki": null
+        },
+        {
+          "name": "Water.css",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Water.css is a drop-in CSS framework that adds clean default styling to semantic HTML pages.",
+          "url": "https://watercss.kognise.dev/",
+          "wiki": null
+        },
+        {
+          "name": "Beer CSS",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Beer CSS is a Material Design 3 CSS framework that works without a build step.",
+          "url": "https://www.beercss.com/",
+          "wiki": null
+        },
+        {
+          "name": "960 Grid System",
+          "aliases": [
+            "960.gs",
+            "960 Grid"
+          ],
+          "tier": 4,
+          "desc": "The 960 Grid System is an early CSS framework that provides a fixed 960-pixel grid for page layouts.",
+          "url": "https://960.gs/",
+          "wiki": null
+        },
+        {
+          "name": "Blueprint",
+          "aliases": [
+            "Blueprint CSS"
+          ],
+          "tier": 4,
+          "desc": "Blueprint is an early CSS framework that provides a grid system, typography, and form styles.",
+          "url": "https://github.com/joshuaclayton/blueprint-css",
+          "wiki": "Blueprint (CSS framework)"
+        },
+        {
+          "name": "PaperCSS",
+          "aliases": [
+            "Paper CSS"
+          ],
+          "tier": 5,
+          "desc": "PaperCSS is a hand-drawn-style CSS framework for building playful, sketch-like interfaces.",
+          "url": "https://www.getpapercss.com/",
+          "wiki": null
+        },
+        {
+          "name": "NES.css",
+          "aliases": [],
+          "tier": 5,
+          "desc": "NES.css is a NES-style CSS framework that recreates the look of 8-bit Nintendo interfaces.",
+          "url": "https://nostalgic-css.github.io/NES.css/",
+          "wiki": null
+        },
+        {
+          "name": "98.css",
+          "aliases": [],
+          "tier": 5,
+          "desc": "98.css is a CSS framework that recreates the visual style of Windows 98 user interfaces.",
+          "url": "https://jdan.github.io/98.css/",
+          "wiki": null
+        },
+        {
+          "name": "LaTeX.css",
+          "aliases": [],
+          "tier": 5,
+          "desc": "LaTeX.css is a CSS framework that makes simple HTML documents look like LaTeX typeset pages.",
+          "url": "https://latex.vercel.app/",
+          "wiki": null
+        },
+        {
+          "name": "Sakura",
+          "aliases": [
+            "Sakura CSS"
+          ],
+          "tier": 5,
+          "desc": "Sakura is a minimal classless CSS framework that styles plain HTML with a soft, simple theme.",
+          "url": "https://oxal.org/projects/sakura/",
+          "wiki": null
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "css",
+            "stylesheet",
+            "style sheet",
+            "style",
+            "framework",
+            "grid",
+            "layout",
+            "sass",
+            "scss",
+            "less",
+            "postcss",
+            "normalize.css",
+            "reset css",
+            "animate.css",
+            "font awesome",
+            "bootswatch",
+            "tailwind ui",
+            "material design",
+            "bootstrap studio"
+          ],
+          "message": "That is not a specific CSS framework."
+        }
+      ]
+    },
+    {
+      "id": "docgenerator",
+      "prompt": "Name a documentation generator",
+      "short": "Documentation generator",
+      "answers": [
+        {
+          "name": "Sphinx",
+          "aliases": [],
+          "tier": 1,
+          "desc": "Sphinx is a documentation generator that converts reStructuredText sources into HTML, PDF, and other formats.",
+          "url": "https://www.sphinx-doc.org/",
+          "wiki": "Sphinx (documentation generator)"
+        },
+        {
+          "name": "Doxygen",
+          "aliases": [],
+          "tier": 1,
+          "desc": "Doxygen is a documentation generator for C, C++, and other languages that extracts comments into formatted docs.",
+          "url": "https://www.doxygen.nl/",
+          "wiki": "Doxygen"
+        },
+        {
+          "name": "Javadoc",
+          "aliases": [],
+          "tier": 1,
+          "desc": "Javadoc is Oracle's documentation generator that produces HTML API documentation from Java source comments.",
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/specs/man/javadoc.html",
+          "wiki": "Javadoc"
+        },
+        {
+          "name": "MkDocs",
+          "aliases": [],
+          "tier": 2,
+          "desc": "MkDocs is a static site generator designed for building project documentation from Markdown files.",
+          "url": "https://www.mkdocs.org/",
+          "wiki": "MkDocs"
+        },
+        {
+          "name": "Docusaurus",
+          "aliases": [],
+          "tier": 2,
+          "desc": "Docusaurus is a documentation website generator built on React and maintained by Meta.",
+          "url": "https://docusaurus.io/",
+          "wiki": null
+        },
+        {
+          "name": "JSDoc",
+          "aliases": [],
+          "tier": 2,
+          "desc": "JSDoc is a documentation generator for JavaScript that creates API documentation from source comments.",
+          "url": "https://jsdoc.app/",
+          "wiki": "JSDoc"
+        },
+        {
+          "name": "TypeDoc",
+          "aliases": [],
+          "tier": 3,
+          "desc": "TypeDoc is a documentation generator for TypeScript projects that builds API docs from type annotations and comments.",
+          "url": "https://typedoc.org/",
+          "wiki": null
+        },
+        {
+          "name": "Rustdoc",
+          "aliases": [],
+          "tier": 2,
+          "desc": "Rustdoc is the official documentation generator for Rust crates and the Rust standard library.",
+          "url": "https://doc.rust-lang.org/rustdoc/",
+          "wiki": null
+        },
+        {
+          "name": "DocFX",
+          "aliases": [],
+          "tier": 3,
+          "desc": "DocFX is Microsoft's documentation generator for .NET projects and Markdown-based documentation sites.",
+          "url": "https://dotnet.github.io/docfx/",
+          "wiki": null
+        },
+        {
+          "name": "Zensical",
+          "aliases": [],
+          "tier": 5,
+          "desc": "Zensical is a modern documentation site generator from the team behind Material for MkDocs.",
+          "url": "https://zensical.org/",
+          "wiki": null
+        },
+        {
+          "name": "mdBook",
+          "aliases": [],
+          "tier": 3,
+          "desc": "mdBook is a documentation generator that creates online books and docs from Markdown files.",
+          "url": "https://rust-lang.github.io/mdBook/",
+          "wiki": null
+        },
+        {
+          "name": "Antora",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Antora is a documentation site generator that assembles content from multiple AsciiDoc repositories into one site.",
+          "url": "https://antora.org/",
+          "wiki": "Antora"
+        },
+        {
+          "name": "Asciidoctor",
+          "aliases": [],
+          "tier": 3,
+          "desc": "Asciidoctor is a text processor that converts AsciiDoc documents into HTML, PDF, and other formats.",
+          "url": "https://asciidoctor.org/",
+          "wiki": null
+        },
+        {
+          "name": "GitBook",
+          "aliases": [],
+          "tier": 2,
+          "desc": "GitBook is a documentation platform that builds and publishes docs from Markdown and Git repositories.",
+          "url": "https://www.gitbook.com/",
+          "wiki": null
+        },
+        {
+          "name": "Docsify",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Docsify is a client-side documentation site generator that renders Markdown files directly in the browser.",
+          "url": "https://docsify.js.org/",
+          "wiki": null
+        },
+        {
+          "name": "VuePress",
+          "aliases": [],
+          "tier": 4,
+          "desc": "VuePress is a Vue-powered static site generator designed for technical documentation.",
+          "url": "https://vuepress.vuejs.org/",
+          "wiki": null
+        },
+        {
+          "name": "VitePress",
+          "aliases": [],
+          "tier": 4,
+          "desc": "VitePress is a Vite-powered static site generator for documentation sites built with Vue.",
+          "url": "https://vitepress.dev/",
+          "wiki": null
+        },
+        {
+          "name": "Dokka",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Dokka is JetBrains' documentation engine for Kotlin that generates API docs in HTML and other formats.",
+          "url": "https://kotlinlang.org/docs/dokka-introduction.html",
+          "wiki": "Dokka"
+        },
+        {
+          "name": "Haddock",
+          "aliases": [],
+          "tier": 4,
+          "desc": "Haddock is a documentation generator for Haskell that produces HTML API documentation from source annotations.",
+          "url": "https://haskell-haddock.readthedocs.io/",
+          "wiki": "Haddock (software)"
+        },
+        {
+          "name": "RDoc",
+          "aliases": [],
+          "tier": 4,
+          "desc": "RDoc is Ruby's documentation generator that extracts comments from source code and produces HTML docs.",
+          "url": "https://ruby.github.io/rdoc/",
+          "wiki": "RDoc"
+        }
+      ],
+      "invalid": [
+        {
+          "match": [
+            "documentation",
+            "docs",
+            "doc",
+            "generator",
+            "documentation generator",
+            "doc generator",
+            "api documentation"
+          ],
+          "message": "That is not a specific documentation generator."
+        },
+        {
+          "match": [
+            "read the docs",
+            "readthedocs",
+            "github pages",
+            "confluence",
+            "notion",
+            "google docs",
+            "microsoft word",
+            "markdown",
+            "asciidoc",
+            "restructuredtext",
+            "material for mkdocs",
+            "docsy",
+            "hugo",
+            "jekyll",
+            "astro"
+          ],
+          "message": "That is not a documentation generator."
+        }
+      ]
+    }
+  ]
+}

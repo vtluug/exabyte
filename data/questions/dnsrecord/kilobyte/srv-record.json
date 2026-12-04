@@ -1,0 +1,16 @@
+{
+  "name": "SRV record",
+  "aliases": [
+    "Service record",
+    "SRV"
+  ],
+  "trap": false,
+  "desc": "An SRV record specifies the host and port of a service available for a domain.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc2782",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "dnsrecord-10"
+}

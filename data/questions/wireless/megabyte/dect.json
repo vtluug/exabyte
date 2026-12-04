@@ -1,0 +1,15 @@
+{
+  "name": "DECT",
+  "aliases": [
+    "Digital Enhanced Cordless Telecommunications"
+  ],
+  "trap": false,
+  "desc": "DECT is a wireless standard for cordless telephones and short-range voice and data communication.",
+  "wiki": "DECT",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "wireless-10"
+}

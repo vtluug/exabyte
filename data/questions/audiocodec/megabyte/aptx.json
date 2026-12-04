@@ -1,0 +1,15 @@
+{
+  "name": "aptX",
+  "aliases": [
+    "Qualcomm aptX"
+  ],
+  "trap": false,
+  "desc": "aptX is a family of Bluetooth audio codecs from Qualcomm known for low latency.",
+  "wiki": "AptX",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "audiocodec-12"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Ettercap",
+  "aliases": [],
+  "trap": false,
+  "desc": "Ettercap is a suite for man-in-the-middle attacks and network traffic sniffing on local networks.",
+  "wiki": "Ettercap (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packetanalyzer-11"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SipHash",
+  "aliases": [
+    "SipHash-2-4"
+  ],
+  "trap": false,
+  "desc": "SipHash is a keyed cryptographic hash function designed to resist hash-flooding attacks.",
+  "wiki": "SipHash",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "hash-16"
+}

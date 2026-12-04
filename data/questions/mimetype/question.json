@@ -1,0 +1,26 @@
+{
+  "id": "mimetype",
+  "prompt": "Name a standard MIME type",
+  "short": "MIME type",
+  "invalid": [
+    {
+      "match": [
+        "mime",
+        "mime type",
+        "content type",
+        "file type",
+        "extension",
+        "header",
+        "format",
+        "type",
+        "media type",
+        "application",
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "message": "That is not a specific standard MIME type."
+    }
+  ]
+}

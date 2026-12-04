@@ -1,0 +1,15 @@
+{
+  "name": "Dhall",
+  "aliases": [
+    "Dhall configuration language"
+  ],
+  "trap": false,
+  "desc": "Dhall is a programmable configuration language with strong types and guaranteed termination.",
+  "wiki": null,
+  "url": "https://github.com/dhall-lang/dhall-lang",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-15"
+}

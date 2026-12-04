@@ -1,0 +1,15 @@
+{
+  "name": "INI",
+  "aliases": [
+    "INI file"
+  ],
+  "trap": false,
+  "desc": "INI is a simple text format of sections, keys, and values used for configuration.",
+  "wiki": "INI file",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "configformat-1"
+}

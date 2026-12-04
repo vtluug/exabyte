@@ -1,0 +1,15 @@
+{
+  "name": "XPI",
+  "aliases": [
+    "Firefox add-on package"
+  ],
+  "trap": false,
+  "desc": "XPI is the ZIP-based package format used for Firefox and Thunderbird add-ons.",
+  "wiki": "XPInstall",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "packageformat-23"
+}

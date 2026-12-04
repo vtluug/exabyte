@@ -1,0 +1,13 @@
+{
+  "name": "USDZ",
+  "aliases": [],
+  "trap": false,
+  "desc": "USDZ is Apple's uncompressed AR package format based on USD.",
+  "wiki": "Universal Scene Description",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "model3dformat-14"
+}

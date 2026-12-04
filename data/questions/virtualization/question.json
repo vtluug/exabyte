@@ -1,0 +1,59 @@
+{
+  "id": "virtualization",
+  "prompt": "Name a virtualization platform",
+  "short": "Virtualization platform",
+  "invalid": [
+    {
+      "match": [
+        "virtualization",
+        "virtualisation",
+        "hypervisor",
+        "virtual machine",
+        "virtual machines",
+        "vm"
+      ],
+      "message": "That is a generic term, not a specific virtualization platform."
+    },
+    {
+      "match": [
+        "docker",
+        "podman",
+        "kubernetes",
+        "container",
+        "containers",
+        "containerization"
+      ],
+      "message": "That is containerization, not a virtualization platform."
+    },
+    {
+      "match": [
+        "aws",
+        "azure",
+        "google cloud",
+        "amazon web services",
+        "cloud",
+        "cloud computing"
+      ],
+      "message": "That is a cloud provider or service, not a virtualization platform."
+    },
+    {
+      "match": [
+        "windows",
+        "linux",
+        "freebsd",
+        "operating system",
+        "os"
+      ],
+      "message": "That is an operating system, not a virtualization platform."
+    },
+    {
+      "match": [
+        "emulator",
+        "emulation",
+        "simulator",
+        "simulation"
+      ],
+      "message": "That is emulation, not a virtualization platform."
+    }
+  ]
+}

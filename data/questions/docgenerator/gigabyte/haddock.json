@@ -1,0 +1,13 @@
+{
+  "name": "Haddock",
+  "aliases": [],
+  "trap": false,
+  "desc": "Haddock is a documentation generator for Haskell that produces HTML API documentation from source annotations.",
+  "wiki": "Haddock (software)",
+  "url": "https://haskell-haddock.readthedocs.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "docgenerator-16"
+}

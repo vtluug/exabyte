@@ -33,8 +33,12 @@ pub fn norm(value: &str) -> String {
         .filter(|c| !matches!(c, '\'' | '\u{2019}' | '`'))
         .map(|c| if c.is_ascii_alphanumeric() { c } else { ' ' })
         .collect();
-    cleaned
-        .split_whitespace()
+    let words: Vec<&str> = cleaned.split_whitespace().collect();
+    if words.len() == 1 && words[0] == "a" {
+        return "a".to_string();
+    }
+    words
+        .into_iter()
         .filter(|w| !ARTICLES.contains(w))
         .collect::<Vec<_>>()
         .join(" ")

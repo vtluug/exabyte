@@ -1,0 +1,18 @@
+{
+  "name": "Plasma display",
+  "aliases": [
+    "PDP",
+    "plasma panel",
+    "plasma screen",
+    "Plasma"
+  ],
+  "trap": false,
+  "desc": "A plasma display uses tiny cells of ionized gas to produce light for each pixel.",
+  "wiki": "Plasma display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "displaytech-8"
+}
