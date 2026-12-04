@@ -1,6 +1,8 @@
 {
   "name": "Serial cable",
-  "aliases": [],
+  "aliases": [
+    "serial"
+  ],
   "trap": false,
   "desc": "Serial cable carries RS-232 or similar serial data between devices.",
   "wiki": "Serial cable",

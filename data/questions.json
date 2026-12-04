@@ -101008,7 +101008,9 @@
         },
         {
           "name": "Serial cable",
-          "aliases": [],
+          "aliases": [
+            "serial"
+          ],
           "tier": 2,
           "trap": false,
           "desc": "Serial cable carries RS-232 or similar serial data between devices.",
@@ -101423,7 +101425,8 @@
           "name": "Parallel cable",
           "aliases": [
             "IEEE 1284",
-            "parallel port cable"
+            "parallel port cable",
+            "parallel"
           ],
           "tier": 3,
           "trap": false,
