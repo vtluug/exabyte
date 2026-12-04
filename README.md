@@ -94,6 +94,6 @@ index.html js/     solo game (engine.js matches answers client-side)
 party.html         LAN Party UI and client
 data/questions/    the answers, one file each
 data/              pipeline artifacts and the Wikipedia caches they came from
-grades/            grader packets and rubric
+grades/RUBRIC.md   grading rubric
 flake.nix k8s.yaml package, image, deployment
 ```
