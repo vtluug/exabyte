@@ -135,7 +135,7 @@ h1 em { font-style: normal; color: var(--gold); text-shadow: 0 0 34px rgba(255, 
 .lede { color: #b7d4df; font-size: clamp(.98rem, 2.1vw, 1.14rem); line-height: 1.65; max-width: 680px; margin: 0 0 1.6rem; }
 .cta-row { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin: 1.2rem 0 1.8rem; }
 .cta-row > * { margin: 0; min-height: 3.875rem; display: inline-flex; align-items: center; justify-content: center; }
-.cta-row a[role="button"] { font-size: 1rem; padding: .92rem 1.4rem; line-height: 1.5; }
+.cta-row a[role="button"] { display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; padding: .92rem 1.4rem; line-height: 1.5; }
 .cta-row.centered { justify-content: center; }
 .big { font-size: 1rem; padding: .92rem 1.4rem; letter-spacing: .01em; }
 button.contrast { background: linear-gradient(120deg, var(--cyan), #6ef0c8); border-color: transparent; color: #02151a; font-weight: 800; box-shadow: 0 10px 35px rgba(60, 220, 205, .18); }
@@ -217,6 +217,7 @@ h2 { font-size: clamp(1.65rem, 4.6vw, 3.2rem); line-height: 1.03; letter-spacing
 .playcard.locked label { display: none; }
 
 .end-hero { text-align: center; padding: clamp(1.2rem, 5vh, 3.5rem) 0 1rem; }
+.end-hero .lede { margin-left: auto; margin-right: auto; }
 .end-hero h1 { font-size: clamp(2.2rem, 6vw, 4.2rem); }
 .big-score { display: flex; align-items: baseline; justify-content: center; gap: .6rem; margin: 1.2rem 0 .6rem; }
 .big-score strong { font-size: clamp(3.2rem, 10vw, 6rem); line-height: .9; letter-spacing: -.07em; color: var(--gold); font-weight: 800; text-shadow: 0 0 50px rgba(255, 209, 102, .18); }

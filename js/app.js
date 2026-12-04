@@ -331,13 +331,13 @@
   }
 
   function depthTitle(depth) {
-    if (depth >= 7000) return ["One in an exabyte.", "A perfect surf. The deep has nothing left to teach you."];
-    if (depth >= 6000) return ["You reached the dark web.", "Specialist knowledge, deep water, no regrets."];
-    if (depth >= 4500) return ["The deep web.", "You are well past the reach of sunlight and sensible answers."];
-    if (depth >= 3000) return ["The swell.", "A strong surf. You know your way around a man page."];
-    if (depth >= 1500) return ["Open water.", "Respectable. There is still a lot of ocean below you."];
-    if (depth > 0) return ["Shallow water.", "The packets are laughing. Surf again and go stranger."];
-    return ["You wiped out at 0 m.", "Not a single answer locked in. The ocean is patient."];
+    if (depth >= 7000) return ["Root access.", "A perfect run. The system has nothing left to teach you."];
+    if (depth >= 6000) return ["Kernel space.", "Specialist knowledge, deep layers, no regrets."];
+    if (depth >= 4500) return ["The dark web.", "You are well past the reach of sunlight and sensible answers."];
+    if (depth >= 3000) return ["The network stack.", "A strong run. You know your way around a man page."];
+    if (depth >= 1500) return ["The LAN.", "Respectable. There are still deeper layers below."];
+    if (depth > 0) return ["User space.", "The packets are laughing. Go deeper next run."];
+    return ["Connection refused.", "Not a single answer locked in. The network is patient."];
   }
 
   function endSurf() {
