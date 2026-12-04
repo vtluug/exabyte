@@ -26,3 +26,6 @@ data/desc_extracts_cache.json
 .direnv/
 .venv/
 venv/
+
+# Local prompt scratch file
+questions.txt
