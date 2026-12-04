@@ -1,0 +1,15 @@
+{
+  "name": "Scratch",
+  "aliases": [
+    "Scratch programming language"
+  ],
+  "trap": false,
+  "desc": "Scratch was developed at the MIT Media Lab.",
+  "wiki": "Scratch (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-22"
+}

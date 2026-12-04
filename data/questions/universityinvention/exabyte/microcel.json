@@ -1,0 +1,15 @@
+{
+  "name": "Microcel",
+  "aliases": [
+    "microbubble flotation"
+  ],
+  "trap": false,
+  "desc": "Microcel is a microbubble flotation process developed and patented at Virginia Tech by Roe-Hoan Yoon.",
+  "wiki": null,
+  "url": "https://news.vt.edu/articles/2022/04/research-inventors-celebrated.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-64"
+}

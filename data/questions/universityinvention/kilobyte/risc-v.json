@@ -1,0 +1,13 @@
+{
+  "name": "RISC-V",
+  "aliases": [],
+  "trap": false,
+  "desc": "RISC-V is an open instruction set architecture that originated at UC Berkeley.",
+  "wiki": "RISC-V",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-20"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "DNS",
+  "aliases": [
+    "Domain Name System"
+  ],
+  "trap": false,
+  "desc": "The Domain Name System was designed by Paul Mockapetris at USC's Information Sciences Institute.",
+  "wiki": "Domain Name System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-27"
+}

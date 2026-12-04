@@ -1,0 +1,15 @@
+{
+  "name": "NeRF",
+  "aliases": [
+    "Neural radiance field"
+  ],
+  "trap": false,
+  "desc": "NeRF is a neural rendering technique developed at UC Berkeley.",
+  "wiki": "Neural radiance field",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-55"
+}

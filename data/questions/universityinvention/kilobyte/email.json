@@ -1,0 +1,15 @@
+{
+  "name": "Email",
+  "aliases": [
+    "electronic mail"
+  ],
+  "trap": false,
+  "desc": "Network email was developed by Ray Tomlinson at BBN Technologies.",
+  "wiki": "Email",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-12"
+}

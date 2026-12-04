@@ -1,0 +1,15 @@
+{
+  "name": "Graphical user interface",
+  "aliases": [
+    "GUI"
+  ],
+  "trap": false,
+  "desc": "The modern graphical user interface was developed at Xerox PARC.",
+  "wiki": "Graphical user interface",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-14"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "BIND",
+  "aliases": [
+    "Berkeley Internet Name Domain"
+  ],
+  "trap": false,
+  "desc": "BIND was developed at UC Berkeley as the reference DNS server.",
+  "wiki": "BIND",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-26"
+}

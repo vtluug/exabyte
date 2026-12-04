@@ -1,0 +1,16 @@
+{
+  "id": "messagequeue-75",
+  "name": "Broccoli",
+  "aliases": [
+    "Broccoli queue",
+    "broccoli_queue"
+  ],
+  "source": "GitHub",
+  "views": 0,
+  "page_title": null,
+  "desc": "Broccoli is a Rust message queue system designed as a Rust alternative to Celery.",
+  "wiki": null,
+  "url": "https://github.com/densumesh/broccoli",
+  "trap": false,
+  "manual_tier": true
+}

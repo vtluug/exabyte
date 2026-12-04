@@ -1,0 +1,15 @@
+{
+  "name": "Emacs",
+  "aliases": [
+    "GNU Emacs"
+  ],
+  "trap": false,
+  "desc": "Emacs was created by Richard Stallman at MIT.",
+  "wiki": "Emacs",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-11"
+}

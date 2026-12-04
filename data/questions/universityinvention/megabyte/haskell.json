@@ -1,0 +1,15 @@
+{
+  "name": "Haskell",
+  "aliases": [
+    "Haskell language"
+  ],
+  "trap": false,
+  "desc": "Haskell was developed by a committee of researchers and named after Haskell Curry.",
+  "wiki": "Haskell",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-30"
+}

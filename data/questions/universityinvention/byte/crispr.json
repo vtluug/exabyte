@@ -1,0 +1,15 @@
+{
+  "name": "CRISPR",
+  "aliases": [
+    "CRISPR-Cas9"
+  ],
+  "trap": false,
+  "desc": "CRISPR gene editing was co-developed by Jennifer Doudna at UC Berkeley and Emmanuelle Charpentier.",
+  "wiki": "CRISPR",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-2"
+}

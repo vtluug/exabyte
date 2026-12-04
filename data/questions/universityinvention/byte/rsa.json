@@ -1,0 +1,15 @@
+{
+  "name": "RSA",
+  "aliases": [
+    "RSA encryption"
+  ],
+  "trap": false,
+  "desc": "RSA is a public-key cryptosystem invented at MIT by Rivest, Shamir, and Adleman.",
+  "wiki": "RSA (cryptosystem)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-5"
+}

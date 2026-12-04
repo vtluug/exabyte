@@ -1,0 +1,15 @@
+{
+  "name": "NTP",
+  "aliases": [
+    "Network Time Protocol"
+  ],
+  "trap": false,
+  "desc": "NTP was developed by David Mills at the University of Delaware.",
+  "wiki": "Network Time Protocol",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-57"
+}

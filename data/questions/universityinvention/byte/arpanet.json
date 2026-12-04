@@ -1,0 +1,15 @@
+{
+  "name": "ARPANET",
+  "aliases": [
+    "Advanced Research Projects Agency Network"
+  ],
+  "trap": false,
+  "desc": "ARPANET was the first packet-switched network, built by UCLA, Stanford, and other research sites.",
+  "wiki": "ARPANET",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-1"
+}

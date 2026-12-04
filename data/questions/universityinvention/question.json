@@ -1,0 +1,22 @@
+{
+  "id": "universityinvention",
+  "prompt": "Name an invention that came out of a university or research institution",
+  "short": "University or research invention",
+  "invalid": [
+    {
+      "match": [
+        "invention",
+        "university",
+        "college",
+        "research",
+        "institution",
+        "idea",
+        "discovery",
+        "patent",
+        "technology",
+        "science"
+      ],
+      "message": "That is not a specific invention."
+    }
+  ]
+}

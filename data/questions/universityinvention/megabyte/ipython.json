@@ -1,0 +1,15 @@
+{
+  "name": "IPython",
+  "aliases": [
+    "Interactive Python"
+  ],
+  "trap": false,
+  "desc": "IPython was created by Fernando Perez at UC Berkeley.",
+  "wiki": "IPython",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-31"
+}

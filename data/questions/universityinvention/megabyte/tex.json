@@ -1,0 +1,15 @@
+{
+  "name": "TeX",
+  "aliases": [
+    "TeX typesetting"
+  ],
+  "trap": false,
+  "desc": "TeX was created by Donald Knuth at Stanford University.",
+  "wiki": "TeX",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-50"
+}

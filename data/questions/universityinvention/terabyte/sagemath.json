@@ -1,0 +1,15 @@
+{
+  "name": "SageMath",
+  "aliases": [
+    "Sage"
+  ],
+  "trap": false,
+  "desc": "SageMath was started by William Stein at the University of Washington.",
+  "wiki": "SageMath",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-62"
+}

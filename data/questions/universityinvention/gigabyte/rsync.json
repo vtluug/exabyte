@@ -1,0 +1,15 @@
+{
+  "name": "rsync",
+  "aliases": [
+    "remote sync"
+  ],
+  "trap": false,
+  "desc": "rsync was created by Andrew Tridgell at Australian National University.",
+  "wiki": "Rsync",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-59"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Diffie-Hellman",
+  "aliases": [
+    "Diffie Hellman key exchange"
+  ],
+  "trap": false,
+  "desc": "Diffie-Hellman key exchange was invented by Whitfield Diffie and Martin Hellman at Stanford.",
+  "wiki": "Diffie-Hellman key exchange",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-9"
+}

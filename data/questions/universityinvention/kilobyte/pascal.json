@@ -1,0 +1,15 @@
+{
+  "name": "Pascal",
+  "aliases": [
+    "Pascal language"
+  ],
+  "trap": false,
+  "desc": "Pascal was designed by Niklaus Wirth at ETH Zurich.",
+  "wiki": "Pascal (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-18"
+}

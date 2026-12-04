@@ -1,0 +1,15 @@
+{
+  "name": "Public-key cryptography",
+  "aliases": [
+    "asymmetric cryptography"
+  ],
+  "trap": false,
+  "desc": "Public-key cryptography was pioneered by Diffie, Hellman, Rivest, Shamir, and Adleman.",
+  "wiki": "Public-key cryptography",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-19"
+}

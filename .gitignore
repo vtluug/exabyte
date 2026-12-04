@@ -29,3 +29,6 @@ venv/
 
 # Local prompt scratch file
 questions.txt
+
+# Local data-building scripts
+/scripts/

@@ -1,0 +1,15 @@
+{
+  "name": "Samba",
+  "aliases": [
+    "Samba software"
+  ],
+  "trap": false,
+  "desc": "Samba was created by Andrew Tridgell at Australian National University.",
+  "wiki": "Samba (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-60"
+}

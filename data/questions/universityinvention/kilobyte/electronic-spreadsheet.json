@@ -1,0 +1,15 @@
+{
+  "name": "Electronic spreadsheet",
+  "aliases": [
+    "VisiCalc"
+  ],
+  "trap": false,
+  "desc": "VisiCalc, the first electronic spreadsheet, was conceived by Dan Bricklin while he studied at Harvard Business School.",
+  "wiki": "VisiCalc",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-10"
+}

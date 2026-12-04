@@ -1,0 +1,15 @@
+{
+  "name": "Lisp",
+  "aliases": [
+    "LISt Processing"
+  ],
+  "trap": false,
+  "desc": "Lisp was invented by John McCarthy at MIT.",
+  "wiki": "Lisp (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-16"
+}

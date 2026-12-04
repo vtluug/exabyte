@@ -1,0 +1,15 @@
+{
+  "name": "scikit-learn",
+  "aliases": [
+    "sklearn"
+  ],
+  "trap": false,
+  "desc": "scikit-learn began as a Google Summer of Code project with INRIA involvement.",
+  "wiki": "Scikit-learn",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-46"
+}

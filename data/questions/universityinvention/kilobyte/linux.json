@@ -1,0 +1,15 @@
+{
+  "name": "Linux",
+  "aliases": [
+    "Linux kernel"
+  ],
+  "trap": false,
+  "desc": "Linux was created by Linus Torvalds at the University of Helsinki.",
+  "wiki": "Linux",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-15"
+}

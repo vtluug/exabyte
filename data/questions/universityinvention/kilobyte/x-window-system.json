@@ -1,0 +1,15 @@
+{
+  "name": "X Window System",
+  "aliases": [
+    "X11"
+  ],
+  "trap": false,
+  "desc": "The X Window System was developed at MIT for networked graphical displays.",
+  "wiki": "X Window System",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-24"
+}

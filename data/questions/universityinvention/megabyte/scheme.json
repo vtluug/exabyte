@@ -1,0 +1,15 @@
+{
+  "name": "Scheme",
+  "aliases": [
+    "Scheme programming language"
+  ],
+  "trap": false,
+  "desc": "Scheme was created by Guy Steele and Gerald Sussman at MIT.",
+  "wiki": "Scheme (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-45"
+}

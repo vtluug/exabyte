@@ -1,0 +1,15 @@
+{
+  "name": "PageRank",
+  "aliases": [
+    "Page Rank"
+  ],
+  "trap": false,
+  "desc": "PageRank is the link-analysis algorithm developed by Larry Page and Sergey Brin at Stanford.",
+  "wiki": "PageRank",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-4"
+}

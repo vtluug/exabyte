@@ -1,0 +1,15 @@
+{
+  "name": "Lean",
+  "aliases": [
+    "Lean theorem prover"
+  ],
+  "trap": false,
+  "desc": "Lean is a theorem prover developed by Leonardo de Moura at Microsoft Research.",
+  "wiki": "Lean (proof assistant)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-54"
+}

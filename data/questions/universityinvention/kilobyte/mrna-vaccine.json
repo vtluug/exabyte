@@ -1,0 +1,15 @@
+{
+  "name": "mRNA vaccine",
+  "aliases": [
+    "messenger RNA vaccine"
+  ],
+  "trap": false,
+  "desc": "mRNA vaccine technology was pioneered by Katalin Kariko and Drew Weissman at the University of Pennsylvania.",
+  "wiki": "mRNA vaccine",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-17"
+}

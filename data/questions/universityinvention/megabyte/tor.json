@@ -1,0 +1,15 @@
+{
+  "name": "Tor",
+  "aliases": [
+    "The Onion Router"
+  ],
+  "trap": false,
+  "desc": "Tor originated at the U.S. Naval Research Laboratory.",
+  "wiki": "Tor (network)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-51"
+}

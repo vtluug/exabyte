@@ -1,0 +1,16 @@
+{
+  "name": "World Wide Web",
+  "aliases": [
+    "WWW",
+    "Web"
+  ],
+  "trap": false,
+  "desc": "The World Wide Web was invented at CERN by Tim Berners-Lee.",
+  "wiki": "World Wide Web",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-6"
+}

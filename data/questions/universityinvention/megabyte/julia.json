@@ -1,0 +1,15 @@
+{
+  "name": "Julia",
+  "aliases": [
+    "Julia language"
+  ],
+  "trap": false,
+  "desc": "Julia was created at MIT by Jeff Bezanson, Stefan Karpinski, Viral Shah, and Alan Edelman.",
+  "wiki": "Julia (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-32"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Jupyter",
+  "aliases": [
+    "Jupyter Notebook"
+  ],
+  "trap": false,
+  "desc": "Project Jupyter originated from IPython at UC Berkeley.",
+  "wiki": "Project Jupyter",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-33"
+}

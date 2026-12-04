@@ -1,0 +1,15 @@
+{
+  "name": "MIPS",
+  "aliases": [
+    "MIPS architecture"
+  ],
+  "trap": false,
+  "desc": "MIPS is a RISC architecture developed at Stanford by John Hennessy's team.",
+  "wiki": "MIPS architecture",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-39"
+}

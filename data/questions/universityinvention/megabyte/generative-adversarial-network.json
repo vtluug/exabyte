@@ -1,0 +1,15 @@
+{
+  "name": "Generative adversarial network",
+  "aliases": [
+    "GAN"
+  ],
+  "trap": false,
+  "desc": "Generative adversarial networks were introduced by Ian Goodfellow at the University of Montreal.",
+  "wiki": "Generative adversarial network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-29"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "BSD",
+  "aliases": [
+    "Berkeley Software Distribution"
+  ],
+  "trap": false,
+  "desc": "BSD was developed at the University of California, Berkeley.",
+  "wiki": "Berkeley Software Distribution",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-7"
+}

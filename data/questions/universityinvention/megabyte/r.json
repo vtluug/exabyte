@@ -1,0 +1,15 @@
+{
+  "name": "R",
+  "aliases": [
+    "R language"
+  ],
+  "trap": false,
+  "desc": "R was created by Ross Ihaka and Robert Gentleman at the University of Auckland.",
+  "wiki": "R (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-43"
+}

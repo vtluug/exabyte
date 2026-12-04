@@ -1,0 +1,15 @@
+{
+  "name": "Ethernet",
+  "aliases": [
+    "Ethernet networking"
+  ],
+  "trap": false,
+  "desc": "Ethernet was invented at Xerox PARC by Robert Metcalfe and David Boggs.",
+  "wiki": "Ethernet",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-13"
+}

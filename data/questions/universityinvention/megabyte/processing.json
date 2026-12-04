@@ -1,0 +1,15 @@
+{
+  "name": "Processing",
+  "aliases": [
+    "Processing language"
+  ],
+  "trap": false,
+  "desc": "Processing was created by Casey Reas and Ben Fry at the MIT Media Lab.",
+  "wiki": "Processing",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-41"
+}

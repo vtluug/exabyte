@@ -1,0 +1,15 @@
+{
+  "name": "Kerberos",
+  "aliases": [
+    "Kerberos protocol"
+  ],
+  "trap": false,
+  "desc": "Kerberos was developed at MIT as a network authentication protocol.",
+  "wiki": "Kerberos (protocol)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-34"
+}

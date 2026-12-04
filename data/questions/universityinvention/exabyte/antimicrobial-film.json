@@ -1,0 +1,16 @@
+{
+  "name": "Antimicrobial film",
+  "aliases": [
+    "Ducker film",
+    "antimicrobial coating"
+  ],
+  "trap": false,
+  "desc": "William Ducker's lab at Virginia Tech developed an antimicrobial film that continuously inactivates microbes on surfaces.",
+  "wiki": null,
+  "url": "https://news.vt.edu/articles/2022/04/research-inventors-celebrated.html",
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-63"
+}

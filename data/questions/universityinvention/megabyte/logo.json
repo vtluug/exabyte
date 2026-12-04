@@ -1,0 +1,15 @@
+{
+  "name": "Logo",
+  "aliases": [
+    "Logo programming language"
+  ],
+  "trap": false,
+  "desc": "Logo was developed by Seymour Papert and colleagues at MIT.",
+  "wiki": "Logo (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-37"
+}

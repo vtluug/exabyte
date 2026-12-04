@@ -1,0 +1,15 @@
+{
+  "name": "MATLAB",
+  "aliases": [
+    "MATLAB language"
+  ],
+  "trap": false,
+  "desc": "MATLAB was created by Cleve Moler at the University of New Mexico.",
+  "wiki": "MATLAB",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-38"
+}

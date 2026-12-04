@@ -1,0 +1,15 @@
+{
+  "name": "Racket",
+  "aliases": [
+    "Racket language"
+  ],
+  "trap": false,
+  "desc": "Racket is a Scheme-derived language developed by the PLT research group.",
+  "wiki": "Racket (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-44"
+}

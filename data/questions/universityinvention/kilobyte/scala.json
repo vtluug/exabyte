@@ -1,0 +1,15 @@
+{
+  "name": "Scala",
+  "aliases": [
+    "Scala language"
+  ],
+  "trap": false,
+  "desc": "Scala was created by Martin Odersky at EPFL.",
+  "wiki": "Scala (programming language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "questions.txt pack",
+  "manual_tier": true,
+  "id": "universityinvention-21"
+}
