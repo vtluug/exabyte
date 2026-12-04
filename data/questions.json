@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 7758,
+    "answerCount": 7759,
     "promptCount": 94,
     "tiers": {
       "1": {
@@ -125329,6 +125329,23 @@
           "points": 15,
           "manual_tier": true,
           "id": "pentesttool-21"
+        },
+        {
+          "id": "pentesttool-88",
+          "name": "jadx",
+          "aliases": [
+            "jadx-gui"
+          ],
+          "source": "GitHub",
+          "views": 0,
+          "page_title": null,
+          "desc": "jadx is an open-source DEX to Java decompiler used for Android app analysis.",
+          "wiki": null,
+          "url": "https://github.com/skylot/jadx",
+          "tier": 2,
+          "trap": false,
+          "points": 15,
+          "manual_tier": true
         },
         {
           "name": "Masscan",
