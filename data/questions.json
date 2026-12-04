@@ -89775,15 +89775,15 @@
           "aliases": [
             "OpenNIC"
           ],
-          "tier": 3,
+          "tier": 6,
           "trap": false,
-          "desc": "OpenNIC is a community DNS project offering alternative root servers.",
-          "wiki": null,
-          "url": "https://en.wikipedia.org/w/index.php?search=OpenNIC%20DNS%20DNS%20resolver%2C%20provider%20or%20authority",
+          "desc": "OpenNIC is a community DNS project offering alternative root servers and naming services.",
+          "wiki": "OpenNIC",
+          "url": "https://www.opennic.org/",
           "views": 0,
           "page_title": null,
           "source": "questions.txt pack",
-          "points": 30,
+          "points": 100,
           "manual_tier": true,
           "id": "dns-32"
         },
