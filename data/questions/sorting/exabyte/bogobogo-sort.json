@@ -1,0 +1,15 @@
+{
+  "name": "Bogobogo Sort",
+  "aliases": [
+    "bogobogo"
+  ],
+  "trap": false,
+  "desc": "Bogobogo Sort recursively sorts the first n-1 elements before checking the nth, making it astronomically inefficient.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/bogobogo-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-58"
+}

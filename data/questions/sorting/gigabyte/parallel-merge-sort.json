@@ -1,0 +1,15 @@
+{
+  "name": "Parallel Merge Sort",
+  "aliases": [
+    "parallel merge"
+  ],
+  "trap": false,
+  "desc": "Parallel Merge Sort uses fork-join merge decomposition with independent output ranges.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/parallel-merge-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-31"
+}

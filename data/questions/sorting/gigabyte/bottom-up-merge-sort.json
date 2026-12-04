@@ -1,0 +1,13 @@
+{
+  "name": "Bottom-Up Merge Sort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bottom-Up Merge Sort iteratively merges adjacent runs of doubling length.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/bottom-up-merge-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-20"
+}

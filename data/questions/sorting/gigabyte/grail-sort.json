@@ -1,0 +1,15 @@
+{
+  "name": "Grail Sort",
+  "aliases": [
+    "grailsort"
+  ],
+  "trap": false,
+  "desc": "Grail Sort is a stable block merge sort that uses O(1) extra memory.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/grail-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-25"
+}

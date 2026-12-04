@@ -1,0 +1,15 @@
+{
+  "name": "Triesort",
+  "aliases": [
+    "trie sort"
+  ],
+  "trap": false,
+  "desc": "Triesort inserts strings into a character trie and emits them in lexicographic order.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/trie-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-42"
+}

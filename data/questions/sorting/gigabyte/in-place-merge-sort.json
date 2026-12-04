@@ -1,0 +1,13 @@
+{
+  "name": "In-Place Merge Sort",
+  "aliases": [],
+  "trap": false,
+  "desc": "In-Place Merge Sort recursively sorts halves and rotation-merges them without a value buffer.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/in-place-merge-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-26"
+}

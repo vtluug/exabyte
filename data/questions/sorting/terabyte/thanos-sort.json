@@ -1,0 +1,15 @@
+{
+  "name": "Thanos sort",
+  "aliases": [
+    "thanos"
+  ],
+  "trap": false,
+  "desc": "Thanos sort is a joke sorting algorithm that repeatedly removes half the elements until the remaining list is sorted.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "sorting-56"
+}

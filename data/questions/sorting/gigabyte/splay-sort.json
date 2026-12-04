@@ -1,0 +1,15 @@
+{
+  "name": "Splay Sort",
+  "aliases": [
+    "splay"
+  ],
+  "trap": false,
+  "desc": "Splay Sort inserts values into a self-adjusting splay tree and traverses it in order.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/splay-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-39"
+}

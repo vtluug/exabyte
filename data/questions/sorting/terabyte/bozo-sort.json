@@ -1,0 +1,15 @@
+{
+  "name": "Bozo Sort",
+  "aliases": [
+    "bozo"
+  ],
+  "trap": false,
+  "desc": "Bozo Sort randomly swaps two elements and checks again until the list is sorted.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/bozo-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-46"
+}

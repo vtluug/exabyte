@@ -1,0 +1,15 @@
+{
+  "name": "Binary Insertion Sort",
+  "aliases": [
+    "binary insertion"
+  ],
+  "trap": false,
+  "desc": "Binary Insertion Sort uses binary search to find each element's insertion position.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/binary-insertion-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-18"
+}

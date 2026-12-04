@@ -1,0 +1,16 @@
+{
+  "name": "SA-IS",
+  "aliases": [
+    "SAIS",
+    "Suffix Array Induced Sorting"
+  ],
+  "trap": false,
+  "desc": "SA-IS builds a suffix array by classifying and inducing suffix positions.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/sa-is",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-35"
+}

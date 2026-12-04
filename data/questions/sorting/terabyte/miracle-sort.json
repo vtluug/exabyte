@@ -1,0 +1,15 @@
+{
+  "name": "Miracle Sort",
+  "aliases": [
+    "miracle"
+  ],
+  "trap": false,
+  "desc": "Miracle Sort repeatedly checks whether the list has spontaneously become sorted.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/miracle-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-49"
+}

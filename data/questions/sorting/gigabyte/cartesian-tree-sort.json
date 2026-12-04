@@ -1,0 +1,15 @@
+{
+  "name": "Cartesian Tree Sort",
+  "aliases": [
+    "cartesian tree"
+  ],
+  "trap": false,
+  "desc": "Cartesian Tree Sort builds a min Cartesian tree and extracts roots through a priority queue.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/cartesian-tree-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-21"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Integer Spreadsort",
+  "aliases": [
+    "spreadsort",
+    "spread sort"
+  ],
+  "trap": false,
+  "desc": "Integer Spreadsort partitions integers by high-order bits and comparison-sorts small leaves.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/spread-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-27"
+}

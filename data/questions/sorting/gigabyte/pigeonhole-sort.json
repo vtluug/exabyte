@@ -1,0 +1,15 @@
+{
+  "name": "Pigeonhole Sort",
+  "aliases": [
+    "pigeonhole"
+  ],
+  "trap": false,
+  "desc": "Pigeonhole Sort places each element directly into one slot per integer key.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/pigeonhole-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-32"
+}

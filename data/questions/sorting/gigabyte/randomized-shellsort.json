@@ -1,0 +1,15 @@
+{
+  "name": "Randomized Shellsort",
+  "aliases": [
+    "randomized shell sort"
+  ],
+  "trap": false,
+  "desc": "Randomized Shellsort runs Shellsort gap passes in random order and finishes with gap one.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/randomized-shell-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-34"
+}

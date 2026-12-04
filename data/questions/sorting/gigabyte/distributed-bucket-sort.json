@@ -1,0 +1,15 @@
+{
+  "name": "Distributed Bucket Sort",
+  "aliases": [
+    "distributed bucket"
+  ],
+  "trap": false,
+  "desc": "Distributed Bucket Sort buckets data across workers, sorts locally, and gathers the results.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/distributed-bucket-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-23"
+}

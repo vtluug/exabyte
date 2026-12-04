@@ -1,0 +1,15 @@
+{
+  "name": "Randomized Quick Sort",
+  "aliases": [
+    "randomized quicksort"
+  ],
+  "trap": false,
+  "desc": "Randomized Quick Sort chooses a random pivot before each partition.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/randomized-quick-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-33"
+}

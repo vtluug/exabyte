@@ -1,0 +1,16 @@
+{
+  "name": "Dual-Pivot Quick Sort",
+  "aliases": [
+    "dual pivot quicksort",
+    "dual-pivot quicksort"
+  ],
+  "trap": false,
+  "desc": "Dual-Pivot Quick Sort uses two pivots to form three quicksort partitions.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/dual-pivot-quick-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-24"
+}

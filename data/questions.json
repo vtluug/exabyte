@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 7566,
+    "answerCount": 7591,
     "promptCount": 92,
     "tiers": {
       "1": {
@@ -109237,6 +109237,41 @@
           "id": "sorting-16"
         },
         {
+          "name": "3-Way Quick Sort",
+          "aliases": [
+            "3-way quicksort",
+            "three-way quicksort"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "3-Way Quick Sort partitions values into less than, equal to, and greater than a pivot.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/3-way-quick-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-17"
+        },
+        {
+          "name": "Binary Insertion Sort",
+          "aliases": [
+            "binary insertion"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Binary Insertion Sort uses binary search to find each element's insertion position.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/binary-insertion-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-18"
+        },
+        {
           "name": "Bitonic sort",
           "aliases": [
             "bitonic sorter",
@@ -109252,7 +109287,39 @@
           "source": "questions.txt pack",
           "points": 60,
           "manual_tier": true,
-          "id": "sorting-17"
+          "id": "sorting-19"
+        },
+        {
+          "name": "Bottom-Up Merge Sort",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "Bottom-Up Merge Sort iteratively merges adjacent runs of doubling length.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/bottom-up-merge-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-20"
+        },
+        {
+          "name": "Cartesian Tree Sort",
+          "aliases": [
+            "cartesian tree"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Cartesian Tree Sort builds a min Cartesian tree and extracts roots through a priority queue.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/cartesian-tree-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-21"
         },
         {
           "name": "Cycle sort",
@@ -109269,7 +109336,92 @@
           "source": "questions.txt pack",
           "points": 60,
           "manual_tier": true,
-          "id": "sorting-18"
+          "id": "sorting-22"
+        },
+        {
+          "name": "Distributed Bucket Sort",
+          "aliases": [
+            "distributed bucket"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Distributed Bucket Sort buckets data across workers, sorts locally, and gathers the results.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/distributed-bucket-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-23"
+        },
+        {
+          "name": "Dual-Pivot Quick Sort",
+          "aliases": [
+            "dual pivot quicksort",
+            "dual-pivot quicksort"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Dual-Pivot Quick Sort uses two pivots to form three quicksort partitions.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/dual-pivot-quick-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-24"
+        },
+        {
+          "name": "Grail Sort",
+          "aliases": [
+            "grailsort"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Grail Sort is a stable block merge sort that uses O(1) extra memory.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/grail-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-25"
+        },
+        {
+          "name": "In-Place Merge Sort",
+          "aliases": [],
+          "tier": 4,
+          "trap": false,
+          "desc": "In-Place Merge Sort recursively sorts halves and rotation-merges them without a value buffer.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/in-place-merge-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-26"
+        },
+        {
+          "name": "Integer Spreadsort",
+          "aliases": [
+            "spreadsort",
+            "spread sort"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Integer Spreadsort partitions integers by high-order bits and comparison-sorts small leaves.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/spread-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-27"
         },
         {
           "name": "Introsort",
@@ -109284,7 +109436,24 @@
           "source": "questions.txt pack",
           "points": 60,
           "manual_tier": true,
-          "id": "sorting-19"
+          "id": "sorting-28"
+        },
+        {
+          "name": "Natural Merge Sort",
+          "aliases": [
+            "natural merge"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Natural Merge Sort finds ordered runs already present in the input and merges them.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/natural-merge-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-29"
         },
         {
           "name": "Pancake sort",
@@ -109302,7 +109471,110 @@
           "source": "questions.txt pack",
           "points": 60,
           "manual_tier": true,
-          "id": "sorting-20"
+          "id": "sorting-30"
+        },
+        {
+          "name": "Parallel Merge Sort",
+          "aliases": [
+            "parallel merge"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Parallel Merge Sort uses fork-join merge decomposition with independent output ranges.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/parallel-merge-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-31"
+        },
+        {
+          "name": "Pigeonhole Sort",
+          "aliases": [
+            "pigeonhole"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Pigeonhole Sort places each element directly into one slot per integer key.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/pigeonhole-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-32"
+        },
+        {
+          "name": "Randomized Quick Sort",
+          "aliases": [
+            "randomized quicksort"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Randomized Quick Sort chooses a random pivot before each partition.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/randomized-quick-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-33"
+        },
+        {
+          "name": "Randomized Shellsort",
+          "aliases": [
+            "randomized shell sort"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Randomized Shellsort runs Shellsort gap passes in random order and finishes with gap one.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/randomized-shell-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-34"
+        },
+        {
+          "name": "SA-IS",
+          "aliases": [
+            "SAIS",
+            "Suffix Array Induced Sorting"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "SA-IS builds a suffix array by classifying and inducing suffix positions.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/sa-is",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-35"
+        },
+        {
+          "name": "Skip List Sort",
+          "aliases": [
+            "skip list"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Skip List Sort inserts values into a randomized multilevel linked list.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/skip-list-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-36"
         },
         {
           "name": "Slowsort",
@@ -109317,7 +109589,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "sorting-21"
+          "id": "sorting-37"
         },
         {
           "name": "Smoothsort",
@@ -109332,7 +109604,41 @@
           "source": "questions.txt pack",
           "points": 60,
           "manual_tier": true,
-          "id": "sorting-22"
+          "id": "sorting-38"
+        },
+        {
+          "name": "Splay Sort",
+          "aliases": [
+            "splay"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Splay Sort inserts values into a self-adjusting splay tree and traverses it in order.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/splay-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-39"
+        },
+        {
+          "name": "Treap Sort",
+          "aliases": [
+            "treap"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Treap Sort combines binary-search ordering with random heap priorities.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/treap-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-40"
         },
         {
           "name": "Tree sort",
@@ -109349,7 +109655,24 @@
           "source": "questions.txt pack",
           "points": 60,
           "manual_tier": true,
-          "id": "sorting-23"
+          "id": "sorting-41"
+        },
+        {
+          "name": "Triesort",
+          "aliases": [
+            "trie sort"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Triesort inserts strings into a character trie and emits them in lexicographic order.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/trie-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 60,
+          "manual_tier": true,
+          "id": "sorting-42"
         },
         {
           "name": "American flag sort",
@@ -109364,7 +109687,7 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-24"
+          "id": "sorting-43"
         },
         {
           "name": "Batcher odd-even mergesort",
@@ -109382,7 +109705,7 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-25"
+          "id": "sorting-44"
         },
         {
           "name": "Bead sort",
@@ -109399,7 +109722,24 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-26"
+          "id": "sorting-45"
+        },
+        {
+          "name": "Bozo Sort",
+          "aliases": [
+            "bozo"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Bozo Sort randomly swaps two elements and checks again until the list is sorted.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/bozo-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 85,
+          "manual_tier": true,
+          "id": "sorting-46"
         },
         {
           "name": "Flashsort",
@@ -109414,7 +109754,7 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-27"
+          "id": "sorting-47"
         },
         {
           "name": "Library sort",
@@ -109432,7 +109772,24 @@
           "source": "questions.txt pack",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-28"
+          "id": "sorting-48"
+        },
+        {
+          "name": "Miracle Sort",
+          "aliases": [
+            "miracle"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Miracle Sort repeatedly checks whether the list has spontaneously become sorted.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/miracle-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 85,
+          "manual_tier": true,
+          "id": "sorting-49"
         },
         {
           "name": "Patience sorting",
@@ -109449,7 +109806,7 @@
           "source": "questions.txt pack",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-29"
+          "id": "sorting-50"
         },
         {
           "name": "Samplesort",
@@ -109464,7 +109821,7 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-30"
+          "id": "sorting-51"
         },
         {
           "name": "Spaghetti sort",
@@ -109479,7 +109836,7 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-31"
+          "id": "sorting-52"
         },
         {
           "name": "Stalin sort",
@@ -109497,7 +109854,7 @@
           "source": "manual",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-32"
+          "id": "sorting-53"
         },
         {
           "name": "Stooge sort",
@@ -109514,7 +109871,7 @@
           "source": "questions.txt pack",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-33"
+          "id": "sorting-54"
         },
         {
           "name": "Strand sort",
@@ -109529,7 +109886,24 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-34"
+          "id": "sorting-55"
+        },
+        {
+          "name": "Thanos sort",
+          "aliases": [
+            "thanos"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Thanos sort is a joke sorting algorithm that repeatedly removes half the elements until the remaining list is sorted.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 85,
+          "manual_tier": true,
+          "id": "sorting-56"
         },
         {
           "name": "Tournament sort",
@@ -109544,7 +109918,24 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "sorting-35"
+          "id": "sorting-57"
+        },
+        {
+          "name": "Bogobogo Sort",
+          "aliases": [
+            "bogobogo"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Bogobogo Sort recursively sorts the first n-1 elements before checking the nth, making it astronomically inefficient.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/bogobogo-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 100,
+          "manual_tier": true,
+          "id": "sorting-58"
         },
         {
           "name": "Burstsort",
@@ -109559,7 +109950,41 @@
           "source": "subagent expansion",
           "points": 100,
           "manual_tier": true,
-          "id": "sorting-36"
+          "id": "sorting-59"
+        },
+        {
+          "name": "Intelligent Design Sort",
+          "aliases": [
+            "intelligent design"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Intelligent Design Sort is an esoteric O(1) joke algorithm that assumes the list is already sorted by design.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/intelligent-design-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 100,
+          "manual_tier": true,
+          "id": "sorting-60"
+        },
+        {
+          "name": "Quantum Bogo Sort",
+          "aliases": [
+            "quantum bogosort"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Quantum Bogo Sort is a hypothetical joke algorithm that destroys the universe if its random permutation is unsorted.",
+          "wiki": null,
+          "url": "https://www.sortpedia.com/library/quantum-bogo-sort",
+          "views": 0,
+          "page_title": null,
+          "source": "sortpedia library",
+          "points": 100,
+          "manual_tier": true,
+          "id": "sorting-61"
         }
       ],
       "invalid": [

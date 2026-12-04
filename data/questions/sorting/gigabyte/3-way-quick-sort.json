@@ -1,0 +1,16 @@
+{
+  "name": "3-Way Quick Sort",
+  "aliases": [
+    "3-way quicksort",
+    "three-way quicksort"
+  ],
+  "trap": false,
+  "desc": "3-Way Quick Sort partitions values into less than, equal to, and greater than a pivot.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/3-way-quick-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-17"
+}

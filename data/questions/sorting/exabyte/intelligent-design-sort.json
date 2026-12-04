@@ -1,0 +1,15 @@
+{
+  "name": "Intelligent Design Sort",
+  "aliases": [
+    "intelligent design"
+  ],
+  "trap": false,
+  "desc": "Intelligent Design Sort is an esoteric O(1) joke algorithm that assumes the list is already sorted by design.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/intelligent-design-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-60"
+}

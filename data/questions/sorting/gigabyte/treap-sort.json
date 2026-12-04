@@ -1,0 +1,15 @@
+{
+  "name": "Treap Sort",
+  "aliases": [
+    "treap"
+  ],
+  "trap": false,
+  "desc": "Treap Sort combines binary-search ordering with random heap priorities.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/treap-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-40"
+}

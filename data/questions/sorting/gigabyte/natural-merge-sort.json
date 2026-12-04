@@ -1,0 +1,15 @@
+{
+  "name": "Natural Merge Sort",
+  "aliases": [
+    "natural merge"
+  ],
+  "trap": false,
+  "desc": "Natural Merge Sort finds ordered runs already present in the input and merges them.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/natural-merge-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-29"
+}

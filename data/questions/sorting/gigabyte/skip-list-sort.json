@@ -1,0 +1,15 @@
+{
+  "name": "Skip List Sort",
+  "aliases": [
+    "skip list"
+  ],
+  "trap": false,
+  "desc": "Skip List Sort inserts values into a randomized multilevel linked list.",
+  "wiki": null,
+  "url": "https://www.sortpedia.com/library/skip-list-sort",
+  "views": 0,
+  "page_title": null,
+  "source": "sortpedia library",
+  "manual_tier": true,
+  "id": "sorting-36"
+}
