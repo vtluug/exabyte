@@ -1,0 +1,15 @@
+{
+  "name": "Omni ROM",
+  "aliases": [
+    "Omni"
+  ],
+  "trap": false,
+  "desc": "Omni ROM is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://omnirom.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-22"
+}

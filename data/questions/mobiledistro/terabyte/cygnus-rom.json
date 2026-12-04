@@ -1,0 +1,15 @@
+{
+  "name": "Cygnus ROM",
+  "aliases": [
+    "Cygnus"
+  ],
+  "trap": false,
+  "desc": "Cygnus ROM is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/cygnus-rom",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-100"
+}

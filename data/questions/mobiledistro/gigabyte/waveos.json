@@ -1,0 +1,13 @@
+{
+  "name": "WaveOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "WaveOS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/Wave-Project",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-76"
+}

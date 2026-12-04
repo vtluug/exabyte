@@ -1,0 +1,15 @@
+{
+  "name": "MIUI VN",
+  "aliases": [
+    "VN"
+  ],
+  "trap": false,
+  "desc": "MIUI VN is a custom MIUI-based Android ROM.",
+  "wiki": null,
+  "url": "https://sourceforge.net/projects/miuivn/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-136"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "BeastROMs",
+  "aliases": [],
+  "trap": false,
+  "desc": "BeastROMs is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://sourceforge.net/projects/beastroms/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-91"
+}

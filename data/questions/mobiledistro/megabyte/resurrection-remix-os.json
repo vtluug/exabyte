@@ -1,0 +1,15 @@
+{
+  "name": "Resurrection Remix OS",
+  "aliases": [
+    "Resurrection Remix"
+  ],
+  "trap": false,
+  "desc": "Resurrection Remix OS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://resurrectionremix.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-26"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GhostOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "GhostOS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/Ghost-OS-AOSP",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-118"
+}

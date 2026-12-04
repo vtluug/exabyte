@@ -1,0 +1,13 @@
+{
+  "name": "AOSiP",
+  "aliases": [],
+  "trap": false,
+  "desc": "AOSiP is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/AOSiP",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-33"
+}

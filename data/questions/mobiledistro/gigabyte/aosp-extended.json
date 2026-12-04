@@ -1,0 +1,13 @@
+{
+  "name": "AOSP Extended",
+  "aliases": [],
+  "trap": false,
+  "desc": "AOSP Extended is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/AospExtended",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-34"
+}

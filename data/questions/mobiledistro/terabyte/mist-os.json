@@ -1,0 +1,15 @@
+{
+  "name": "Mist OS",
+  "aliases": [
+    "Mist"
+  ],
+  "trap": false,
+  "desc": "Mist OS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/Project-Mist-OS",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-130"
+}

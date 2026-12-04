@@ -1,0 +1,13 @@
+{
+  "name": "Project Lighthouse",
+  "aliases": [],
+  "trap": false,
+  "desc": "Project Lighthouse is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/lighthouse-os",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-153"
+}

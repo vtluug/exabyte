@@ -1,0 +1,13 @@
+{
+  "name": "Proton AOSP",
+  "aliases": [],
+  "trap": false,
+  "desc": "Proton AOSP is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://protonaosp.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-65"
+}

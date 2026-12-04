@@ -1,0 +1,13 @@
+{
+  "name": "Project Zephyrus",
+  "aliases": [],
+  "trap": false,
+  "desc": "Project Zephyrus is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/Project-Zephyrus",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-159"
+}

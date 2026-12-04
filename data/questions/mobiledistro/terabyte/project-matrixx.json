@@ -1,0 +1,13 @@
+{
+  "name": "Project Matrixx",
+  "aliases": [],
+  "trap": false,
+  "desc": "Project Matrixx is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://www.projectmatrixx.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-154"
+}

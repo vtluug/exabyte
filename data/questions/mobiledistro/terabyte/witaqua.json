@@ -1,0 +1,13 @@
+{
+  "name": "WitAqua",
+  "aliases": [],
+  "trap": false,
+  "desc": "WitAqua is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://witaqua.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-179"
+}

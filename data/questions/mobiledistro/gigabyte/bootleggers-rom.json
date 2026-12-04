@@ -1,0 +1,15 @@
+{
+  "name": "Bootleggers ROM",
+  "aliases": [
+    "Bootleggers"
+  ],
+  "trap": false,
+  "desc": "Bootleggers ROM is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://bootleggersrom.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-37"
+}

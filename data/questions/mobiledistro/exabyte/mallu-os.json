@@ -1,0 +1,15 @@
+{
+  "name": "Mallu OS",
+  "aliases": [
+    "Mallu"
+  ],
+  "trap": false,
+  "desc": "Mallu OS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://malluos.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-193"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "CatalystOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "CatalystOS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/catalyst-android",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-95"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Benzo ROM",
+  "aliases": [
+    "Benzo"
+  ],
+  "trap": false,
+  "desc": "Benzo ROM is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/BenzoRom",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-92"
+}

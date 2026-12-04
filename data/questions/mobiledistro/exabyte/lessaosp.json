@@ -1,0 +1,13 @@
+{
+  "name": "LessAOSP",
+  "aliases": [],
+  "trap": false,
+  "desc": "LessAOSP is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/LessAOSP",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-192"
+}

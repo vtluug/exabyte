@@ -1,0 +1,13 @@
+{
+  "name": "VoidUI",
+  "aliases": [],
+  "trap": false,
+  "desc": "VoidUI is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/VoidUI",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-178"
+}

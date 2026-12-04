@@ -1,0 +1,15 @@
+{
+  "name": "2by2 Project",
+  "aliases": [
+    "2by2"
+  ],
+  "trap": false,
+  "desc": "2by2 Project is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://project2by2.jp/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-182"
+}

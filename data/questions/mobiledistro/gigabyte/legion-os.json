@@ -1,0 +1,15 @@
+{
+  "name": "Legion OS",
+  "aliases": [
+    "Legion"
+  ],
+  "trap": false,
+  "desc": "Legion OS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://legionrom.github.io/#/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-54"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MIUI Global",
+  "aliases": [],
+  "trap": false,
+  "desc": "MIUI Global is an official MIUI release channel.",
+  "wiki": null,
+  "url": "https://c.mi.com/global/miuidownload/index",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-21"
+}

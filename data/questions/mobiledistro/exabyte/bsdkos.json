@@ -1,0 +1,13 @@
+{
+  "name": "BsdkOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "BsdkOS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/bsdkOS",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-187"
+}

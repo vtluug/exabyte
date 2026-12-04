@@ -1,0 +1,15 @@
+{
+  "name": "Octavi OS",
+  "aliases": [
+    "Octavi"
+  ],
+  "trap": false,
+  "desc": "Octavi OS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/Octavi-Staging",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-59"
+}

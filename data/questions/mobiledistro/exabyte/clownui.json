@@ -1,0 +1,13 @@
+{
+  "name": "ClownUI",
+  "aliases": [],
+  "trap": false,
+  "desc": "ClownUI is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/ClownUI",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-189"
+}

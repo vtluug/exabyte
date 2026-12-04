@@ -1,0 +1,13 @@
+{
+  "name": "Citrus CAF",
+  "aliases": [],
+  "trap": false,
+  "desc": "Citrus CAF is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/Citrus-CAF",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-97"
+}

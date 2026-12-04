@@ -1,0 +1,15 @@
+{
+  "name": "Komodo OS",
+  "aliases": [
+    "Komodo"
+  ],
+  "trap": false,
+  "desc": "Komodo OS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://komodo-os.my.id/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-53"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MIUI EU",
+  "aliases": [],
+  "trap": false,
+  "desc": "MIUI EU is an official MIUI release channel.",
+  "wiki": null,
+  "url": "https://xiaomi.eu/community/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-20"
+}

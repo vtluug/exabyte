@@ -1,0 +1,15 @@
+{
+  "name": "MIUI OneOS",
+  "aliases": [
+    "OneOS"
+  ],
+  "trap": false,
+  "desc": "MIUI OneOS is a custom MIUI-based Android ROM.",
+  "wiki": null,
+  "url": "https://sourceforge.net/projects/one-os/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-132"
+}

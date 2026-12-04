@@ -1,0 +1,15 @@
+{
+  "name": "Carbon ROM",
+  "aliases": [
+    "Carbon"
+  ],
+  "trap": false,
+  "desc": "Carbon ROM is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://carbonrom.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-39"
+}

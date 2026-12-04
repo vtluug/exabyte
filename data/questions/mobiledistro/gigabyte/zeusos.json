@@ -1,0 +1,13 @@
+{
+  "name": "ZeusOS",
+  "aliases": [],
+  "trap": false,
+  "desc": "ZeusOS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/Zeus-OS",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-79"
+}

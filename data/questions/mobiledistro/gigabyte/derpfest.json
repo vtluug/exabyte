@@ -1,0 +1,13 @@
+{
+  "name": "Derpfest",
+  "aliases": [],
+  "trap": false,
+  "desc": "Derpfest is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://derpfest.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-45"
+}

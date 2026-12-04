@@ -1,0 +1,13 @@
+{
+  "name": "Project Blaze",
+  "aliases": [],
+  "trap": false,
+  "desc": "Project Blaze is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://www.projectblaze.me/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-150"
+}

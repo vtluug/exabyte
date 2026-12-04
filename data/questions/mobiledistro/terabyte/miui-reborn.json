@@ -1,0 +1,15 @@
+{
+  "name": "MIUI Reborn",
+  "aliases": [
+    "Reborn"
+  ],
+  "trap": false,
+  "desc": "MIUI Reborn is a custom MIUI-based Android ROM.",
+  "wiki": null,
+  "url": "https://t.me/reborn_dll",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-133"
+}

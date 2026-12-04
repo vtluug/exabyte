@@ -1,0 +1,15 @@
+{
+  "name": "Nusantara Project",
+  "aliases": [
+    "Nusantara"
+  ],
+  "trap": false,
+  "desc": "Nusantara Project is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://nusantararom.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-58"
+}

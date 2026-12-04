@@ -1,0 +1,15 @@
+{
+  "name": "Magnus OS",
+  "aliases": [
+    "Magnus"
+  ],
+  "trap": false,
+  "desc": "Magnus OS is a custom Android ROM.",
+  "wiki": null,
+  "url": "https://github.com/Magnus-OS",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-129"
+}

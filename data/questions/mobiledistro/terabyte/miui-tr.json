@@ -1,0 +1,15 @@
+{
+  "name": "MIUI TR",
+  "aliases": [
+    "TR"
+  ],
+  "trap": false,
+  "desc": "MIUI TR is a custom MIUI-based Android ROM.",
+  "wiki": null,
+  "url": "https://forum.miuitr.info/bolum/miuitr.5/",
+  "views": 0,
+  "page_title": null,
+  "source": "android rom list",
+  "manual_tier": true,
+  "id": "mobiledistro-135"
+}
