@@ -1,0 +1,16 @@
+{
+  "name": "EnCodec",
+  "aliases": [
+    "Meta EnCodec",
+    "Facebook EnCodec"
+  ],
+  "trap": false,
+  "desc": "EnCodec is Meta's neural audio codec for high-fidelity compression.",
+  "wiki": null,
+  "url": "https://github.com/facebookresearch/encodec",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "audiocodec-32"
+}

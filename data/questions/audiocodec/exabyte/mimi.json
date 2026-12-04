@@ -1,0 +1,15 @@
+{
+  "name": "Mimi",
+  "aliases": [
+    "Kyutai Mimi"
+  ],
+  "trap": false,
+  "desc": "Mimi is Kyutai's neural audio codec used by its Moshi speech model.",
+  "wiki": null,
+  "url": "https://github.com/kyutai-labs/moshi",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "audiocodec-37"
+}

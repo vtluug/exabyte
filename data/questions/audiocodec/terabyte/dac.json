@@ -1,0 +1,15 @@
+{
+  "name": "DAC",
+  "aliases": [
+    "Descript Audio Codec"
+  ],
+  "trap": false,
+  "desc": "DAC is the Descript Audio Codec, a high-fidelity neural audio codec.",
+  "wiki": null,
+  "url": "https://github.com/descriptinc/descript-audio-codec",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "audiocodec-31"
+}

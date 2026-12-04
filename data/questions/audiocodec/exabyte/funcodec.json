@@ -1,0 +1,15 @@
+{
+  "name": "FunCodec",
+  "aliases": [
+    "Fun Codec"
+  ],
+  "trap": false,
+  "desc": "FunCodec is a research toolkit for neural audio codecs from Alibaba DAMO Academy.",
+  "wiki": null,
+  "url": "https://github.com/alibaba-damo-academy/FunCodec",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "audiocodec-36"
+}

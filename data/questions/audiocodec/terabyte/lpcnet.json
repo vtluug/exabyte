@@ -1,0 +1,15 @@
+{
+  "name": "LPCNet",
+  "aliases": [
+    "Mozilla LPCNet"
+  ],
+  "trap": false,
+  "desc": "LPCNet is a Mozilla neural speech codec that combines linear prediction with a neural network.",
+  "wiki": null,
+  "url": "https://github.com/xiph/LPCNet",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "audiocodec-33"
+}

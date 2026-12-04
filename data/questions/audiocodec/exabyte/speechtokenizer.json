@@ -1,0 +1,15 @@
+{
+  "name": "SpeechTokenizer",
+  "aliases": [
+    "Speech Tokenizer"
+  ],
+  "trap": false,
+  "desc": "SpeechTokenizer is a neural speech tokenizer that separates semantic and acoustic information.",
+  "wiki": null,
+  "url": "https://github.com/ZhangXInFD/SpeechTokenizer",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "audiocodec-39"
+}

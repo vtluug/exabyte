@@ -1,0 +1,15 @@
+{
+  "name": "SoundStream",
+  "aliases": [
+    "Google SoundStream"
+  ],
+  "trap": false,
+  "desc": "SoundStream is a Google neural audio codec that compresses audio with a learned model.",
+  "wiki": null,
+  "url": "https://research.google/pubs/soundstream-an-end-to-end-neural-audio-codec/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "audiocodec-35"
+}

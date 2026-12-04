@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 7591,
+    "answerCount": 7601,
     "promptCount": 92,
     "tiers": {
       "1": {
@@ -119798,6 +119798,177 @@
           "points": 60,
           "manual_tier": true,
           "id": "audiocodec-30"
+        },
+        {
+          "name": "DAC",
+          "aliases": [
+            "Descript Audio Codec"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "DAC is the Descript Audio Codec, a high-fidelity neural audio codec.",
+          "wiki": null,
+          "url": "https://github.com/descriptinc/descript-audio-codec",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 85,
+          "manual_tier": true,
+          "id": "audiocodec-31"
+        },
+        {
+          "name": "EnCodec",
+          "aliases": [
+            "Meta EnCodec",
+            "Facebook EnCodec"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "EnCodec is Meta's neural audio codec for high-fidelity compression.",
+          "wiki": null,
+          "url": "https://github.com/facebookresearch/encodec",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 85,
+          "manual_tier": true,
+          "id": "audiocodec-32"
+        },
+        {
+          "name": "LPCNet",
+          "aliases": [
+            "Mozilla LPCNet"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "LPCNet is a Mozilla neural speech codec that combines linear prediction with a neural network.",
+          "wiki": null,
+          "url": "https://github.com/xiph/LPCNet",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 85,
+          "manual_tier": true,
+          "id": "audiocodec-33"
+        },
+        {
+          "name": "Lyra",
+          "aliases": [
+            "Google Lyra"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Lyra is a low-bitrate neural speech codec from Google.",
+          "wiki": "Lyra (codec)",
+          "url": null,
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 85,
+          "manual_tier": true,
+          "id": "audiocodec-34"
+        },
+        {
+          "name": "SoundStream",
+          "aliases": [
+            "Google SoundStream"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "SoundStream is a Google neural audio codec that compresses audio with a learned model.",
+          "wiki": null,
+          "url": "https://research.google/pubs/soundstream-an-end-to-end-neural-audio-codec/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 85,
+          "manual_tier": true,
+          "id": "audiocodec-35"
+        },
+        {
+          "name": "FunCodec",
+          "aliases": [
+            "Fun Codec"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "FunCodec is a research toolkit for neural audio codecs from Alibaba DAMO Academy.",
+          "wiki": null,
+          "url": "https://github.com/alibaba-damo-academy/FunCodec",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 100,
+          "manual_tier": true,
+          "id": "audiocodec-36"
+        },
+        {
+          "name": "Mimi",
+          "aliases": [
+            "Kyutai Mimi"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "Mimi is Kyutai's neural audio codec used by its Moshi speech model.",
+          "wiki": null,
+          "url": "https://github.com/kyutai-labs/moshi",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 100,
+          "manual_tier": true,
+          "id": "audiocodec-37"
+        },
+        {
+          "name": "SNAC",
+          "aliases": [
+            "Multi-Scale Neural Audio Codec"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "SNAC is a multi-scale neural audio codec for high-quality audio tokenization.",
+          "wiki": null,
+          "url": "https://github.com/hubertsiuzdak/snac",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 100,
+          "manual_tier": true,
+          "id": "audiocodec-38"
+        },
+        {
+          "name": "SpeechTokenizer",
+          "aliases": [
+            "Speech Tokenizer"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "SpeechTokenizer is a neural speech tokenizer that separates semantic and acoustic information.",
+          "wiki": null,
+          "url": "https://github.com/ZhangXInFD/SpeechTokenizer",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 100,
+          "manual_tier": true,
+          "id": "audiocodec-39"
+        },
+        {
+          "name": "WavTokenizer",
+          "aliases": [
+            "Wav Tokenizer"
+          ],
+          "tier": 6,
+          "trap": false,
+          "desc": "WavTokenizer is a neural audio tokenizer for compact discrete audio representations.",
+          "wiki": null,
+          "url": "https://github.com/jishengpeng/WavTokenizer",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 100,
+          "manual_tier": true,
+          "id": "audiocodec-40"
         }
       ],
       "invalid": [

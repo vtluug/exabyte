@@ -1,0 +1,15 @@
+{
+  "name": "Lyra",
+  "aliases": [
+    "Google Lyra"
+  ],
+  "trap": false,
+  "desc": "Lyra is a low-bitrate neural speech codec from Google.",
+  "wiki": "Lyra (codec)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "audiocodec-34"
+}
