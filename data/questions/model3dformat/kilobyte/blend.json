@@ -1,0 +1,15 @@
+{
+  "id": "model3dformat-26",
+  "name": "Blend",
+  "aliases": [
+    "Blender file"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "Blend is Blender's native file format for 3D scenes, models, materials, and animations.",
+  "wiki": null,
+  "url": "https://docs.blender.org/manual/en/latest/files/blend/index.html",
+  "trap": false,
+  "manual_tier": true
+}

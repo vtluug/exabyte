@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 7753,
+    "answerCount": 7756,
     "promptCount": 94,
     "tiers": {
       "1": {
@@ -9424,9 +9424,9 @@
           "desc": "Flamingo is a small scripting language for the AQUA build system, implemented in C with a Tree-sitter grammar.",
           "page_title": null,
           "url": "https://github.com/inobulles/flamingo",
-          "tier": 5,
+          "tier": 6,
           "trap": false,
-          "points": 85
+          "points": 100
         },
         {
           "id": "language-493",
@@ -90521,6 +90521,23 @@
           "id": "registrar-3"
         },
         {
+          "id": "registrar-68",
+          "name": "Freenom",
+          "aliases": [
+            "Freenom.com"
+          ],
+          "source": "questions.txt pack",
+          "views": 0,
+          "page_title": null,
+          "desc": "Freenom was a Dutch domain registrar known for free country-code domains (.tk, .ml, .ga, .cf, .gq) before exiting the registrar business in 2024.",
+          "wiki": ".tk",
+          "url": null,
+          "tier": 2,
+          "trap": false,
+          "points": 15,
+          "manual_tier": true
+        },
+        {
           "name": "Gandi",
           "aliases": [
             "Gandi.net"
@@ -120986,6 +121003,23 @@
           "id": "model3dformat-2"
         },
         {
+          "id": "model3dformat-26",
+          "name": "Blend",
+          "aliases": [
+            "Blender file"
+          ],
+          "source": "manual",
+          "views": 0,
+          "page_title": null,
+          "desc": "Blend is Blender's native file format for 3D scenes, models, materials, and animations.",
+          "wiki": null,
+          "url": "https://docs.blender.org/manual/en/latest/files/blend/index.html",
+          "tier": 2,
+          "trap": false,
+          "points": 15,
+          "manual_tier": true
+        },
+        {
           "name": "FBX",
           "aliases": [
             "Autodesk FBX",
@@ -121245,6 +121279,24 @@
           "points": 60,
           "manual_tier": true,
           "id": "model3dformat-17"
+        },
+        {
+          "id": "model3dformat-27",
+          "name": "SLDPRT",
+          "aliases": [
+            "SolidWorks part",
+            "SolidWorks part file"
+          ],
+          "source": "manual",
+          "views": 0,
+          "page_title": null,
+          "desc": "SLDPRT is SolidWorks' native 3D part file format.",
+          "wiki": null,
+          "url": "https://fileinfo.com/extension/sldprt",
+          "tier": 4,
+          "trap": false,
+          "points": 60,
+          "manual_tier": true
         },
         {
           "name": "USD",

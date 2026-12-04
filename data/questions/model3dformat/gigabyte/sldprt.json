@@ -1,0 +1,16 @@
+{
+  "id": "model3dformat-27",
+  "name": "SLDPRT",
+  "aliases": [
+    "SolidWorks part",
+    "SolidWorks part file"
+  ],
+  "source": "manual",
+  "views": 0,
+  "page_title": null,
+  "desc": "SLDPRT is SolidWorks' native 3D part file format.",
+  "wiki": null,
+  "url": "https://fileinfo.com/extension/sldprt",
+  "trap": false,
+  "manual_tier": true
+}

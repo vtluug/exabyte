@@ -1,0 +1,15 @@
+{
+  "id": "registrar-68",
+  "name": "Freenom",
+  "aliases": [
+    "Freenom.com"
+  ],
+  "source": "questions.txt pack",
+  "views": 0,
+  "page_title": null,
+  "desc": "Freenom was a Dutch domain registrar known for free country-code domains (.tk, .ml, .ga, .cf, .gq) before exiting the registrar business in 2024.",
+  "wiki": ".tk",
+  "url": null,
+  "trap": false,
+  "manual_tier": true
+}
