@@ -8,3 +8,21 @@ node_modules/
 __pycache__/
 *.pyc
 *.kate-swp
+
+# Local caches and generated working data
+data/additions/
+data/cache/
+data/search-cache/
+data/wiki/
+data/source_links_cache.json
+data/desc_extracts_cache.json
+
+# Editor and environment files
+*.swp
+*.swo
+*~
+.env
+.env.*
+.direnv/
+.venv/
+venv/
