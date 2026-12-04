@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 6496,
+    "answerCount": 6497,
     "promptCount": 62,
     "tiers": {
       "1": {
@@ -32652,7 +32652,24 @@
           "id": "hosting-99"
         },
         {
-          "id": "hosting-100",
+          "name": "Replit",
+          "aliases": [
+            "Replit Deployments"
+          ],
+          "tier": 5,
+          "trap": false,
+          "desc": "Replit is a cloud development platform that also offers hosted deployments and static hosting.",
+          "wiki": "Replit",
+          "url": "https://replit.com/",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 85,
+          "manual_tier": true,
+          "id": "hosting-100"
+        },
+        {
+          "id": "hosting-101",
           "name": "The Planet Internet Services",
           "wiki": "The Planet Internet Services",
           "aliases": [
@@ -32667,7 +32684,7 @@
           "points": 85
         },
         {
-          "id": "hosting-101",
+          "id": "hosting-102",
           "name": "UKFast",
           "wiki": "UKFast",
           "aliases": [],
@@ -32680,7 +32697,7 @@
           "points": 85
         },
         {
-          "id": "hosting-102",
+          "id": "hosting-103",
           "name": "VSYS Host",
           "wiki": "VSYS Host",
           "aliases": [],
@@ -32693,7 +32710,7 @@
           "points": 85
         },
         {
-          "id": "hosting-103",
+          "id": "hosting-104",
           "name": "EstDomains",
           "wiki": "EstDomains",
           "aliases": [
@@ -32708,7 +32725,7 @@
           "points": 100
         },
         {
-          "id": "hosting-104",
+          "id": "hosting-105",
           "name": "GlowHost",
           "wiki": "GlowHost",
           "aliases": [
@@ -32723,7 +32740,7 @@
           "points": 100
         },
         {
-          "id": "hosting-105",
+          "id": "hosting-106",
           "name": "OpSource",
           "wiki": "OpSource",
           "aliases": [
@@ -32738,7 +32755,7 @@
           "points": 100
         },
         {
-          "id": "hosting-106",
+          "id": "hosting-107",
           "name": "RightForge",
           "wiki": "RightForge",
           "aliases": [],
@@ -32751,7 +32768,7 @@
           "points": 100
         },
         {
-          "id": "hosting-107",
+          "id": "hosting-108",
           "name": "Servage Hosting",
           "wiki": "Servage Hosting",
           "aliases": [
@@ -32766,7 +32783,7 @@
           "points": 100
         },
         {
-          "id": "hosting-108",
+          "id": "hosting-109",
           "name": "Steadfast Networks",
           "wiki": "Steadfast Networks",
           "aliases": [],
@@ -32779,7 +32796,7 @@
           "points": 100
         },
         {
-          "id": "hosting-109",
+          "id": "hosting-110",
           "name": "Superb Internet",
           "wiki": "Superb Internet",
           "aliases": [],
@@ -32792,7 +32809,7 @@
           "points": 100
         },
         {
-          "id": "hosting-110",
+          "id": "hosting-111",
           "name": "Xoom",
           "wiki": "Xoom",
           "aliases": [],

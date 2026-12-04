@@ -1,0 +1,15 @@
+{
+  "name": "Replit",
+  "aliases": [
+    "Replit Deployments"
+  ],
+  "trap": false,
+  "desc": "Replit is a cloud development platform that also offers hosted deployments and static hosting.",
+  "wiki": "Replit",
+  "url": "https://replit.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "hosting-100"
+}
