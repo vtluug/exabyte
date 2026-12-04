@@ -1,0 +1,15 @@
+{
+  "id": "search-93",
+  "name": "Searched",
+  "aliases": [
+    "Searched search engine"
+  ],
+  "source": "GitHub",
+  "views": 0,
+  "page_title": null,
+  "desc": "Searched is an open-source metasearch engine written in Rust.",
+  "wiki": null,
+  "url": "https://github.com/dragynfruit/searched",
+  "trap": false,
+  "manual_tier": true
+}

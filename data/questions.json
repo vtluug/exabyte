@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 7756,
+    "answerCount": 7757,
     "promptCount": 94,
     "tiers": {
       "1": {
@@ -89261,6 +89261,23 @@
           "points": 100,
           "manual_tier": true,
           "id": "search-91"
+        },
+        {
+          "id": "search-93",
+          "name": "Searched",
+          "aliases": [
+            "Searched search engine"
+          ],
+          "source": "GitHub",
+          "views": 0,
+          "page_title": null,
+          "desc": "Searched is an open-source metasearch engine written in Rust.",
+          "wiki": null,
+          "url": "https://github.com/dragynfruit/searched",
+          "tier": 6,
+          "trap": false,
+          "points": 100,
+          "manual_tier": true
         },
         {
           "name": "Stract",
