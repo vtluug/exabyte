@@ -1,0 +1,16 @@
+{
+  "name": "CAN cable",
+  "aliases": [
+    "CAN bus cable",
+    "Controller Area Network cable"
+  ],
+  "trap": false,
+  "desc": "CAN cable is a twisted-pair cable used for CAN bus networks in vehicles and industrial systems.",
+  "wiki": "CAN bus",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "cable-91"
+}

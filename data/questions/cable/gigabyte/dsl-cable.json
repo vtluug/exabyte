@@ -1,0 +1,15 @@
+{
+  "name": "DSL cable",
+  "aliases": [
+    "DSL line cable"
+  ],
+  "trap": false,
+  "desc": "DSL cable is a twisted-pair telephone cable used to connect a DSL modem to a phone line.",
+  "wiki": "Digital subscriber line",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "cable-67"
+}

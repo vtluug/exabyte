@@ -1,0 +1,17 @@
+{
+  "name": "OBD cable",
+  "aliases": [
+    "OBD-II cable",
+    "OBD2 cable",
+    "OBD II cable"
+  ],
+  "trap": false,
+  "desc": "OBD cable is a diagnostic cable used to connect an OBD-II scanner to a vehicle's diagnostic port.",
+  "wiki": "On-board diagnostics",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "cable-96"
+}
