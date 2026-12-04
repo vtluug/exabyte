@@ -1,7 +1,8 @@
 {
   "name": "BlueJ",
   "aliases": [
-    "Blue J"
+    "Blue J",
+    "Bluejay"
   ],
   "trap": false,
   "desc": "BlueJ is a Java IDE designed for education.",
