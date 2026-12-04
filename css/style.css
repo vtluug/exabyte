@@ -217,7 +217,7 @@ h2 { font-size: clamp(1.65rem, 4.6vw, 3.2rem); line-height: 1.03; letter-spacing
 .playcard.locked label { display: none; }
 
 .end-hero { text-align: center; padding: clamp(1.2rem, 5vh, 3.5rem) 0 1rem; }
-.end-hero .lede { margin-left: auto; margin-right: auto; }
+.end-hero .lede { margin-left: auto; margin-right: auto; text-align: center; }
 .end-hero h1 { font-size: clamp(2.2rem, 6vw, 4.2rem); }
 .big-score { display: flex; align-items: baseline; justify-content: center; gap: .6rem; margin: 1.2rem 0 .6rem; }
 .big-score strong { font-size: clamp(3.2rem, 10vw, 6rem); line-height: .9; letter-spacing: -.07em; color: var(--gold); font-weight: 800; text-shadow: 0 0 50px rgba(255, 209, 102, .18); }
