@@ -1,0 +1,16 @@
+{
+  "name": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+  "aliases": [
+    "PPTX",
+    "PowerPoint Open XML presentation"
+  ],
+  "trap": false,
+  "desc": "application/vnd.openxmlformats-officedocument.presentationml.presentation is the MIME type for PowerPoint Open XML presentations.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.presentationml.presentation",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-29"
+}

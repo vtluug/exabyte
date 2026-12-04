@@ -1,0 +1,13 @@
+{
+  "name": "ESDoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "ESDoc is a documentation generator for JavaScript projects.",
+  "wiki": null,
+  "url": "https://esdoc.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-27"
+}

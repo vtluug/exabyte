@@ -1,0 +1,15 @@
+{
+  "name": "Windows-1250",
+  "aliases": [
+    "CP1250"
+  ],
+  "trap": false,
+  "desc": "Windows-1250 is an 8-bit character encoding for Central European languages used on Windows.",
+  "wiki": "Windows-1250",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-16"
+}

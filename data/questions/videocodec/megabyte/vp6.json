@@ -1,0 +1,16 @@
+{
+  "name": "VP6",
+  "aliases": [
+    "TrueMotion VP6",
+    "On2 VP6"
+  ],
+  "trap": false,
+  "desc": "VP6 is a proprietary video codec developed by On2 Technologies and used in Flash Video.",
+  "wiki": "VP6",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videocodec-14"
+}

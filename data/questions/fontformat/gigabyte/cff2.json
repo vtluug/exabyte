@@ -1,0 +1,15 @@
+{
+  "name": "CFF2",
+  "aliases": [
+    "Compact Font Format 2"
+  ],
+  "trap": false,
+  "desc": "CFF2 is a compact font format variant used for variable OpenType fonts.",
+  "wiki": null,
+  "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/cff2",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "fontformat-11"
+}

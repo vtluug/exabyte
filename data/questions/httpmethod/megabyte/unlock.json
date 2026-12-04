@@ -1,0 +1,13 @@
+{
+  "name": "UNLOCK",
+  "aliases": [],
+  "trap": false,
+  "desc": "UNLOCK is a WebDAV method that removes a lock previously created with LOCK.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4918",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "httpmethod-16"
+}

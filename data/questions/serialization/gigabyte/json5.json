@@ -1,0 +1,15 @@
+{
+  "name": "JSON5",
+  "aliases": [
+    "JSON 5"
+  ],
+  "trap": false,
+  "desc": "JSON5 is an extension of JSON that allows comments, trailing commas, and unquoted keys.",
+  "wiki": "JSON5",
+  "url": "https://json5.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "serialization-23"
+}

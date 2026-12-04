@@ -1,0 +1,13 @@
+{
+  "name": "SHA-384",
+  "aliases": [],
+  "trap": false,
+  "desc": "SHA-384 is a truncated variant of SHA-512 that produces a 384-bit digest.",
+  "wiki": "SHA-2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hash-7"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "DXF",
+  "aliases": [
+    "Drawing Interchange Format",
+    "Drawing Exchange Format"
+  ],
+  "trap": false,
+  "desc": "DXF is Autodesk's CAD data exchange format for 2D and 3D drawings.",
+  "wiki": "AutoCAD DXF",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "model3dformat-9"
+}

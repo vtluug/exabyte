@@ -1,0 +1,17 @@
+{
+  "name": "Musepack",
+  "aliases": [
+    "MPC",
+    "MPEGplus",
+    "MP+"
+  ],
+  "trap": false,
+  "desc": "Musepack is an open-source lossy audio codec optimized for transparent stereo compression.",
+  "wiki": "Musepack",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "audiocodec-27"
+}

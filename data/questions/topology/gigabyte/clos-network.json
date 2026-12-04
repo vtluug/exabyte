@@ -1,0 +1,16 @@
+{
+  "name": "Clos network",
+  "aliases": [
+    "Clos",
+    "Clos topology"
+  ],
+  "trap": false,
+  "desc": "A Clos network is a multistage switching topology that provides multiple paths between inputs and outputs.",
+  "wiki": "Clos network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "topology-13"
+}

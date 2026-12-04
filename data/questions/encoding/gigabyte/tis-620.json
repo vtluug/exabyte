@@ -1,0 +1,13 @@
+{
+  "name": "TIS-620",
+  "aliases": [],
+  "trap": false,
+  "desc": "TIS-620 is a Thai character encoding standard used for Thai text.",
+  "wiki": "Thai Industrial Standard 620-2533",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-25"
+}

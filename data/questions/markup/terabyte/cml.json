@@ -1,0 +1,16 @@
+{
+  "name": "CML",
+  "aliases": [
+    "Chemical Markup Language",
+    "ChemML"
+  ],
+  "trap": false,
+  "desc": "Chemical Markup Language is an XML-based markup language for managing and exchanging chemical information.",
+  "wiki": "Chemical Markup Language",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "markup-22"
+}

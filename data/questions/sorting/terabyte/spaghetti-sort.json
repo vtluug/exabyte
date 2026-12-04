@@ -1,0 +1,13 @@
+{
+  "name": "Spaghetti sort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Spaghetti sort is an analog sorting method that uses lengths of spaghetti to represent numbers.",
+  "wiki": "Spaghetti sort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-31"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "KCL",
+  "aliases": [
+    "Kusion Configuration Language"
+  ],
+  "trap": false,
+  "desc": "KCL is a constraint-based configuration language for cloud-native infrastructure.",
+  "wiki": null,
+  "url": "https://kcl-lang.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "configformat-29"
+}

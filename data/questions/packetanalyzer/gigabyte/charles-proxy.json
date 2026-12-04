@@ -1,0 +1,16 @@
+{
+  "name": "Charles Proxy",
+  "aliases": [
+    "Charles",
+    "Charles Web Debugging Proxy"
+  ],
+  "trap": false,
+  "desc": "Charles is an HTTP debugging proxy that lets developers inspect and analyze network requests and responses.",
+  "wiki": "Charles Proxy",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packetanalyzer-16"
+}

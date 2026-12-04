@@ -1,0 +1,15 @@
+{
+  "name": "PSF",
+  "aliases": [
+    "PC Screen Font"
+  ],
+  "trap": false,
+  "desc": "PSF is a bitmap font format used by the Linux kernel for console fonts.",
+  "wiki": "PC Screen Font",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "fontformat-15"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Banyan network",
+  "aliases": [
+    "banyan",
+    "banyan topology"
+  ],
+  "trap": false,
+  "desc": "A banyan network is a multistage interconnection network that routes packets through recursive binary switching stages.",
+  "wiki": "Banyan network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "topology-17"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "REPORT",
+  "aliases": [],
+  "trap": false,
+  "desc": "REPORT is a WebDAV method that returns a report about a resource, such as its version history.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc3253",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "httpmethod-20"
+}

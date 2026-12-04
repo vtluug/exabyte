@@ -1,0 +1,13 @@
+{
+  "name": "Mintlify",
+  "aliases": [],
+  "trap": false,
+  "desc": "Mintlify is a documentation platform that generates docs from MDX and OpenAPI specifications.",
+  "wiki": null,
+  "url": "https://mintlify.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-12"
+}

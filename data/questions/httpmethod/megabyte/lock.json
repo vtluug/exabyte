@@ -1,0 +1,13 @@
+{
+  "name": "LOCK",
+  "aliases": [],
+  "trap": false,
+  "desc": "LOCK is a WebDAV method that creates a lock on a resource to prevent conflicting edits.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4918",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "httpmethod-11"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Scaladoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "Scaladoc is the documentation generator for the Scala programming language.",
+  "wiki": null,
+  "url": "https://docs.scala-lang.org/overviews/scaladoc/overview.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-23"
+}

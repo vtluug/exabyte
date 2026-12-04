@@ -1,0 +1,15 @@
+{
+  "name": "Split-flap display",
+  "aliases": [
+    "split-flap"
+  ],
+  "trap": false,
+  "desc": "A split-flap display uses rotating physical flaps to show changing characters, as on airport boards.",
+  "wiki": "Split-flap display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "displaytech-16"
+}

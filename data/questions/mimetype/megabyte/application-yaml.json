@@ -1,0 +1,16 @@
+{
+  "name": "application/yaml",
+  "aliases": [
+    "YAML",
+    "YAML document"
+  ],
+  "trap": false,
+  "desc": "application/yaml is the MIME type for YAML documents.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9512",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-31"
+}

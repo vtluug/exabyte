@@ -1,0 +1,13 @@
+{
+  "name": "Burstsort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Burstsort is a string sorting algorithm that uses a burst trie to group strings by common prefixes.",
+  "wiki": "Burstsort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-36"
+}

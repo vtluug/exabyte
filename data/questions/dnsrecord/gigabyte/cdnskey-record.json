@@ -1,0 +1,16 @@
+{
+  "name": "CDNSKEY record",
+  "aliases": [
+    "CDNSKEY",
+    "Child DNSKEY record"
+  ],
+  "trap": false,
+  "desc": "The CDNSKEY record publishes a child zone's DNSKEY record for the parent to use in DNSSEC delegation.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc7344",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-21"
+}

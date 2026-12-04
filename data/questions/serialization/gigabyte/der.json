@@ -1,0 +1,15 @@
+{
+  "name": "DER",
+  "aliases": [
+    "Distinguished Encoding Rules"
+  ],
+  "trap": false,
+  "desc": "DER is a strict ASN.1 encoding used in X.509 certificates and cryptographic key formats.",
+  "wiki": "X.690",
+  "url": "https://www.itu.int/rec/T-REC-X.690",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "serialization-20"
+}

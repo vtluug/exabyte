@@ -1,0 +1,16 @@
+{
+  "name": "Microsoft Message Analyzer",
+  "aliases": [
+    "Message Analyzer",
+    "MMA"
+  ],
+  "trap": false,
+  "desc": "Microsoft Message Analyzer was a Windows tool for capturing, displaying, and analyzing network protocol traffic.",
+  "wiki": null,
+  "url": "https://learn.microsoft.com/en-us/message-analyzer/microsoft-message-analyzer-operating-guide",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packetanalyzer-25"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Grid topology",
+  "aliases": [
+    "grid network",
+    "grid"
+  ],
+  "trap": false,
+  "desc": "A grid topology arranges nodes in rows and columns, with each node linked to its horizontal and vertical neighbors.",
+  "wiki": "Grid network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "topology-8"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "IFC",
+  "aliases": [
+    "Industry Foundation Classes",
+    "IFC file"
+  ],
+  "trap": false,
+  "desc": "IFC is an open BIM data exchange format for 3D building and construction models.",
+  "wiki": "Industry Foundation Classes",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "model3dformat-16"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Inuit CSS",
+  "aliases": [
+    "Inuit"
+  ],
+  "trap": false,
+  "desc": "Inuit CSS is a Sass-based framework for building maintainable, component-based styles.",
+  "wiki": null,
+  "url": "https://inuitcss.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cssframework-30"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Tencent Cloud CDN",
+  "aliases": [
+    "Tencent CDN"
+  ],
+  "trap": false,
+  "desc": "Tencent Cloud CDN is a content delivery network service offered by Tencent Cloud.",
+  "wiki": null,
+  "url": "https://cloud.tencent.com/product/cdn",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cdn-21"
+}

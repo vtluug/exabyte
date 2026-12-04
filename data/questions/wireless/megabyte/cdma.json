@@ -1,0 +1,15 @@
+{
+  "name": "CDMA",
+  "aliases": [
+    "Code Division Multiple Access"
+  ],
+  "trap": false,
+  "desc": "CDMA is a spread-spectrum channel access standard used by several mobile radio technologies.",
+  "wiki": "Code-division multiple access",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-11"
+}

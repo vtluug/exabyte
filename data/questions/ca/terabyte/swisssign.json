@@ -1,0 +1,13 @@
+{
+  "name": "SwissSign",
+  "aliases": [],
+  "trap": false,
+  "desc": "SwissSign is a Swiss certificate authority and trust service provider owned by Swiss Post.",
+  "wiki": null,
+  "url": "https://www.swisssign.com/en/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-25"
+}

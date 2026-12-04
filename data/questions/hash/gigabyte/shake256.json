@@ -1,0 +1,13 @@
+{
+  "name": "SHAKE256",
+  "aliases": [],
+  "trap": false,
+  "desc": "SHAKE256 is an extendable-output function in the SHA-3 family that can produce digests of any length.",
+  "wiki": "SHA-3",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hash-21"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Slowsort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Slowsort is a humorous recursive sorting algorithm intentionally designed to be inefficient.",
+  "wiki": "Slowsort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-21"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Simple.css",
+  "aliases": [],
+  "trap": false,
+  "desc": "Simple.css is a classless CSS framework that styles semantic HTML.",
+  "wiki": null,
+  "url": "https://simplecss.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cssframework-37"
+}

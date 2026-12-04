@@ -1,0 +1,15 @@
+{
+  "name": "AC-4",
+  "aliases": [
+    "Dolby AC-4"
+  ],
+  "trap": false,
+  "desc": "Dolby AC-4 is an audio codec from Dolby that carries channels and audio objects for broadcast and streaming.",
+  "wiki": "Dolby AC-4",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "audiocodec-21"
+}

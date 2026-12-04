@@ -1,0 +1,16 @@
+{
+  "name": "Interferometric modulator display",
+  "aliases": [
+    "IMOD",
+    "Mirasol"
+  ],
+  "trap": false,
+  "desc": "An interferometric modulator display creates color by reflecting light through a tiny adjustable air gap.",
+  "wiki": "Interferometric modulator display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "displaytech-28"
+}

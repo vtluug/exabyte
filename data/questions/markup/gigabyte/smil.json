@@ -1,0 +1,15 @@
+{
+  "name": "SMIL",
+  "aliases": [
+    "Synchronized Multimedia Integration Language"
+  ],
+  "trap": false,
+  "desc": "SMIL is a W3C XML markup language for describing the timing, layout, and media of multimedia presentations.",
+  "wiki": "Synchronized Multimedia Integration Language",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "markup-18"
+}

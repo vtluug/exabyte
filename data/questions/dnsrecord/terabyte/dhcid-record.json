@@ -1,0 +1,16 @@
+{
+  "name": "DHCID record",
+  "aliases": [
+    "DHCID",
+    "DHCP Identifier record"
+  ],
+  "trap": false,
+  "desc": "The DHCID record associates a DHCP client with its DNS name during dynamic DNS updates.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4701",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-34"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "SHA-512/256",
+  "aliases": [],
+  "trap": false,
+  "desc": "SHA-512/256 is a truncated SHA-512 variant that produces a 256-bit digest.",
+  "wiki": "SHA-2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hash-20"
+}

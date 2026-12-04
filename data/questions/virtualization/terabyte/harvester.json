@@ -1,0 +1,16 @@
+{
+  "name": "Harvester",
+  "aliases": [
+    "Harvester HCI",
+    "SUSE Harvester"
+  ],
+  "trap": false,
+  "desc": "Harvester is an open-source hyperconverged infrastructure platform that runs virtual machines on Kubernetes.",
+  "wiki": null,
+  "url": "https://harvesterhci.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-23"
+}

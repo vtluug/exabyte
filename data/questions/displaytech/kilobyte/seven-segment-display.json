@@ -1,0 +1,17 @@
+{
+  "name": "Seven-segment display",
+  "aliases": [
+    "7-segment display",
+    "seven-segment",
+    "7-segment"
+  ],
+  "trap": false,
+  "desc": "A seven-segment display uses seven segments arranged to form decimal digits and simple letters.",
+  "wiki": "Seven-segment display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "displaytech-11"
+}

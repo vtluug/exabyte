@@ -1,0 +1,16 @@
+{
+  "name": "Indeo",
+  "aliases": [
+    "Intel Indeo",
+    "Indeo Video"
+  ],
+  "trap": false,
+  "desc": "Indeo is a family of legacy Intel video codecs used for desktop video playback in the 1990s.",
+  "wiki": "Indeo",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videocodec-23"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "OPENPGPKEY record",
+  "aliases": [
+    "OPENPGPKEY",
+    "OpenPGP Key record"
+  ],
+  "trap": false,
+  "desc": "The OPENPGPKEY record publishes an OpenPGP public key for a domain or email address.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc7929",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-28"
+}

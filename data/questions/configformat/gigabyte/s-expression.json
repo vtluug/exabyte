@@ -1,0 +1,16 @@
+{
+  "name": "S-expression",
+  "aliases": [
+    "sexp",
+    "S-expr"
+  ],
+  "trap": false,
+  "desc": "An S-expression is a parenthesized symbolic expression format used for configuration in Lisp and Guix.",
+  "wiki": "S-expression",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "configformat-22"
+}

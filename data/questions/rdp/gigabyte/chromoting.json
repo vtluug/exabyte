@@ -1,0 +1,15 @@
+{
+  "name": "Chromoting",
+  "aliases": [
+    "Chromoting protocol"
+  ],
+  "trap": false,
+  "desc": "Chromoting is the remote desktop protocol used by Chrome Remote Desktop.",
+  "wiki": "Chrome Remote Desktop",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "rdp-13"
+}

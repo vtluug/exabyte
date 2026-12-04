@@ -1,0 +1,16 @@
+{
+  "name": "Batcher odd-even mergesort",
+  "aliases": [
+    "Batcher's odd-even mergesort",
+    "odd-even mergesort"
+  ],
+  "trap": false,
+  "desc": "Batcher odd-even mergesort is a sorting network that merges sorted sequences using compare-exchange stages.",
+  "wiki": "Batcher odd\u2013even mergesort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-25"
+}

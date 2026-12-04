@@ -1,0 +1,15 @@
+{
+  "name": "ISO-8859-15",
+  "aliases": [
+    "Latin-9"
+  ],
+  "trap": false,
+  "desc": "ISO-8859-15 is an update to ISO-8859-1 that adds the euro sign and several other characters.",
+  "wiki": "ISO/IEC 8859-15",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-12"
+}

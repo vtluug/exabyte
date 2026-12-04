@@ -1,0 +1,15 @@
+{
+  "name": "Cinepak",
+  "aliases": [
+    "SuperMac Cinepak"
+  ],
+  "trap": false,
+  "desc": "Cinepak is a legacy lossy video codec from the early 1990s used in QuickTime and CD-ROM video.",
+  "wiki": "Cinepak",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videocodec-7"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "netsniff-ng",
+  "aliases": [
+    "netsniff"
+  ],
+  "trap": false,
+  "desc": "The netsniff-ng toolkit is a free Linux network analyzer with high-performance packet capture.",
+  "wiki": "Netsniff-ng",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packetanalyzer-26"
+}

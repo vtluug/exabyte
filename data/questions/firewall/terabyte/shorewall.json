@@ -1,0 +1,15 @@
+{
+  "name": "Shorewall",
+  "aliases": [
+    "Shorewall firewall"
+  ],
+  "trap": false,
+  "desc": "Shorewall is an open-source Linux firewall tool that provides a high-level interface to iptables.",
+  "wiki": "Shorewall",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "firewall-33"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "DDR3 SDRAM",
+  "aliases": [
+    "DDR3",
+    "DDR3 RAM"
+  ],
+  "trap": false,
+  "desc": "DDR3 is the third generation of double data rate SDRAM, offering lower voltage than DDR2.",
+  "wiki": "DDR3 SDRAM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "memory-8"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Windows-1256",
+  "aliases": [
+    "CP1256"
+  ],
+  "trap": false,
+  "desc": "Windows-1256 is an 8-bit character encoding for Arabic used on Windows.",
+  "wiki": "Windows-1256",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-27"
+}

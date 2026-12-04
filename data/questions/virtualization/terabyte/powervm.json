@@ -1,0 +1,16 @@
+{
+  "name": "PowerVM",
+  "aliases": [
+    "IBM PowerVM",
+    "Power VM"
+  ],
+  "trap": false,
+  "desc": "IBM PowerVM is a virtualization platform for IBM Power servers that provides logical partitions and live migration.",
+  "wiki": null,
+  "url": "https://www.ibm.com/products/powervm",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-26"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tournament sort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Tournament sort builds a tournament tree to repeatedly select the smallest remaining element.",
+  "wiki": "Tournament sort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-35"
+}

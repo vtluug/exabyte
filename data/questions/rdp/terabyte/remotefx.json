@@ -1,0 +1,15 @@
+{
+  "name": "RemoteFX",
+  "aliases": [
+    "Microsoft RemoteFX"
+  ],
+  "trap": false,
+  "desc": "RemoteFX is a Microsoft remote graphics protocol used with RDP for virtual desktop delivery.",
+  "wiki": "RemoteFX",
+  "url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-remotefx-vgpu",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "rdp-17"
+}

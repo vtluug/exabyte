@@ -1,0 +1,16 @@
+{
+  "name": "Butterfly network",
+  "aliases": [
+    "butterfly",
+    "butterfly topology"
+  ],
+  "trap": false,
+  "desc": "A butterfly network is a multistage topology that routes traffic through fixed patterns between stages.",
+  "wiki": "Butterfly network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "topology-12"
+}

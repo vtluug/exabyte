@@ -1,0 +1,16 @@
+{
+  "name": "BlackBerry 10",
+  "aliases": [
+    "BB10",
+    "BlackBerry OS 10"
+  ],
+  "trap": false,
+  "desc": "BlackBerry 10 is a discontinued mobile operating system developed by BlackBerry for its smartphones.",
+  "wiki": "BlackBerry 10",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mobiledistro-16"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "TrustCor",
+  "aliases": [
+    "TrustCor Systems"
+  ],
+  "trap": false,
+  "desc": "TrustCor is a certificate authority that was removed from major browser trust stores in 2022.",
+  "wiki": null,
+  "url": "https://www.trustcor.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-26"
+}

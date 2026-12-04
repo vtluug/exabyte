@@ -1,0 +1,16 @@
+{
+  "name": "EVS",
+  "aliases": [
+    "Enhanced Voice Services",
+    "Enhanced Voice Service"
+  ],
+  "trap": false,
+  "desc": "EVS is a superwideband speech codec standardized for VoLTE and VoNR calls.",
+  "wiki": "Enhanced Voice Services",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "audiocodec-23"
+}

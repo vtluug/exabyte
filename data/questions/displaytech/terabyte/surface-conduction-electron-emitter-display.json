@@ -1,0 +1,15 @@
+{
+  "name": "Surface-conduction electron-emitter display",
+  "aliases": [
+    "SED"
+  ],
+  "trap": false,
+  "desc": "SED is a flat-panel technology that fires electrons from surface emitters at phosphor pixels.",
+  "wiki": "Surface-conduction electron-emitter display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "displaytech-30"
+}

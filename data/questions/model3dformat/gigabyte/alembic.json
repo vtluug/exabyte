@@ -1,0 +1,16 @@
+{
+  "name": "Alembic",
+  "aliases": [
+    "ABC",
+    "Alembic cache"
+  ],
+  "trap": false,
+  "desc": "Alembic is an open computer graphics interchange format for animated 3D scene geometry.",
+  "wiki": "Alembic (computer graphics)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "model3dformat-14"
+}

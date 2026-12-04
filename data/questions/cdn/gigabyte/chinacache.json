@@ -1,0 +1,13 @@
+{
+  "name": "ChinaCache",
+  "aliases": [],
+  "trap": false,
+  "desc": "ChinaCache is a Chinese content and application delivery network provider founded in 1998.",
+  "wiki": "ChinaCache",
+  "url": "https://www.chinacache.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cdn-15"
+}

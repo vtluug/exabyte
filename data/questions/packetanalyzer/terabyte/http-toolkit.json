@@ -1,0 +1,15 @@
+{
+  "name": "HTTP Toolkit",
+  "aliases": [
+    "HTTPToolkit"
+  ],
+  "trap": false,
+  "desc": "HTTP Toolkit is an open-source tool for intercepting, inspecting, and mocking HTTP traffic.",
+  "wiki": null,
+  "url": "https://httptoolkit.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packetanalyzer-24"
+}

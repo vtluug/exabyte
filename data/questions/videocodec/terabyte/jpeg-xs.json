@@ -1,0 +1,15 @@
+{
+  "name": "JPEG XS",
+  "aliases": [
+    "ISO/IEC 21122"
+  ],
+  "trap": false,
+  "desc": "JPEG XS is a low-latency, low-complexity image and video codec standardized as ISO/IEC 21122.",
+  "wiki": "JPEG XS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videocodec-29"
+}

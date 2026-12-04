@@ -1,0 +1,16 @@
+{
+  "name": "SIF",
+  "aliases": [
+    "Singularity Image Format",
+    "Apptainer image"
+  ],
+  "trap": false,
+  "desc": "SIF is the Singularity Image Format used to package container images for Apptainer and Singularity.",
+  "wiki": null,
+  "url": "https://github.com/apptainer/sif",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-29"
+}

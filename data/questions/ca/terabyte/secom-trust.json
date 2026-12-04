@@ -1,0 +1,15 @@
+{
+  "name": "SECOM Trust",
+  "aliases": [
+    "SECOM Trust Systems"
+  ],
+  "trap": false,
+  "desc": "SECOM Trust Systems is a Japanese certificate authority and information security company.",
+  "wiki": null,
+  "url": "https://www.secomtrust.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-24"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "CP437",
+  "aliases": [
+    "Code page 437",
+    "IBM437",
+    "OEM-US"
+  ],
+  "trap": false,
+  "desc": "Code page 437 is the original IBM PC character encoding, including box-drawing and accented characters.",
+  "wiki": "Code page 437",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-8"
+}

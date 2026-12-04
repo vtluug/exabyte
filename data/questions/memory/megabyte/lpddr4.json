@@ -1,0 +1,16 @@
+{
+  "name": "LPDDR4",
+  "aliases": [
+    "Low Power DDR4",
+    "LPDDR4 SDRAM"
+  ],
+  "trap": false,
+  "desc": "LPDDR4 is a low-power DDR4 variant designed for smartphones and other battery-powered devices.",
+  "wiki": "LPDDR",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "memory-20"
+}

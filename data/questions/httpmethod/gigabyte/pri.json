@@ -1,0 +1,13 @@
+{
+  "name": "PRI",
+  "aliases": [],
+  "trap": false,
+  "desc": "PRI is a reserved HTTP method token used in the HTTP/2 connection preface.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc9113",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "httpmethod-19"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Chota",
+  "aliases": [
+    "Chota CSS"
+  ],
+  "trap": false,
+  "desc": "Chota is a tiny CSS framework that requires no build step.",
+  "wiki": null,
+  "url": "https://jenil.github.io/chota/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cssframework-29"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ISO base media file format",
+  "aliases": [
+    "ISOBMFF"
+  ],
+  "trap": false,
+  "desc": "The ISO base media file format is a container standard that defines a general structure for time-based multimedia files.",
+  "wiki": "ISO base media file format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "containerformat-17"
+}

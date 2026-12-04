@@ -1,0 +1,13 @@
+{
+  "name": "CityHash",
+  "aliases": [],
+  "trap": false,
+  "desc": "CityHash is a family of fast non-cryptographic hash functions developed by Google for strings.",
+  "wiki": null,
+  "url": "https://github.com/google/cityhash",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hash-17"
+}

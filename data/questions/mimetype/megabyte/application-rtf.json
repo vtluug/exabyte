@@ -1,0 +1,16 @@
+{
+  "name": "application/rtf",
+  "aliases": [
+    "RTF",
+    "Rich Text Format"
+  ],
+  "trap": false,
+  "desc": "application/rtf is the MIME type for Rich Text Format documents.",
+  "wiki": "Rich Text Format",
+  "url": "https://www.iana.org/assignments/media-types/application/rtf",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-28"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "mSATA",
+  "aliases": [
+    "mini-SATA"
+  ],
+  "trap": false,
+  "desc": "mSATA is a small form factor that carries the SATA interface to solid-state drives in compact systems.",
+  "wiki": "MSATA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "storageinterface-19"
+}

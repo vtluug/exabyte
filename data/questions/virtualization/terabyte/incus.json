@@ -1,0 +1,13 @@
+{
+  "name": "Incus",
+  "aliases": [],
+  "trap": false,
+  "desc": "Incus is a system container and virtual machine manager that was forked from LXD.",
+  "wiki": null,
+  "url": "https://linuxcontainers.org/incus/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-24"
+}

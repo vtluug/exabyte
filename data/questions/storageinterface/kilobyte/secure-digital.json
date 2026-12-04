@@ -1,0 +1,16 @@
+{
+  "name": "Secure Digital",
+  "aliases": [
+    "SD card",
+    "SD"
+  ],
+  "trap": false,
+  "desc": "Secure Digital is a flash memory card standard that defines both the card and its host interface.",
+  "wiki": "Secure Digital",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "storageinterface-7"
+}

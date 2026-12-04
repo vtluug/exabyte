@@ -1,0 +1,16 @@
+{
+  "name": "Bada",
+  "aliases": [
+    "Bada OS",
+    "Samsung Bada"
+  ],
+  "trap": false,
+  "desc": "Bada is a discontinued mobile operating system developed by Samsung Electronics for smartphones.",
+  "wiki": "Bada (operating system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mobiledistro-15"
+}

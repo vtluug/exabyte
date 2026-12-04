@@ -1,0 +1,15 @@
+{
+  "name": "FireHOL",
+  "aliases": [
+    "FireHOL firewall"
+  ],
+  "trap": false,
+  "desc": "FireHOL is a Linux firewall tool that generates iptables rules from a plain-text configuration file.",
+  "wiki": "FireHOL",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "firewall-29"
+}

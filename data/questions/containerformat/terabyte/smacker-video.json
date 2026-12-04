@@ -1,0 +1,16 @@
+{
+  "name": "Smacker video",
+  "aliases": [
+    "Smacker",
+    "SMK"
+  ],
+  "trap": false,
+  "desc": "Smacker is a proprietary video container used in games, later superseded by Bink Video.",
+  "wiki": "Smacker video",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "containerformat-21"
+}

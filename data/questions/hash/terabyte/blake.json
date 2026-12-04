@@ -1,0 +1,16 @@
+{
+  "name": "BLAKE",
+  "aliases": [
+    "BLAKE-256",
+    "BLAKE-512"
+  ],
+  "trap": false,
+  "desc": "BLAKE is a cryptographic hash function that was a finalist in the NIST SHA-3 competition.",
+  "wiki": "BLAKE (hash function)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hash-25"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "eMudhra",
+  "aliases": [
+    "eMudhra Limited"
+  ],
+  "trap": false,
+  "desc": "eMudhra is an Indian public key infrastructure company and certificate authority.",
+  "wiki": "EMudhra",
+  "url": "https://www.emudhra.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-22"
+}

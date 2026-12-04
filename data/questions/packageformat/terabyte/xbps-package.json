@@ -1,0 +1,15 @@
+{
+  "name": "XBPS package",
+  "aliases": [
+    "Void Linux package"
+  ],
+  "trap": false,
+  "desc": "An XBPS package is a binary package format used by Void Linux's X Binary Package System.",
+  "wiki": null,
+  "url": "https://docs.voidlinux.org/xbps/index.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-35"
+}

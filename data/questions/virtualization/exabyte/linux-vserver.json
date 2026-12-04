@@ -1,0 +1,15 @@
+{
+  "name": "Linux-VServer",
+  "aliases": [
+    "VServer"
+  ],
+  "trap": false,
+  "desc": "Linux-VServer is an operating system-level virtualization implementation for creating virtual private servers on Linux.",
+  "wiki": "Linux-VServer",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-30"
+}

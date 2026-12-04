@@ -1,0 +1,15 @@
+{
+  "name": "Rabin fingerprint",
+  "aliases": [
+    "Rabin hash"
+  ],
+  "trap": false,
+  "desc": "The Rabin fingerprint is a rolling hash function based on polynomial arithmetic over a finite field.",
+  "wiki": "Rabin fingerprint",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hash-29"
+}

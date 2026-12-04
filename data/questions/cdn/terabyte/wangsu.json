@@ -1,0 +1,16 @@
+{
+  "name": "Wangsu",
+  "aliases": [
+    "Wangsu Science & Technology",
+    "ChinaNetCenter"
+  ],
+  "trap": false,
+  "desc": "Wangsu is a Chinese content delivery network and Internet data center services company.",
+  "wiki": "Wangsu Science & Technology",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cdn-25"
+}

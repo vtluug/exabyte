@@ -1,0 +1,15 @@
+{
+  "name": "ACRN",
+  "aliases": [
+    "ACRN hypervisor"
+  ],
+  "trap": false,
+  "desc": "ACRN is a lightweight reference hypervisor for embedded and IoT devices.",
+  "wiki": null,
+  "url": "https://projectacrn.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-28"
+}

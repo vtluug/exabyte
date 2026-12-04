@@ -1,0 +1,15 @@
+{
+  "name": "Windi CSS",
+  "aliases": [
+    "Windi"
+  ],
+  "trap": false,
+  "desc": "Windi CSS is a utility-first CSS framework that was retired in favor of UnoCSS.",
+  "wiki": null,
+  "url": "https://windicss.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cssframework-14"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "CDMA2000",
+  "aliases": [
+    "C2K",
+    "IMT-MC"
+  ],
+  "trap": false,
+  "desc": "CDMA2000 is a family of 3G mobile standards developed by 3GPP2 as a successor to cdmaOne.",
+  "wiki": "CDMA2000",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-27"
+}

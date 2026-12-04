@@ -1,0 +1,483 @@
+{
+  "categories": {
+    "hash": [
+      {
+        "name": "SHA-384",
+        "aliases": [],
+        "tier": 2,
+        "desc": "SHA-384 is a truncated variant of SHA-512 that produces a 384-bit digest.",
+        "wiki": "SHA-2",
+        "url": null
+      },
+      {
+        "name": "SHA-224",
+        "aliases": [],
+        "tier": 3,
+        "desc": "SHA-224 is a truncated variant of SHA-256 that produces a 224-bit digest.",
+        "wiki": "SHA-2",
+        "url": null
+      },
+      {
+        "name": "SHA-512/256",
+        "aliases": [],
+        "tier": 4,
+        "desc": "SHA-512/256 is a truncated SHA-512 variant that produces a 256-bit digest.",
+        "wiki": "SHA-2",
+        "url": null
+      },
+      {
+        "name": "MD4",
+        "aliases": [
+          "Message-Digest Algorithm 4"
+        ],
+        "tier": 4,
+        "desc": "MD4 is a 128-bit hash function designed by Ronald Rivest and a predecessor of MD5.",
+        "wiki": "MD4",
+        "url": null
+      },
+      {
+        "name": "SHAKE256",
+        "aliases": [],
+        "tier": 4,
+        "desc": "SHAKE256 is an extendable-output function in the SHA-3 family that can produce digests of any length.",
+        "wiki": "SHA-3",
+        "url": null
+      },
+      {
+        "name": "BLAKE",
+        "aliases": [
+          "BLAKE-256",
+          "BLAKE-512"
+        ],
+        "tier": 5,
+        "desc": "BLAKE is a cryptographic hash function that was a finalist in the NIST SHA-3 competition.",
+        "wiki": "BLAKE (hash function)",
+        "url": null
+      },
+      {
+        "name": "RIPEMD-128",
+        "aliases": [],
+        "tier": 5,
+        "desc": "RIPEMD-128 is a 128-bit variant of the RIPEMD cryptographic hash function.",
+        "wiki": "RIPEMD",
+        "url": null
+      },
+      {
+        "name": "CityHash",
+        "aliases": [],
+        "tier": 4,
+        "desc": "CityHash is a family of fast non-cryptographic hash functions developed by Google for strings.",
+        "wiki": null,
+        "url": "https://github.com/google/cityhash"
+      },
+      {
+        "name": "FarmHash",
+        "aliases": [],
+        "tier": 5,
+        "desc": "FarmHash is a family of non-cryptographic hash functions from Google that succeeds CityHash.",
+        "wiki": null,
+        "url": "https://github.com/google/farmhash"
+      },
+      {
+        "name": "Rabin fingerprint",
+        "aliases": [
+          "Rabin hash"
+        ],
+        "tier": 5,
+        "desc": "The Rabin fingerprint is a rolling hash function based on polynomial arithmetic over a finite field.",
+        "wiki": "Rabin fingerprint",
+        "url": null
+      }
+    ],
+    "packageformat": [
+      {
+        "name": "MSIX",
+        "aliases": [
+          "MSIX package"
+        ],
+        "tier": 3,
+        "desc": "MSIX is a Windows application package format introduced as a successor to MSI and APPX.",
+        "wiki": null,
+        "url": "https://learn.microsoft.com/en-us/windows/msix/overview"
+      },
+      {
+        "name": "APPX",
+        "aliases": [
+          "APPX package",
+          "Windows app package"
+        ],
+        "tier": 4,
+        "desc": "APPX is a Windows app package format used before MSIX for Store and UWP applications.",
+        "wiki": "Universal Windows Platform apps",
+        "url": null
+      },
+      {
+        "name": "PKG",
+        "aliases": [
+          "macOS package",
+          "Apple installer package"
+        ],
+        "tier": 3,
+        "desc": "PKG is Apple's installer package format used to distribute software for macOS.",
+        "wiki": "Package (macOS)",
+        "url": null
+      },
+      {
+        "name": "IPA",
+        "aliases": [
+          "iOS Package Archive"
+        ],
+        "tier": 3,
+        "desc": "IPA is the iOS application package format used to distribute apps for iPhone and iPad.",
+        "wiki": ".ipa",
+        "url": null
+      },
+      {
+        "name": "AAB",
+        "aliases": [
+          "Android App Bundle"
+        ],
+        "tier": 4,
+        "desc": "AAB is the Android App Bundle publishing format that Google Play uses to generate device-specific APKs.",
+        "wiki": "Android App Bundle",
+        "url": null
+      },
+      {
+        "name": "Bottle",
+        "aliases": [
+          "Homebrew bottle"
+        ],
+        "tier": 4,
+        "desc": "A Homebrew bottle is a binary package that contains compiled software ready for installation on macOS or Linux.",
+        "wiki": null,
+        "url": "https://docs.brew.sh/Bottles"
+      },
+      {
+        "name": "SIF",
+        "aliases": [
+          "Singularity Image Format",
+          "Apptainer image"
+        ],
+        "tier": 4,
+        "desc": "SIF is the Singularity Image Format used to package container images for Apptainer and Singularity.",
+        "wiki": null,
+        "url": "https://github.com/apptainer/sif"
+      },
+      {
+        "name": "FreeBSD package",
+        "aliases": [
+          "pkgng",
+          "FreeBSD pkg"
+        ],
+        "tier": 4,
+        "desc": "A FreeBSD package is a precompiled binary package installed and managed with pkg.",
+        "wiki": null,
+        "url": "https://docs.freebsd.org/en/books/handbook/ports/"
+      },
+      {
+        "name": "XBPS package",
+        "aliases": [
+          "Void Linux package"
+        ],
+        "tier": 5,
+        "desc": "An XBPS package is a binary package format used by Void Linux's X Binary Package System.",
+        "wiki": null,
+        "url": "https://docs.voidlinux.org/xbps/index.html"
+      },
+      {
+        "name": "MSM",
+        "aliases": [
+          "Windows merge module",
+          "merge module"
+        ],
+        "tier": 5,
+        "desc": "MSM is a Windows Installer merge module that packages shared components for inclusion in MSI installers.",
+        "wiki": null,
+        "url": "https://learn.microsoft.com/en-us/windows/win32/msi/merge-modules"
+      }
+    ],
+    "encoding": [
+      {
+        "name": "ISO-8859-2",
+        "aliases": [
+          "Latin-2"
+        ],
+        "tier": 3,
+        "desc": "ISO-8859-2 is an 8-bit character encoding for Central European languages such as Polish and Czech.",
+        "wiki": "ISO/IEC 8859-2",
+        "url": null
+      },
+      {
+        "name": "ISO-8859-15",
+        "aliases": [
+          "Latin-9"
+        ],
+        "tier": 3,
+        "desc": "ISO-8859-15 is an update to ISO-8859-1 that adds the euro sign and several other characters.",
+        "wiki": "ISO/IEC 8859-15",
+        "url": null
+      },
+      {
+        "name": "Windows-1250",
+        "aliases": [
+          "CP1250"
+        ],
+        "tier": 3,
+        "desc": "Windows-1250 is an 8-bit character encoding for Central European languages used on Windows.",
+        "wiki": "Windows-1250",
+        "url": null
+      },
+      {
+        "name": "CP437",
+        "aliases": [
+          "Code page 437",
+          "IBM437",
+          "OEM-US"
+        ],
+        "tier": 3,
+        "desc": "Code page 437 is the original IBM PC character encoding, including box-drawing and accented characters.",
+        "wiki": "Code page 437",
+        "url": null
+      },
+      {
+        "name": "CP850",
+        "aliases": [
+          "Code page 850",
+          "IBM850"
+        ],
+        "tier": 4,
+        "desc": "Code page 850 is an IBM PC character encoding for Western European languages.",
+        "wiki": "Code page 850",
+        "url": null
+      },
+      {
+        "name": "Windows-1256",
+        "aliases": [
+          "CP1256"
+        ],
+        "tier": 4,
+        "desc": "Windows-1256 is an 8-bit character encoding for Arabic used on Windows.",
+        "wiki": "Windows-1256",
+        "url": null
+      },
+      {
+        "name": "KOI8-U",
+        "aliases": [],
+        "tier": 4,
+        "desc": "KOI8-U is an 8-bit Cyrillic character encoding designed for Ukrainian.",
+        "wiki": "KOI8-U",
+        "url": null
+      },
+      {
+        "name": "TIS-620",
+        "aliases": [],
+        "tier": 4,
+        "desc": "TIS-620 is a Thai character encoding standard used for Thai text.",
+        "wiki": "Thai Industrial Standard 620-2533",
+        "url": null
+      },
+      {
+        "name": "Big5-HKSCS",
+        "aliases": [
+          "HKSCS"
+        ],
+        "tier": 5,
+        "desc": "Big5-HKSCS is a Big5 extension that adds Hong Kong supplementary characters.",
+        "wiki": "Hong Kong Supplementary Character Set",
+        "url": null
+      },
+      {
+        "name": "PETSCII",
+        "aliases": [],
+        "tier": 5,
+        "desc": "PETSCII is the character encoding used by Commodore 8-bit computers and their peripherals.",
+        "wiki": "PETSCII",
+        "url": null
+      }
+    ],
+    "sorting": [
+      {
+        "name": "Slowsort",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Slowsort is a humorous recursive sorting algorithm intentionally designed to be inefficient.",
+        "wiki": "Slowsort",
+        "url": null
+      },
+      {
+        "name": "Bead sort",
+        "aliases": [
+          "gravity sort"
+        ],
+        "tier": 5,
+        "desc": "Bead sort is a natural sorting algorithm that simulates gravity on beads to order numbers.",
+        "wiki": "Bead sort",
+        "url": null
+      },
+      {
+        "name": "Spaghetti sort",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Spaghetti sort is an analog sorting method that uses lengths of spaghetti to represent numbers.",
+        "wiki": "Spaghetti sort",
+        "url": null
+      },
+      {
+        "name": "Strand sort",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Strand sort repeatedly extracts increasing subsequences and merges them into a sorted list.",
+        "wiki": "Strand sort",
+        "url": null
+      },
+      {
+        "name": "Tournament sort",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Tournament sort builds a tournament tree to repeatedly select the smallest remaining element.",
+        "wiki": "Tournament sort",
+        "url": null
+      },
+      {
+        "name": "Samplesort",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Samplesort is a quicksort variant that chooses pivots from a sample of the input.",
+        "wiki": "Samplesort",
+        "url": null
+      },
+      {
+        "name": "Flashsort",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Flashsort is a distribution-based sorting algorithm that classifies elements into buckets by an estimated distribution.",
+        "wiki": "Flashsort",
+        "url": null
+      },
+      {
+        "name": "American flag sort",
+        "aliases": [],
+        "tier": 5,
+        "desc": "American flag sort is an in-place radix sort that distributes elements into buckets by digit.",
+        "wiki": "American flag sort",
+        "url": null
+      },
+      {
+        "name": "Burstsort",
+        "aliases": [],
+        "tier": 6,
+        "desc": "Burstsort is a string sorting algorithm that uses a burst trie to group strings by common prefixes.",
+        "wiki": "Burstsort",
+        "url": null
+      },
+      {
+        "name": "Batcher odd-even mergesort",
+        "aliases": [
+          "Batcher's odd-even mergesort",
+          "odd-even mergesort"
+        ],
+        "tier": 5,
+        "desc": "Batcher odd-even mergesort is a sorting network that merges sorted sequences using compare-exchange stages.",
+        "wiki": "Batcher odd–even mergesort",
+        "url": null
+      }
+    ],
+    "configformat": [
+      {
+        "name": "EditorConfig",
+        "aliases": [
+          "EditorConfig file"
+        ],
+        "tier": 3,
+        "desc": "EditorConfig is a file format for maintaining consistent coding styles across editors and IDEs.",
+        "wiki": "EditorConfig",
+        "url": null
+      },
+      {
+        "name": "S-expression",
+        "aliases": [
+          "sexp",
+          "S-expr"
+        ],
+        "tier": 4,
+        "desc": "An S-expression is a parenthesized symbolic expression format used for configuration in Lisp and Guix.",
+        "wiki": "S-expression",
+        "url": null
+      },
+      {
+        "name": "Starlark",
+        "aliases": [
+          "Skylark"
+        ],
+        "tier": 4,
+        "desc": "Starlark is a Python-like configuration language used by Bazel and other build tools.",
+        "wiki": "Starlark",
+        "url": null
+      },
+      {
+        "name": "Desktop entry",
+        "aliases": [
+          "desktop file"
+        ],
+        "tier": 4,
+        "desc": "A desktop entry is a configuration file format used by Linux desktop environments to launch applications.",
+        "wiki": null,
+        "url": "https://specifications.freedesktop.org/desktop-entry-spec/latest/"
+      },
+      {
+        "name": "Bicep",
+        "aliases": [],
+        "tier": 4,
+        "desc": "Bicep is a declarative configuration language for deploying Azure resources.",
+        "wiki": null,
+        "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview"
+      },
+      {
+        "name": "Nickel",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Nickel is a configuration language with gradual typing and programmable defaults.",
+        "wiki": null,
+        "url": "https://nickel-lang.org/"
+      },
+      {
+        "name": "Hjson",
+        "aliases": [
+          "Human JSON"
+        ],
+        "tier": 5,
+        "desc": "Hjson is a human-friendly JSON syntax that adds comments, optional quotes, and multiline strings.",
+        "wiki": null,
+        "url": "https://hjson.github.io/"
+      },
+      {
+        "name": "RON",
+        "aliases": [
+          "Rusty Object Notation"
+        ],
+        "tier": 5,
+        "desc": "RON is a Rust-oriented data format that resembles JSON but supports Rust syntax.",
+        "wiki": null,
+        "url": "https://github.com/ron-rs/ron"
+      },
+      {
+        "name": "Kconfig",
+        "aliases": [],
+        "tier": 5,
+        "desc": "Kconfig is a configuration language used to define build-time options for the Linux kernel and other projects.",
+        "wiki": null,
+        "url": "https://www.kernel.org/doc/html/latest/kbuild/kconfig-language.html"
+      },
+      {
+        "name": "KCL",
+        "aliases": [
+          "Kusion Configuration Language"
+        ],
+        "tier": 6,
+        "desc": "KCL is a constraint-based configuration language for cloud-native infrastructure.",
+        "wiki": null,
+        "url": "https://kcl-lang.io/"
+      }
+    ]
+  }
+}

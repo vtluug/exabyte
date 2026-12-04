@@ -1,0 +1,17 @@
+{
+  "name": "EVC",
+  "aliases": [
+    "Essential Video Coding",
+    "MPEG-5 Part 1",
+    "MPEG-5 EVC"
+  ],
+  "trap": false,
+  "desc": "MPEG-5 EVC is an ISO/IEC video coding standard with a royalty-free baseline subset.",
+  "wiki": "Essential Video Coding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videocodec-28"
+}

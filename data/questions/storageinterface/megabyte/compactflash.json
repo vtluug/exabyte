@@ -1,0 +1,16 @@
+{
+  "name": "CompactFlash",
+  "aliases": [
+    "CF card",
+    "CF"
+  ],
+  "trap": false,
+  "desc": "CompactFlash is a flash memory card standard that uses a parallel ATA-compatible interface.",
+  "wiki": "CompactFlash",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "storageinterface-11"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "EDN",
+  "aliases": [
+    "Extensible Data Notation",
+    "Clojure EDN"
+  ],
+  "trap": false,
+  "desc": "EDN is an extensible data notation used by Clojure for representing data and configuration.",
+  "wiki": null,
+  "url": "https://github.com/edn-format/edn",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "serialization-29"
+}

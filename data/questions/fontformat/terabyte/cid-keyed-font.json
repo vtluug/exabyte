@@ -1,0 +1,15 @@
+{
+  "name": "CID-keyed font",
+  "aliases": [
+    "CID font"
+  ],
+  "trap": false,
+  "desc": "CID-keyed fonts are PostScript fonts that use character identifiers to support very large glyph sets.",
+  "wiki": "PostScript fonts",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "fontformat-20"
+}

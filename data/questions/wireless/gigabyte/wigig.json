@@ -1,0 +1,15 @@
+{
+  "name": "WiGig",
+  "aliases": [
+    "60 GHz Wi-Fi"
+  ],
+  "trap": false,
+  "desc": "WiGig is a set of 60 GHz wireless network protocols that includes IEEE 802.11ad and 802.11ay.",
+  "wiki": "WiGig",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-31"
+}

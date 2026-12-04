@@ -1,0 +1,13 @@
+{
+  "name": "YARD",
+  "aliases": [],
+  "trap": false,
+  "desc": "YARD is a documentation generator for the Ruby programming language.",
+  "wiki": "YARD (software)",
+  "url": "https://yardoc.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-26"
+}

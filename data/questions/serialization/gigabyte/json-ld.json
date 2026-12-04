@@ -1,0 +1,16 @@
+{
+  "name": "JSON-LD",
+  "aliases": [
+    "JavaScript Object Notation for Linked Data",
+    "JSON for Linked Data"
+  ],
+  "trap": false,
+  "desc": "JSON-LD is a JSON-based format for serializing linked data using a shared context.",
+  "wiki": "JSON-LD",
+  "url": "https://www.w3.org/TR/json-ld11/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "serialization-22"
+}

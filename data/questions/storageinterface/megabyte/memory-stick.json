@@ -1,0 +1,15 @@
+{
+  "name": "Memory Stick",
+  "aliases": [
+    "Sony Memory Stick"
+  ],
+  "trap": false,
+  "desc": "Memory Stick is a proprietary Sony flash memory card family used in cameras and portable devices.",
+  "wiki": "Memory Stick",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "storageinterface-18"
+}

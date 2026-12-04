@@ -1,0 +1,15 @@
+{
+  "name": "Big5-HKSCS",
+  "aliases": [
+    "HKSCS"
+  ],
+  "trap": false,
+  "desc": "Big5-HKSCS is a Big5 extension that adds Hong Kong supplementary characters.",
+  "wiki": "Hong Kong Supplementary Character Set",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-28"
+}

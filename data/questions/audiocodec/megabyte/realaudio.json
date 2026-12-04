@@ -1,0 +1,15 @@
+{
+  "name": "RealAudio",
+  "aliases": [
+    "RealNetworks RealAudio"
+  ],
+  "trap": false,
+  "desc": "RealAudio is a proprietary audio codec family from RealNetworks used for streaming media.",
+  "wiki": "RealAudio",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "audiocodec-19"
+}

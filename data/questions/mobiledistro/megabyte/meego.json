@@ -1,0 +1,15 @@
+{
+  "name": "MeeGo",
+  "aliases": [
+    "MeeGo OS"
+  ],
+  "trap": false,
+  "desc": "MeeGo is a discontinued Linux-based mobile operating system created by Nokia and Intel.",
+  "wiki": "MeeGo",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mobiledistro-26"
+}

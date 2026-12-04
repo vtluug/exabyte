@@ -1,0 +1,15 @@
+{
+  "name": "WDDX",
+  "aliases": [
+    "Web Distributed Data Exchange"
+  ],
+  "trap": false,
+  "desc": "WDDX is an XML-based format for exchanging complex data structures between applications.",
+  "wiki": "WDDX",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "serialization-34"
+}

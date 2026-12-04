@@ -1,0 +1,13 @@
+{
+  "name": "Nickel",
+  "aliases": [],
+  "trap": false,
+  "desc": "Nickel is a configuration language with gradual typing and programmable defaults.",
+  "wiki": null,
+  "url": "https://nickel-lang.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "configformat-27"
+}

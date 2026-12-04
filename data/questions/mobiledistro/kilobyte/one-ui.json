@@ -1,0 +1,15 @@
+{
+  "name": "One UI",
+  "aliases": [
+    "Samsung One UI"
+  ],
+  "trap": false,
+  "desc": "One UI is Samsung Electronics' Android-based user interface used on Galaxy phones, tablets, and watches.",
+  "wiki": "One UI",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mobiledistro-9"
+}

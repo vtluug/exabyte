@@ -1,0 +1,15 @@
+{
+  "name": "ColorOS",
+  "aliases": [
+    "Oppo ColorOS"
+  ],
+  "trap": false,
+  "desc": "ColorOS is Oppo's Android-based user interface for its smartphones and tablets.",
+  "wiki": "ColorOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mobiledistro-3"
+}

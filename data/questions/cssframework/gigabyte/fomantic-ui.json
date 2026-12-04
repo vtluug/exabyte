@@ -1,0 +1,15 @@
+{
+  "name": "Fomantic UI",
+  "aliases": [
+    "Fomantic"
+  ],
+  "trap": false,
+  "desc": "Fomantic UI is a community-maintained fork of Semantic UI.",
+  "wiki": null,
+  "url": "https://fomantic-ui.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cssframework-19"
+}

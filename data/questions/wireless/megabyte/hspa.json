@@ -1,0 +1,15 @@
+{
+  "name": "HSPA",
+  "aliases": [
+    "High Speed Packet Access"
+  ],
+  "trap": false,
+  "desc": "HSPA is a 3G mobile protocol that extends UMTS with high-speed downlink and uplink packet access.",
+  "wiki": "High Speed Packet Access",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-16"
+}

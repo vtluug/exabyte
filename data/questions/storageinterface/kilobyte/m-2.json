@@ -1,0 +1,16 @@
+{
+  "name": "M.2",
+  "aliases": [
+    "NGFF",
+    "Next Generation Form Factor"
+  ],
+  "trap": false,
+  "desc": "M.2 is a compact expansion slot standard widely used for NVMe and SATA solid-state drives.",
+  "wiki": "M.2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "storageinterface-3"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Huffyuv",
+  "aliases": [],
+  "trap": false,
+  "desc": "Huffyuv is a lossless video codec designed for fast capture and editing.",
+  "wiki": "Huffyuv",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videocodec-22"
+}

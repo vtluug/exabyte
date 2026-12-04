@@ -1,0 +1,16 @@
+{
+  "name": "Non-volatile random-access memory",
+  "aliases": [
+    "NVRAM",
+    "nonvolatile RAM"
+  ],
+  "trap": false,
+  "desc": "NVRAM is random-access memory that retains its stored data when power is removed.",
+  "wiki": "Non-volatile random-access memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "memory-22"
+}

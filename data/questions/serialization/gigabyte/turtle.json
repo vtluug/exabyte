@@ -1,0 +1,16 @@
+{
+  "name": "Turtle",
+  "aliases": [
+    "Terse RDF Triple Language",
+    "TTL"
+  ],
+  "trap": false,
+  "desc": "Turtle is a compact text syntax for serializing RDF graphs.",
+  "wiki": "Turtle (syntax)",
+  "url": "https://www.w3.org/TR/turtle/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "serialization-27"
+}

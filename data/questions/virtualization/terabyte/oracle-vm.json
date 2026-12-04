@@ -1,0 +1,16 @@
+{
+  "name": "Oracle VM",
+  "aliases": [
+    "Oracle VM Server for x86",
+    "Oracle VM Server"
+  ],
+  "trap": false,
+  "desc": "Oracle VM Server for x86 is Oracle's Xen-based server virtualization platform for Windows, Linux, and Solaris guests.",
+  "wiki": "Oracle VM Server for x86",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-25"
+}

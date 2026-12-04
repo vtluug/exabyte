@@ -1,0 +1,16 @@
+{
+  "name": "CERT record",
+  "aliases": [
+    "CERT",
+    "Certificate record"
+  ],
+  "trap": false,
+  "desc": "The CERT record stores certificates and related certificate revocation data in the DNS.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4398",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-23"
+}

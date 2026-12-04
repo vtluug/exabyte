@@ -1,0 +1,16 @@
+{
+  "name": "Multiple master",
+  "aliases": [
+    "MM fonts",
+    "Adobe Multiple Master"
+  ],
+  "trap": false,
+  "desc": "Multiple master is an Adobe Type 1 font format that interpolates between design axes.",
+  "wiki": "Multiple master fonts",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "fontformat-12"
+}

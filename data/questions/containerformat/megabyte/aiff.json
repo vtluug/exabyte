@@ -1,0 +1,16 @@
+{
+  "name": "AIFF",
+  "aliases": [
+    "Audio Interchange File Format",
+    "AIFF-C"
+  ],
+  "trap": false,
+  "desc": "AIFF is an Apple audio container format based on the IFF structure, often used on macOS.",
+  "wiki": "Audio Interchange File Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "containerformat-11"
+}

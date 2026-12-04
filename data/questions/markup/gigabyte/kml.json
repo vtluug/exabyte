@@ -1,0 +1,15 @@
+{
+  "name": "KML",
+  "aliases": [
+    "Keyhole Markup Language"
+  ],
+  "trap": false,
+  "desc": "Keyhole Markup Language is an XML notation for expressing geographic annotation and visualization in map and Earth browsers.",
+  "wiki": "Keyhole Markup Language",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "markup-16"
+}

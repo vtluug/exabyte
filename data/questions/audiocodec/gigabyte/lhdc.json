@@ -1,0 +1,16 @@
+{
+  "name": "LHDC",
+  "aliases": [
+    "Low Latency High-Definition Audio Codec",
+    "Savitech LHDC"
+  ],
+  "trap": false,
+  "desc": "LHDC is a high-resolution Bluetooth audio codec developed by Savitech.",
+  "wiki": "LHDC (codec)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "audiocodec-25"
+}

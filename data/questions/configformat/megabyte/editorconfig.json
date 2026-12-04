@@ -1,0 +1,15 @@
+{
+  "name": "EditorConfig",
+  "aliases": [
+    "EditorConfig file"
+  ],
+  "trap": false,
+  "desc": "EditorConfig is a file format for maintaining consistent coding styles across editors and IDEs.",
+  "wiki": "EditorConfig",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "configformat-10"
+}

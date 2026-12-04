@@ -1,0 +1,16 @@
+{
+  "name": "AFSDB record",
+  "aliases": [
+    "AFSDB",
+    "AFS Database record"
+  ],
+  "trap": false,
+  "desc": "The AFSDB record locates an AFS database server for a domain.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1183",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-33"
+}

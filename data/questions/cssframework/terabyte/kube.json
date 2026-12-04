@@ -1,0 +1,15 @@
+{
+  "name": "Kube",
+  "aliases": [
+    "Kube CSS"
+  ],
+  "trap": false,
+  "desc": "Kube is a minimalist CSS framework created by Imperavi.",
+  "wiki": null,
+  "url": "https://github.com/imperavi/kube",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cssframework-31"
+}

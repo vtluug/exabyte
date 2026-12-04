@@ -1,0 +1,15 @@
+{
+  "name": "Dirac",
+  "aliases": [
+    "BBC Dirac"
+  ],
+  "trap": false,
+  "desc": "Dirac is a royalty-free video codec developed by BBC Research and Development.",
+  "wiki": "Dirac (video compression format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videocodec-18"
+}

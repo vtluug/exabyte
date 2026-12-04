@@ -1,0 +1,15 @@
+{
+  "name": "TrueDoc",
+  "aliases": [
+    "Bitstream TrueDoc"
+  ],
+  "trap": false,
+  "desc": "TrueDoc is a compact outline font format developed by Bitstream for embedding fonts in web pages.",
+  "wiki": "TrueDoc",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "fontformat-22"
+}

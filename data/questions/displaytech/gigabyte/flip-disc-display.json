@@ -1,0 +1,16 @@
+{
+  "name": "Flip-disc display",
+  "aliases": [
+    "flip-dot display",
+    "flip-dot"
+  ],
+  "trap": false,
+  "desc": "A flip-disc display turns small two-color magnetic discs to show text and simple patterns.",
+  "wiki": "Flip-disc display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "displaytech-22"
+}

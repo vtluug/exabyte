@@ -1,0 +1,15 @@
+{
+  "name": "Huawei Cloud CDN",
+  "aliases": [
+    "Huawei CDN"
+  ],
+  "trap": false,
+  "desc": "Huawei Cloud CDN is a content delivery network service offered by Huawei Cloud.",
+  "wiki": null,
+  "url": "https://www.huaweicloud.com/product/cdn.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cdn-18"
+}

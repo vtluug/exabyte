@@ -1,0 +1,16 @@
+{
+  "name": "FreeBSD package",
+  "aliases": [
+    "pkgng",
+    "FreeBSD pkg"
+  ],
+  "trap": false,
+  "desc": "A FreeBSD package is a precompiled binary package installed and managed with pkg.",
+  "wiki": null,
+  "url": "https://docs.freebsd.org/en/books/handbook/ports/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-27"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Palm OS",
+  "aliases": [
+    "Garnet OS"
+  ],
+  "trap": false,
+  "desc": "Palm OS is a discontinued mobile operating system for PDAs and smartphones, later known as Garnet OS.",
+  "wiki": "Palm OS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mobiledistro-31"
+}

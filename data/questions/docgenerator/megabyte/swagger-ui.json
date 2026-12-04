@@ -1,0 +1,15 @@
+{
+  "name": "Swagger UI",
+  "aliases": [
+    "Swagger"
+  ],
+  "trap": false,
+  "desc": "Swagger UI is a tool that generates interactive documentation from OpenAPI definitions.",
+  "wiki": null,
+  "url": "https://swagger.io/tools/swagger-ui/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-14"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "TSIG record",
+  "aliases": [
+    "TSIG",
+    "Transaction Signature record"
+  ],
+  "trap": false,
+  "desc": "The TSIG record authenticates DNS messages between servers using a shared secret key.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc8945",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-31"
+}

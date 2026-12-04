@@ -1,0 +1,15 @@
+{
+  "name": "Microsoft Network Monitor",
+  "aliases": [
+    "Netmon"
+  ],
+  "trap": false,
+  "desc": "Microsoft Network Monitor was a deprecated Windows packet analyzer for capturing and decoding network traffic.",
+  "wiki": "Microsoft Network Monitor",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packetanalyzer-20"
+}

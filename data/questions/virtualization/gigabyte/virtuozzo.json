@@ -1,0 +1,15 @@
+{
+  "name": "Virtuozzo",
+  "aliases": [
+    "Virtuozzo Containers"
+  ],
+  "trap": false,
+  "desc": "Virtuozzo is a commercial virtualization platform for containers and virtual machines used by hosting providers.",
+  "wiki": "Virtuozzo (company)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-19"
+}

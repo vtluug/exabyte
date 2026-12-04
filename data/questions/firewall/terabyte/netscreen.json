@@ -1,0 +1,16 @@
+{
+  "name": "NetScreen",
+  "aliases": [
+    "Juniper NetScreen",
+    "NetScreen firewall"
+  ],
+  "trap": false,
+  "desc": "NetScreen was a line of high-performance firewall and VPN appliances later acquired by Juniper Networks.",
+  "wiki": "NetScreen Technologies",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "firewall-31"
+}

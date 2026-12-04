@@ -1,0 +1,16 @@
+{
+  "name": "Electroluminescent display",
+  "aliases": [
+    "ELD",
+    "electroluminescent panel"
+  ],
+  "trap": false,
+  "desc": "An electroluminescent display produces light by exciting a phosphor with an alternating electric field.",
+  "wiki": "Electroluminescent display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "displaytech-20"
+}

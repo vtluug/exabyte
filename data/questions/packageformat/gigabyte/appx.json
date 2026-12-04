@@ -1,0 +1,16 @@
+{
+  "name": "APPX",
+  "aliases": [
+    "APPX package",
+    "Windows app package"
+  ],
+  "trap": false,
+  "desc": "APPX is a Windows app package format used before MSIX for Store and UWP applications.",
+  "wiki": "Universal Windows Platform apps",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-22"
+}

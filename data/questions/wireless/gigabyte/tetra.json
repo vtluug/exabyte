@@ -1,0 +1,16 @@
+{
+  "name": "TETRA",
+  "aliases": [
+    "Terrestrial Trunked Radio",
+    "Trans-European Trunked Radio"
+  ],
+  "trap": false,
+  "desc": "TETRA is a European trunked radio standard used by emergency services and professional mobile networks.",
+  "wiki": "TETRA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-30"
+}

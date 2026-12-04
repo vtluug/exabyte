@@ -1,0 +1,15 @@
+{
+  "name": "Gumby Framework",
+  "aliases": [
+    "Gumby"
+  ],
+  "trap": false,
+  "desc": "Gumby Framework is a responsive CSS framework built with Sass.",
+  "wiki": null,
+  "url": "https://github.com/GumbyFramework/Gumby",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cssframework-20"
+}

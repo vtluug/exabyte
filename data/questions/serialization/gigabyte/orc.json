@@ -1,0 +1,16 @@
+{
+  "name": "ORC",
+  "aliases": [
+    "Apache ORC",
+    "Optimized Row Columnar"
+  ],
+  "trap": false,
+  "desc": "Apache ORC is a columnar storage format optimized for large analytical workloads.",
+  "wiki": "Apache ORC",
+  "url": "https://orc.apache.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "serialization-24"
+}

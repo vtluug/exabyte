@@ -1,0 +1,13 @@
+{
+  "name": "FarmHash",
+  "aliases": [],
+  "trap": false,
+  "desc": "FarmHash is a family of non-cryptographic hash functions from Google that succeeds CityHash.",
+  "wiki": null,
+  "url": "https://github.com/google/farmhash",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hash-26"
+}

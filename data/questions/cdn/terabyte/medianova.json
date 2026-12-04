@@ -1,0 +1,15 @@
+{
+  "name": "Medianova",
+  "aliases": [
+    "Medianova CDN"
+  ],
+  "trap": false,
+  "desc": "Medianova is a Turkish content delivery network and edge security provider.",
+  "wiki": null,
+  "url": "https://www.medianova.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cdn-24"
+}

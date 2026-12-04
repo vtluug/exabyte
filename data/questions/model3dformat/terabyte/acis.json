@@ -1,0 +1,16 @@
+{
+  "name": "ACIS",
+  "aliases": [
+    "SAT",
+    "ACIS SAT"
+  ],
+  "trap": false,
+  "desc": "ACIS is a 3D geometric modeling kernel that stores solid models in the SAT file format.",
+  "wiki": "ACIS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "model3dformat-21"
+}

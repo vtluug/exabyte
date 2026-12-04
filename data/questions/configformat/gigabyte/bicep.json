@@ -1,0 +1,13 @@
+{
+  "name": "Bicep",
+  "aliases": [],
+  "trap": false,
+  "desc": "Bicep is a declarative configuration language for deploying Azure resources.",
+  "wiki": null,
+  "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "configformat-15"
+}

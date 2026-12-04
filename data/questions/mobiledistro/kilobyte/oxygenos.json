@@ -1,0 +1,15 @@
+{
+  "name": "OxygenOS",
+  "aliases": [
+    "OnePlus OxygenOS"
+  ],
+  "trap": false,
+  "desc": "OxygenOS is an Android-based operating system developed by OnePlus for its smartphones.",
+  "wiki": "OxygenOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mobiledistro-10"
+}

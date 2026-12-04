@@ -1,0 +1,16 @@
+{
+  "name": "Bink Video",
+  "aliases": [
+    "Bink",
+    "BIK"
+  ],
+  "trap": false,
+  "desc": "Bink Video is a proprietary container and codec used for video playback in many video games.",
+  "wiki": "Bink Video",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "containerformat-16"
+}

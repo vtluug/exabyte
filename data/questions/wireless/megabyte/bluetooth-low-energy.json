@@ -1,0 +1,17 @@
+{
+  "name": "Bluetooth Low Energy",
+  "aliases": [
+    "BLE",
+    "Bluetooth LE",
+    "Bluetooth Smart"
+  ],
+  "trap": false,
+  "desc": "Bluetooth Low Energy is a low-power wireless personal area network technology from the Bluetooth SIG.",
+  "wiki": "Bluetooth Low Energy",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-10"
+}

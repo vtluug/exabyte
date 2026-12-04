@@ -1,0 +1,15 @@
+{
+  "name": "application/cbor",
+  "aliases": [
+    "CBOR"
+  ],
+  "trap": false,
+  "desc": "application/cbor is the MIME type for Concise Binary Object Representation data.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc8949",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-24"
+}

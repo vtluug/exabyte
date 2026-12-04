@@ -1,0 +1,16 @@
+{
+  "name": "Content-addressable memory",
+  "aliases": [
+    "CAM",
+    "associative memory"
+  ],
+  "trap": false,
+  "desc": "Content-addressable memory searches all stored entries in parallel and returns matches by content rather than address.",
+  "wiki": "Content-addressable memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "memory-28"
+}

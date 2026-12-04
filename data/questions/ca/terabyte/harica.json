@@ -1,0 +1,15 @@
+{
+  "name": "HARICA",
+  "aliases": [
+    "Hellenic Academic and Research Institutions Certification Authority"
+  ],
+  "trap": false,
+  "desc": "HARICA is the Greek academic and research institutions certificate authority.",
+  "wiki": null,
+  "url": "https://www.harica.gr/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-23"
+}

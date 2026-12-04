@@ -1,0 +1,16 @@
+{
+  "name": "Norton Personal Firewall",
+  "aliases": [
+    "Norton Firewall",
+    "Symantec Norton Personal Firewall"
+  ],
+  "trap": false,
+  "desc": "Norton Personal Firewall was a discontinued Symantec firewall with ad blocking and application control.",
+  "wiki": "Norton Personal Firewall",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "firewall-32"
+}

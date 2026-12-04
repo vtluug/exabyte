@@ -1,0 +1,15 @@
+{
+  "name": "GML",
+  "aliases": [
+    "Geography Markup Language"
+  ],
+  "trap": false,
+  "desc": "Geography Markup Language is an Open Geospatial Consortium XML grammar for expressing geographic features.",
+  "wiki": "Geography Markup Language",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "markup-25"
+}

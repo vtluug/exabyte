@@ -1,0 +1,15 @@
+{
+  "name": "Actalis",
+  "aliases": [
+    "Actalis S.p.A."
+  ],
+  "trap": false,
+  "desc": "Actalis is an Italian certificate authority and digital trust services provider.",
+  "wiki": null,
+  "url": "https://www.actalis.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-13"
+}

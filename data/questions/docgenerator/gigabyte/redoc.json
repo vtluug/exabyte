@@ -1,0 +1,13 @@
+{
+  "name": "Redoc",
+  "aliases": [],
+  "trap": false,
+  "desc": "Redoc is an OpenAPI documentation generator maintained by Redocly.",
+  "wiki": null,
+  "url": "https://redocly.com/redoc",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-22"
+}

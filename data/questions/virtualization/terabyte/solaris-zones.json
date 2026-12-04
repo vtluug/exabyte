@@ -1,0 +1,16 @@
+{
+  "name": "Solaris Zones",
+  "aliases": [
+    "Solaris Containers",
+    "Zones"
+  ],
+  "trap": false,
+  "desc": "Solaris Zones is an operating system-level virtualization feature of Solaris for x86 and SPARC systems.",
+  "wiki": "Solaris Containers",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-27"
+}

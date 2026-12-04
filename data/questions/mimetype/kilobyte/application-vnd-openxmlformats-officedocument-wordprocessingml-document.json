@@ -1,0 +1,16 @@
+{
+  "name": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "aliases": [
+    "DOCX",
+    "Word Open XML document"
+  ],
+  "trap": false,
+  "desc": "application/vnd.openxmlformats-officedocument.wordprocessingml.document is the MIME type for Word Open XML documents.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-13"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Monkey's Audio",
+  "aliases": [
+    "APE",
+    "Monkey's Audio Codec"
+  ],
+  "trap": false,
+  "desc": "Monkey's Audio is a lossless audio codec that uses the APE file format.",
+  "wiki": "Monkey's Audio",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "audiocodec-26"
+}

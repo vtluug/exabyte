@@ -1,0 +1,15 @@
+{
+  "name": "XDR",
+  "aliases": [
+    "External Data Representation"
+  ],
+  "trap": false,
+  "desc": "XDR is a standard binary format for encoding data across different computer architectures.",
+  "wiki": "External Data Representation",
+  "url": "https://www.rfc-editor.org/rfc/rfc4506",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "serialization-28"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bottle",
+  "aliases": [
+    "Homebrew bottle"
+  ],
+  "trap": false,
+  "desc": "A Homebrew bottle is a binary package that contains compiled software ready for installation on macOS or Linux.",
+  "wiki": null,
+  "url": "https://docs.brew.sh/Bottles",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-23"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Cloud Hypervisor",
+  "aliases": [
+    "CloudHypervisor"
+  ],
+  "trap": false,
+  "desc": "Cloud Hypervisor is an open-source Rust-based virtual machine monitor for running modern cloud workloads.",
+  "wiki": null,
+  "url": "https://www.cloudhypervisor.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-21"
+}

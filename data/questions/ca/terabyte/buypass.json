@@ -1,0 +1,15 @@
+{
+  "name": "Buypass",
+  "aliases": [
+    "Buypass AS"
+  ],
+  "trap": false,
+  "desc": "Buypass is a Norwegian certificate authority and digital identity provider.",
+  "wiki": null,
+  "url": "https://www.buypass.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-18"
+}

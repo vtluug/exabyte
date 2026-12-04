@@ -1,0 +1,13 @@
+{
+  "name": "SEARCH",
+  "aliases": [],
+  "trap": false,
+  "desc": "SEARCH is a WebDAV method that queries a collection for resources matching search criteria.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc5323",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "httpmethod-21"
+}

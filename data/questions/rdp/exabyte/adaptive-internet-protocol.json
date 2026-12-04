@@ -1,0 +1,16 @@
+{
+  "name": "Adaptive Internet Protocol",
+  "aliases": [
+    "AIP",
+    "Tarantella AIP"
+  ],
+  "trap": false,
+  "desc": "Adaptive Internet Protocol is a multi-channel remote display protocol used by Tarantella and Oracle Secure Global Desktop.",
+  "wiki": "Adaptive Internet Protocol",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "rdp-21"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Proxyman",
+  "aliases": [],
+  "trap": false,
+  "desc": "Proxyman is a cross-platform HTTP debugging proxy for capturing and inspecting traffic from apps and devices.",
+  "wiki": null,
+  "url": "https://proxyman.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packetanalyzer-27"
+}

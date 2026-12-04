@@ -1,0 +1,16 @@
+{
+  "name": "SMIMEA record",
+  "aliases": [
+    "SMIMEA",
+    "S/MIME cert association record"
+  ],
+  "trap": false,
+  "desc": "The SMIMEA record associates an S/MIME certificate with a domain name or email address.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc8162",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-35"
+}

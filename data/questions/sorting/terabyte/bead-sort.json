@@ -1,0 +1,15 @@
+{
+  "name": "Bead sort",
+  "aliases": [
+    "gravity sort"
+  ],
+  "trap": false,
+  "desc": "Bead sort is a natural sorting algorithm that simulates gravity on beads to order numbers.",
+  "wiki": "Bead sort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-26"
+}

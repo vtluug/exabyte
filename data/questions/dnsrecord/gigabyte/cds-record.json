@@ -1,0 +1,16 @@
+{
+  "name": "CDS record",
+  "aliases": [
+    "CDS",
+    "Child DS record"
+  ],
+  "trap": false,
+  "desc": "The CDS record publishes a child zone's DS record so the parent can update its DNSSEC delegation.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc7344",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-22"
+}

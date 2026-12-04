@@ -1,0 +1,15 @@
+{
+  "name": "BelugaCDN",
+  "aliases": [
+    "Beluga"
+  ],
+  "trap": false,
+  "desc": "BelugaCDN is a content delivery network provider focused on pay-as-you-go streaming and website delivery.",
+  "wiki": null,
+  "url": "https://www.belugacdn.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cdn-22"
+}

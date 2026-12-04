@@ -1,0 +1,15 @@
+{
+  "name": "Textile",
+  "aliases": [
+    "Textile markup"
+  ],
+  "trap": false,
+  "desc": "Textile is a lightweight markup language that converts plain text into structured HTML.",
+  "wiki": "Textile (markup language)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "markup-19"
+}

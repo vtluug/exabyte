@@ -1,0 +1,15 @@
+{
+  "name": "AAB",
+  "aliases": [
+    "Android App Bundle"
+  ],
+  "trap": false,
+  "desc": "AAB is the Android App Bundle publishing format that Google Play uses to generate device-specific APKs.",
+  "wiki": "Android App Bundle",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-21"
+}

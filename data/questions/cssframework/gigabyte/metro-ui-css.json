@@ -1,0 +1,16 @@
+{
+  "name": "Metro UI CSS",
+  "aliases": [
+    "Metro UI",
+    "Metro CSS"
+  ],
+  "trap": false,
+  "desc": "Metro UI CSS is a CSS framework for building Windows Metro-style interfaces.",
+  "wiki": null,
+  "url": "https://metroui.org.ua/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cssframework-21"
+}

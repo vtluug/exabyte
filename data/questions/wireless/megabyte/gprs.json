@@ -1,0 +1,15 @@
+{
+  "name": "GPRS",
+  "aliases": [
+    "General Packet Radio Service"
+  ],
+  "trap": false,
+  "desc": "GPRS is a 2G mobile data standard that provides packet-switched data service on GSM networks.",
+  "wiki": "GPRS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-14"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bubble memory",
+  "aliases": [
+    "magnetic bubble memory"
+  ],
+  "trap": false,
+  "desc": "Bubble memory stored data as magnetic domains moving through a thin garnet film, an alternative to disk.",
+  "wiki": "Bubble memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "memory-27"
+}

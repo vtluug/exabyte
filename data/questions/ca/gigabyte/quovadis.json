@@ -1,0 +1,15 @@
+{
+  "name": "QuoVadis",
+  "aliases": [
+    "QuoVadis CA"
+  ],
+  "trap": false,
+  "desc": "QuoVadis is a Swiss certificate authority that is now part of DigiCert.",
+  "wiki": null,
+  "url": "https://www.quovadisglobal.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-17"
+}

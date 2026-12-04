@@ -1,0 +1,16 @@
+{
+  "name": "Hypercube topology",
+  "aliases": [
+    "hypercube",
+    "hypercube network"
+  ],
+  "trap": false,
+  "desc": "A hypercube topology links nodes across the edges of an n-dimensional cube, giving each node n neighbors.",
+  "wiki": "Hypercube internetwork topology",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "topology-15"
+}

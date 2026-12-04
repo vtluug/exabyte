@@ -1,0 +1,15 @@
+{
+  "name": "EDGE",
+  "aliases": [
+    "Enhanced Data rates for GSM Evolution"
+  ],
+  "trap": false,
+  "desc": "EDGE is a 2G digital mobile standard that upgrades GPRS with higher packet data rates.",
+  "wiki": "EDGE (telecommunication)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-13"
+}

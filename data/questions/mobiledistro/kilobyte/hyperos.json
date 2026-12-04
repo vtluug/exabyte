@@ -1,0 +1,15 @@
+{
+  "name": "HyperOS",
+  "aliases": [
+    "Xiaomi HyperOS"
+  ],
+  "trap": false,
+  "desc": "Xiaomi HyperOS is Xiaomi's Android-based operating system that replaced MIUI.",
+  "wiki": "Xiaomi HyperOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mobiledistro-7"
+}

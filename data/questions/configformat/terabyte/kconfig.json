@@ -1,0 +1,13 @@
+{
+  "name": "Kconfig",
+  "aliases": [],
+  "trap": false,
+  "desc": "Kconfig is a configuration language used to define build-time options for the Linux kernel and other projects.",
+  "wiki": null,
+  "url": "https://www.kernel.org/doc/html/latest/kbuild/kconfig-language.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "configformat-25"
+}

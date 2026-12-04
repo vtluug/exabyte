@@ -1,0 +1,15 @@
+{
+  "name": "LC3",
+  "aliases": [
+    "Low Complexity Communication Codec"
+  ],
+  "trap": false,
+  "desc": "LC3 is a royalty-free Bluetooth audio codec specified by the Bluetooth SIG for LE Audio.",
+  "wiki": "LC3 (codec)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "audiocodec-16"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Zopfli",
+  "aliases": [
+    "Zopfli compression"
+  ],
+  "trap": false,
+  "desc": "Zopfli is a DEFLATE-compatible compressor that produces smaller output at the cost of speed.",
+  "wiki": "Zopfli",
+  "url": "https://github.com/google/zopfli",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "compression-29"
+}

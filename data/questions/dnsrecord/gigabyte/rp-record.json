@@ -1,0 +1,16 @@
+{
+  "name": "RP record",
+  "aliases": [
+    "RP",
+    "Responsible Person record"
+  ],
+  "trap": false,
+  "desc": "The RP record identifies the responsible person for a domain or DNS zone.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc1183",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-29"
+}

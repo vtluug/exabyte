@@ -1,0 +1,15 @@
+{
+  "name": "pydoc",
+  "aliases": [
+    "Python pydoc"
+  ],
+  "trap": false,
+  "desc": "pydoc is Python's built-in documentation generator and online help system.",
+  "wiki": "Pydoc",
+  "url": "https://docs.python.org/3/library/pydoc.html",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-13"
+}

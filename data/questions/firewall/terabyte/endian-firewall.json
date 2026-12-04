@@ -1,0 +1,16 @@
+{
+  "name": "Endian Firewall",
+  "aliases": [
+    "Endian",
+    "Endian UTM"
+  ],
+  "trap": false,
+  "desc": "Endian Firewall is an open-source Linux distribution that provides firewall, routing, and gateway security.",
+  "wiki": "Endian Firewall",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "firewall-28"
+}

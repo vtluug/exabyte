@@ -1,0 +1,16 @@
+{
+  "name": "HBM3",
+  "aliases": [
+    "High Bandwidth Memory 3",
+    "HBM3 memory"
+  ],
+  "trap": false,
+  "desc": "HBM3 is the third generation of High Bandwidth Memory, stacking DRAM dies for very high bandwidth.",
+  "wiki": "High Bandwidth Memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "memory-29"
+}

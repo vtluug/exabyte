@@ -1,0 +1,16 @@
+{
+  "name": "ClearOS",
+  "aliases": [
+    "ClearOS System",
+    "ClarkConnect"
+  ],
+  "trap": false,
+  "desc": "ClearOS was a Linux distribution that provided firewall and gateway services for small networks.",
+  "wiki": "ClearOS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "firewall-27"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Starlark",
+  "aliases": [
+    "Skylark"
+  ],
+  "trap": false,
+  "desc": "Starlark is a Python-like configuration language used by Bazel and other build tools.",
+  "wiki": "Starlark",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "configformat-23"
+}

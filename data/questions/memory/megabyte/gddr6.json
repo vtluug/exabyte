@@ -1,0 +1,16 @@
+{
+  "name": "GDDR6",
+  "aliases": [
+    "GDDR6 SDRAM",
+    "graphics double data rate 6"
+  ],
+  "trap": false,
+  "desc": "GDDR6 is graphics memory that provides high bandwidth for GPUs through a wide, high-speed interface.",
+  "wiki": "GDDR6 SDRAM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "memory-18"
+}

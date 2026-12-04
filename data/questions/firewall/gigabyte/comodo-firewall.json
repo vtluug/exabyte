@@ -1,0 +1,16 @@
+{
+  "name": "Comodo Firewall",
+  "aliases": [
+    "Comodo Internet Security",
+    "Comodo"
+  ],
+  "trap": false,
+  "desc": "Comodo Firewall is the personal firewall component of Comodo Internet Security.",
+  "wiki": "Comodo Internet Security",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "firewall-23"
+}

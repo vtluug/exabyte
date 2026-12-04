@@ -1,0 +1,13 @@
+{
+  "name": "Snoop",
+  "aliases": [],
+  "trap": false,
+  "desc": "Snoop is a command-line packet analyzer included with the Solaris operating system.",
+  "wiki": "Snoop (software)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packetanalyzer-28"
+}

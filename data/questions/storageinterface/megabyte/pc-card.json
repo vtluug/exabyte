@@ -1,0 +1,16 @@
+{
+  "name": "PC Card",
+  "aliases": [
+    "PCMCIA",
+    "PCMCIA card"
+  ],
+  "trap": false,
+  "desc": "PC Card is a removable expansion card standard, originally PCMCIA, used for storage and peripherals in laptops.",
+  "wiki": "PC Card",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "storageinterface-20"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "G.729",
+  "aliases": [
+    "ITU-T G.729"
+  ],
+  "trap": false,
+  "desc": "G.729 is an ITU-T narrowband speech codec that compresses voice to 8 kbit/s using CS-ACELP.",
+  "wiki": "G.729",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "audiocodec-24"
+}

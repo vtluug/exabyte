@@ -1,0 +1,16 @@
+{
+  "name": "PKG",
+  "aliases": [
+    "macOS package",
+    "Apple installer package"
+  ],
+  "trap": false,
+  "desc": "PKG is Apple's installer package format used to distribute software for macOS.",
+  "wiki": "Package (macOS)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-18"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "IrDA",
+  "aliases": [
+    "Infrared Data Association"
+  ],
+  "trap": false,
+  "desc": "IrDA is a wireless standard for short-range data transmission using infrared light.",
+  "wiki": "IrDA",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-17"
+}

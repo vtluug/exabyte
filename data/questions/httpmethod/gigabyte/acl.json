@@ -1,0 +1,13 @@
+{
+  "name": "ACL",
+  "aliases": [],
+  "trap": false,
+  "desc": "ACL is a WebDAV method that reads or modifies the access control list of a resource.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc3744",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "httpmethod-17"
+}

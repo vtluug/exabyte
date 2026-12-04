@@ -1,0 +1,16 @@
+{
+  "name": "Electrowetting display",
+  "aliases": [
+    "electrowetting",
+    "EWD"
+  ],
+  "trap": false,
+  "desc": "An electrowetting display moves colored oil with electric fields to switch individual pixels.",
+  "wiki": "Electrowetting display",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "displaytech-27"
+}

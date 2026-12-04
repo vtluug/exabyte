@@ -1,0 +1,15 @@
+{
+  "name": "Picnic CSS",
+  "aliases": [
+    "Picnic"
+  ],
+  "trap": false,
+  "desc": "Picnic CSS is a lightweight CSS framework focused on simplicity.",
+  "wiki": null,
+  "url": "https://picnicss.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cssframework-35"
+}

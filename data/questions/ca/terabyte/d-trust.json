@@ -1,0 +1,15 @@
+{
+  "name": "D-TRUST",
+  "aliases": [
+    "D-Trust GmbH"
+  ],
+  "trap": false,
+  "desc": "D-TRUST is a German certificate authority and qualified trust service provider.",
+  "wiki": null,
+  "url": "https://www.d-trust.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-21"
+}

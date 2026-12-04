@@ -1,0 +1,15 @@
+{
+  "name": "Numitron",
+  "aliases": [
+    "Numitron tube"
+  ],
+  "trap": false,
+  "desc": "A Numitron is a small incandescent display tube with filament segments shaped like digits.",
+  "wiki": "Numitron",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "displaytech-29"
+}

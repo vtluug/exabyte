@@ -1,0 +1,16 @@
+{
+  "name": "Parasolid",
+  "aliases": [
+    "Parasolid XT",
+    "X_T"
+  ],
+  "trap": false,
+  "desc": "Parasolid is a geometric modeling kernel whose XT format stores 3D solid models.",
+  "wiki": "Parasolid",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "model3dformat-25"
+}

@@ -1,0 +1,382 @@
+{
+  "categories": {
+    "serialization": [
+      {
+        "name": "ORC",
+        "aliases": ["Apache ORC", "Optimized Row Columnar"],
+        "tier": 4,
+        "desc": "Apache ORC is a columnar storage format optimized for large analytical workloads.",
+        "wiki": "Apache ORC",
+        "url": "https://orc.apache.org/"
+      },
+      {
+        "name": "JSON5",
+        "aliases": ["JSON 5"],
+        "tier": 4,
+        "desc": "JSON5 is an extension of JSON that allows comments, trailing commas, and unquoted keys.",
+        "wiki": "JSON5",
+        "url": "https://json5.org/"
+      },
+      {
+        "name": "EDN",
+        "aliases": ["Extensible Data Notation", "Clojure EDN"],
+        "tier": 5,
+        "desc": "EDN is an extensible data notation used by Clojure for representing data and configuration.",
+        "wiki": null,
+        "url": "https://github.com/edn-format/edn"
+      },
+      {
+        "name": "XDR",
+        "aliases": ["External Data Representation"],
+        "tier": 4,
+        "desc": "XDR is a standard binary format for encoding data across different computer architectures.",
+        "wiki": "External Data Representation",
+        "url": "https://www.rfc-editor.org/rfc/rfc4506"
+      },
+      {
+        "name": "DER",
+        "aliases": ["Distinguished Encoding Rules"],
+        "tier": 4,
+        "desc": "DER is a strict ASN.1 encoding used in X.509 certificates and cryptographic key formats.",
+        "wiki": "X.690",
+        "url": "https://www.itu.int/rec/T-REC-X.690"
+      },
+      {
+        "name": "Turtle",
+        "aliases": ["Terse RDF Triple Language", "TTL"],
+        "tier": 4,
+        "desc": "Turtle is a compact text syntax for serializing RDF graphs.",
+        "wiki": "Turtle (syntax)",
+        "url": "https://www.w3.org/TR/turtle/"
+      },
+      {
+        "name": "Smile",
+        "aliases": ["Smile format"],
+        "tier": 5,
+        "desc": "Smile is a binary serialization format that is compatible with JSON data models.",
+        "wiki": null,
+        "url": "https://github.com/FasterXML/smile-format-specification"
+      },
+      {
+        "name": "JSON-LD",
+        "aliases": ["JavaScript Object Notation for Linked Data", "JSON for Linked Data"],
+        "tier": 4,
+        "desc": "JSON-LD is a JSON-based format for serializing linked data using a shared context.",
+        "wiki": "JSON-LD",
+        "url": "https://www.w3.org/TR/json-ld11/"
+      },
+      {
+        "name": "WDDX",
+        "aliases": ["Web Distributed Data Exchange"],
+        "tier": 6,
+        "desc": "WDDX is an XML-based format for exchanging complex data structures between applications.",
+        "wiki": "WDDX",
+        "url": null
+      }
+    ],
+    "compression": [
+      {
+        "name": "Zopfli",
+        "aliases": ["Zopfli compression"],
+        "tier": 4,
+        "desc": "Zopfli is a DEFLATE-compatible compressor that produces smaller output at the cost of speed.",
+        "wiki": "Zopfli",
+        "url": "https://github.com/google/zopfli"
+      },
+      {
+        "name": "Range coding",
+        "aliases": ["range coder", "range encoding"],
+        "tier": 4,
+        "desc": "Range coding is an entropy coding method related to arithmetic coding that uses integer ranges.",
+        "wiki": "Range coding",
+        "url": null
+      },
+      {
+        "name": "Asymmetric Numeral Systems",
+        "aliases": ["ANS", "asymmetric numeral system"],
+        "tier": 4,
+        "desc": "Asymmetric numeral systems is an entropy coding method used in modern compressors such as Zstandard.",
+        "wiki": "Asymmetric numeral systems",
+        "url": null
+      },
+      {
+        "name": "Shannon-Fano coding",
+        "aliases": ["Shannon-Fano code"],
+        "tier": 4,
+        "desc": "Shannon-Fano coding is an early entropy coding method that assigns shorter codes to more frequent symbols.",
+        "wiki": "Shannon–Fano coding",
+        "url": null
+      },
+      {
+        "name": "Golomb coding",
+        "aliases": ["Golomb code"],
+        "tier": 4,
+        "desc": "Golomb coding is an entropy coding method for integers with a geometric probability distribution.",
+        "wiki": "Golomb coding",
+        "url": null
+      },
+      {
+        "name": "PAQ",
+        "aliases": ["PAQ compression"],
+        "tier": 5,
+        "desc": "PAQ is a family of context-mixing compression algorithms known for strong compression ratios.",
+        "wiki": "PAQ",
+        "url": null
+      },
+      {
+        "name": "LZF",
+        "aliases": ["liblzf"],
+        "tier": 5,
+        "desc": "LZF is a fast LZ77-based compression algorithm designed for speed over maximum ratio.",
+        "wiki": null,
+        "url": "http://oldhome.schmorp.de/marc/liblzf.html"
+      },
+      {
+        "name": "FastLZ",
+        "aliases": ["FastLZ compression"],
+        "tier": 5,
+        "desc": "FastLZ is a small LZ77-based compression algorithm optimized for fast decompression.",
+        "wiki": null,
+        "url": "https://github.com/ariya/FastLZ"
+      }
+    ],
+    "httpmethod": [
+      {
+        "name": "COPY",
+        "aliases": [],
+        "tier": 3,
+        "desc": "COPY is a WebDAV method that duplicates a resource at a new destination.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc4918"
+      },
+      {
+        "name": "MOVE",
+        "aliases": [],
+        "tier": 3,
+        "desc": "MOVE is a WebDAV method that moves a resource to a new destination.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc4918"
+      },
+      {
+        "name": "LOCK",
+        "aliases": [],
+        "tier": 3,
+        "desc": "LOCK is a WebDAV method that creates a lock on a resource to prevent conflicting edits.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc4918"
+      },
+      {
+        "name": "UNLOCK",
+        "aliases": [],
+        "tier": 3,
+        "desc": "UNLOCK is a WebDAV method that removes a lock previously created with LOCK.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc4918"
+      },
+      {
+        "name": "REPORT",
+        "aliases": [],
+        "tier": 4,
+        "desc": "REPORT is a WebDAV method that returns a report about a resource, such as its version history.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc3253"
+      },
+      {
+        "name": "SEARCH",
+        "aliases": [],
+        "tier": 4,
+        "desc": "SEARCH is a WebDAV method that queries a collection for resources matching search criteria.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc5323"
+      },
+      {
+        "name": "ACL",
+        "aliases": [],
+        "tier": 4,
+        "desc": "ACL is a WebDAV method that reads or modifies the access control list of a resource.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc3744"
+      },
+      {
+        "name": "PRI",
+        "aliases": [],
+        "tier": 4,
+        "desc": "PRI is a reserved HTTP method token used in the HTTP/2 connection preface.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc9113"
+      },
+      {
+        "name": "MKCALENDAR",
+        "aliases": [],
+        "tier": 4,
+        "desc": "MKCALENDAR is a CalDAV method that creates a new calendar collection on a server.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc4791"
+      }
+    ],
+    "mimetype": [
+      {
+        "name": "application/msword",
+        "aliases": ["DOC", "Microsoft Word document"],
+        "tier": 2,
+        "desc": "application/msword is the MIME type for legacy Microsoft Word binary documents.",
+        "wiki": null,
+        "url": "https://www.iana.org/assignments/media-types/application/msword"
+      },
+      {
+        "name": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "aliases": ["DOCX", "Word Open XML document"],
+        "tier": 2,
+        "desc": "application/vnd.openxmlformats-officedocument.wordprocessingml.document is the MIME type for Word Open XML documents.",
+        "wiki": null,
+        "url": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      },
+      {
+        "name": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "aliases": ["XLSX", "Excel Open XML spreadsheet"],
+        "tier": 2,
+        "desc": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet is the MIME type for Excel Open XML spreadsheets.",
+        "wiki": null,
+        "url": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      },
+      {
+        "name": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+        "aliases": ["PPTX", "PowerPoint Open XML presentation"],
+        "tier": 3,
+        "desc": "application/vnd.openxmlformats-officedocument.presentationml.presentation is the MIME type for PowerPoint Open XML presentations.",
+        "wiki": null,
+        "url": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.presentationml.presentation"
+      },
+      {
+        "name": "application/rtf",
+        "aliases": ["RTF", "Rich Text Format"],
+        "tier": 3,
+        "desc": "application/rtf is the MIME type for Rich Text Format documents.",
+        "wiki": "Rich Text Format",
+        "url": "https://www.iana.org/assignments/media-types/application/rtf"
+      },
+      {
+        "name": "application/yaml",
+        "aliases": ["YAML", "YAML document"],
+        "tier": 3,
+        "desc": "application/yaml is the MIME type for YAML documents.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc9512"
+      },
+      {
+        "name": "application/cbor",
+        "aliases": ["CBOR"],
+        "tier": 3,
+        "desc": "application/cbor is the MIME type for Concise Binary Object Representation data.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc8949"
+      },
+      {
+        "name": "audio/opus",
+        "aliases": ["Opus", "Opus audio"],
+        "tier": 3,
+        "desc": "audio/opus is the MIME type for Opus audio streams and files.",
+        "wiki": "Opus (audio format)",
+        "url": "https://www.rfc-editor.org/rfc/rfc7587"
+      },
+      {
+        "name": "image/bmp",
+        "aliases": ["BMP", "bitmap image"],
+        "tier": 3,
+        "desc": "image/bmp is the MIME type for bitmap image files.",
+        "wiki": "BMP file format",
+        "url": "https://www.rfc-editor.org/rfc/rfc7903"
+      },
+      {
+        "name": "text/csv",
+        "aliases": ["CSV", "comma-separated values"],
+        "tier": 2,
+        "desc": "text/csv is the MIME type for comma-separated values files.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc4180"
+      }
+    ],
+    "dnsrecord": [
+      {
+        "name": "CDS record",
+        "aliases": ["CDS", "Child DS record"],
+        "tier": 4,
+        "desc": "The CDS record publishes a child zone's DS record so the parent can update its DNSSEC delegation.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc7344"
+      },
+      {
+        "name": "CDNSKEY record",
+        "aliases": ["CDNSKEY", "Child DNSKEY record"],
+        "tier": 4,
+        "desc": "The CDNSKEY record publishes a child zone's DNSKEY record for the parent to use in DNSSEC delegation.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc7344"
+      },
+      {
+        "name": "CERT record",
+        "aliases": ["CERT", "Certificate record"],
+        "tier": 4,
+        "desc": "The CERT record stores certificates and related certificate revocation data in the DNS.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc4398"
+      },
+      {
+        "name": "OPENPGPKEY record",
+        "aliases": ["OPENPGPKEY", "OpenPGP Key record"],
+        "tier": 4,
+        "desc": "The OPENPGPKEY record publishes an OpenPGP public key for a domain or email address.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc7929"
+      },
+      {
+        "name": "SMIMEA record",
+        "aliases": ["SMIMEA", "S/MIME cert association record"],
+        "tier": 5,
+        "desc": "The SMIMEA record associates an S/MIME certificate with a domain name or email address.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc8162"
+      },
+      {
+        "name": "IPSECKEY record",
+        "aliases": ["IPSECKEY", "IPsec Key record"],
+        "tier": 4,
+        "desc": "The IPSECKEY record stores an IPsec public key and gateway information in the DNS.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc4025"
+      },
+      {
+        "name": "RP record",
+        "aliases": ["RP", "Responsible Person record"],
+        "tier": 4,
+        "desc": "The RP record identifies the responsible person for a domain or DNS zone.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc1183"
+      },
+      {
+        "name": "AFSDB record",
+        "aliases": ["AFSDB", "AFS Database record"],
+        "tier": 5,
+        "desc": "The AFSDB record locates an AFS database server for a domain.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc1183"
+      },
+      {
+        "name": "DHCID record",
+        "aliases": ["DHCID", "DHCP Identifier record"],
+        "tier": 5,
+        "desc": "The DHCID record associates a DHCP client with its DNS name during dynamic DNS updates.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc4701"
+      },
+      {
+        "name": "TSIG record",
+        "aliases": ["TSIG", "Transaction Signature record"],
+        "tier": 4,
+        "desc": "The TSIG record authenticates DNS messages between servers using a shared secret key.",
+        "wiki": null,
+        "url": "https://www.rfc-editor.org/rfc/rfc8945"
+      }
+    ]
+  }
+}

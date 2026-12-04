@@ -1,0 +1,15 @@
+{
+  "name": "ISO-8859-2",
+  "aliases": [
+    "Latin-2"
+  ],
+  "trap": false,
+  "desc": "ISO-8859-2 is an 8-bit character encoding for Central European languages such as Polish and Czech.",
+  "wiki": "ISO/IEC 8859-2",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-13"
+}

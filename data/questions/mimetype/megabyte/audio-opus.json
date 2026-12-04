@@ -1,0 +1,16 @@
+{
+  "name": "audio/opus",
+  "aliases": [
+    "Opus",
+    "Opus audio"
+  ],
+  "trap": false,
+  "desc": "audio/opus is the MIME type for Opus audio streams and files.",
+  "wiki": "Opus (audio format)",
+  "url": "https://www.rfc-editor.org/rfc/rfc7587",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-34"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "DDR2 SDRAM",
+  "aliases": [
+    "DDR2",
+    "DDR2 RAM"
+  ],
+  "trap": false,
+  "desc": "DDR2 is the second generation of double data rate SDRAM, offering higher speeds than DDR.",
+  "wiki": "DDR2 SDRAM",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "memory-14"
+}

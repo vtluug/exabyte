@@ -1,0 +1,16 @@
+{
+  "name": "MSM",
+  "aliases": [
+    "Windows merge module",
+    "merge module"
+  ],
+  "trap": false,
+  "desc": "MSM is a Windows Installer merge module that packages shared components for inclusion in MSI installers.",
+  "wiki": null,
+  "url": "https://learn.microsoft.com/en-us/windows/win32/msi/merge-modules",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-33"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Sandcastle",
+  "aliases": [
+    "Sandcastle Help File Builder",
+    "SHFB"
+  ],
+  "trap": false,
+  "desc": "Sandcastle is a Microsoft documentation generator for.NET assemblies.",
+  "wiki": "Sandcastle (software)",
+  "url": "https://github.com/EWSoftware/SHFB",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-29"
+}

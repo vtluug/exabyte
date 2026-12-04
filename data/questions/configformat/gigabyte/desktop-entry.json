@@ -1,0 +1,15 @@
+{
+  "name": "Desktop entry",
+  "aliases": [
+    "desktop file"
+  ],
+  "trap": false,
+  "desc": "A desktop entry is a configuration file format used by Linux desktop environments to launch applications.",
+  "wiki": null,
+  "url": "https://specifications.freedesktop.org/desktop-entry-spec/latest/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "configformat-17"
+}

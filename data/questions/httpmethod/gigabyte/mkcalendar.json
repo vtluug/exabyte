@@ -1,0 +1,13 @@
+{
+  "name": "MKCALENDAR",
+  "aliases": [],
+  "trap": false,
+  "desc": "MKCALENDAR is a CalDAV method that creates a new calendar collection on a server.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4791",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "httpmethod-18"
+}

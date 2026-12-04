@@ -1,0 +1,15 @@
+{
+  "name": "UMTS",
+  "aliases": [
+    "Universal Mobile Telecommunications System"
+  ],
+  "trap": false,
+  "desc": "UMTS is a 3G mobile cellular system based on the GSM standard that uses W-CDMA radio access.",
+  "wiki": "UMTS",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "wireless-22"
+}

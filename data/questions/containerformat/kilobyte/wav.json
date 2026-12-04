@@ -1,0 +1,16 @@
+{
+  "name": "WAV",
+  "aliases": [
+    "Wave",
+    "WAV file"
+  ],
+  "trap": false,
+  "desc": "WAV is a RIFF-based container format used for storing uncompressed and compressed audio.",
+  "wiki": "WAV",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "containerformat-7"
+}

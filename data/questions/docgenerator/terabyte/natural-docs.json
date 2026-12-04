@@ -1,0 +1,13 @@
+{
+  "name": "Natural Docs",
+  "aliases": [],
+  "trap": false,
+  "desc": "Natural Docs is a multi-language documentation generator written in C#.",
+  "wiki": "Natural Docs",
+  "url": "https://naturaldocs.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-28"
+}

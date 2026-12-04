@@ -1,0 +1,13 @@
+{
+  "name": "Samplesort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Samplesort is a quicksort variant that chooses pivots from a sample of the input.",
+  "wiki": "Samplesort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-30"
+}

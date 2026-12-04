@@ -1,0 +1,16 @@
+{
+  "name": "Creole",
+  "aliases": [
+    "Creole markup",
+    "Wiki Creole"
+  ],
+  "trap": false,
+  "desc": "Creole is a lightweight wiki markup language designed to simplify moving content between wiki engines.",
+  "wiki": "Creole (markup)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "markup-23"
+}

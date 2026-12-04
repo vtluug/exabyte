@@ -1,0 +1,15 @@
+{
+  "name": "CFexpress",
+  "aliases": [
+    "CFX"
+  ],
+  "trap": false,
+  "desc": "CFexpress is a removable card standard that uses PCI Express and NVMe for high-speed storage.",
+  "wiki": "CFexpress",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "storageinterface-22"
+}

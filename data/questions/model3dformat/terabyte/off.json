@@ -1,0 +1,16 @@
+{
+  "name": "OFF",
+  "aliases": [
+    "Object File Format",
+    "Geomview OFF"
+  ],
+  "trap": false,
+  "desc": "OFF is a simple text-based geometry format for polygon meshes.",
+  "wiki": "OFF (file format)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "model3dformat-23"
+}

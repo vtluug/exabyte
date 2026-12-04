@@ -1,0 +1,15 @@
+{
+  "name": "XUL",
+  "aliases": [
+    "XML User Interface Language"
+  ],
+  "trap": false,
+  "desc": "XUL is an XML-based user interface markup language developed by Mozilla for building application interfaces.",
+  "wiki": "XUL",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "markup-27"
+}

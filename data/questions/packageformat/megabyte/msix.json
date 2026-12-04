@@ -1,0 +1,15 @@
+{
+  "name": "MSIX",
+  "aliases": [
+    "MSIX package"
+  ],
+  "trap": false,
+  "desc": "MSIX is a Windows application package format introduced as a successor to MSI and APPX.",
+  "wiki": null,
+  "url": "https://learn.microsoft.com/en-us/windows/msix/overview",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-15"
+}

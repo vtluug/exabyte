@@ -1,0 +1,15 @@
+{
+  "name": "Xpra",
+  "aliases": [
+    "Xpra protocol"
+  ],
+  "trap": false,
+  "desc": "Xpra is a remote display protocol and tool for forwarding applications or desktops over a network.",
+  "wiki": "Xpra",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "rdp-20"
+}

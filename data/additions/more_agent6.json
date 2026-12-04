@@ -1,0 +1,342 @@
+{
+  "categories": {
+    "containerformat": [
+      {
+        "name": "WAV",
+        "aliases": ["Wave", "WAV file"],
+        "tier": 2,
+        "desc": "WAV is a RIFF-based container format used for storing uncompressed and compressed audio.",
+        "wiki": "WAV",
+        "url": null
+      },
+      {
+        "name": "AIFF",
+        "aliases": ["Audio Interchange File Format", "AIFF-C"],
+        "tier": 3,
+        "desc": "AIFF is an Apple audio container format based on the IFF structure, often used on macOS.",
+        "wiki": "Audio Interchange File Format",
+        "url": null
+      },
+      {
+        "name": "ISO base media file format",
+        "aliases": ["ISOBMFF"],
+        "tier": 4,
+        "desc": "The ISO base media file format is a container standard that defines a general structure for time-based multimedia files.",
+        "wiki": "ISO base media file format",
+        "url": null
+      },
+      {
+        "name": "Bink Video",
+        "aliases": ["Bink", "BIK"],
+        "tier": 4,
+        "desc": "Bink Video is a proprietary container and codec used for video playback in many video games.",
+        "wiki": "Bink Video",
+        "url": null
+      },
+      {
+        "name": "Windows Recorded TV Show",
+        "aliases": ["WTV", "WTV format"],
+        "tier": 5,
+        "desc": "WTV is a Microsoft container format used by Windows Media Center for recorded television.",
+        "wiki": "Windows Recorded TV Show",
+        "url": null
+      },
+      {
+        "name": "General Exchange Format",
+        "aliases": ["GXF"],
+        "tier": 5,
+        "desc": "GXF is a broadcast container format developed by Grass Valley for exchanging professional video.",
+        "wiki": "General Exchange Format",
+        "url": null
+      },
+      {
+        "name": "Smacker video",
+        "aliases": ["Smacker", "SMK"],
+        "tier": 5,
+        "desc": "Smacker is a proprietary video container used in games, later superseded by Bink Video.",
+        "wiki": "Smacker video",
+        "url": null
+      }
+    ],
+    "displaytech": [
+      {
+        "name": "Seven-segment display",
+        "aliases": ["7-segment display", "seven-segment", "7-segment"],
+        "tier": 2,
+        "desc": "A seven-segment display uses seven segments arranged to form decimal digits and simple letters.",
+        "wiki": "Seven-segment display",
+        "url": null
+      },
+      {
+        "name": "Dot-matrix display",
+        "aliases": ["dot matrix"],
+        "tier": 2,
+        "desc": "A dot-matrix display forms characters and images from a grid of individually controlled dots.",
+        "wiki": "Dot-matrix display",
+        "url": null
+      },
+      {
+        "name": "Split-flap display",
+        "aliases": ["split-flap"],
+        "tier": 3,
+        "desc": "A split-flap display uses rotating physical flaps to show changing characters, as on airport boards.",
+        "wiki": "Split-flap display",
+        "url": null
+      },
+      {
+        "name": "Flip-disc display",
+        "aliases": ["flip-dot display", "flip-dot"],
+        "tier": 4,
+        "desc": "A flip-disc display turns small two-color magnetic discs to show text and simple patterns.",
+        "wiki": "Flip-disc display",
+        "url": null
+      },
+      {
+        "name": "Electroluminescent display",
+        "aliases": ["ELD", "electroluminescent panel"],
+        "tier": 4,
+        "desc": "An electroluminescent display produces light by exciting a phosphor with an alternating electric field.",
+        "wiki": "Electroluminescent display",
+        "url": null
+      },
+      {
+        "name": "Surface-conduction electron-emitter display",
+        "aliases": ["SED"],
+        "tier": 5,
+        "desc": "SED is a flat-panel technology that fires electrons from surface emitters at phosphor pixels.",
+        "wiki": "Surface-conduction electron-emitter display",
+        "url": null
+      },
+      {
+        "name": "Interferometric modulator display",
+        "aliases": ["IMOD", "Mirasol"],
+        "tier": 5,
+        "desc": "An interferometric modulator display creates color by reflecting light through a tiny adjustable air gap.",
+        "wiki": "Interferometric modulator display",
+        "url": null
+      },
+      {
+        "name": "Electrowetting display",
+        "aliases": ["electrowetting", "EWD"],
+        "tier": 5,
+        "desc": "An electrowetting display moves colored oil with electric fields to switch individual pixels.",
+        "wiki": "Electrowetting display",
+        "url": null
+      },
+      {
+        "name": "Numitron",
+        "aliases": ["Numitron tube"],
+        "tier": 5,
+        "desc": "A Numitron is a small incandescent display tube with filament segments shaped like digits.",
+        "wiki": "Numitron",
+        "url": null
+      }
+    ],
+    "memory": [
+      {
+        "name": "DDR3 SDRAM",
+        "aliases": ["DDR3", "DDR3 RAM"],
+        "tier": 2,
+        "desc": "DDR3 is the third generation of double data rate SDRAM, offering lower voltage than DDR2.",
+        "wiki": "DDR3 SDRAM",
+        "url": null
+      },
+      {
+        "name": "DDR2 SDRAM",
+        "aliases": ["DDR2", "DDR2 RAM"],
+        "tier": 3,
+        "desc": "DDR2 is the second generation of double data rate SDRAM, offering higher speeds than DDR.",
+        "wiki": "DDR2 SDRAM",
+        "url": null
+      },
+      {
+        "name": "LPDDR4",
+        "aliases": ["Low Power DDR4", "LPDDR4 SDRAM"],
+        "tier": 3,
+        "desc": "LPDDR4 is a low-power DDR4 variant designed for smartphones and other battery-powered devices.",
+        "wiki": "LPDDR",
+        "url": null
+      },
+      {
+        "name": "GDDR6",
+        "aliases": ["GDDR6 SDRAM", "graphics double data rate 6"],
+        "tier": 3,
+        "desc": "GDDR6 is graphics memory that provides high bandwidth for GPUs through a wide, high-speed interface.",
+        "wiki": "GDDR6 SDRAM",
+        "url": null
+      },
+      {
+        "name": "HBM3",
+        "aliases": ["High Bandwidth Memory 3", "HBM3 memory"],
+        "tier": 4,
+        "desc": "HBM3 is the third generation of High Bandwidth Memory, stacking DRAM dies for very high bandwidth.",
+        "wiki": "High Bandwidth Memory",
+        "url": null
+      },
+      {
+        "name": "Magnetic-core memory",
+        "aliases": ["core memory", "ferrite core memory"],
+        "tier": 3,
+        "desc": "Magnetic-core memory stored bits as magnetized ferrite rings and dominated computers from the 1950s to the 1970s.",
+        "wiki": "Magnetic-core memory",
+        "url": null
+      },
+      {
+        "name": "Non-volatile random-access memory",
+        "aliases": ["NVRAM", "nonvolatile RAM"],
+        "tier": 3,
+        "desc": "NVRAM is random-access memory that retains its stored data when power is removed.",
+        "wiki": "Non-volatile random-access memory",
+        "url": null
+      },
+      {
+        "name": "Content-addressable memory",
+        "aliases": ["CAM", "associative memory"],
+        "tier": 4,
+        "desc": "Content-addressable memory searches all stored entries in parallel and returns matches by content rather than address.",
+        "wiki": "Content-addressable memory",
+        "url": null
+      },
+      {
+        "name": "Bubble memory",
+        "aliases": ["magnetic bubble memory"],
+        "tier": 4,
+        "desc": "Bubble memory stored data as magnetic domains moving through a thin garnet film, an alternative to disk.",
+        "wiki": "Bubble memory",
+        "url": null
+      }
+    ],
+    "storageinterface": [
+      {
+        "name": "M.2",
+        "aliases": ["NGFF", "Next Generation Form Factor"],
+        "tier": 2,
+        "desc": "M.2 is a compact expansion slot standard widely used for NVMe and SATA solid-state drives.",
+        "wiki": "M.2",
+        "url": null
+      },
+      {
+        "name": "Secure Digital",
+        "aliases": ["SD card", "SD"],
+        "tier": 2,
+        "desc": "Secure Digital is a flash memory card standard that defines both the card and its host interface.",
+        "wiki": "Secure Digital",
+        "url": null
+      },
+      {
+        "name": "mSATA",
+        "aliases": ["mini-SATA"],
+        "tier": 3,
+        "desc": "mSATA is a small form factor that carries the SATA interface to solid-state drives in compact systems.",
+        "wiki": "MSATA",
+        "url": null
+      },
+      {
+        "name": "CompactFlash",
+        "aliases": ["CF card", "CF"],
+        "tier": 3,
+        "desc": "CompactFlash is a flash memory card standard that uses a parallel ATA-compatible interface.",
+        "wiki": "CompactFlash",
+        "url": null
+      },
+      {
+        "name": "Memory Stick",
+        "aliases": ["Sony Memory Stick"],
+        "tier": 3,
+        "desc": "Memory Stick is a proprietary Sony flash memory card family used in cameras and portable devices.",
+        "wiki": "Memory Stick",
+        "url": null
+      },
+      {
+        "name": "PC Card",
+        "aliases": ["PCMCIA", "PCMCIA card"],
+        "tier": 3,
+        "desc": "PC Card is a removable expansion card standard, originally PCMCIA, used for storage and peripherals in laptops.",
+        "wiki": "PC Card",
+        "url": null
+      },
+      {
+        "name": "U.2",
+        "aliases": ["SFF-8639"],
+        "tier": 4,
+        "desc": "U.2 is a connector standard that carries PCI Express and NVMe signals to 2.5-inch solid-state drives.",
+        "wiki": "U.2",
+        "url": null
+      },
+      {
+        "name": "CFexpress",
+        "aliases": ["CFX"],
+        "tier": 4,
+        "desc": "CFexpress is a removable card standard that uses PCI Express and NVMe for high-speed storage.",
+        "wiki": "CFexpress",
+        "url": null
+      },
+      {
+        "name": "ATA over Ethernet",
+        "aliases": ["AoE"],
+        "tier": 5,
+        "desc": "ATA over Ethernet carries ATA commands directly over Ethernet frames for block-level storage access.",
+        "wiki": "ATA over Ethernet",
+        "url": null
+      }
+    ],
+    "topology": [
+      {
+        "name": "Spine-leaf topology",
+        "aliases": ["spine-leaf", "leaf-spine"],
+        "tier": 3,
+        "desc": "A spine-leaf topology connects every leaf switch to every spine switch, forming a two-tier Clos fabric.",
+        "wiki": "Clos network",
+        "url": null
+      },
+      {
+        "name": "Grid topology",
+        "aliases": ["grid network", "grid"],
+        "tier": 3,
+        "desc": "A grid topology arranges nodes in rows and columns, with each node linked to its horizontal and vertical neighbors.",
+        "wiki": "Grid network",
+        "url": null
+      },
+      {
+        "name": "Butterfly network",
+        "aliases": ["butterfly", "butterfly topology"],
+        "tier": 4,
+        "desc": "A butterfly network is a multistage topology that routes traffic through fixed patterns between stages.",
+        "wiki": "Butterfly network",
+        "url": null
+      },
+      {
+        "name": "Hypercube topology",
+        "aliases": ["hypercube", "hypercube network"],
+        "tier": 4,
+        "desc": "A hypercube topology links nodes across the edges of an n-dimensional cube, giving each node n neighbors.",
+        "wiki": "Hypercube internetwork topology",
+        "url": null
+      },
+      {
+        "name": "Banyan network",
+        "aliases": ["banyan", "banyan topology"],
+        "tier": 5,
+        "desc": "A banyan network is a multistage interconnection network that routes packets through recursive binary switching stages.",
+        "wiki": "Banyan network",
+        "url": null
+      },
+      {
+        "name": "Core-and-pod",
+        "aliases": ["core-pod"],
+        "tier": 5,
+        "desc": "A core-and-pod topology groups leaf and spine switches into pods and links the pods through a routed core.",
+        "wiki": "Core-and-pod",
+        "url": null
+      },
+      {
+        "name": "Clos network",
+        "aliases": ["Clos", "Clos topology"],
+        "tier": 4,
+        "desc": "A Clos network is a multistage switching topology that provides multiple paths between inputs and outputs.",
+        "wiki": "Clos network",
+        "url": null
+      }
+    ]
+  }
+}

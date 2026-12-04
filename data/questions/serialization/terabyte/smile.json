@@ -1,0 +1,15 @@
+{
+  "name": "Smile",
+  "aliases": [
+    "Smile format"
+  ],
+  "trap": false,
+  "desc": "Smile is a binary serialization format that is compatible with JSON data models.",
+  "wiki": null,
+  "url": "https://github.com/FasterXML/smile-format-specification",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "serialization-32"
+}

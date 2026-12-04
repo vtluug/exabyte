@@ -1,0 +1,15 @@
+{
+  "name": "Replicant",
+  "aliases": [
+    "Replicant OS"
+  ],
+  "trap": false,
+  "desc": "Replicant is a free and open-source Android distribution that replaces proprietary components with free software.",
+  "wiki": "Replicant (operating system)",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mobiledistro-76"
+}

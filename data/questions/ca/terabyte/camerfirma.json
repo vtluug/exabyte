@@ -1,0 +1,15 @@
+{
+  "name": "Camerfirma",
+  "aliases": [
+    "Camerfirma CA"
+  ],
+  "trap": false,
+  "desc": "Camerfirma is a Spanish certificate authority providing digital certificate services.",
+  "wiki": null,
+  "url": "https://www.camerfirma.com/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "ca-19"
+}

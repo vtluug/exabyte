@@ -1,0 +1,15 @@
+{
+  "name": "PAQ",
+  "aliases": [
+    "PAQ compression"
+  ],
+  "trap": false,
+  "desc": "PAQ is a family of context-mixing compression algorithms known for strong compression ratios.",
+  "wiki": "PAQ",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "compression-34"
+}

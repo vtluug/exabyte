@@ -1,0 +1,15 @@
+{
+  "name": "Hjson",
+  "aliases": [
+    "Human JSON"
+  ],
+  "trap": false,
+  "desc": "Hjson is a human-friendly JSON syntax that adds comments, optional quotes, and multiline strings.",
+  "wiki": null,
+  "url": "https://hjson.github.io/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "configformat-24"
+}

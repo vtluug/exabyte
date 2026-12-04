@@ -1,0 +1,16 @@
+{
+  "name": "PostScript Type 3",
+  "aliases": [
+    "Type 3",
+    "Type 3 font"
+  ],
+  "trap": false,
+  "desc": "PostScript Type 3 is a PostScript font format that allows arbitrary PostScript procedures for glyph outlines.",
+  "wiki": "PostScript fonts",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "fontformat-14"
+}

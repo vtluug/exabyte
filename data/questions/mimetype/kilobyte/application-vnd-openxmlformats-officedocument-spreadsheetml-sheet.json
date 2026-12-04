@@ -1,0 +1,16 @@
+{
+  "name": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "aliases": [
+    "XLSX",
+    "Excel Open XML spreadsheet"
+  ],
+  "trap": false,
+  "desc": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet is the MIME type for Excel Open XML spreadsheets.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-12"
+}

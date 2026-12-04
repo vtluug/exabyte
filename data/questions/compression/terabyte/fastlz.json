@@ -1,0 +1,15 @@
+{
+  "name": "FastLZ",
+  "aliases": [
+    "FastLZ compression"
+  ],
+  "trap": false,
+  "desc": "FastLZ is a small LZ77-based compression algorithm optimized for fast decompression.",
+  "wiki": null,
+  "url": "https://github.com/ariya/FastLZ",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "compression-30"
+}

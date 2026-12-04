@@ -1,0 +1,16 @@
+{
+  "name": "Cisco PIX",
+  "aliases": [
+    "PIX",
+    "Private Internet eXchange"
+  ],
+  "trap": false,
+  "desc": "Cisco PIX was a widely used hardware firewall and NAT appliance that was later succeeded by Cisco ASA.",
+  "wiki": "Cisco PIX",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "firewall-22"
+}

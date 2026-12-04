@@ -1,0 +1,15 @@
+{
+  "name": "HDML",
+  "aliases": [
+    "Handheld Device Markup Language"
+  ],
+  "trap": false,
+  "desc": "Handheld Device Markup Language was an obsolete markup language for early mobile phones and handheld devices.",
+  "wiki": "Handheld Device Markup Language",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "markup-28"
+}

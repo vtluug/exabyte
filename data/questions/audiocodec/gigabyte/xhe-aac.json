@@ -1,0 +1,17 @@
+{
+  "name": "xHE-AAC",
+  "aliases": [
+    "Extended High Efficiency AAC",
+    "USAC",
+    "Unified Speech and Audio Coding"
+  ],
+  "trap": false,
+  "desc": "xHE-AAC is the commercial name for the USAC codec, designed for low-bitrate speech and music.",
+  "wiki": "Unified Speech and Audio Coding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "audiocodec-30"
+}

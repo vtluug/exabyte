@@ -1,0 +1,16 @@
+{
+  "name": "Magnetic-core memory",
+  "aliases": [
+    "core memory",
+    "ferrite core memory"
+  ],
+  "trap": false,
+  "desc": "Magnetic-core memory stored bits as magnetized ferrite rings and dominated computers from the 1950s to the 1970s.",
+  "wiki": "Magnetic-core memory",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "memory-21"
+}

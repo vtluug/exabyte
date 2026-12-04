@@ -1,0 +1,15 @@
+{
+  "name": "crosvm",
+  "aliases": [
+    "Chrome OS virtual machine monitor"
+  ],
+  "trap": false,
+  "desc": "The crosvm virtual machine monitor runs Linux guests on Chrome OS using KVM.",
+  "wiki": null,
+  "url": "https://crosvm.dev/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "virtualization-29"
+}

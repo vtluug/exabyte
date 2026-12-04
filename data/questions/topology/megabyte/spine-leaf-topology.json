@@ -1,0 +1,16 @@
+{
+  "name": "Spine-leaf topology",
+  "aliases": [
+    "spine-leaf",
+    "leaf-spine"
+  ],
+  "trap": false,
+  "desc": "A spine-leaf topology connects every leaf switch to every spine switch, forming a two-tier Clos fabric.",
+  "wiki": "Clos network",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "topology-11"
+}

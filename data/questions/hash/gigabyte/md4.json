@@ -1,0 +1,15 @@
+{
+  "name": "MD4",
+  "aliases": [
+    "Message-Digest Algorithm 4"
+  ],
+  "trap": false,
+  "desc": "MD4 is a 128-bit hash function designed by Ronald Rivest and a predecessor of MD5.",
+  "wiki": "MD4",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hash-18"
+}

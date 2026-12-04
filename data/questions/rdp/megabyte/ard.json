@@ -1,0 +1,15 @@
+{
+  "name": "ARD",
+  "aliases": [
+    "Apple Remote Desktop Protocol"
+  ],
+  "trap": false,
+  "desc": "ARD is Apple's proprietary remote desktop protocol used by Apple Remote Desktop.",
+  "wiki": "Apple Remote Desktop",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "rdp-7"
+}

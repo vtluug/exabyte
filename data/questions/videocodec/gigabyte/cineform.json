@@ -1,0 +1,16 @@
+{
+  "name": "CineForm",
+  "aliases": [
+    "GoPro CineForm",
+    "CineForm Intermediate"
+  ],
+  "trap": false,
+  "desc": "CineForm is an intermediate video codec used for professional editing and 3D filmmaking.",
+  "wiki": "CineForm",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videocodec-17"
+}

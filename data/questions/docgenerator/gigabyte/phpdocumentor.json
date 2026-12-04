@@ -1,0 +1,15 @@
+{
+  "name": "phpDocumentor",
+  "aliases": [
+    "phpDoc"
+  ],
+  "trap": false,
+  "desc": "phpDocumentor is an open-source documentation generator for PHP.",
+  "wiki": "PhpDocumentor",
+  "url": "https://phpdoc.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "docgenerator-20"
+}

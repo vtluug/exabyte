@@ -1,0 +1,16 @@
+{
+  "name": "application/msword",
+  "aliases": [
+    "DOC",
+    "Microsoft Word document"
+  ],
+  "trap": false,
+  "desc": "application/msword is the MIME type for legacy Microsoft Word binary documents.",
+  "wiki": null,
+  "url": "https://www.iana.org/assignments/media-types/application/msword",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-10"
+}

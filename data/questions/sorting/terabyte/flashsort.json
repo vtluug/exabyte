@@ -1,0 +1,13 @@
+{
+  "name": "Flashsort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Flashsort is a distribution-based sorting algorithm that classifies elements into buckets by an estimated distribution.",
+  "wiki": "Flashsort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-27"
+}

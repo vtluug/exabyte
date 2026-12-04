@@ -1,0 +1,16 @@
+{
+  "name": "Range coding",
+  "aliases": [
+    "range coder",
+    "range encoding"
+  ],
+  "trap": false,
+  "desc": "Range coding is an entropy coding method related to arithmetic coding that uses integer ranges.",
+  "wiki": "Range coding",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "compression-27"
+}

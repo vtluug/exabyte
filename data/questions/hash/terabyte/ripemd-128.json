@@ -1,0 +1,13 @@
+{
+  "name": "RIPEMD-128",
+  "aliases": [],
+  "trap": false,
+  "desc": "RIPEMD-128 is a 128-bit variant of the RIPEMD cryptographic hash function.",
+  "wiki": "RIPEMD",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "hash-30"
+}

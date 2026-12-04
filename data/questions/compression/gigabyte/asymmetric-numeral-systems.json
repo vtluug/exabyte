@@ -1,0 +1,16 @@
+{
+  "name": "Asymmetric Numeral Systems",
+  "aliases": [
+    "ANS",
+    "asymmetric numeral system"
+  ],
+  "trap": false,
+  "desc": "Asymmetric Numeral Systems is an entropy coding method used in modern compressors such as Zstandard.",
+  "wiki": "Asymmetric numeral systems",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "compression-19"
+}

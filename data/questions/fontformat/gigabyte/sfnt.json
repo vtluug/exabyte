@@ -1,0 +1,16 @@
+{
+  "name": "SFNT",
+  "aliases": [
+    "Spline Font",
+    "Scalable Font"
+  ],
+  "trap": false,
+  "desc": "SFNT is the container font format underlying TrueType and OpenType fonts.",
+  "wiki": "SFNT",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "fontformat-17"
+}

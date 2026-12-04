@@ -1,0 +1,15 @@
+{
+  "name": "ATA over Ethernet",
+  "aliases": [
+    "AoE"
+  ],
+  "trap": false,
+  "desc": "ATA over Ethernet carries ATA commands directly over Ethernet frames for block-level storage access.",
+  "wiki": "ATA over Ethernet",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "storageinterface-25"
+}

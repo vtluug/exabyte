@@ -1,0 +1,16 @@
+{
+  "name": "text/csv",
+  "aliases": [
+    "CSV",
+    "comma-separated values"
+  ],
+  "trap": false,
+  "desc": "text/csv is the MIME type for comma-separated values files.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4180",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-21"
+}

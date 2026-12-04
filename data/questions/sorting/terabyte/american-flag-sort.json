@@ -1,0 +1,13 @@
+{
+  "name": "American flag sort",
+  "aliases": [],
+  "trap": false,
+  "desc": "American flag sort is an in-place radix sort that distributes elements into buckets by digit.",
+  "wiki": "American flag sort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-24"
+}

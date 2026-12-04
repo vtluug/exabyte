@@ -1,0 +1,16 @@
+{
+  "name": "CP850",
+  "aliases": [
+    "Code page 850",
+    "IBM850"
+  ],
+  "trap": false,
+  "desc": "Code page 850 is an IBM PC character encoding for Western European languages.",
+  "wiki": "Code page 850",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-17"
+}

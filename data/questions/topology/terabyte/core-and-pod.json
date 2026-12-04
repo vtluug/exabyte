@@ -1,0 +1,15 @@
+{
+  "name": "Core-and-pod",
+  "aliases": [
+    "core-pod"
+  ],
+  "trap": false,
+  "desc": "A core-and-pod topology groups leaf and spine switches into pods and links the pods through a routed core.",
+  "wiki": "Core-and-pod",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "topology-18"
+}

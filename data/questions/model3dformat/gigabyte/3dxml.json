@@ -1,0 +1,15 @@
+{
+  "name": "3DXML",
+  "aliases": [
+    "Dassault 3DXML"
+  ],
+  "trap": false,
+  "desc": "3DXML is Dassault Syst\u00e8mes' proprietary XML-based format for 3D models and scenes.",
+  "wiki": "3DXML",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "model3dformat-13"
+}

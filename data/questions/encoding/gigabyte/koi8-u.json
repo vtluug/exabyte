@@ -1,0 +1,13 @@
+{
+  "name": "KOI8-U",
+  "aliases": [],
+  "trap": false,
+  "desc": "KOI8-U is an 8-bit Cyrillic character encoding designed for Ukrainian.",
+  "wiki": "KOI8-U",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-23"
+}

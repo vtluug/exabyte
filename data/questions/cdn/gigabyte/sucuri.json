@@ -1,0 +1,15 @@
+{
+  "name": "Sucuri",
+  "aliases": [
+    "Sucuri CDN"
+  ],
+  "trap": false,
+  "desc": "Sucuri is a website security company that provides a cloud-based firewall and content delivery network.",
+  "wiki": null,
+  "url": "https://sucuri.net/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cdn-20"
+}

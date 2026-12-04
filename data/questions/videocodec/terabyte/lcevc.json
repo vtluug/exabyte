@@ -1,0 +1,16 @@
+{
+  "name": "LCEVC",
+  "aliases": [
+    "Low Complexity Enhancement Video Coding",
+    "MPEG-5 Part 2"
+  ],
+  "trap": false,
+  "desc": "LCEVC is an MPEG-5 enhancement video coding standard that adds a low-complexity layer to other codecs.",
+  "wiki": "LCEVC",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "videocodec-30"
+}

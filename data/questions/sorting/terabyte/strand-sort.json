@@ -1,0 +1,13 @@
+{
+  "name": "Strand sort",
+  "aliases": [],
+  "trap": false,
+  "desc": "Strand sort repeatedly extracts increasing subsequences and merges them into a sorted list.",
+  "wiki": "Strand sort",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "sorting-34"
+}

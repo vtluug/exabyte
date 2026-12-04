@@ -1,0 +1,15 @@
+{
+  "name": "IPA",
+  "aliases": [
+    "iOS Package Archive"
+  ],
+  "trap": false,
+  "desc": "IPA is the iOS application package format used to distribute apps for iPhone and iPad.",
+  "wiki": ".ipa",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packageformat-14"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "WinDump",
+  "aliases": [],
+  "trap": false,
+  "desc": "WinDump is the Windows port of the tcpdump command-line packet analyzer.",
+  "wiki": null,
+  "url": "https://www.winpcap.org/windump/",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "packetanalyzer-29"
+}

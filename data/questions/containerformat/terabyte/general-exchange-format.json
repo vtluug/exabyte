@@ -1,0 +1,15 @@
+{
+  "name": "General Exchange Format",
+  "aliases": [
+    "GXF"
+  ],
+  "trap": false,
+  "desc": "GXF is a broadcast container format developed by Grass Valley for exchanging professional video.",
+  "wiki": "General Exchange Format",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "containerformat-20"
+}

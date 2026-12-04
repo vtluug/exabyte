@@ -1,0 +1,16 @@
+{
+  "name": "image/bmp",
+  "aliases": [
+    "BMP",
+    "bitmap image"
+  ],
+  "trap": false,
+  "desc": "image/bmp is the MIME type for bitmap image files.",
+  "wiki": "BMP file format",
+  "url": "https://www.rfc-editor.org/rfc/rfc7903",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "mimetype-37"
+}

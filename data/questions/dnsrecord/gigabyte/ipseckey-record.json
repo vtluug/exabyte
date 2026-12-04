@@ -1,0 +1,16 @@
+{
+  "name": "IPSECKEY record",
+  "aliases": [
+    "IPSECKEY",
+    "IPsec Key record"
+  ],
+  "trap": false,
+  "desc": "The IPSECKEY record stores an IPsec public key and gateway information in the DNS.",
+  "wiki": null,
+  "url": "https://www.rfc-editor.org/rfc/rfc4025",
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "dnsrecord-26"
+}

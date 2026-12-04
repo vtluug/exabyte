@@ -1,0 +1,17 @@
+{
+  "name": "Edgio",
+  "aliases": [
+    "Limelight Networks",
+    "Limelight",
+    "Edgecast"
+  ],
+  "trap": false,
+  "desc": "Edgio was an American content delivery network and edge computing company formed from Limelight Networks and Edgecast.",
+  "wiki": "Edgio",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "cdn-16"
+}

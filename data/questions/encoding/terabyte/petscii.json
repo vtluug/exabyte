@@ -1,0 +1,13 @@
+{
+  "name": "PETSCII",
+  "aliases": [],
+  "trap": false,
+  "desc": "PETSCII is the character encoding used by Commodore 8-bit computers and their peripherals.",
+  "wiki": "PETSCII",
+  "url": null,
+  "views": 0,
+  "page_title": null,
+  "source": "subagent expansion",
+  "manual_tier": true,
+  "id": "encoding-30"
+}
