@@ -81,20 +81,8 @@ data/questions/browser/exabyte/abaco.json
 The tier is the directory, not a field - move a file to re-grade an answer. The
 server walks the tree at startup and serves the assembled
 `/data/questions.json` to the browser, so the solo game still does one fetch.
-
-## Rebuilding the data
-
-```bash
-python3 scripts/parse_lists.py
-python3 scripts/apply_cache.py
-python3 scripts/enrich_missing.py
-python3 scripts/build_questions.py      # -> data/questions.json
-python3 scripts/validate_data.py
-python3 scripts/split_questions.py      # questions.json -> data/questions/
-```
-
-`data/questions.json` is a pipeline artifact; `data/questions/` is what the
-server reads. Restart the server after a rebuild.
+`data/questions.json` is the source artifact; `data/questions/` is what the
+server reads. Restart the server after changing either one.
 
 ## Layout
 
@@ -106,6 +94,6 @@ index.html js/     solo game (engine.js matches answers client-side)
 party.html         LAN Party UI and client
 data/questions/    the answers, one file each
 data/              pipeline artifacts and the Wikipedia caches they came from
-scripts/ grades/   build pipeline, grader packets, rubric
+grades/            grader packets and rubric
 flake.nix k8s.yaml package, image, deployment
 ```
