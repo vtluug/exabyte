@@ -1,0 +1,15 @@
+{
+  "name": "Zensical",
+  "aliases": [
+    "Zensical SSG"
+  ],
+  "trap": false,
+  "desc": "Zensical is a modern static site generator from the creators of Material for MkDocs.",
+  "wiki": null,
+  "url": "https://zensical.org/",
+  "views": 0,
+  "page_title": null,
+  "source": "manual",
+  "manual_tier": true,
+  "id": "ssg-49"
+}
