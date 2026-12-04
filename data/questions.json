@@ -2,7 +2,7 @@
   "meta": {
     "generated": "2026-12-02",
     "method": "Wikipedia 60-day pageviews + independent editorial grading",
-    "answerCount": 6492,
+    "answerCount": 6493,
     "promptCount": 62,
     "tiers": {
       "1": {
@@ -59891,6 +59891,23 @@
           "id": "vuln-39"
         },
         {
+          "name": "Cache poisoning",
+          "aliases": [
+            "cache poison"
+          ],
+          "tier": 4,
+          "trap": false,
+          "desc": "Cache poisoning injects false or malicious data into a cache so later users receive the poisoned content.",
+          "wiki": "Cache poisoning",
+          "url": "https://en.wikipedia.org/wiki/Cache_poisoning",
+          "views": 0,
+          "page_title": null,
+          "source": "manual",
+          "points": 60,
+          "manual_tier": true,
+          "id": "vuln-40"
+        },
+        {
           "name": "Citrix Bleed",
           "aliases": [
             "CVE-2023-4966"
@@ -59905,7 +59922,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-40"
+          "id": "vuln-41"
         },
         {
           "name": "Dirty COW",
@@ -59922,7 +59939,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-41"
+          "id": "vuln-42"
         },
         {
           "name": "Dirty Pipe",
@@ -59939,7 +59956,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-42"
+          "id": "vuln-43"
         },
         {
           "name": "Double free",
@@ -59957,7 +59974,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-43"
+          "id": "vuln-44"
         },
         {
           "name": "Follina",
@@ -59975,7 +59992,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-44"
+          "id": "vuln-45"
         },
         {
           "name": "Format string vulnerability",
@@ -59992,7 +60009,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-45"
+          "id": "vuln-46"
         },
         {
           "name": "Formjacking",
@@ -60009,7 +60026,7 @@
           "source": "options expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-46"
+          "id": "vuln-47"
         },
         {
           "name": "Hardcoded credentials",
@@ -60026,7 +60043,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-47"
+          "id": "vuln-48"
         },
         {
           "name": "Heap overflow",
@@ -60043,7 +60060,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-48"
+          "id": "vuln-49"
         },
         {
           "name": "Host header injection",
@@ -60060,7 +60077,7 @@
           "source": "options expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-49"
+          "id": "vuln-50"
         },
         {
           "name": "HTTP request smuggling",
@@ -60077,7 +60094,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-50"
+          "id": "vuln-51"
         },
         {
           "name": "HTTP response splitting",
@@ -60094,7 +60111,7 @@
           "source": "options expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-51"
+          "id": "vuln-52"
         },
         {
           "name": "HTTP/2 Rapid Reset",
@@ -60112,7 +60129,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-52"
+          "id": "vuln-53"
         },
         {
           "name": "Insecure deserialization",
@@ -60129,7 +60146,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-53"
+          "id": "vuln-54"
         },
         {
           "name": "Insecure direct object reference",
@@ -60146,7 +60163,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-54"
+          "id": "vuln-55"
         },
         {
           "name": "KRACK",
@@ -60163,7 +60180,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-55"
+          "id": "vuln-56"
         },
         {
           "name": "Log injection",
@@ -60180,7 +60197,7 @@
           "source": "options expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-56"
+          "id": "vuln-57"
         },
         {
           "name": "Looney Tunables",
@@ -60198,7 +60215,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-57"
+          "id": "vuln-58"
         },
         {
           "name": "MOVEit vulnerability",
@@ -60216,7 +60233,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-58"
+          "id": "vuln-59"
         },
         {
           "name": "NoSQL injection",
@@ -60233,7 +60250,7 @@
           "source": "options expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-59"
+          "id": "vuln-60"
         },
         {
           "name": "Off-by-one error",
@@ -60250,7 +60267,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-60"
+          "id": "vuln-61"
         },
         {
           "name": "Open redirect",
@@ -60267,7 +60284,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-61"
+          "id": "vuln-62"
         },
         {
           "name": "Out-of-bounds write",
@@ -60285,7 +60302,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-62"
+          "id": "vuln-63"
         },
         {
           "name": "POODLE",
@@ -60302,7 +60319,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-63"
+          "id": "vuln-64"
         },
         {
           "name": "PrintNightmare",
@@ -60319,7 +60336,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-64"
+          "id": "vuln-65"
         },
         {
           "name": "Prototype pollution",
@@ -60336,7 +60353,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-65"
+          "id": "vuln-66"
         },
         {
           "name": "ProxyShell",
@@ -60354,7 +60371,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-66"
+          "id": "vuln-67"
         },
         {
           "name": "PwnKit",
@@ -60371,7 +60388,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-67"
+          "id": "vuln-68"
         },
         {
           "name": "RegreSSHion",
@@ -60388,7 +60405,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-68"
+          "id": "vuln-69"
         },
         {
           "name": "Regular expression denial of service",
@@ -60405,7 +60422,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-69"
+          "id": "vuln-70"
         },
         {
           "name": "Remote file inclusion",
@@ -60423,7 +60440,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-70"
+          "id": "vuln-71"
         },
         {
           "name": "Stack buffer overflow",
@@ -60440,7 +60457,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-71"
+          "id": "vuln-72"
         },
         {
           "name": "Subdomain takeover",
@@ -60458,7 +60475,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-72"
+          "id": "vuln-73"
         },
         {
           "name": "Tabnabbing",
@@ -60476,7 +60493,7 @@
           "source": "options expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-73"
+          "id": "vuln-74"
         },
         {
           "name": "Time-of-check to time-of-use",
@@ -60492,7 +60509,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-74"
+          "id": "vuln-75"
         },
         {
           "name": "Unrestricted file upload",
@@ -60509,7 +60526,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-75"
+          "id": "vuln-76"
         },
         {
           "name": "Watering hole attack",
@@ -60526,7 +60543,7 @@
           "source": "options expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-76"
+          "id": "vuln-77"
         },
         {
           "name": "Web cache poisoning",
@@ -60544,7 +60561,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-77"
+          "id": "vuln-78"
         },
         {
           "name": "XML injection",
@@ -60561,7 +60578,7 @@
           "source": "options expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-78"
+          "id": "vuln-79"
         },
         {
           "name": "XZ Utils backdoor",
@@ -60579,7 +60596,7 @@
           "source": "subagent expansion",
           "points": 60,
           "manual_tier": true,
-          "id": "vuln-79"
+          "id": "vuln-80"
         },
         {
           "name": "Zerologon",
@@ -60595,7 +60612,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 60,
-          "id": "vuln-80"
+          "id": "vuln-81"
         },
         {
           "name": "ARP spoofing",
@@ -60612,7 +60629,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-81"
+          "id": "vuln-82"
         },
         {
           "name": "BGP hijacking",
@@ -60629,7 +60646,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-82"
+          "id": "vuln-83"
         },
         {
           "name": "Cold boot attack",
@@ -60645,7 +60662,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-83"
+          "id": "vuln-84"
         },
         {
           "name": "Cookie tossing",
@@ -60662,7 +60679,7 @@
           "source": "options expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-84"
+          "id": "vuln-85"
         },
         {
           "name": "Cross-site tracing",
@@ -60679,7 +60696,7 @@
           "source": "options expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-85"
+          "id": "vuln-86"
         },
         {
           "name": "DNS rebinding",
@@ -60696,7 +60713,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-86"
+          "id": "vuln-87"
         },
         {
           "name": "Downfall",
@@ -60715,7 +60732,7 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-87"
+          "id": "vuln-88"
         },
         {
           "name": "DROWN",
@@ -60732,7 +60749,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-88"
+          "id": "vuln-89"
         },
         {
           "name": "Email injection",
@@ -60749,7 +60766,7 @@
           "source": "options expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-89"
+          "id": "vuln-90"
         },
         {
           "name": "Evil maid attack",
@@ -60765,7 +60782,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-90"
+          "id": "vuln-91"
         },
         {
           "name": "Expression Language injection",
@@ -60782,7 +60799,7 @@
           "source": "options expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-91"
+          "id": "vuln-92"
         },
         {
           "name": "Fault injection",
@@ -60799,7 +60816,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-92"
+          "id": "vuln-93"
         },
         {
           "name": "LDAP injection",
@@ -60815,7 +60832,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-93"
+          "id": "vuln-94"
         },
         {
           "name": "Magecart",
@@ -60832,7 +60849,7 @@
           "source": "options expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-94"
+          "id": "vuln-95"
         },
         {
           "name": "Null pointer dereference",
@@ -60849,7 +60866,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-95"
+          "id": "vuln-96"
         },
         {
           "name": "ORM injection",
@@ -60866,7 +60883,7 @@
           "source": "options expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-96"
+          "id": "vuln-97"
         },
         {
           "name": "Padding oracle attack",
@@ -60882,7 +60899,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-97"
+          "id": "vuln-98"
         },
         {
           "name": "Rowhammer",
@@ -60899,7 +60916,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-98"
+          "id": "vuln-99"
         },
         {
           "name": "Server-side template injection",
@@ -60915,7 +60932,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-99"
+          "id": "vuln-100"
         },
         {
           "name": "Session fixation",
@@ -60932,7 +60949,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-100"
+          "id": "vuln-101"
         },
         {
           "name": "SMBGhost",
@@ -60949,7 +60966,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-101"
+          "id": "vuln-102"
         },
         {
           "name": "Speculative execution vulnerability",
@@ -60966,7 +60983,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-102"
+          "id": "vuln-103"
         },
         {
           "name": "SSI injection",
@@ -60983,7 +61000,7 @@
           "source": "options expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-103"
+          "id": "vuln-104"
         },
         {
           "name": "Stagefright",
@@ -60999,7 +61016,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-104"
+          "id": "vuln-105"
         },
         {
           "name": "Symlink attack",
@@ -61016,7 +61033,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-105"
+          "id": "vuln-106"
         },
         {
           "name": "Terrapin attack",
@@ -61034,7 +61051,7 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-106"
+          "id": "vuln-107"
         },
         {
           "name": "Type confusion",
@@ -61051,7 +61068,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-107"
+          "id": "vuln-108"
         },
         {
           "name": "Uninitialized variable",
@@ -61068,7 +61085,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-108"
+          "id": "vuln-109"
         },
         {
           "name": "VLAN hopping",
@@ -61085,7 +61102,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-109"
+          "id": "vuln-110"
         },
         {
           "name": "XML bomb",
@@ -61102,7 +61119,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 85,
-          "id": "vuln-110"
+          "id": "vuln-111"
         },
         {
           "name": "Zenbleed",
@@ -61120,7 +61137,7 @@
           "source": "subagent expansion",
           "points": 85,
           "manual_tier": true,
-          "id": "vuln-111"
+          "id": "vuln-112"
         },
         {
           "name": "Algorithmic complexity attack",
@@ -61137,7 +61154,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "vuln-112"
+          "id": "vuln-113"
         },
         {
           "name": "Baron Samedit",
@@ -61154,7 +61171,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "vuln-113"
+          "id": "vuln-114"
         },
         {
           "name": "CRLF injection",
@@ -61171,7 +61188,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "vuln-114"
+          "id": "vuln-115"
         },
         {
           "name": "Cross-site leak",
@@ -61188,7 +61205,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "vuln-115"
+          "id": "vuln-116"
         },
         {
           "name": "DOM clobbering",
@@ -61205,7 +61222,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "vuln-116"
+          "id": "vuln-117"
         },
         {
           "name": "Stack clash",
@@ -61221,7 +61238,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "vuln-117"
+          "id": "vuln-118"
         },
         {
           "name": "XPath injection",
@@ -61237,7 +61254,7 @@
           "page_title": null,
           "source": "extra pack",
           "points": 100,
-          "id": "vuln-118"
+          "id": "vuln-119"
         }
       ],
       "invalid": [
